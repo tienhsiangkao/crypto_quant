@@ -38,6 +38,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H010 | Perp listing → overpricing corrects (high run-up) | −26.5%/30d (t −3.4) | −10.2% (t −1.39) | 1 event | Inconclusive (t; then insufficient sample) |
 | **H010-S** | **BTC-hedged 30d short of newly listed perp** | +19.4% mean, 88% hit | **+19.2% mean/median, 72% hit — PASS** | 1 event (−54%) | **Validated; holdout inconclusive (event population vanished)** |
 | **H011** | **Multi-venue first-shortability + placebo** | FIRST −10.6% (t −2.1); placebo +8.5% (n 6) | **placebo +1.9% (n 29) vs FIRST −5.7% (t −2.1): mechanism PASS**; high run-up −10.4% (t −1.58) | spent (family) | **Mechanism confirmed; effect-size inconclusive** |
+| H011-S | Tail-controlled first-shortability short | 24 configs, best mean R +0.07 (t 1.24) | — | — | Rejected at discovery (squeeze path risk) |
 | M1 | Inefficiency ∝ 1/arb capital | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
 Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).
@@ -81,9 +82,10 @@ uncertain (30 bp/side base is a guess). No borrow availability data beyond perp 
 stablecoin and counterparty risks not modeled.
 
 ## 9. Ranked priorities
-0. (session 2 end) **Tail-controlled first-shortability short:** the payoff is median +20% / hit ~80% but
-   mean ≈ 0 because of squeezes. Design stop-loss / capped-risk rules on discovery, pre-register, and
-   confirm prospectively (holdout spent). Also enlarge events with OKX (browser-accessible archive?).
+0. (session 2 end) Tail-controlled short was tested (E025) and rejected: the mispricing is real but its
+   path risk makes it unharvestable with stops (limits to arbitrage). Remaining exploitation ideas for
+   this mechanism need a squeeze hedge (long a basket of other crowded/new listings while short the
+   event coin — test on discovery) or capped-loss instruments. Prospective P004 monitors the effect.
 
 1. **Short-constraint events beyond Binance perps:** perp listings on other venues (Bybit/OKX/Hyperliquid
    archives), Binance margin-borrow additions, spot listings that precede derivatives — larger event
