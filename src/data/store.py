@@ -104,6 +104,35 @@ def build_funding(symbol: str) -> dict:
     return dict(symbol=symbol, rows=len(df), first=str(df.index[0]), last=str(df.index[-1]))
 
 
+MCOLS = ["create_time", "symbol", "oi", "oi_value", "top_ls_count", "top_ls_pos", "ls_count", "taker_ls_vol"]
+
+
+def build_metrics(symbol: str) -> dict:
+    """5-min open interest & ratio metrics (daily archive files) -> um_{symbol}_metrics.parquet."""
+    files = sorted((RAW / "futures/um/daily/metrics" / symbol).glob("*.zip"))
+    if not files:
+        return {"symbol": symbol, "rows": 0}
+    df = pd.concat([_read_zip_csv(f, MCOLS) for f in files], ignore_index=True)
+    df.columns = MCOLS[: df.shape[1]]
+    raw_times = pd.to_datetime(df["create_time"], utc=True)
+    n_offgrid = int((raw_times != raw_times.dt.floor("5min")).sum())
+    df["time"] = raw_times.dt.floor("5min")  # some snapshots carry second-level offsets
+    df = (df.drop(columns=["create_time", "symbol"]).sort_values("time")
+          .drop_duplicates("time", keep="last").set_index("time"))
+    df = df.apply(pd.to_numeric, errors="coerce")
+    n_bad = int((df.oi <= 0).sum())
+    df.loc[df.oi <= 0, ["oi", "oi_value"]] = np.nan  # zero OI snapshots are recording errors
+    full = pd.date_range(df.index[0].floor("5min"), df.index[-1], freq="5min")
+    qc = dict(symbol=symbol, rows=len(df), first=str(df.index[0]), last=str(df.index[-1]),
+              missing_5min=int(len(full) - len(df.index.floor("5min").unique())),
+              offgrid_snapped=n_offgrid, oi_nonpositive_set_nan=n_bad)
+    name = f"um_{symbol}_metrics.parquet"
+    for dest, sub in ((PROC, df[df.index < HOLDOUT_START]), (HOLD, df[df.index >= HOLDOUT_START])):
+        if len(sub):
+            sub.to_parquet(dest / name, compression="zstd")
+    return qc
+
+
 def load(market: str, symbol: str, interval: str, until: str | None = None) -> pd.DataFrame:
     """Discovery+validation data. `until='discovery'` truncates at DISCOVERY_END."""
     df = pd.read_parquet(PROC / f"{market}_{symbol}_{interval}.parquet")

@@ -114,3 +114,20 @@ with the decline in effect size; no re-specification is allowed on the holdout a
   16%/yr; turnover 109×/yr; by year 2.8 / 2.5 / −0.19; permutation p = 0.005.
 * **Success:** validation net SR (base) ≥ 0.5, net SR (pess.) ≥ 0, permutation p < 0.10.
   **Falsified if** base net SR ≤ 0. Holdout: single run if success, same thresholds.
+
+---
+
+## H005 — Liquidation overshoot explains the high-vol reversal leg of H003 (stated in MN001, 2026-11-29)
+
+* **Prediction:** in high-vol hours, reversal after down-moves concentrates in hours where open
+  interest falls sharply (forced long deleveraging); down-moves with rising OI (new shorts) revert less.
+* **Discovery test (E011/E011b, BTC 2020-10..2022-12, ETH 2021-12..2022-12):**
+  - u × ΔOI interaction: right sign, not significant (block-permutation p 0.20–0.43).
+  - High-vol down-moves, BTC: OI falls −0.10σ vs OI rises −0.17σ (opposite of predicted ordering).
+  - Extreme OI drops (dOI_z < −2), pooled: continuation −0.02σ (1h) / +0.03σ (4h) vs −0.05 / −0.06
+    for all other high-vol down-moves → no concentration in cascade hours.
+  - Aggressive taker flow beyond the move predicts slightly *more* continuation (BTC 4h t 2.2).
+* **Status 2026-11-29: REJECTED at discovery for BTC/ETH** (prediction failed; no validation spent).
+  Pending cross-sectional replication on 20 alt perps (E012) before closing the family.
+* **Exploratory by-product (not a registered hypothesis):** high-vol *up*-moves with extreme OI drop
+  (short squeezes, n = 124) reverted −0.22σ over 4h. Selected from ~40 cells.
