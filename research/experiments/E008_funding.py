@@ -51,6 +51,8 @@ def main(partition="discovery", variant="top40"):
     lo = pd.Timestamp(lo, tz="UTC") if isinstance(lo, str) else lo
     P = P[(P.date >= lo) & (P.date < hi)]
     U = universe(P) if variant == "top40" else universe(P, top_n=150, rank_min=41)
+    if variant != "top40":  # same >= 15 members/day rule as the Fama-MacBeth step
+        U = U[U.groupby("date").symbol.transform("size") >= 15]
     res = {"n_days": int(U.date.nunique()), "avg_universe": float(U.groupby("date").size().mean()), "fm": {}, "quintiles": {}, "ts": {}}
     for h in HS:
         r1, _ = fama_macbeth(U, h, ["f24"])

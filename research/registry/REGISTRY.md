@@ -386,3 +386,7 @@ discovery. Validation will still be run once as registered.
 * **Success (validation 2023–24):** spread ≥ max(24 bp, one third of the discovery spread) and NW t ≥ 1.65.
   Economic: E009 tail base net SR ≥ 0.5. **Falsified if** validation spread ≤ 0.
 * **Holdout:** funding family holdout spent (HO5) → prospective only beyond validation.
+* **H016 discovery (2020-02..2022-12, ranks 41–150):** Q1−Q5 3d spread +61.3 bp (t 2.72); 1d +30.6 (t 3.58);
+  FM slope −52 bp (t −1.76). E009 tail: net SR base 1.07 (opt 1.54, pess 0.06), by year 2.22/1.51/−0.34.
+  → validation bar: spread ≥ 24 bp, t ≥ 1.65; economic SR ≥ 0.5. (E008 tail variant skips days with < 15
+  members, fixed before results were read; top-40 path unchanged.)

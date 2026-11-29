@@ -109,3 +109,7 @@
 {"sym": "BTCUSDT", "month": "2020-01", "raw_rows": 14051798, "raw_bytes": 214923676, "raw_retained": true, "free_gb_after": 36.1, "utc": "2026-11-29T15:03:06+00:00"}
 {"sym": "BTCUSDT", "month": "2020-02", "raw_rows": 16955884, "raw_bytes": 257304829, "raw_retained": true, "free_gb_after": 35.9, "utc": "2026-11-29T15:03:22+00:00"}
 {"sym": "BTCUSDT", "month": "2020-04", "raw_rows": 20836980, "raw_bytes": 308144501, "raw_retained": true, "free_gb_after": 35.6, "utc": "2026-11-29T15:03:41+00:00"}
+{"sym": "BTCUSDT", "month": "2020-03", "raw_rows": 26606652, "raw_bytes": 394451403, "raw_retained": true, "free_gb_after": 35.2, "utc": "2026-11-29T15:03:54+00:00"}
+{"sym": "BTCUSDT", "month": "2020-06", "raw_rows": 15087596, "raw_bytes": 221733819, "raw_retained": true, "free_gb_after": 34.9, "utc": "2026-11-29T15:04:26+00:00"}
+{"sym": "BTCUSDT", "month": "2020-07", "raw_rows": 19098848, "raw_bytes": 277117854, "raw_retained": true, "free_gb_after": 34.3, "utc": "2026-11-29T15:04:40+00:00"}
+{"sym": "BTCUSDT", "month": "2020-05", "raw_rows": 24442379, "raw_bytes": 358364065, "raw_retained": true, "free_gb_after": 34.3, "utc": "2026-11-29T15:04:45+00:00"}
