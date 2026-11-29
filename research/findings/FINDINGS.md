@@ -295,3 +295,14 @@ tested next on the long tail (H008).
   index stayed > 80% below its 2018 peak for most of 2018–2024 (persistent negative alt drift).
 * Practical reading: long-horizon trend is the most plausible *risk-management* tool found (drawdown
   reduction in BTC, ETH and a diversified basket), not an alpha source; its evaluation needs a bear market.
+
+## F020 — Dormant, not dead: two effects live only in a retail-leverage regime (H020, H021)
+* Regime: median 7-day funding across 87 perps ≥ 15%/yr. ON ≈ 34% of days in 2020–22, 17% in 2023–24,
+  **0% in 2025–26** (median 3.3%/yr).
+* Cross-sectional residual momentum: ON +375/+455 bp per week (2020–22 / 2023–24, t 3.5 / 2.8) vs OFF
+  +175 / −67. Tail-perp funding crowding: ON +210/+113 bp per 3 days (t 3.8 / 3.2) vs OFF ≈ 0 / −18.
+  Top-40 funding crowding and hourly trend do not show this pattern.
+* Gated books (descriptive, idea formed after validation): momentum SR 1.45 / 1.56, tail funding SR 1.63 /
+  1.23, drawdowns 3–13%. Holdout untestable (no ON days) → prospective P005.
+* Reinterpretation of the "2022 regime break": much of the apparent decay is regime absence. Effects
+  driven by leveraged retail demand switch off when that demand disappears and may return with it.

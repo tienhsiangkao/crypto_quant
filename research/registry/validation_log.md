@@ -182,3 +182,9 @@ Holdout status: now spent for the long-horizon cross-sectional family (caveat re
 
 Overall H020: INCONCLUSIVE (1 of 3 core effects; not falsified). Effect-level: H007 and H016 dormant (regime-
 conditional); H004 dead; H002 regime dependence reversed.
+
+## H021 — regime-gated strategies, holdout (2026-11-30)
+| # | Hypothesis | Holdout 2025-01..2026-10 | Verdict |
+|---|-----------|---------------------------|---------|
+| HO8 | H021a / H021b | **0 regime-ON days of 669** (median LEV 3.3%/yr) — gated books would be flat throughout | INCONCLUSIVE (< 60 ON days, rule registered in advance) |
+Only the regime series (funding of the original 87 perps) was read from the holdout for this test.

@@ -30,3 +30,9 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   time), day 0 from 2026-11-01. Statistic: mean CAR_mkt[+1,+30] (all FIRST) and PLACEBO mean.
 * Prediction: FIRST mean < 0 and PLACEBO mean > FIRST mean. Score when ≥ 20 FIRST events have
   matured (expected 2027–2028 given the current listing rate). No trading rule is attached (E025).
+
+## P005 — Regime-gated X-sectional momentum and tail funding (H021) (registered 2026-11-30)
+* Trigger: the first period after 2026-11-01 in which LEV ≥ 15%/yr (E034 regime) accumulates ≥ 60 ON days.
+* Score E018-gated and E009-tail-gated (frozen code at commit 6dfa2d6) over the data through the end of
+  that episode + 30 days. Success: base net SR ≥ 0.5 and pessimistic ≥ 0 over ON days; falsified if ≤ 0.
+* Also log LEV monthly so the regime state is visible even while dormant.

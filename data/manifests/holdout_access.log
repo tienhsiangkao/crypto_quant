@@ -11,3 +11,4 @@
 2026-11-29T13:50:40.182257+00:00	spot_1h_all+um_1h_tail+funding	H010 final holdout test (registry)
 2026-11-29T13:52:04.525727+00:00	spot_1h_all+um_1h_tail+funding	H010 final holdout test (registry)
 2026-11-29T16:07:12.326628+00:00	spot_1h_all_universe	H018/H018-S final holdout test (registry)
+2026-11-29T16:32:53Z	um_funding_original87	H021 regime ON-day count (part of registered holdout test)
