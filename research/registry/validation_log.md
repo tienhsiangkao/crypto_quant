@@ -110,3 +110,16 @@ paid funding −8.1%/30d on average. Structural change: Binance now mostly lists
 spot listing, so the "constraint removal" event has nearly vanished — the opportunity set shrank
 from ~45 events/yr (2020) to ~6/yr (2025–26).
 Holdout status: spent for the perp-listing event family.
+
+## H011 — multi-venue listing + placebo (run 2026-11-29, registration 5b53ed5; reproduced in 2 processes)
+
+| # | Test | Discovery | Validation 2023–24 | Verdict |
+|---|------|-----------|--------------------|---------|
+| V15a | FIRST high run-up CAR_mkt[+1,+30] | −23.6% (t −3.02, n 35) | −10.4% (t −1.58, n 23), median −16.3% | NOT MET (size ok, t narrowly fails) |
+| V15b | PLACEBO > FIRST-all, FIRST-all < 0 | +8.5% (n 6) vs −10.6% | **+1.9% (n 29, t 0.37) vs −5.7% (n 85, t −2.07)** | **PASS** |
+
+Placebo coins had the same pre-listing run-up (+30.7%) and announcement pop (+18.0%) as FIRST coins
+(+32.7%, +15.1%) but no post-listing decline. Venue split (validation): Binance-first −8.5% (t −1.85,
+n 42), Bybit-first −3.0% (t −0.65, n 43). Tradable proxy (spot-based, no funding): high run-up
+median +20.0%, hit 83%, mean +1.8% (tail squeezes dominate the mean).
+Overall H011: mechanism confirmed (V15b); effect-size test inconclusive (V15a).

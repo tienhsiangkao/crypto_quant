@@ -215,3 +215,16 @@ tested next on the long tail (H008).
   disappearing** as Binance lists perps at/before spot — the exploitable opportunity set is shrinking.
 * Mechanistic picture with F011: overpricing accumulates where shorting is impossible and corrects
   when shorting becomes possible. This is the clearest "why" found so far for a crypto inefficiency.
+
+## F013 — Placebo test confirms the short-sale-constraint mechanism (H011, E024)
+* Adding Bybit listing dates (468 coins, scraped from public.bybit.com) separates *first-time
+  shortability* (FIRST) from Binance listings of coins already shortable on Bybit (PLACEBO).
+* Validation 2023–24: FIRST −5.7% over 30 days (t −2.07, n 85; high run-up −10.4%, t −1.58);
+  PLACEBO +1.9% (t 0.37, n 29) **despite the same run-up (+31%) and announcement pop (+18%)**.
+  Discovery agreed (FIRST −10.6%, t −2.08; PLACEBO +8.5%, n 6).
+* This excludes "sell the news" and generic post-pump mean reversion: the decline happens when, and
+  only when, shorting first becomes possible — Miller (1977) in crypto, cleanly identified.
+* Economics: payoff is skewed — median 30-day short outcome +20% with 74–88% hit rates, but the mean
+  is near zero to modest because of rare violent squeezes (−50% to −110%). A tradable version needs
+  explicit tail control (stop-loss or capped-risk instruments), position sizing across many events,
+  and multi-venue monitoring; the event rate on Binance alone is falling (~6/yr in 2025–26).
