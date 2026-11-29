@@ -168,3 +168,33 @@ with the decline in effect size; no re-specification is allowed on the holdout a
 * **Known non-modeled risks:** exchange counterparty (cf. FTX 2022), collateral/margin on the
   short leg during rallies (capital efficiency ≈ 1/(1+margin)), stablecoin de-peg, funding-rate
   regime change (e.g. fee/formula changes). These are not in the backtest.
+
+---
+
+## H007 — Cross-sectional BTC-residual momentum (registered 2026-11-29)
+
+* **Question:** do coins whose BTC-beta-adjusted returns were high over the past 3–30 days keep
+  outperforming over the next week?
+* **Formulation:** S = mean rank of residual log returns over L ∈ {3,7,14,30} days; statistic =
+  mean daily Fama–MacBeth slope of 7-day forward residual return on rank-centred S; NW t (lag 14).
+  Point-in-time top-50 spot universe incl. delisted coins; relaunch-safe ages. Code `E017`, `xs_panel`.
+* **Mechanism candidates:** slow diffusion of coin-specific information/attention among
+  retail-dominated holders (under-reaction); attention-driven flows and narrative rotation that
+  persist for weeks; or compensation for crash risk of winners. Unlike equities there is no
+  1-week reversal: liquidity-provision reversal appears weaker than continuation in crypto alts.
+* **Discovery (2018-03..2022-12):** 212 bp/7d per unit rank (t 3.3); winsorized t 3.2; 1-day
+  delay t 3.1; ex-top-5 coins t 2.2; decile spread 232 bp/7d (median-of-medians 51 bp); positive
+  each year (2019 t 1.0, 2020 2.7, 2021 1.7, 2022 1.1). Search: 80-cell surface (E016), composite
+  chosen as an average over the plateau rather than the best cell.
+* **Success (validation 2023–24):** slope ≥ 71 bp and NW t ≥ 1.65. **Falsified if** slope ≤ 0.
+
+## H007-S — Beta-neutral perp book on H007 (registered 2026-11-29)
+
+* **Spec (frozen = `E018_xs_mom_strategy.py`):** rank weights, dollar-neutral gross 1, BTC-perp beta
+  hedge, staggered 7-day holding, 01:00 UTC execution (1h delay), costs alts 8/15/30, BTC 3/5.5/8 bp
+  per side, actual funding.
+* **Discovery (2020-03..2022-12):** net 36.7%/yr, SR 1.50 (pess. 1.17), maxDD −22%, beta 0.001,
+  turnover 57×, permutation p 0.010; by year SR 2.81 / 1.64 / −0.24.
+* **Success (validation):** net SR (base) ≥ 0.5, net SR (pess.) ≥ 0, permutation p < 0.10.
+  **Falsified if** base net SR ≤ 0. Holdout (unspent for the cross-sectional family): single run
+  of both H007 and H007-S if validation succeeds, same thresholds.

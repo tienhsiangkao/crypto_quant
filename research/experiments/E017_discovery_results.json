@@ -1,0 +1,61 @@
+{
+ "primary_resid": {
+  "mean_bp": 212.4,
+  "t": 3.3,
+  "n": 1378
+ },
+ "by_year": {
+  "2019": {
+   "mean_bp": 89.4,
+   "t": 1.02,
+   "n": 290
+  },
+  "2020": {
+   "mean_bp": 352.4,
+   "t": 2.68,
+   "n": 366
+  },
+  "2021": {
+   "mean_bp": 231.8,
+   "t": 1.71,
+   "n": 365
+  },
+  "2022": {
+   "mean_bp": 148.8,
+   "t": 1.08,
+   "n": 357
+  }
+ },
+ "winsorized": {
+  "mean_bp": 180.1,
+  "t": 3.23,
+  "n": 1378
+ },
+ "raw_target": {
+  "mean_bp": 185.3,
+  "t": 2.94,
+  "n": 1378
+ },
+ "delay_1d": {
+  "mean_bp": 182.9,
+  "t": 3.07,
+  "n": 1378
+ },
+ "decile_spread_7d": {
+  "mean_bp": 232.0,
+  "t": 2.84,
+  "median_of_medians_bp": 50.6
+ },
+ "excluding_top5_contributors": {
+  "coins": [
+   "LUNAUSDT",
+   "THETAUSDT",
+   "FETUSDT",
+   "BNBUSDT",
+   "ETCUSDT"
+  ],
+  "mean_bp": 127.8,
+  "t": 2.15,
+  "n": 1363
+ }
+}
