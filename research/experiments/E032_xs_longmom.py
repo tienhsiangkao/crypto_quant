@@ -27,8 +27,7 @@ def run(partition="discovery"):
     if ho:
         from src.data.store import LOG
         with LOG.open("a") as fh:
-            fh.write(f"{pd.Timestamp.utcnow().isoformat()}	spot_1h_all_universe	H018/H018-S final holdout test (registry)
-")
+            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_1h_all_universe\tH018/H018-S final holdout test (registry)\n")
     X = build(top_n=100, rank_min=1, symbols="all", include_holdout=ho)
     P, R, U, beta, qv30 = X["P"], X["R"], X["U"], X["beta"], X["qv30"]
     lp = np.log(P)
