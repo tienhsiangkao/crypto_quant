@@ -77,3 +77,10 @@ bootstrap (`research/experiments/E005_null_calibration.py`), 400 draws.
   (pessimistic) ≥ 0, and shifted-signal-null p < 0.10 for ≥ 1 asset with the other's SR > 0.
 * **Falsified if:** portfolio net SR (base) ≤ 0.
 * Holdout use: only if success; a single run of the identical spec on 2025-01..2026-10.
+
+### Holdout test plan for H001–H003 and H002-S1 (registered 2026-11-29, before any holdout read)
+Single run each on 2025-01-01..2026-10-31 with code at the commit that adds this paragraph.
+H001–H003: same success/falsification thresholds as their validation criteria.
+H002-S1: same thresholds as its validation criteria.
+Outcome language: pass → status "REPLICATED (holdout)"; fail → record as a failure in the holdout
+with the decline in effect size; no re-specification is allowed on the holdout afterwards.
