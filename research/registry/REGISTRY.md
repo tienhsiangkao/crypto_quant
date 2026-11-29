@@ -198,3 +198,27 @@ with the decline in effect size; no re-specification is allowed on the holdout a
 * **Success (validation):** net SR (base) ≥ 0.5, net SR (pess.) ≥ 0, permutation p < 0.10.
   **Falsified if** base net SR ≤ 0. Holdout (unspent for the cross-sectional family): single run
   of both H007 and H007-S if validation succeeds, same thresholds.
+
+---
+
+## M1 — Meta-hypothesis: predictability decays with arbitrage capital (registered 2026-11-29)
+
+Observation across H001, H002-S1, H004, H007, C001: effects strong in 2018–2021 weakened or vanished
+in 2022–2026 among the most liquid instruments. M1: inefficiency is inversely related to the
+arbitrage capital deployed per instrument; it should persist longer and be larger where capital is
+thin (less liquid coins), at the cost of higher trading costs and lower capacity.
+
+## H008 — H007 momentum in the long tail (pre-registered BEFORE downloading tail data, 2026-11-29)
+
+* **Data:** full Binance spot USDT universe (588 symbols after excluding leveraged tokens,
+  stablecoins/fiat, wrapped/gold and tokenized equities; list in
+  `data/manifests/spot_usdt_universe_2026-11-29.json`).
+* **Formulation:** identical H007 composite and statistic, applied to point-in-time volume ranks
+  **51–200** (age ≥ 60 days), BTC-residual returns, 7-day horizon.
+* **Predictions:** (a) validation 2023–24 slope ≥ 71 bp/7d and NW t ≥ 1.65 (same bar as H007);
+  (b) the tail slope exceeds the top-50 slope in the same period (24.4 bp, V8).
+  Discovery-period (2018–2022) tail values are reported descriptively before the validation run.
+* **Falsified if** validation slope ≤ 0.
+* **Economic caveat registered now:** tail costs assumed 30 bp/side (base) and 60 bp (pess.);
+  many tail coins lack perps, so shorting may be unavailable → economic test (if any) will be a
+  long-only top-quintile tail basket hedged with BTC/ETH perps.
