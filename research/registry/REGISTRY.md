@@ -364,3 +364,14 @@ discovery. Validation will still be run once as registered.
 * Days with < 50 large trades are excluded (registered now).
 * **H014 amendment (2026-11-29, before analysis):** per-minute features store large-trade notional, not
   counts → exclusion rule becomes "days with < 50 minutes containing large-trade flow". Code: E028.
+
+## H015 — Volatility feedback as the mechanism of H003's high-vol reversal (registered 2026-11-29, before computation)
+
+* **Model (hourly, BTCUSDT + ETHUSDT spot):** v_t = log(sqrt(RV_t)) − log(σ_{t−1}), RV_t = sum of squared
+  1-minute log returns in hour t (vol shock); u_t, σ, y_H as in src/signals/hourly.py.
+  y4_t = a + b1·u_t + b2·v_t + b3·u_t·hv_t + e_t (HAC, 12 lags), and b2 estimated separately on hours
+  with u_t > 0 and u_t < 0.
+* **Prediction (vol feedback):** b2 > 0 overall AND in both up- and down-move subsamples (future
+  return rises with the vol shock irrespective of the move's sign).
+* **Success (validation 2023–24, pooled assets):** b2 > 0 with t ≥ 1.65 overall, and b2 > 0 in both sign
+  subsamples. **Falsified if** overall b2 ≤ 0. Discovery 2018–2022 reported first.

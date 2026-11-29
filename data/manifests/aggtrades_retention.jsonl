@@ -1,3 +1,6 @@
 {"sym": "ETHUSDT", "month": "2019-03", "raw_rows": 2799289, "raw_bytes": 45554707, "raw_retained": true, "free_gb_after": 60.3, "utc": "2026-11-29T14:32:55+00:00"}
 {"sym": "ETHUSDT", "month": "2018-01", "raw_rows": 18655840, "raw_bytes": 358147962, "raw_retained": true, "free_gb_after": 60.0, "utc": "2026-11-29T14:34:26+00:00"}
 {"sym": "ETHUSDT", "month": "2018-02", "raw_rows": 6733389, "raw_bytes": 99780984, "raw_retained": true, "free_gb_after": 59.9, "utc": "2026-11-29T14:34:48+00:00"}
+{"sym": "ETHUSDT", "month": "2018-03", "raw_rows": 3420674, "raw_bytes": 52878207, "raw_retained": true, "free_gb_after": 59.8, "utc": "2026-11-29T14:35:01+00:00"}
+{"sym": "ETHUSDT", "month": "2018-06", "raw_rows": 2813220, "raw_bytes": 44495491, "raw_retained": true, "free_gb_after": 59.8, "utc": "2026-11-29T14:35:31+00:00"}
+{"sym": "ETHUSDT", "month": "2018-07", "raw_rows": 2972871, "raw_bytes": 47699382, "raw_retained": true, "free_gb_after": 59.7, "utc": "2026-11-29T14:35:38+00:00"}

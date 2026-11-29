@@ -85,8 +85,15 @@ if __name__ == "__main__":
         jobs = [(a.split("-")[0], "-".join(a.split("-")[1:])) for a in sys.argv[1:]]
     else:
         jobs = [(s, m) for s in ("ETHUSDT", "BTCUSDT") for m in months("2018-01", "2024-12")]
-    for sym, ym in jobs:
+    from concurrent.futures import ThreadPoolExecutor
+
+    def _one(job):
+        sym, ym = job
         try:
-            print(sym, ym, process(sym, ym), flush=True)
+            return sym, ym, process(sym, ym)
         except Exception as e:  # noqa: BLE001
-            print(sym, ym, "ERROR", repr(e), flush=True)
+            return sym, ym, "ERROR " + repr(e)
+
+    with ThreadPoolExecutor(4) as ex:  # 4 months in parallel (RAM ~5 GB per large BTC month)
+        for sym, ym, st in ex.map(_one, jobs):
+            print(sym, ym, st, flush=True)
