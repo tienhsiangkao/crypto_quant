@@ -349,3 +349,16 @@ discovery. Validation will still be run once as registered.
   **Falsified if** pooled Δτ ≤ 0.
 * **Trade-level extension (exploratory, E028):** sampled aggTrades days; split q into large
   (≥ $100k notional per aggregated trade) and small flow; report τ by size bucket and regime.
+* **H013 status 2026-11-29: FALSIFIED in validation** (Δτ −0.022, t −1.74). See validation_log V17.
+
+## H014 — Trade-size heterogeneity of price impact (registered 2026-11-29, before any aggTrades analysis)
+
+* **Question:** is the impact of large aggressive trades (≥ $100k per aggregated trade) more permanent
+  (informed flow, Kyle 1985) or more temporary (forced / stop-run / liquidity-demanding flow) than that
+  of small trades (< $10k)?
+* **Model:** per UTC day, 1-minute regression of r_t on lags 0..30 of three standardized signed-notional
+  flows (small, mid, large; each scaled by its own trailing-1-day std); τ_bucket = 1 − B30/b0 per bucket.
+  Statistic: mean over days of (τ_large − τ_small); also by regime (high/low vol as H013).
+* **Two-sided:** discovery (2018–2022, BTC+ETH spot aggTrades) fixes the sign; **validation 2023–24
+  must show the same sign with t ≥ 1.65**. Secondary: whether the large-minus-small gap differs by regime.
+* Days with < 50 large trades are excluded (registered now).

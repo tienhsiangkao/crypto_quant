@@ -132,3 +132,13 @@ Overall H011: mechanism confirmed (V15b); effect-size test inconclusive (V15a).
 
 Leg decomposition (no stop): discovery short +3.7% / basket +37.0%; validation short +5.5% / basket +3.8%.
 Hedge effectiveness when basket drift is absent: pair std 0.36 vs naked 0.52; worst no-stop −134% vs −185%.
+
+## H013 — impact decomposition by vol regime (run 2026-11-29, registration 5c33417)
+
+| # | Test | Discovery 2018–22 | Validation 2023–24 | Verdict |
+|---|------|-------------------|--------------------|---------|
+| V17 | pooled τ(high) − τ(low) | −0.007 (t −0.57); BTC +0.003, ETH −0.016 | **−0.022 (t −1.74)**; BTC −0.005, ETH −0.038 (t −1.91) | **FALSIFIED** (Δτ ≤ 0) |
+
+τ ≈ 0.35–0.46 in both regimes (≈ 40% of 1-minute impact reverses within 30 min). Impact per unit of
+standardized flow is ~1.7–2× larger on high-vol days, but the temporary share does not rise — it falls
+slightly in validation. Minute-scale liquidity provision does not explain H003.
