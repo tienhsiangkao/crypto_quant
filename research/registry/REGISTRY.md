@@ -247,3 +247,14 @@ discovery. Validation will still be run once as registered.
   mean ≤ −53 bp. **Falsified if** primary slope ≥ 0.
 * **Economic note:** exploiting it requires shorting tail winners (perps where listed, or margin);
   an executable test needs tail perp data (not yet downloaded) — to be registered separately.
+
+## H009-S — Long-tail winner-fade perp book (thresholds registered 2026-11-29 BEFORE any E021 output)
+
+* **Spec:** `E021_tail_fade_strategy.py` at commit b92f473 (short top-decile composite winners among
+  volume ranks 51–200 with a tradable perp, equal weight, BTC beta hedge, 7-day staggered holding,
+  01:00 UTC execution, tail costs 15/30/60 bp per side, actual funding).
+* **Discovery gate (2020-06..2022-12):** proceed to validation only if base net SR ≥ 0.5 and the
+  10 best days contribute < 50% of net P&L.
+* **Success (validation 2023–24):** base net SR ≥ 0.5; pessimistic net SR ≥ 0; permutation p < 0.10;
+  top-10-day share < 50%. **Falsified if** base net SR ≤ 0.
+* **Holdout (2025-01..2026-10):** single run if validation succeeds; same thresholds.
