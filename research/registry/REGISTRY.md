@@ -318,3 +318,15 @@ discovery. Validation will still be run once as registered.
   All stop rules: mean R between −0.12 and +0.15 (|t| < 1); stops are hit in 31–71% of trades because
   prices squeeze further before declining. Annual return at 1% risk per event: −1.8% … +4.6%.
 * No rule meets a reasonable bar → not registered for validation.
+
+## H012-S — Squeeze-hedged pair (E026) (registered 2026-11-29 after the pre-declared discovery gate passed)
+
+* Discovery (gate passed): primary HIGH / pair stop 40%: mean +42.5% per event, median +29.0%, t 2.6,
+  hit 74%, worst −46.8% (n 35). **Adversarial decomposition (recorded before validation):** short leg
+  +3.7% mean vs basket leg +37.0% (2021 alone +53.5%); pair std 0.97 > naked-short std 0.54 — the
+  basket is not acting as a hedge; the result is driven by long exposure to pumped coins in the
+  2021 alt season (the momentum factor that failed validation as H007).
+* **Prediction recorded now: FAIL in validation** (pumped coins did not outperform in 2023–24; tail
+  winners faded, H009).
+* **Success (validation):** primary mean > 0 with t ≥ 1.65, median > 0, worst ≥ −60%.
+  **Falsified if** primary mean ≤ 0.
