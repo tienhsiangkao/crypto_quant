@@ -1,15 +1,17 @@
 # RESEARCH_STATE — authoritative continuity document
 
-Last updated: 2026-11-29 (session 2). Earlier conclusions are preserved in
+Last updated: 2026-11-29 (session 2, late). Earlier conclusions are preserved in
 `research/findings/FINDINGS.md` and the registry; this file is the current snapshot.
 
 ## 1. Current research questions
 1. **Where does exploitable inefficiency survive after the 2022 regime break?** Every unconditional
    predictor and simple premium on liquid coins decayed (see §3). Working theory M1: inefficiency
    persists where arbitrage capital is thin.
-2. **Is the long-tail winner fade (H009) executable?** Recently pumped coins in volume ranks 51–200
-   underperform by ~1%/week (replicated 2023–24 on the decile statistic). Requires shorting via perps;
-   funding paid on shorts and squeeze risk are the open questions. E021 spec frozen.
+2. **Short-sale constraints are the clearest mechanism found.** Tail overpricing exists only where coins
+   cannot be shorted (E022) and corrects when a perp is listed (E023). Exploitable form: short newly
+   listed perps after a run-up (H010-S validated) — but Binance now lists perps at/before spot, so the
+   event population has collapsed (~6/yr in 2025–26). Where else are short constraints lifted? (other
+   venues' perp listings, margin-borrow availability, new-exchange listings).
 3. Mechanism of H003 (vol-regime sign switch): liquidation story rejected; volatility-feedback vs
    spot liquidity absorption remain.
 
@@ -32,13 +34,15 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H007 / -S | X-sectional momentum top-50 | t 3.3 / SR 1.50 | t 0.47 / SR 0.07 | — | Not replicated |
 | H008 | Momentum in long tail | reversal instead | falsified | — | Falsified |
 | **H009** | **Long-tail winner fade** | slope t −2.6; winner decile −160 bp/7d (t −4.1) | slope t −1.35 (fails t bar); **winner decile −109 bp (t −3.5)** | unspent | **Inconclusive by rule; effect replicated on registered secondary** |
-| M1 | Inefficiency ∝ 1/arb capital | — | — | — | Supported qualitatively (tail effect alive, top-50 dead) |
+| H009-S | Tail winner-fade short book (BTC hedge) | **SR −1.30, maxDD −99%** | — | — | Rejected at discovery gate |
+| H010 | Perp listing → overpricing corrects (high run-up) | −26.5%/30d (t −3.4) | −10.2% (t −1.39) | 1 event | Inconclusive (t; then insufficient sample) |
+| **H010-S** | **BTC-hedged 30d short of newly listed perp** | +19.4% mean, 88% hit | **+19.2% mean/median, 72% hit — PASS** | 1 event (−54%) | **Validated; holdout inconclusive (event population vanished)** |
+| M1 | Inefficiency ∝ 1/arb capital | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
 Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).
 
 ## 4. Active experiments
-* Tail perp download (374 symbols, 1h klines + funding) → build → run E021 discovery → register
-  H009-S criteria → validation → (if pass) single holdout run. Spec frozen in commit b92f473.
+* None running. Prospective: P001–P003 (from 2026-11 data).
 
 ## 5. Dataset inventory (Binance archive, SHA256-verified; provenance `data/manifests/`)
 | Dataset | Coverage | Notes |
@@ -52,8 +56,9 @@ Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come
 page via the built-in browser.
 
 ## 6. Holdout status (2025-01..2026-10)
-Spent: hourly momentum/reversal/vol-regime family (HO1–HO4), funding/carry family (HO5).
-**Unspent: cross-sectional family (top-50 and long tail)**, microstructure, events.
+Spent: hourly momentum/reversal/vol-regime (HO1–HO4), funding/carry (HO5), perp-listing events (HO6;
+first attempt crashed before any output — logged). **Unspent: cross-sectional family (top-50 and
+long-tail statistics)**, microstructure, other event types.
 
 ## 7. Open methodological issues
 * **Numerical safety:** numexpr 2.14 + numpy 2.4 miscomputes large pandas ops intermittently.
@@ -75,15 +80,17 @@ uncertain (30 bp/side base is a guess). No borrow availability data beyond perp 
 stablecoin and counterparty risks not modeled.
 
 ## 9. Ranked priorities
-1. **H009-S executability** (E021): funding on shorts, squeeze risk, capacity. Highest exploitation value.
-2. If H009-S survives: mechanism discrimination (pump-and-dump vs liquidity vs supply/unlocks) —
-   e.g. condition on volume spikes, listing age, perp-vs-spot availability.
-3. Long-tail extension of other effects (H003 in tail coins; funding crowding in tail perps) — the
-   capital-scarcity theory predicts they survive there.
-4. Microstructure (aggTrades) for H003 mechanism; event studies (listings, unlocks).
+1. **Short-constraint events beyond Binance perps:** perp listings on other venues (Bybit/OKX/Hyperliquid
+   archives), Binance margin-borrow additions, spot listings that precede derivatives — larger event
+   population for the H010 mechanism; prospective paper-tracking of new Binance perp listings.
+2. **Prospective paper-tracking of H010-S** on every new qualifying listing from 2026-11 (small sample,
+   so log each event with pre-committed rule, stop and size).
+3. Long-tail extension of other effects (funding crowding in tail perps, H003 in tail coins).
+4. Token unlock / supply events (needs external unlock calendar data).
+5. Microstructure (aggTrades) for H003 mechanism.
 
 ## 10. Exact next actions
-1. When `logs/acq_tail_perps.log` shows completion: build processed perps
-   (`build_klines("um", s, "1h")`, `build_funding(s)` for the 374 new symbols).
-2. `python -m research.experiments.E021_tail_fade_strategy discovery` (twice, fresh processes).
-3. Register H009-S thresholds in REGISTRY.md, commit, run validation once, then holdout once if pass.
+1. Write a prospective tracker for H010-S: daily check of the archive for new USD-M perps on coins with
+   ≥ 60 days of spot history; record run-up, entry price at 01:00 UTC day+1, and 30-day outcome.
+2. Survey other venues' public archives (Bybit, OKX) for perp-listing dates to enlarge the H010 sample.
+3. Score P001–P003 when 2026-11.. data arrive (interim descriptive look at 2027-05).
