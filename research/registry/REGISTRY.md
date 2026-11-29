@@ -290,3 +290,20 @@ discovery. Validation will still be run once as registered.
 * **Holdout:** single run of both if validation succeeds; same thresholds.
 * Note: if fewer than 10 high-run-up events occur in validation, the test is INCONCLUSIVE by
   insufficient sample (registered now).
+
+---
+
+## H011 — Multi-venue short-constraint removal + placebo (registered 2026-11-29, before any 2023+ E024 output)
+
+* **Events (E024):** FIRST = first perp on Binance or Bybit for a coin with ≥ 60 days of Binance spot;
+  PLACEBO = Binance perp listing ≥ 30 days after a Bybit perp (coin already shortable).
+* **Discovery (d0 < 2022-12-01):** FIRST all n 107, CAR_mkt[+1,+30] −10.6% (t −2.08); FIRST high
+  run-up (≥ 0.5398) n 35, −23.6% (t −3.02, median −32.9%); Bybit-first n 21, −5.1% (t −1.36);
+  PLACEBO n 6, +8.5% (t +0.66).
+* **Success (validation, d0 2023-01..2024-11):** (a) FIRST high-run-up CAR_mkt[+1,+30] ≤ −7.9% with
+  month-clustered t ≤ −1.65; (b) mechanism: PLACEBO mean CAR_mkt[+1,+30] > FIRST-all mean, and
+  FIRST-all mean < 0. **Falsified if** (a) mean ≥ 0. INCONCLUSIVE if < 10 high-run-up FIRST events
+  or (for (b)) < 10 PLACEBO events.
+* **Holdout:** spent for this family (HO6) → confirmation beyond validation is prospective only.
+* **Limitations registered now:** FTX/OKX/other venues not covered (some FIRST events are not truly
+  first); Bybit archive starts ~2020-03; tradable proxy uses Binance spot returns and omits funding.

@@ -1,0 +1,1878 @@
+{
+"source": "https://public.bybit.com/trading/<SYMBOL>/ directory listings, earliest daily trade file, scraped via browser 2026-11-29",
+"caveat": "archive coverage begins ~2020-03; earliest file may postdate true listing for 2020 contracts",
+"by_base": {
+"0G": {
+"bybit_symbol": "0GUSDT",
+"first_trade_date": "2025-09-18"
+},
+"AAVE": {
+"bybit_symbol": "AAVEUSDT",
+"first_trade_date": "2021-05-13"
+},
+"1000CAT": {
+"bybit_symbol": "1000CATUSDT",
+"first_trade_date": "2024-09-13"
+},
+"2Z": {
+"bybit_symbol": "2ZUSDT",
+"first_trade_date": "2025-10-02"
+},
+"ACE": {
+"bybit_symbol": "ACEUSDT",
+"first_trade_date": "2023-12-18"
+},
+"A2Z": {
+"bybit_symbol": "A2ZUSDT",
+"first_trade_date": "2025-07-31"
+},
+"ACH": {
+"bybit_symbol": "ACHUSDT",
+"first_trade_date": "2022-04-08"
+},
+"1INCH": {
+"bybit_symbol": "1INCHUSDT",
+"first_trade_date": "2021-12-06"
+},
+"ADA": {
+"bybit_symbol": "ADAUSDT",
+"first_trade_date": "2021-03-18"
+},
+"AEVO": {
+"bybit_symbol": "AEVOUSDT",
+"first_trade_date": "2024-03-13"
+},
+"AGLD": {
+"bybit_symbol": "AGLDUSDT",
+"first_trade_date": "2022-04-22"
+},
+"ACT": {
+"bybit_symbol": "ACTUSDT",
+"first_trade_date": "2024-11-11"
+},
+"AERGO": {
+"bybit_symbol": "AERGOUSDT",
+"first_trade_date": "2023-11-16"
+},
+"AGIX": {
+"bybit_symbol": "AGIXUSDT",
+"first_trade_date": "2023-02-09"
+},
+"AERO": {
+"bybit_symbol": "AEROUSDT",
+"first_trade_date": "2024-07-15"
+},
+"ACX": {
+"bybit_symbol": "ACXUSDT",
+"first_trade_date": "2024-12-06"
+},
+"AI": {
+"bybit_symbol": "AIUSDT",
+"first_trade_date": "2024-01-17"
+},
+"ALICE": {
+"bybit_symbol": "ALICEUSDT",
+"first_trade_date": "2021-10-25"
+},
+"AKRO": {
+"bybit_symbol": "AKROUSDT",
+"first_trade_date": "2022-05-25"
+},
+"ALPACA": {
+"bybit_symbol": "ALPACAUSDT",
+"first_trade_date": "2023-08-02"
+},
+"AIXBT": {
+"bybit_symbol": "AIXBTUSDT",
+"first_trade_date": "2024-12-20"
+},
+"ALLO": {
+"bybit_symbol": "ALLOUSDT",
+"first_trade_date": "2025-11-14"
+},
+"ALGO": {
+"bybit_symbol": "ALGOUSDT",
+"first_trade_date": "2021-09-23"
+},
+"AIGENSYN": {
+"bybit_symbol": "AIGENSYNUSDT",
+"first_trade_date": "2026-04-30"
+},
+"ALPHA": {
+"bybit_symbol": "ALPHAUSDT",
+"first_trade_date": "2022-03-30"
+},
+"ALT": {
+"bybit_symbol": "ALTUSDT",
+"first_trade_date": "2024-01-25"
+},
+"AMB": {
+"bybit_symbol": "AMBUSDT",
+"first_trade_date": "2023-06-05"
+},
+"ALPINE": {
+"bybit_symbol": "ALPINEUSDT",
+"first_trade_date": "2025-08-14"
+},
+"ANKR": {
+"bybit_symbol": "ANKRUSDT",
+"first_trade_date": "2021-11-24"
+},
+"ANIME": {
+"bybit_symbol": "ANIMEUSDT",
+"first_trade_date": "2025-01-23"
+},
+"ANT": {
+"bybit_symbol": "ANTUSDT",
+"first_trade_date": "2026-11-16"
+},
+"ANC": {
+"bybit_symbol": "ANCUSDT",
+"first_trade_date": "2022-03-15"
+},
+"APE": {
+"bybit_symbol": "APEUSDT",
+"first_trade_date": "2022-03-18"
+},
+"API3": {
+"bybit_symbol": "API3USDT",
+"first_trade_date": "2022-02-28"
+},
+"APT": {
+"bybit_symbol": "APTUSDT",
+"first_trade_date": "2022-10-19"
+},
+"ARB": {
+"bybit_symbol": "ARBUSDT",
+"first_trade_date": "2023-03-23"
+},
+"ARKM": {
+"bybit_symbol": "ARKMUSDT",
+"first_trade_date": "2023-07-28"
+},
+"AR": {
+"bybit_symbol": "ARUSDT",
+"first_trade_date": "2021-12-20"
+},
+"ARPA": {
+"bybit_symbol": "ARPAUSDT",
+"first_trade_date": "2022-04-20"
+},
+"ARK": {
+"bybit_symbol": "ARKUSDT",
+"first_trade_date": "2023-08-01"
+},
+"ASR": {
+"bybit_symbol": "ASRUSDT",
+"first_trade_date": "2025-08-14"
+},
+"ASTER": {
+"bybit_symbol": "ASTERUSDT",
+"first_trade_date": "2025-09-19"
+},
+"ATA": {
+"bybit_symbol": "ATAUSDT",
+"first_trade_date": "2023-08-08"
+},
+"ATOM": {
+"bybit_symbol": "ATOMUSDT",
+"first_trade_date": "2021-10-11"
+},
+"ASTR": {
+"bybit_symbol": "ASTRUSDT",
+"first_trade_date": "2022-04-04"
+},
+"AUCTION": {
+"bybit_symbol": "AUCTIONUSDT",
+"first_trade_date": "2023-07-28"
+},
+"AT": {
+"bybit_symbol": "ATUSDT",
+"first_trade_date": "2025-10-29"
+},
+"AUDIO": {
+"bybit_symbol": "AUDIOUSDT",
+"first_trade_date": "2021-11-26"
+},
+"AVA": {
+"bybit_symbol": "AVAUSDT",
+"first_trade_date": "2024-12-16"
+},
+"A": {
+"bybit_symbol": "AUSDT",
+"first_trade_date": "2025-05-28"
+},
+"AVNT": {
+"bybit_symbol": "AVNTUSDT",
+"first_trade_date": "2025-09-09"
+},
+"AWE": {
+"bybit_symbol": "AWEUSDT",
+"first_trade_date": "2025-05-22"
+},
+"BADGER": {
+"bybit_symbol": "BADGERUSDT",
+"first_trade_date": "2023-08-16"
+},
+"AVAX": {
+"bybit_symbol": "AVAXUSDT",
+"first_trade_date": "2021-09-15"
+},
+"BABY": {
+"bybit_symbol": "BABYUSDT",
+"first_trade_date": "2025-04-03"
+},
+"AXL": {
+"bybit_symbol": "AXLUSDT",
+"first_trade_date": "2023-12-07"
+},
+"AXS": {
+"bybit_symbol": "AXSUSDT",
+"first_trade_date": "2021-08-31"
+},
+"BAKE": {
+"bybit_symbol": "BAKEUSDT",
+"first_trade_date": "2022-04-01"
+},
+"BAL": {
+"bybit_symbol": "BALUSDT",
+"first_trade_date": "2022-04-08"
+},
+"BANANA": {
+"bybit_symbol": "BANANAUSDT",
+"first_trade_date": "2024-07-19"
+},
+"BANK": {
+"bybit_symbol": "BANKUSDT",
+"first_trade_date": "2025-05-08"
+},
+"BANANAS31": {
+"bybit_symbol": "BANANAS31USDT",
+"first_trade_date": "2025-03-28"
+},
+"BAND": {
+"bybit_symbol": "BANDUSDT",
+"first_trade_date": "2022-02-23"
+},
+"BARD": {
+"bybit_symbol": "BARDUSDT",
+"first_trade_date": "2025-09-16"
+},
+"BAT": {
+"bybit_symbol": "BATUSDT",
+"first_trade_date": "2021-11-24"
+},
+"BB": {
+"bybit_symbol": "BBUSDT",
+"first_trade_date": "2024-05-14"
+},
+"BEAM": {
+"bybit_symbol": "BEAMUSDT",
+"first_trade_date": "2023-11-14"
+},
+"BERA": {
+"bybit_symbol": "BERAUSDT",
+"first_trade_date": "2025-02-06"
+},
+"BICO": {
+"bybit_symbol": "BICOUSDT",
+"first_trade_date": "2021-12-03"
+},
+"BEL": {
+"bybit_symbol": "BELUSDT",
+"first_trade_date": "2022-06-17"
+},
+"BCH": {
+"bybit_symbol": "BCHUSDT",
+"first_trade_date": "2020-12-14"
+},
+"BIGTIME": {
+"bybit_symbol": "BIGTIMEUSDT",
+"first_trade_date": "2023-10-12"
+},
+"BIO": {
+"bybit_symbol": "BIOUSDT",
+"first_trade_date": "2024-12-25"
+},
+"BLUR": {
+"bybit_symbol": "BLURUSDT",
+"first_trade_date": "2023-02-15"
+},
+"BMT": {
+"bybit_symbol": "BMTUSDT",
+"first_trade_date": "2025-03-13"
+},
+"BOME": {
+"bybit_symbol": "BOMEUSDT",
+"first_trade_date": "2024-03-15"
+},
+"BNX": {
+"bybit_symbol": "BNXUSDT",
+"first_trade_date": "2022-04-07"
+},
+"BNB": {
+"bybit_symbol": "BNBUSDT",
+"first_trade_date": "2021-06-29"
+},
+"BLZ": {
+"bybit_symbol": "BLZUSDT",
+"first_trade_date": "2022-06-06"
+},
+"BNT": {
+"bybit_symbol": "BNTUSDT",
+"first_trade_date": "2023-08-07"
+},
+"BOND": {
+"bybit_symbol": "BONDUSDT",
+"first_trade_date": "2023-10-16"
+},
+"BONK": {
+"bybit_symbol": "1000BONKUSDT",
+"first_trade_date": "2023-01-06"
+},
+"BREV": {
+"bybit_symbol": "BREVUSDT",
+"first_trade_date": "2025-12-30"
+},
+"BSW": {
+"bybit_symbol": "BSWUSDT",
+"first_trade_date": "2022-03-23"
+},
+"BTC": {
+"bybit_symbol": "BTCUSDT",
+"first_trade_date": "2020-03-25"
+},
+"C98": {
+"bybit_symbol": "C98USDT",
+"first_trade_date": "2021-10-25"
+},
+"BTT": {
+"bybit_symbol": "BTTUSDT",
+"first_trade_date": "2021-12-08"
+},
+"CAKE": {
+"bybit_symbol": "CAKEUSDT",
+"first_trade_date": "2023-11-03"
+},
+"CATI": {
+"bybit_symbol": "CATIUSDT",
+"first_trade_date": "2024-09-11"
+},
+"CELO": {
+"bybit_symbol": "CELOUSDT",
+"first_trade_date": "2022-01-05"
+},
+"CETUS": {
+"bybit_symbol": "CETUSUSDT",
+"first_trade_date": "2024-02-05"
+},
+"CELR": {
+"bybit_symbol": "CELRUSDT",
+"first_trade_date": "2021-10-25"
+},
+"CGPT": {
+"bybit_symbol": "CGPTUSDT",
+"first_trade_date": "2025-01-10"
+},
+"CFX": {
+"bybit_symbol": "CFXUSDT",
+"first_trade_date": "2023-02-21"
+},
+"CFG": {
+"bybit_symbol": "CFGUSDT",
+"first_trade_date": "2026-03-17"
+},
+"CHIP": {
+"bybit_symbol": "CHIPUSDT",
+"first_trade_date": "2026-04-16"
+},
+"CHESS": {
+"bybit_symbol": "CHESSUSDT",
+"first_trade_date": "2024-09-02"
+},
+"CHZ": {
+"bybit_symbol": "CHZUSDT",
+"first_trade_date": "2021-10-12"
+},
+"CKB": {
+"bybit_symbol": "CKBUSDT",
+"first_trade_date": "2022-02-15"
+},
+"COCOS": {
+"bybit_symbol": "COCOSUSDT",
+"first_trade_date": "2023-02-20"
+},
+"COS": {
+"bybit_symbol": "COSUSDT",
+"first_trade_date": "2024-05-09"
+},
+"COMP": {
+"bybit_symbol": "COMPUSDT",
+"first_trade_date": "2021-08-31"
+},
+"COOKIE": {
+"bybit_symbol": "COOKIEUSDT",
+"first_trade_date": "2025-01-07"
+},
+"COMBO": {
+"bybit_symbol": "COMBOUSDT",
+"first_trade_date": "2023-06-08"
+},
+"CHR": {
+"bybit_symbol": "CHRUSDT",
+"first_trade_date": "2021-11-18"
+},
+"COW": {
+"bybit_symbol": "COWUSDT",
+"first_trade_date": "2024-11-08"
+},
+"COTI": {
+"bybit_symbol": "COTIUSDT",
+"first_trade_date": "2021-12-03"
+},
+"CRV": {
+"bybit_symbol": "CRVUSDT",
+"first_trade_date": "2021-10-25"
+},
+"C": {
+"bybit_symbol": "CUSDT",
+"first_trade_date": "2025-07-15"
+},
+"CREAM": {
+"bybit_symbol": "CREAMUSDT",
+"first_trade_date": "2022-01-17"
+},
+"CTSI": {
+"bybit_symbol": "CTSIUSDT",
+"first_trade_date": "2022-03-23"
+},
+"CVC": {
+"bybit_symbol": "CVCUSDT",
+"first_trade_date": "2021-12-01"
+},
+"CTK": {
+"bybit_symbol": "CTKUSDT",
+"first_trade_date": "2021-12-03"
+},
+"CVX": {
+"bybit_symbol": "CVXUSDT",
+"first_trade_date": "2022-04-20"
+},
+"DATA": {
+"bybit_symbol": "DATAUSDT",
+"first_trade_date": "2026-07-09"
+},
+"DEXE": {
+"bybit_symbol": "DEXEUSDT",
+"first_trade_date": "2024-07-25"
+},
+"CYBER": {
+"bybit_symbol": "CYBERUSDT",
+"first_trade_date": "2023-08-16"
+},
+"DAR": {
+"bybit_symbol": "DARUSDT",
+"first_trade_date": "2022-05-02"
+},
+"DGB": {
+"bybit_symbol": "DGBUSDT",
+"first_trade_date": "2022-03-28"
+},
+"DENT": {
+"bybit_symbol": "DENTUSDT",
+"first_trade_date": "2022-01-14"
+},
+"DASH": {
+"bybit_symbol": "DASHUSDT",
+"first_trade_date": "2021-10-12"
+},
+"DIA": {
+"bybit_symbol": "DIAUSDT",
+"first_trade_date": "2025-07-23"
+},
+"DODO": {
+"bybit_symbol": "DODOUSDT",
+"first_trade_date": "2022-04-22"
+},
+"DOGS": {
+"bybit_symbol": "DOGSUSDT",
+"first_trade_date": "2024-08-26"
+},
+"DYDX": {
+"bybit_symbol": "DYDXUSDT",
+"first_trade_date": "2021-10-11"
+},
+"DOT": {
+"bybit_symbol": "DOTUSDT",
+"first_trade_date": "2021-03-18"
+},
+"DOLO": {
+"bybit_symbol": "DOLOUSDT",
+"first_trade_date": "2025-07-28"
+},
+"DUSK": {
+"bybit_symbol": "DUSKUSDT",
+"first_trade_date": "2021-12-17"
+},
+"DOGE": {
+"bybit_symbol": "DOGEUSDT",
+"first_trade_date": "2021-06-02"
+},
+"DYM": {
+"bybit_symbol": "DYMUSDT",
+"first_trade_date": "2024-02-07"
+},
+"EDEN": {
+"bybit_symbol": "EDENUSDT",
+"first_trade_date": "2025-09-30"
+},
+"EDU": {
+"bybit_symbol": "EDUUSDT",
+"first_trade_date": "2023-05-05"
+},
+"EIGEN": {
+"bybit_symbol": "EIGENUSDT",
+"first_trade_date": "2024-08-07"
+},
+"EGLD": {
+"bybit_symbol": "EGLDUSDT",
+"first_trade_date": "2021-11-23"
+},
+"ENA": {
+"bybit_symbol": "ENAUSDT",
+"first_trade_date": "2024-04-02"
+},
+"ENJ": {
+"bybit_symbol": "ENJUSDT",
+"first_trade_date": "2021-11-01"
+},
+"ENSO": {
+"bybit_symbol": "ENSOUSDT",
+"first_trade_date": "2025-10-14"
+},
+"ENS": {
+"bybit_symbol": "ENSUSDT",
+"first_trade_date": "2021-11-12"
+},
+"EOS": {
+"bybit_symbol": "EOSUSDT",
+"first_trade_date": "2021-06-29"
+},
+"ERA": {
+"bybit_symbol": "ERAUSDT",
+"first_trade_date": "2025-07-17"
+},
+"EPIC": {
+"bybit_symbol": "EPICUSDT",
+"first_trade_date": "2025-03-14"
+},
+"ESP": {
+"bybit_symbol": "ESPUSDT",
+"first_trade_date": "2026-02-10"
+},
+"ETC": {
+"bybit_symbol": "ETCUSDT",
+"first_trade_date": "2021-06-29"
+},
+"EUL": {
+"bybit_symbol": "EULUSDT",
+"first_trade_date": "2025-10-14"
+},
+"ETH": {
+"bybit_symbol": "ETHUSDT",
+"first_trade_date": "2020-10-21"
+},
+"ETHFI": {
+"bybit_symbol": "ETHFIUSDT",
+"first_trade_date": "2024-03-18"
+},
+"FET": {
+"bybit_symbol": "FETUSDT",
+"first_trade_date": "2023-02-09"
+},
+"FLOKI": {
+"bybit_symbol": "1000FLOKIUSDT",
+"first_trade_date": "2023-02-24"
+},
+"FF": {
+"bybit_symbol": "FFUSDT",
+"first_trade_date": "2025-09-29"
+},
+"FIL": {
+"bybit_symbol": "FILUSDT",
+"first_trade_date": "2021-06-29"
+},
+"FIO": {
+"bybit_symbol": "FIOUSDT",
+"first_trade_date": "2024-09-26"
+},
+"FIDA": {
+"bybit_symbol": "FIDAUSDT",
+"first_trade_date": "2024-09-25"
+},
+"FIS": {
+"bybit_symbol": "FISUSDT",
+"first_trade_date": "2025-07-28"
+},
+"FLM": {
+"bybit_symbol": "FLMUSDT",
+"first_trade_date": "2022-05-02"
+},
+"FLOW": {
+"bybit_symbol": "FLOWUSDT",
+"first_trade_date": "2021-11-26"
+},
+"FLUX": {
+"bybit_symbol": "FLUXUSDT",
+"first_trade_date": "2024-09-04"
+},
+"FOGO": {
+"bybit_symbol": "FOGOUSDT",
+"first_trade_date": "2026-01-11"
+},
+"FORM": {
+"bybit_symbol": "FORMUSDT",
+"first_trade_date": "2025-03-19"
+},
+"FRONT": {
+"bybit_symbol": "FRONTUSDT",
+"first_trade_date": "2023-09-18"
+},
+"FORTH": {
+"bybit_symbol": "FORTHUSDT",
+"first_trade_date": "2023-08-01"
+},
+"FTM": {
+"bybit_symbol": "FTMUSDT",
+"first_trade_date": "2021-09-23"
+},
+"FTT": {
+"bybit_symbol": "FTTUSDT",
+"first_trade_date": "2021-10-12"
+},
+"F": {
+"bybit_symbol": "FUSDT",
+"first_trade_date": "2024-12-06"
+},
+"FXS": {
+"bybit_symbol": "FXSUSDT",
+"first_trade_date": "2022-04-04"
+},
+"FUN": {
+"bybit_symbol": "FUNUSDT",
+"first_trade_date": "2023-12-14"
+},
+"GAL": {
+"bybit_symbol": "GALUSDT",
+"first_trade_date": "2022-05-05"
+},
+"GALA": {
+"bybit_symbol": "GALAUSDT",
+"first_trade_date": "2021-11-09"
+},
+"GENIUS": {
+"bybit_symbol": "GENIUSUSDT",
+"first_trade_date": "2026-04-16"
+},
+"GAS": {
+"bybit_symbol": "GASUSDT",
+"first_trade_date": "2023-10-23"
+},
+"GFT": {
+"bybit_symbol": "GFTUSDT",
+"first_trade_date": "2023-02-10"
+},
+"GIGGLE": {
+"bybit_symbol": "GIGGLEUSDT",
+"first_trade_date": "2025-10-09"
+},
+"GMT": {
+"bybit_symbol": "GMTUSDT",
+"first_trade_date": "2022-03-19"
+},
+"GLM": {
+"bybit_symbol": "GLMUSDT",
+"first_trade_date": "2023-08-10"
+},
+"GLMR": {
+"bybit_symbol": "GLMRUSDT",
+"first_trade_date": "2022-03-30"
+},
+"GMX": {
+"bybit_symbol": "GMXUSDT",
+"first_trade_date": "2022-10-10"
+},
+"GNO": {
+"bybit_symbol": "GNOUSDT",
+"first_trade_date": "2024-05-14"
+},
+"GPS": {
+"bybit_symbol": "GPSUSDT",
+"first_trade_date": "2025-02-18"
+},
+"GRT": {
+"bybit_symbol": "GRTUSDT",
+"first_trade_date": "2021-12-06"
+},
+"GRAM": {
+"bybit_symbol": "GRAMUSDT",
+"first_trade_date": "2026-06-22"
+},
+"GTC": {
+"bybit_symbol": "GTCUSDT",
+"first_trade_date": "2021-11-29"
+},
+"GUN": {
+"bybit_symbol": "GUNUSDT",
+"first_trade_date": "2025-03-31"
+},
+"G": {
+"bybit_symbol": "GUSDT",
+"first_trade_date": "2024-07-25"
+},
+"HAEDAL": {
+"bybit_symbol": "HAEDALUSDT",
+"first_trade_date": "2025-04-30"
+},
+"HBAR": {
+"bybit_symbol": "HBARUSDT",
+"first_trade_date": "2021-10-25"
+},
+"HEMI": {
+"bybit_symbol": "HEMIUSDT",
+"first_trade_date": "2025-09-23"
+},
+"HEI": {
+"bybit_symbol": "HEIUSDT",
+"first_trade_date": "2025-02-14"
+},
+"HFT": {
+"bybit_symbol": "HFTUSDT",
+"first_trade_date": "2023-03-14"
+},
+"HIVE": {
+"bybit_symbol": "HIVEUSDT",
+"first_trade_date": "2024-12-23"
+},
+"HIGH": {
+"bybit_symbol": "HIGHUSDT",
+"first_trade_date": "2023-02-17"
+},
+"HIFI": {
+"bybit_symbol": "HIFIUSDT",
+"first_trade_date": "2023-08-28"
+},
+"HNT": {
+"bybit_symbol": "HNTUSDT",
+"first_trade_date": "2022-01-24"
+},
+"HMSTR": {
+"bybit_symbol": "HMSTRUSDT",
+"first_trade_date": "2024-09-13"
+},
+"HOLO": {
+"bybit_symbol": "HOLOUSDT",
+"first_trade_date": "2025-09-11"
+},
+"HOOK": {
+"bybit_symbol": "HOOKUSDT",
+"first_trade_date": "2023-02-13"
+},
+"HOME": {
+"bybit_symbol": "HOMEUSDT",
+"first_trade_date": "2025-06-10"
+},
+"HOT": {
+"bybit_symbol": "HOTUSDT",
+"first_trade_date": "2022-03-28"
+},
+"HYPER": {
+"bybit_symbol": "HYPERUSDT",
+"first_trade_date": "2025-04-22"
+},
+"HUMA": {
+"bybit_symbol": "HUMAUSDT",
+"first_trade_date": "2025-05-26"
+},
+"ICX": {
+"bybit_symbol": "ICXUSDT",
+"first_trade_date": "2022-04-13"
+},
+"ICP": {
+"bybit_symbol": "ICPUSDT",
+"first_trade_date": "2021-09-15"
+},
+"IDEX": {
+"bybit_symbol": "IDEXUSDT",
+"first_trade_date": "2023-05-23"
+},
+"ID": {
+"bybit_symbol": "IDUSDT",
+"first_trade_date": "2023-03-24"
+},
+"HYPE": {
+"bybit_symbol": "HYPEUSDT",
+"first_trade_date": "2024-12-05"
+},
+"ILV": {
+"bybit_symbol": "ILVUSDT",
+"first_trade_date": "2021-11-26"
+},
+"IMX": {
+"bybit_symbol": "IMXUSDT",
+"first_trade_date": "2021-11-24"
+},
+"INIT": {
+"bybit_symbol": "INITUSDT",
+"first_trade_date": "2025-04-14"
+},
+"IOTA": {
+"bybit_symbol": "IOTAUSDT",
+"first_trade_date": "2021-12-29"
+},
+"IOST": {
+"bybit_symbol": "IOSTUSDT",
+"first_trade_date": "2021-10-12"
+},
+"INJ": {
+"bybit_symbol": "INJUSDT",
+"first_trade_date": "2022-08-17"
+},
+"JASMY": {
+"bybit_symbol": "JASMYUSDT",
+"first_trade_date": "2022-01-19"
+},
+"IOTX": {
+"bybit_symbol": "IOTXUSDT",
+"first_trade_date": "2021-11-12"
+},
+"IO": {
+"bybit_symbol": "IOUSDT",
+"first_trade_date": "2024-06-11"
+},
+"JOE": {
+"bybit_symbol": "JOEUSDT",
+"first_trade_date": "2023-03-29"
+},
+"JST": {
+"bybit_symbol": "JSTUSDT",
+"first_trade_date": "2022-02-25"
+},
+"JUP": {
+"bybit_symbol": "JUPUSDT",
+"first_trade_date": "2024-01-31"
+},
+"JTO": {
+"bybit_symbol": "JTOUSDT",
+"first_trade_date": "2023-12-08"
+},
+"KAIA": {
+"bybit_symbol": "KAIAUSDT",
+"first_trade_date": "2024-11-01"
+},
+"KAITO": {
+"bybit_symbol": "KAITOUSDT",
+"first_trade_date": "2025-02-20"
+},
+"KAVA": {
+"bybit_symbol": "KAVAUSDT",
+"first_trade_date": "2022-01-10"
+},
+"KEEP": {
+"bybit_symbol": "KEEPUSDT",
+"first_trade_date": "2021-11-16"
+},
+"KDA": {
+"bybit_symbol": "KDAUSDT",
+"first_trade_date": "2022-03-15"
+},
+"KAT": {
+"bybit_symbol": "KATUSDT",
+"first_trade_date": "2026-03-02"
+},
+"KERNEL": {
+"bybit_symbol": "KERNELUSDT",
+"first_trade_date": "2025-04-14"
+},
+"LA": {
+"bybit_symbol": "LAUSDT",
+"first_trade_date": "2025-06-05"
+},
+"KNC": {
+"bybit_symbol": "KNCUSDT",
+"first_trade_date": "2022-01-10"
+},
+"KSM": {
+"bybit_symbol": "KSMUSDT",
+"first_trade_date": "2021-10-12"
+},
+"KLAY": {
+"bybit_symbol": "KLAYUSDT",
+"first_trade_date": "2021-12-10"
+},
+"KITE": {
+"bybit_symbol": "KITEUSDT",
+"first_trade_date": "2025-10-29"
+},
+"KMNO": {
+"bybit_symbol": "KMNOUSDT",
+"first_trade_date": "2024-10-09"
+},
+"KEY": {
+"bybit_symbol": "KEYUSDT",
+"first_trade_date": "2023-05-29"
+},
+"LDO": {
+"bybit_symbol": "LDOUSDT",
+"first_trade_date": "2022-07-21"
+},
+"LINA": {
+"bybit_symbol": "LINAUSDT",
+"first_trade_date": "2022-04-20"
+},
+"LINEA": {
+"bybit_symbol": "LINEAUSDT",
+"first_trade_date": "2025-09-01"
+},
+"LEVER": {
+"bybit_symbol": "LEVERUSDT",
+"first_trade_date": "2023-06-05"
+},
+"LINK": {
+"bybit_symbol": "LINKUSDT",
+"first_trade_date": "2020-10-21"
+},
+"LISTA": {
+"bybit_symbol": "LISTAUSDT",
+"first_trade_date": "2024-06-21"
+},
+"LOOM": {
+"bybit_symbol": "LOOMUSDT",
+"first_trade_date": "2023-09-21"
+},
+"LIT": {
+"bybit_symbol": "LITUSDT",
+"first_trade_date": "2025-12-30"
+},
+"LPT": {
+"bybit_symbol": "LPTUSDT",
+"first_trade_date": "2021-12-13"
+},
+"LQTY": {
+"bybit_symbol": "LQTYUSDT",
+"first_trade_date": "2023-03-13"
+},
+"LTO": {
+"bybit_symbol": "LTOUSDT",
+"first_trade_date": "2024-04-01"
+},
+"LSK": {
+"bybit_symbol": "LSKUSDT",
+"first_trade_date": "2024-01-03"
+},
+"LTC": {
+"bybit_symbol": "LTCUSDT",
+"first_trade_date": "2020-10-21"
+},
+"LRC": {
+"bybit_symbol": "LRCUSDT",
+"first_trade_date": "2021-11-11"
+},
+"LUMIA": {
+"bybit_symbol": "LUMIAUSDT",
+"first_trade_date": "2024-10-25"
+},
+"LUNA": {
+"bybit_symbol": "LUNAUSDT",
+"first_trade_date": "2021-10-11"
+},
+"LUNC": {
+"bybit_symbol": "1000LUNCUSDT",
+"first_trade_date": "2022-09-09"
+},
+"MAGIC": {
+"bybit_symbol": "MAGICUSDT",
+"first_trade_date": "2022-12-13"
+},
+"MANTA": {
+"bybit_symbol": "MANTAUSDT",
+"first_trade_date": "2024-01-18"
+},
+"MANA": {
+"bybit_symbol": "MANAUSDT",
+"first_trade_date": "2021-11-08"
+},
+"MARSCOIN": {
+"bybit_symbol": "MARSCOINUSDT",
+"first_trade_date": "2026-09-01"
+},
+"MASK": {
+"bybit_symbol": "MASKUSDT",
+"first_trade_date": "2021-12-03"
+},
+"MAV": {
+"bybit_symbol": "MAVUSDT",
+"first_trade_date": "2023-06-28"
+},
+"MATIC": {
+"bybit_symbol": "MATICUSDT",
+"first_trade_date": "2021-06-29"
+},
+"MBL": {
+"bybit_symbol": "MBLUSDT",
+"first_trade_date": "2023-11-14"
+},
+"MBOX": {
+"bybit_symbol": "MBOXUSDT",
+"first_trade_date": "2024-01-19"
+},
+"MEGA": {
+"bybit_symbol": "MEGAUSDT",
+"first_trade_date": "2025-10-23"
+},
+"MC": {
+"bybit_symbol": "MCUSDT",
+"first_trade_date": "2023-08-15"
+},
+"MDT": {
+"bybit_symbol": "MDTUSDT",
+"first_trade_date": "2023-06-30"
+},
+"METIS": {
+"bybit_symbol": "METISUSDT",
+"first_trade_date": "2024-01-03"
+},
+"MEME": {
+"bybit_symbol": "MEMEUSDT",
+"first_trade_date": "2023-11-03"
+},
+"MET": {
+"bybit_symbol": "METUSDT",
+"first_trade_date": "2025-10-10"
+},
+"ME": {
+"bybit_symbol": "MEUSDT",
+"first_trade_date": "2024-11-26"
+},
+"MINA": {
+"bybit_symbol": "MINAUSDT",
+"first_trade_date": "2022-04-07"
+},
+"MIRA": {
+"bybit_symbol": "MIRAUSDT",
+"first_trade_date": "2025-09-26"
+},
+"MITO": {
+"bybit_symbol": "MITOUSDT",
+"first_trade_date": "2025-08-29"
+},
+"MLN": {
+"bybit_symbol": "MLNUSDT",
+"first_trade_date": "2025-04-09"
+},
+"MORPHO": {
+"bybit_symbol": "MORPHOUSDT",
+"first_trade_date": "2024-11-22"
+},
+"MMT": {
+"bybit_symbol": "MMTUSDT",
+"first_trade_date": "2025-10-27"
+},
+"MKR": {
+"bybit_symbol": "MKRUSDT",
+"first_trade_date": "2022-02-15"
+},
+"MOVE": {
+"bybit_symbol": "MOVEUSDT",
+"first_trade_date": "2024-12-09"
+},
+"MTL": {
+"bybit_symbol": "MTLUSDT",
+"first_trade_date": "2022-04-13"
+},
+"MOVR": {
+"bybit_symbol": "MOVRUSDT",
+"first_trade_date": "2023-11-23"
+},
+"MUBARAK": {
+"bybit_symbol": "MUBARAKUSDT",
+"first_trade_date": "2025-03-17"
+},
+"MULTI": {
+"bybit_symbol": "MULTIUSDT",
+"first_trade_date": "2023-09-20"
+},
+"NEAR": {
+"bybit_symbol": "NEARUSDT",
+"first_trade_date": "2021-10-11"
+},
+"NEO": {
+"bybit_symbol": "NEOUSDT",
+"first_trade_date": "2022-01-30"
+},
+"NEWT": {
+"bybit_symbol": "NEWTUSDT",
+"first_trade_date": "2025-06-20"
+},
+"NFP": {
+"bybit_symbol": "NFPUSDT",
+"first_trade_date": "2023-12-27"
+},
+"NIGHT": {
+"bybit_symbol": "NIGHTUSDT",
+"first_trade_date": "2025-12-09"
+},
+"NIL": {
+"bybit_symbol": "NILUSDT",
+"first_trade_date": "2025-03-20"
+},
+"NKN": {
+"bybit_symbol": "NKNUSDT",
+"first_trade_date": "2023-02-21"
+},
+"NMR": {
+"bybit_symbol": "NMRUSDT",
+"first_trade_date": "2023-09-04"
+},
+"NXPC": {
+"bybit_symbol": "NXPCUSDT",
+"first_trade_date": "2025-05-15"
+},
+"OCEAN": {
+"bybit_symbol": "OCEANUSDT",
+"first_trade_date": "2022-02-23"
+},
+"NULS": {
+"bybit_symbol": "NULSUSDT",
+"first_trade_date": "2024-08-27"
+},
+"NOM": {
+"bybit_symbol": "NOMUSDT",
+"first_trade_date": "2025-10-01"
+},
+"NOT": {
+"bybit_symbol": "NOTUSDT",
+"first_trade_date": "2024-05-16"
+},
+"NTRN": {
+"bybit_symbol": "NTRNUSDT",
+"first_trade_date": "2023-10-10"
+},
+"OGN": {
+"bybit_symbol": "OGNUSDT",
+"first_trade_date": "2022-03-19"
+},
+"OG": {
+"bybit_symbol": "OGUSDT",
+"first_trade_date": "2023-08-28"
+},
+"OMG": {
+"bybit_symbol": "OMGUSDT",
+"first_trade_date": "2021-10-12"
+},
+"OMNI": {
+"bybit_symbol": "OMNIUSDT",
+"first_trade_date": "2024-04-17"
+},
+"ONG": {
+"bybit_symbol": "ONGUSDT",
+"first_trade_date": "2023-11-28"
+},
+"ONDO": {
+"bybit_symbol": "ONDOUSDT",
+"first_trade_date": "2024-01-23"
+},
+"OM": {
+"bybit_symbol": "OMUSDT",
+"first_trade_date": "2024-03-18"
+},
+"ONE": {
+"bybit_symbol": "ONEUSDT",
+"first_trade_date": "2021-10-25"
+},
+"ONT": {
+"bybit_symbol": "ONTUSDT",
+"first_trade_date": "2022-06-06"
+},
+"OPG": {
+"bybit_symbol": "OPGUSDT",
+"first_trade_date": "2026-04-23"
+},
+"OPEN": {
+"bybit_symbol": "OPENUSDT",
+"first_trade_date": "2025-09-08"
+},
+"OP": {
+"bybit_symbol": "OPUSDT",
+"first_trade_date": "2022-06-01"
+},
+"ORN": {
+"bybit_symbol": "ORNUSDT",
+"first_trade_date": "2024-03-11"
+},
+"OPN": {
+"bybit_symbol": "OPNUSDT",
+"first_trade_date": "2026-02-11"
+},
+"ORDI": {
+"bybit_symbol": "ORDIUSDT",
+"first_trade_date": "2023-05-22"
+},
+"ORCA": {
+"bybit_symbol": "ORCAUSDT",
+"first_trade_date": "2024-04-01"
+},
+"OSMO": {
+"bybit_symbol": "OSMOUSDT",
+"first_trade_date": "2024-05-30"
+},
+"OXT": {
+"bybit_symbol": "OXTUSDT",
+"first_trade_date": "2023-08-10"
+},
+"PEPE": {
+"bybit_symbol": "1000PEPEUSDT",
+"first_trade_date": "2023-05-03"
+},
+"PENGU": {
+"bybit_symbol": "PENGUUSDT",
+"first_trade_date": "2024-12-17"
+},
+"PARTI": {
+"bybit_symbol": "PARTIUSDT",
+"first_trade_date": "2025-03-25"
+},
+"PENDLE": {
+"bybit_symbol": "PENDLEUSDT",
+"first_trade_date": "2023-07-05"
+},
+"PEOPLE": {
+"bybit_symbol": "PEOPLEUSDT",
+"first_trade_date": "2021-12-29"
+},
+"PERP": {
+"bybit_symbol": "PERPUSDT",
+"first_trade_date": "2023-09-06"
+},
+"PHA": {
+"bybit_symbol": "PHAUSDT",
+"first_trade_date": "2024-05-31"
+},
+"PHB": {
+"bybit_symbol": "PHBUSDT",
+"first_trade_date": "2023-05-18"
+},
+"PIXEL": {
+"bybit_symbol": "PIXELUSDT",
+"first_trade_date": "2024-02-20"
+},
+"PLUME": {
+"bybit_symbol": "PLUMEUSDT",
+"first_trade_date": "2025-01-24"
+},
+"POL": {
+"bybit_symbol": "POLUSDT",
+"first_trade_date": "2024-09-05"
+},
+"PNUT": {
+"bybit_symbol": "PNUTUSDT",
+"first_trade_date": "2024-11-11"
+},
+"POLYX": {
+"bybit_symbol": "POLYXUSDT",
+"first_trade_date": "2023-10-24"
+},
+"PROM": {
+"bybit_symbol": "PROMUSDT",
+"first_trade_date": "2023-09-05"
+},
+"PUMP": {
+"bybit_symbol": "PUMPUSDT",
+"first_trade_date": "2025-04-11"
+},
+"PROS": {
+"bybit_symbol": "PROSUSDT",
+"first_trade_date": "2024-11-15"
+},
+"PORTAL": {
+"bybit_symbol": "PORTALUSDT",
+"first_trade_date": "2024-03-01"
+},
+"PYR": {
+"bybit_symbol": "PYRUSDT",
+"first_trade_date": "2024-10-07"
+},
+"PROVE": {
+"bybit_symbol": "PROVEUSDT",
+"first_trade_date": "2025-08-05"
+},
+"PUNDIX": {
+"bybit_symbol": "PUNDIXUSDT",
+"first_trade_date": "2025-04-30"
+},
+"POWR": {
+"bybit_symbol": "POWRUSDT",
+"first_trade_date": "2023-10-24"
+},
+"QTUM": {
+"bybit_symbol": "QTUMUSDT",
+"first_trade_date": "2021-12-13"
+},
+"QNT": {
+"bybit_symbol": "QNTUSDT",
+"first_trade_date": "2023-06-19"
+},
+"QI": {
+"bybit_symbol": "QIUSDT",
+"first_trade_date": "2023-12-12"
+},
+"RARE": {
+"bybit_symbol": "RAREUSDT",
+"first_trade_date": "2023-11-27"
+},
+"PYTH": {
+"bybit_symbol": "PYTHUSDT",
+"first_trade_date": "2023-11-21"
+},
+"QUICK": {
+"bybit_symbol": "QUICKUSDT",
+"first_trade_date": "2024-09-10"
+},
+"RAY": {
+"bybit_symbol": "RAYUSDT",
+"first_trade_date": "2022-02-15"
+},
+"RAD": {
+"bybit_symbol": "RADUSDT",
+"first_trade_date": "2023-06-08"
+},
+"RDNT": {
+"bybit_symbol": "RDNTUSDT",
+"first_trade_date": "2023-04-17"
+},
+"RED": {
+"bybit_symbol": "REDUSDT",
+"first_trade_date": "2025-02-26"
+},
+"REEF": {
+"bybit_symbol": "REEFUSDT",
+"first_trade_date": "2022-02-15"
+},
+"REQ": {
+"bybit_symbol": "REQUSDT",
+"first_trade_date": "2021-12-06"
+},
+"REN": {
+"bybit_symbol": "RENUSDT",
+"first_trade_date": "2021-12-24"
+},
+"RESOLV": {
+"bybit_symbol": "RESOLVUSDT",
+"first_trade_date": "2025-06-10"
+},
+"RENDER": {
+"bybit_symbol": "RENDERUSDT",
+"first_trade_date": "2024-07-26"
+},
+"RE": {
+"bybit_symbol": "REUSDT",
+"first_trade_date": "2026-06-18"
+},
+"REZ": {
+"bybit_symbol": "REZUSDT",
+"first_trade_date": "2024-05-08"
+},
+"RLC": {
+"bybit_symbol": "RLCUSDT",
+"first_trade_date": "2023-03-22"
+},
+"RIF": {
+"bybit_symbol": "RIFUSDT",
+"first_trade_date": "2023-10-23"
+},
+"RNDR": {
+"bybit_symbol": "RNDRUSDT",
+"first_trade_date": "2021-12-01"
+},
+"ROBO": {
+"bybit_symbol": "ROBOUSDT",
+"first_trade_date": "2026-02-25"
+},
+"ROSE": {
+"bybit_symbol": "ROSEUSDT",
+"first_trade_date": "2022-01-14"
+},
+"RONIN": {
+"bybit_symbol": "RONINUSDT",
+"first_trade_date": "2025-02-13"
+},
+"RSR": {
+"bybit_symbol": "RSRUSDT",
+"first_trade_date": "2021-12-01"
+},
+"RUNE": {
+"bybit_symbol": "RUNEUSDT",
+"first_trade_date": "2021-11-29"
+},
+"RPL": {
+"bybit_symbol": "RPLUSDT",
+"first_trade_date": "2023-03-01"
+},
+"SAHARA": {
+"bybit_symbol": "SAHARAUSDT",
+"first_trade_date": "2025-06-20"
+},
+"RVN": {
+"bybit_symbol": "RVNUSDT",
+"first_trade_date": "2022-01-06"
+},
+"SAGA": {
+"bybit_symbol": "SAGAUSDT",
+"first_trade_date": "2024-04-09"
+},
+"SAPIEN": {
+"bybit_symbol": "SAPIENUSDT",
+"first_trade_date": "2025-08-20"
+},
+"SAND": {
+"bybit_symbol": "SANDUSDT",
+"first_trade_date": "2021-11-01"
+},
+"SCRT": {
+"bybit_symbol": "SCRTUSDT",
+"first_trade_date": "2022-03-30"
+},
+"SCR": {
+"bybit_symbol": "SCRUSDT",
+"first_trade_date": "2024-10-10"
+},
+"SC": {
+"bybit_symbol": "SCUSDT",
+"first_trade_date": "2021-12-01"
+},
+"SEI": {
+"bybit_symbol": "SEIUSDT",
+"first_trade_date": "2023-08-16"
+},
+"SENT": {
+"bybit_symbol": "SENTUSDT",
+"first_trade_date": "2025-11-15"
+},
+"SFP": {
+"bybit_symbol": "SFPUSDT",
+"first_trade_date": "2021-11-26"
+},
+"SHELL": {
+"bybit_symbol": "SHELLUSDT",
+"first_trade_date": "2025-02-17"
+},
+"SKL": {
+"bybit_symbol": "SKLUSDT",
+"first_trade_date": "2022-03-23"
+},
+"SIGN": {
+"bybit_symbol": "SIGNUSDT",
+"first_trade_date": "2025-04-28"
+},
+"SLP": {
+"bybit_symbol": "SLPUSDT",
+"first_trade_date": "2021-11-18"
+},
+"SKY": {
+"bybit_symbol": "SKYUSDT",
+"first_trade_date": "2025-08-11"
+},
+"SLF": {
+"bybit_symbol": "SLFUSDT",
+"first_trade_date": "2024-09-03"
+},
+"SNT": {
+"bybit_symbol": "SNTUSDT",
+"first_trade_date": "2023-11-02"
+},
+"SOL": {
+"bybit_symbol": "SOLUSDT",
+"first_trade_date": "2021-06-29"
+},
+"SNX": {
+"bybit_symbol": "SNXUSDT",
+"first_trade_date": "2021-12-13"
+},
+"SOLV": {
+"bybit_symbol": "SOLVUSDT",
+"first_trade_date": "2025-01-17"
+},
+"SOMI": {
+"bybit_symbol": "SOMIUSDT",
+"first_trade_date": "2025-09-02"
+},
+"SPK": {
+"bybit_symbol": "SPKUSDT",
+"first_trade_date": "2025-06-17"
+},
+"SOPH": {
+"bybit_symbol": "SOPHUSDT",
+"first_trade_date": "2025-05-28"
+},
+"SPELL": {
+"bybit_symbol": "SPELLUSDT",
+"first_trade_date": "2021-12-13"
+},
+"SSV": {
+"bybit_symbol": "SSVUSDT",
+"first_trade_date": "2023-03-01"
+},
+"SRM": {
+"bybit_symbol": "SRMUSDT",
+"first_trade_date": "2021-10-11"
+},
+"STEEM": {
+"bybit_symbol": "STEEMUSDT",
+"first_trade_date": "2023-10-25"
+},
+"STG": {
+"bybit_symbol": "STGUSDT",
+"first_trade_date": "2022-08-26"
+},
+"STMX": {
+"bybit_symbol": "STMXUSDT",
+"first_trade_date": "2022-03-28"
+},
+"STPT": {
+"bybit_symbol": "STPTUSDT",
+"first_trade_date": "2023-10-04"
+},
+"STO": {
+"bybit_symbol": "STOUSDT",
+"first_trade_date": "2025-04-16"
+},
+"STORJ": {
+"bybit_symbol": "STORJUSDT",
+"first_trade_date": "2021-11-22"
+},
+"SUI": {
+"bybit_symbol": "SUIUSDT",
+"first_trade_date": "2023-05-03"
+},
+"STRK": {
+"bybit_symbol": "STRKUSDT",
+"first_trade_date": "2024-02-20"
+},
+"SUN": {
+"bybit_symbol": "SUNUSDT",
+"first_trade_date": "2022-02-25"
+},
+"STRAX": {
+"bybit_symbol": "STRAXUSDT",
+"first_trade_date": "2023-10-09"
+},
+"STX": {
+"bybit_symbol": "STXUSDT",
+"first_trade_date": "2021-12-03"
+},
+"SUPER": {
+"bybit_symbol": "SUPERUSDT",
+"first_trade_date": "2023-11-23"
+},
+"SXP": {
+"bybit_symbol": "SXPUSDT",
+"first_trade_date": "2021-12-08"
+},
+"S": {
+"bybit_symbol": "SUSDT",
+"first_trade_date": "2025-01-15"
+},
+"SUSHI": {
+"bybit_symbol": "SUSHIUSDT",
+"first_trade_date": "2021-05-13"
+},
+"SXT": {
+"bybit_symbol": "SXTUSDT",
+"first_trade_date": "2025-05-03"
+},
+"TAO": {
+"bybit_symbol": "TAOUSDT",
+"first_trade_date": "2024-01-30"
+},
+"SYS": {
+"bybit_symbol": "SYSUSDT",
+"first_trade_date": "2024-08-20"
+},
+"SYN": {
+"bybit_symbol": "SYNUSDT",
+"first_trade_date": "2024-08-20"
+},
+"THE": {
+"bybit_symbol": "THEUSDT",
+"first_trade_date": "2024-11-27"
+},
+"THETA": {
+"bybit_symbol": "THETAUSDT",
+"first_trade_date": "2021-08-31"
+},
+"TIA": {
+"bybit_symbol": "TIAUSDT",
+"first_trade_date": "2023-10-31"
+},
+"TNSR": {
+"bybit_symbol": "TNSRUSDT",
+"first_trade_date": "2024-04-09"
+},
+"TLM": {
+"bybit_symbol": "TLMUSDT",
+"first_trade_date": "2021-11-22"
+},
+"TON": {
+"bybit_symbol": "TONUSDT",
+"first_trade_date": "2023-08-31"
+},
+"TOMO": {
+"bybit_symbol": "TOMOUSDT",
+"first_trade_date": "2022-04-28"
+},
+"TOWNS": {
+"bybit_symbol": "TOWNSUSDT",
+"first_trade_date": "2025-08-05"
+},
+"TRB": {
+"bybit_symbol": "TRBUSDT",
+"first_trade_date": "2022-06-10"
+},
+"TREE": {
+"bybit_symbol": "TREEUSDT",
+"first_trade_date": "2025-07-29"
+},
+"TRUMP": {
+"bybit_symbol": "TRUMPUSDT",
+"first_trade_date": "2025-01-18"
+},
+"TROY": {
+"bybit_symbol": "TROYUSDT",
+"first_trade_date": "2024-11-13"
+},
+"TURBO": {
+"bybit_symbol": "1000TURBOUSDT",
+"first_trade_date": "2024-02-29"
+},
+"TRU": {
+"bybit_symbol": "TRUUSDT",
+"first_trade_date": "2023-03-09"
+},
+"TRX": {
+"bybit_symbol": "TRXUSDT",
+"first_trade_date": "2021-08-31"
+},
+"TUT": {
+"bybit_symbol": "TUTUSDT",
+"first_trade_date": "2025-03-19"
+},
+"TWT": {
+"bybit_symbol": "TWTUSDT",
+"first_trade_date": "2022-11-18"
+},
+"TURTLE": {
+"bybit_symbol": "TURTLEUSDT",
+"first_trade_date": "2025-10-22"
+},
+"T": {
+"bybit_symbol": "TUSDT",
+"first_trade_date": "2023-03-06"
+},
+"UMA": {
+"bybit_symbol": "UMAUSDT",
+"first_trade_date": "2023-06-08"
+},
+"UNFI": {
+"bybit_symbol": "UNFIUSDT",
+"first_trade_date": "2022-05-30"
+},
+"USTC": {
+"bybit_symbol": "USTCUSDT",
+"first_trade_date": "2023-11-27"
+},
+"UNI": {
+"bybit_symbol": "UNIUSDT",
+"first_trade_date": "2021-03-18"
+},
+"VIDT": {
+"bybit_symbol": "VIDTUSDT",
+"first_trade_date": "2024-08-26"
+},
+"VELODROME": {
+"bybit_symbol": "VELODROMEUSDT",
+"first_trade_date": "2024-12-13"
+},
+"VGX": {
+"bybit_symbol": "VGXUSDT",
+"first_trade_date": "2023-08-01"
+},
+"USUAL": {
+"bybit_symbol": "USUALUSDT",
+"first_trade_date": "2024-11-19"
+},
+"VANA": {
+"bybit_symbol": "VANAUSDT",
+"first_trade_date": "2024-12-16"
+},
+"VANRY": {
+"bybit_symbol": "VANRYUSDT",
+"first_trade_date": "2024-03-14"
+},
+"VET": {
+"bybit_symbol": "VETUSDT",
+"first_trade_date": "2021-10-25"
+},
+"VIC": {
+"bybit_symbol": "VICUSDT",
+"first_trade_date": "2025-03-13"
+},
+"WAL": {
+"bybit_symbol": "WALUSDT",
+"first_trade_date": "2025-03-27"
+},
+"VTHO": {
+"bybit_symbol": "VTHOUSDT",
+"first_trade_date": "2024-02-19"
+},
+"VIRTUAL": {
+"bybit_symbol": "VIRTUALUSDT",
+"first_trade_date": "2024-11-01"
+},
+"VOXEL": {
+"bybit_symbol": "VOXELUSDT",
+"first_trade_date": "2024-08-21"
+},
+"WCT": {
+"bybit_symbol": "WCTUSDT",
+"first_trade_date": "2025-04-15"
+},
+"WIF": {
+"bybit_symbol": "WIFUSDT",
+"first_trade_date": "2024-01-11"
+},
+"WAVES": {
+"bybit_symbol": "WAVESUSDT",
+"first_trade_date": "2022-01-05"
+},
+"WAXP": {
+"bybit_symbol": "WAXPUSDT",
+"first_trade_date": "2023-10-10"
+},
+"WLD": {
+"bybit_symbol": "WLDUSDT",
+"first_trade_date": "2023-07-24"
+},
+"WLFI": {
+"bybit_symbol": "WLFIUSDT",
+"first_trade_date": "2025-08-23"
+},
+"W": {
+"bybit_symbol": "WUSDT",
+"first_trade_date": "2024-04-03"
+},
+"XEC": {
+"bybit_symbol": "1000XECUSDT",
+"first_trade_date": "2022-04-13"
+},
+"WOO": {
+"bybit_symbol": "WOOUSDT",
+"first_trade_date": "2021-11-09"
+},
+"XAI": {
+"bybit_symbol": "XAIUSDT",
+"first_trade_date": "2024-01-10"
+},
+"XEM": {
+"bybit_symbol": "XEMUSDT",
+"first_trade_date": "2021-05-13"
+},
+"XLM": {
+"bybit_symbol": "XLMUSDT",
+"first_trade_date": "2021-08-31"
+},
+"XNO": {
+"bybit_symbol": "XNOUSDT",
+"first_trade_date": "2022-09-02"
+},
+"XMR": {
+"bybit_symbol": "XMRUSDT",
+"first_trade_date": "2022-01-14"
+},
+"XPL": {
+"bybit_symbol": "XPLUSDT",
+"first_trade_date": "2025-08-22"
+},
+"XVS": {
+"bybit_symbol": "XVSUSDT",
+"first_trade_date": "2023-09-08"
+},
+"XRP": {
+"bybit_symbol": "XRPUSDT",
+"first_trade_date": "2021-05-13"
+},
+"XVG": {
+"bybit_symbol": "XVGUSDT",
+"first_trade_date": "2023-07-05"
+},
+"XTZ": {
+"bybit_symbol": "XTZUSDT",
+"first_trade_date": "2020-10-21"
+},
+"YB": {
+"bybit_symbol": "YBUSDT",
+"first_trade_date": "2025-10-11"
+},
+"YFII": {
+"bybit_symbol": "YFIIUSDT",
+"first_trade_date": "2023-08-16"
+},
+"YFI": {
+"bybit_symbol": "YFIUSDT",
+"first_trade_date": "2021-12-10"
+},
+"YGG": {
+"bybit_symbol": "YGGUSDT",
+"first_trade_date": "2021-11-23"
+},
+"ZAMA": {
+"bybit_symbol": "ZAMAUSDT",
+"first_trade_date": "2026-01-09"
+},
+"ZEC": {
+"bybit_symbol": "ZECUSDT",
+"first_trade_date": "2021-11-24"
+},
+"ZIL": {
+"bybit_symbol": "ZILUSDT",
+"first_trade_date": "2022-01-30"
+},
+"ZKC": {
+"bybit_symbol": "ZKCUSDT",
+"first_trade_date": "2025-09-15"
+},
+"ZEN": {
+"bybit_symbol": "ZENUSDT",
+"first_trade_date": "2021-11-26"
+},
+"ZBT": {
+"bybit_symbol": "ZBTUSDT",
+"first_trade_date": "2025-10-17"
+},
+"ZKP": {
+"bybit_symbol": "ZKPUSDT",
+"first_trade_date": "2025-12-22"
+},
+"ZK": {
+"bybit_symbol": "ZKUSDT",
+"first_trade_date": "2024-06-20"
+},
+"ZRO": {
+"bybit_symbol": "ZROUSDT",
+"first_trade_date": "2024-06-20"
+},
+"ZRX": {
+"bybit_symbol": "ZRXUSDT",
+"first_trade_date": "2022-03-28"
+}
+}
+}
