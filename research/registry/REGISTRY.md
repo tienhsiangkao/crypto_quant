@@ -84,3 +84,33 @@ H001–H003: same success/falsification thresholds as their validation criteria.
 H002-S1: same thresholds as its validation criteria.
 Outcome language: pass → status "REPLICATED (holdout)"; fail → record as a failure in the holdout
 with the decline in effect size; no re-specification is allowed on the holdout afterwards.
+
+---
+
+## H004 — Cross-sectional funding crowding reversal (registered 2026-11-29)
+
+* **Question:** Among liquid perps, do coins with the highest recent funding (crowded longs)
+  underperform those with the lowest/negative funding (crowded shorts), beyond the funding paid?
+* **Formulation:** quintile sort each day (00:00 UTC) on f24 = funding settled in the last 24h,
+  point-in-time top-40-by-volume universe; statistic = mean 3-day forward perp *price* log-return
+  spread Q1(low f) − Q5(high f), NW t (lag 6). Code: `E008_funding.py`.
+* **Mechanism:** funding measures the premium leveraged longs pay to hold exposure, i.e. demand
+  pressure from constrained, leverage-seeking traders (cf. Frazzini–Pedersen "betting against
+  beta" style leverage constraints; Brunnermeier–Pedersen funding liquidity). Crowded longs are
+  vulnerable to forced deleveraging (liquidations) → subsequent underperformance; crowded shorts
+  are vulnerable to squeezes. Alternative explanations: compensation for squeeze/tail risk
+  (shorting high-funding names loses in melt-ups), or a proxy for short-term overreaction.
+* **Discovery (2020-02..2022-12):** spread 71.7 bp/3d, t = 2.72 (+36.8 bp funding leg);
+  FM slope controlling for past-7d return still negative (t ≈ −1.9). Search breadth: 3 horizons ×
+  2 specifications + 2 time-series assets. 2022 weaker than 2020–21.
+* **Success (validation 2023–2024):** spread ≥ 24 bp/3d and NW t ≥ 1.65. **Falsified if**
+  spread ≤ 0.
+
+## H004-S1 — Cross-sectional funding book (registered 2026-11-29)
+
+* **Spec (frozen = `E009_funding_xs_strategy.py`):** dollar-neutral, w = −rank_c(f24), gross 1,
+  staggered 3-day holding, execution at 01:00 UTC (1h delay), taker 8/15/30 bp per side, actual
+  funding. **Discovery:** net SR 1.79 (base), 1.00 (pess.); price 34%/yr, funding 19%/yr, costs
+  16%/yr; turnover 109×/yr; by year 2.8 / 2.5 / −0.19; permutation p = 0.005.
+* **Success:** validation net SR (base) ≥ 0.5, net SR (pess.) ≥ 0, permutation p < 0.10.
+  **Falsified if** base net SR ≤ 0. Holdout: single run if success, same thresholds.
