@@ -265,3 +265,28 @@ discovery. Validation will still be run once as registered.
 * **H009-S discovery result (E021, 2026-11-29, reproduced in 2 processes):** base net SR −1.30,
   maxDD −99%, short leg −110%/yr, hedge leg +27%/yr; by year 2020 +1.86, **2021 −3.37**, 2022 +0.28;
   permutation null median −1.14 (p 0.91). **Fails the discovery gate → REJECTED; no validation spent.**
+
+---
+
+## H010 — Perp listing removes the short-sale constraint → overpricing corrects (registered 2026-11-29)
+
+* **Mechanism:** Miller (1977) / limits to arbitrage. E022 showed the tail winner fade exists only in
+  non-shortable coins. A Binance USD-M perp listing makes a coin shortable; prices should then fall,
+  more so for coins with larger pre-listing run-ups (more accumulated overpricing). Competing
+  explanations: listing-selection on pumps followed by generic mean reversion; "sell the news".
+* **Events:** first perp bar of a coin with ≥ 60 days of prior Binance spot trading (E023 rules).
+* **Discovery (94 events, day 0 in 2020-01..2022-11):** run-up CAR_mkt[−30,−1] +44% (t 4.4);
+  announcement [−3,−1] +18% (t 2.9); post CAR_mkt[+1,+30] all −10.4% (t −1.75);
+  **high run-up tercile (runup_mkt ≥ 0.5398): −26.5% (t −3.4, n 32)**. BTC-hedged 30-day short of
+  the new perp, net of 30 bp/side and actual funding, high tercile: mean +19.4%, median +22.2%,
+  hit 88%, worst −111% (BAND 2020). Shorts *receive* funding on new perps (+4.0%/30d, t 4.4).
+  Search breadth: 9 windows × 2 benchmarks, 3 run-up terciles; by year post30 −5.7% / −21% / +7.0%.
+* **H010 (statistical) success, validation (day 0 in 2023-01..2024-11):** among events with
+  runup_mkt ≥ 0.5398 (fixed cutoff), mean CAR_mkt[+1,+30] ≤ −8.8% and month-clustered t ≤ −1.65.
+  Secondary: all-event mean CAR_mkt[+1,+30] < 0. **Falsified if** high-run-up mean ≥ 0.
+* **H010-S (economic) success, validation:** for the same high-run-up events, BTC-hedged 30-day
+  short of the perp (entry 01:00 day+1), net of 30 bp/side and actual funding: mean > 0, median > 0,
+  hit rate ≥ 55%. **Falsified if** mean ≤ 0 and median ≤ 0. Tail risk (worst event) reported.
+* **Holdout:** single run of both if validation succeeds; same thresholds.
+* Note: if fewer than 10 high-run-up events occur in validation, the test is INCONCLUSIVE by
+  insufficient sample (registered now).
