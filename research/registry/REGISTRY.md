@@ -476,3 +476,4 @@ Power note recorded now: 24 validation months give low power; criteria below are
   of every top-quintile coin is assumed (most top-100 coins have perps; not verified coin-by-coin).
 * **Holdout (2025-01..2026-10), single run:** H018 slope < 0 with t ≤ −1.65 (stat); H018-S mean monthly
   net spread (losers − winners) > 0 with annualized Sharpe ≥ 0.5 (economic). Falsified if slope ≥ 0.
+* **H018 holdout: FALSIFIED** (slope +0.5%, t 0.15; 2025 +4.1%, 2026 −4.2%). H018-S fails (SR −0.03).

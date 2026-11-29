@@ -43,7 +43,9 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H013 | Temporary impact share rises in high vol (H003 mechanism) | Δτ −0.007 | Δτ −0.022 (t −1.74) | — | Falsified |
 | H015 | Volatility feedback premium | b_v t 0.82 | b_v +0.043 (t 2.25), both signs | — | Replicated (tentative); does not explain H003 |
 | H016 | Funding crowding in tail perps (41–150) | +61 bp/3d (t 2.7), SR 1.07 | +5 bp (t 0.4), SR −0.64 | — | Not replicated |
-| H014 | Trade-size heterogeneity of impact | pending aggTrades | — | — | Registered, E028 ready |
+| H014 / H014b | Trade-size impact (aggTrades → reconstructed taker orders) | H014 ill-posed; H014b large orders more permanent (π 0.79 vs 0.60, t 1.65) | H014b running | — | H014 inconclusive; H014b pending |
+| H017 | Long-horizon trend, top-50, monthly | SR 0.94 vs 0.74, DD −11% vs −47% | α −5.4% (bull mkt), DD −15% vs −22% | — | Inconclusive (crash insurance) |
+| H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
 Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).

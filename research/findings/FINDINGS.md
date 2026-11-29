@@ -280,3 +280,18 @@ tested next on the long tail (H008).
   ~77% permanent) but adds ≈ nothing once small flow is controlled.
 * H014 (trade-size heterogeneity of τ) was ill-posed (ratio with near-zero denominator) → INCONCLUSIVE,
   validation unspent. Real fix: reconstruct taker orders from same-timestamp aggTrades (H014b).
+
+## F019 — Long horizons: trend as crash insurance; 3–12m cross-sectional reversal came and went (H017–H019)
+* **H017 (top-50 trend, monthly, vol-targeted):** long/flat SR 0.94 vs 0.74 always-long, maxDD −11% vs −47%
+  (2019–22; 2022: −8% vs −43%). 2023–24 bull market: α −5.4%/yr but drawdown −15% vs −22% → INCONCLUSIVE.
+  Trend behaves as crash insurance: it pays in bear markets and costs upside in bull markets; two years
+  without a crash cannot measure the insurance value. Long/short trend added nothing reliable.
+* **H018 (3–12m cross-sectional):** *reversal*, not momentum — winners underperform the next month:
+  −5.7% (t −2.4) 2020–22, −5.5% (t −2.1) 2023–24, **+0.5% (t 0.15) in the 2025–26 holdout → falsified.**
+  Economic spread inconsistent (≈0, +5%/mo, ≈0). Same arc as most effects: a multi-year regularity that
+  did not survive into the latest period.
+* **H019 (descriptive, ~2 cycles):** BTC/ETH forward 90–180d returns are higher above the 200d MA
+  (BTC +28% vs +12% at 180d) and after 50–80% drawdowns (+20% at 180d); the equal-weight top-50 alt
+  index stayed > 80% below its 2018 peak for most of 2018–2024 (persistent negative alt drift).
+* Practical reading: long-horizon trend is the most plausible *risk-management* tool found (drawdown
+  reduction in BTC, ETH and a diversified basket), not an alpha source; its evaluation needs a bear market.

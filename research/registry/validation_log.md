@@ -167,3 +167,6 @@ validation t −3.0) → volatility feedback is a separate, small premium and do
 | V22 | H018 3–12m XS slope (sign −) | −5.7% (t −2.43) | **−5.5% (t −2.13)**; residual −5.3% (t −2.26) | **REPLICATED** |
 
 H018 economics: winners-minus-losers simple-return spread net +0.3%/mo (disc.) vs −5.1%/mo (val., t −1.22).
+| HO7 | H018 / H018-S holdout (2025-01..2026-10, 21 months, ~90 coins) | — | slope +0.5% (t 0.15); residual −0.8% (t −0.29); losers−winners net +0.1%/mo, SR −0.03 | **FALSIFIED** (slope ≥ 0); H018-S fails |
+
+Holdout status: now spent for the long-horizon cross-sectional family (caveat recorded at registration).

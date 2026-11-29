@@ -1,0 +1,27 @@
+{
+ "partition": "holdout",
+ "n_months": 21,
+ "avg_n": 89.8,
+ "slope": {
+  "mean": 0.0054,
+  "t": 0.15,
+  "frac_pos": 0.619
+ },
+ "slope_res": {
+  "mean": -0.0083,
+  "t": -0.29,
+  "frac_pos": 0.524
+ },
+ "spread_net": {
+  "mean": -0.0012,
+  "t": -0.04,
+  "frac_pos": 0.571
+ },
+ "spread_ann_sharpe": -0.032,
+ "top_quintile_mean_month": -0.0536,
+ "bottom_quintile_mean_month": -0.0512,
+ "by_year_slope": {
+  "2025": 0.0407,
+  "2026": -0.0417
+ }
+}
