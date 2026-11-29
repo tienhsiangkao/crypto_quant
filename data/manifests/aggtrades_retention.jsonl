@@ -1,1 +1,3 @@
 {"sym": "ETHUSDT", "month": "2019-03", "raw_rows": 2799289, "raw_bytes": 45554707, "raw_retained": true, "free_gb_after": 60.3, "utc": "2026-11-29T14:32:55+00:00"}
+{"sym": "ETHUSDT", "month": "2018-01", "raw_rows": 18655840, "raw_bytes": 358147962, "raw_retained": true, "free_gb_after": 60.0, "utc": "2026-11-29T14:34:26+00:00"}
+{"sym": "ETHUSDT", "month": "2018-02", "raw_rows": 6733389, "raw_bytes": 99780984, "raw_retained": true, "free_gb_after": 59.9, "utc": "2026-11-29T14:34:48+00:00"}

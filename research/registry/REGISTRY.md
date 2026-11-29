@@ -362,3 +362,5 @@ discovery. Validation will still be run once as registered.
 * **Two-sided:** discovery (2018–2022, BTC+ETH spot aggTrades) fixes the sign; **validation 2023–24
   must show the same sign with t ≥ 1.65**. Secondary: whether the large-minus-small gap differs by regime.
 * Days with < 50 large trades are excluded (registered now).
+* **H014 amendment (2026-11-29, before analysis):** per-minute features store large-trade notional, not
+  counts → exclusion rule becomes "days with < 50 minutes containing large-trade flow". Code: E028.
