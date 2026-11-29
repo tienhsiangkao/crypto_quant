@@ -1,0 +1,18 @@
+# Prospective Pre-registrations
+
+Scored only on data that did not exist when registered. Code is frozen at the stated commit.
+Data source: Binance public archive monthly files, 2026-11 onward.
+
+## P001 — H003 regime sign switch persists (registered 2026-11-29)
+* Statistic: `stat_h003` pooled over BTCUSDT/ETHUSDT/ETHBTC, `src/signals/hourly.py`,
+  sign-flip null as in `E005_null_calibration.py` (with 95-day warm-up from earlier data).
+* Window: 2026-11-01 .. 2027-10-31 (12 months). Score when the 2027-10 monthly files are published.
+* Prediction: D > 0. Success: D ≥ 0.016 and one-sided p < 0.10.
+  Power note: holdout null sd for 22 months ≈ 0.017 → for 12 months ≈ 0.023. At D = 0.033 the
+  expected z ≈ 1.4; power ≈ 0.4. A miss is weak evidence against; a hit is moderate support.
+* Interim look allowed once at 6 months, descriptive only (no verdict).
+
+## P002 — H002 multi-scale TSMOM remains positive (registered 2026-11-29)
+* Statistic: `stat_h002` pooled, same null, same window as P001.
+* Prediction: b > 0. Success: b ≥ 0.035 and p < 0.10. Falsified if b ≤ 0.
+  Trend: 0.105 → 0.071 → 0.054; a continued decline to ≤ 0 would end this line of research.

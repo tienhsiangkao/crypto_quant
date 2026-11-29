@@ -1,0 +1,126 @@
+# Knowledge Base — Findings
+
+Each entry: prior belief → question → evidence → explanation → alternatives → replication →
+costs → when it fails → confidence → next. Evidence classes per CLAUDE.md. Numbers trace to
+experiment IDs (`research/experiments/E0xx_*`) and figures (`figures/E0xx_*`).
+
+---
+
+## F001 — Atlas of BTC/ETH/ETHBTC return structure (E001, E002) — DESCRIPTIVE, discovery 2017-08..2022-12
+
+* **Tails:** Hill tail index α ≈ 2.7–2.9 at 1–15 min, 3.1 at 1h, 3.3–3.7 at 1d (1% tail). Excess
+  kurtosis 96–129 at 1m, 11–14 at 1d. |z| > 4 occurs ~0.8–0.9% of the time at 1m–4h (Gaussian:
+  0.006%). Variance is finite but fourth moments are not reliably so → kurtosis-based inference
+  is unstable; use tail-robust statistics.
+* **Scaling:** std(h) ∝ h^H with H = 0.47 (BTC), 0.48 (ETH), 0.49 (ETHBTC) over 1m–1w →
+  near-diffusive; slight sub-diffusion from short-horizon reversal.
+* **Volatility clustering / long memory:** ACF(|r_5m|) ≈ 0.40 at lag 1, still ≈ 0.1 at 20 days,
+  approximately power-law decay (`figures/E001_acf.png`).
+* **Linear dependence is mostly an artifact of pooling:** raw 1m ACF(1) = −0.06 (BTC), −0.08
+  (ETH), −0.13 (ETHBTC) but it is −0.19/−0.27/−0.29 in 2017 and ~0 to +0.02 in 2021–22.
+  Pooled, unstandardized ACFs are variance-weighted toward turbulent, illiquid early periods
+  (bid–ask bounce). **Method rule adopted:** dependence is measured on vol-standardized returns
+  and tested against a sign-flip null that preserves the volatility path.
+* **Lead–lag:** corr(BTC_{t−1m}, ETH_t) fell from 0.085 (2018) to 0.018 (2022) and became
+  symmetric with ETH→BTC — information diffusion between the two majors at 1-minute scale has
+  essentially closed on Binance spot.
+* **Seasonality:** no day-of-week mean effect survives 7-way multiplicity (largest: Thursday
+  BTC −42 bp, se 29). Strong intraday volume/volatility seasonality (US hours).
+
+## F002 — The 24-hour echo (H001) — REPLICATED in validation, FAILED in holdout
+
+* **Prior:** no reason to expect a specific 24h lag.
+* **Evidence:** corr(u_t, u_{t−24}) ≈ −0.031 (BTC), −0.033 (ETH) in 2018–22, negative every
+  year, z = 5.3 vs sign-flip null; onset exactly at lag 288 (5-min bars) and decaying over ~25 min;
+  driven by large lagged moves; ~0 in ETHBTC. Validation 2023–24: −0.027 / −0.022 (p = 0.02).
+  **Holdout 2025-01..2026-10: +0.008 / −0.003 (p = 0.70).**
+* **Explanation (conjectured):** rolling-24h-window "drop-out" flows (USD-quoted 24h-change
+  displays and 24h-lookback bots), consistent with sharp onset and USD-pair specificity.
+* **Alternatives:** a daily periodic hedging/rebalancing flow that changed after 2024 (spot ETF
+  era changed the intraday flow mix); simple decay through arbitrage.
+* **Economics:** ~7–10 bp expected reversal after |u| > 2 moves — below a taker round trip.
+* **Status / confidence:** a real historical regularity (2018–2024) that is not present in
+  2025–26. Cannot distinguish "arbitraged away" from "flow population changed". Not usable.
+* **Next:** test on perps and other venues (if the drop-out flow migrated rather than
+  disappeared, it may appear at other lags or venues); examine whether onset sharpness persisted.
+
+## F003 — Multi-scale time-series momentum (H002, H002-S1) — statistical INCONCLUSIVE in holdout; strategy FALSIFIED
+
+* **Evidence:** standardized slope of 24h-forward return on multi-lookback (12h–1w) trend
+  signal: 0.105 discovery, 0.071 validation, 0.054 holdout (p = 0.075; positive in all 3 pairs).
+  The effect is weakening monotonically but remains positive.
+* **Strategy (perps, vol-targeted, 1h delay, base costs):** net SR 1.07 (2020–22), 1.09
+  (2023–24), **−0.22 (2025–26)**. Gross SR in holdout was still positive (0.18 / 0.53); costs at
+  113–242× annual turnover consumed it.
+* **Decomposition (E007):** the long leg carried everything (net SR ≈ 1.2–1.3, 2020–24); the
+  short leg was ≈ 0 or negative. Survives execution delays up to 6h (not microstructure). Short
+  lookbacks (12–24h) do not pay for their turnover; 72h–2w lookbacks do the work.
+* **Interpretation:** what looked like symmetric trend-following was largely "be long during
+  up-trends" in a period with strong up-trends. Up-moves persist; down-moves do not continue
+  reliably (consistent with crash–rebound dynamics and short squeezes). In range-bound 2025–26
+  the gross edge shrank below costs.
+* **Confidence:** moderate that weak TSMOM exists in crypto at multi-day horizons; low that it is
+  tradable at hourly rebalancing with taker costs.
+* **Next:** prospectively score (P002). Investigate lower-turnover, long-biased formulations
+  only as *new* hypotheses confirmed prospectively (holdout spent for this family).
+
+## F004 — Volatility-regime sign switch at 1–4h horizons (H003) — REPLICATED (validation + holdout)
+
+* **Prior (literature):** short-horizon reversal is compensation for liquidity provision and
+  should strengthen when volatility is high (Nagel 2012; Campbell–Grossman–Wang 1993).
+* **Evidence:** D = slope(low vol) − slope(high vol) for 1–4h lookbacks/horizons:
+  0.048 (2018–22, z 4.8, positive every year), 0.033 (2023–24, p 0.027), **0.033 (2025–26,
+  p 0.030, positive in all three pairs).** In calm regimes 1–4h moves continue (slopes ≈ +0.03
+  to +0.07); in turbulent regimes they partially revert (≈ −0.01 to −0.03) (`figures/E004_surface.png`).
+* **Mechanism (supported, not proven):** see `research/mathematical_notes/MN001_regime_sign_switch.md`.
+  Two-component model: persistent information flow + transient liquidity shocks whose variance
+  share rises with volatility. Predicts a *continuous* decline of the slope in vol, which is
+  testable and not yet tested.
+* **Alternatives:** liquidation cascades (forced deleveraging overshoot) concentrated in
+  high-vol periods — would predict asymmetry (reversal mainly after down-moves); conditioning
+  artifact of the vol estimator (both z and y scaled by σ_t — sign-flip null controls for this).
+* **Mechanism evidence (E010, discovery, exploratory):** (i) slope declines across vol deciles
+  (Spearman −0.56 to −0.81), with the largest effect being *continuation in the calmest decile*
+  (4h slope 0.23 BTC / 0.16 ETH); (ii) high-vol reversal is **asymmetric**: E[u_{t+1} | u_t < −1]
+  = +0.09 (BTC), +0.03 (ETH), +0.06 (ETHBTC) vs ≈ 0 after up-moves. This favours forced-selling /
+  liquidation overshoot over the symmetric two-component model for the high-vol leg; the calm-leg
+  continuation is symmetric. See `figures/E010_slope_by_vol_decile.png`.
+* **Economics:** not yet assessed. Effect sizes (|slope| 0.01–0.07 at 1–4h) are small relative
+  to taker costs; most plausible use is as a conditioning input (e.g. avoid chasing in high vol,
+  execution timing), not a standalone strategy.
+* **Confidence:** the most robust finding of session 1 (three independent periods). Still
+  modest in magnitude.
+
+## F005 — Cross-sectional funding crowding (H004, H004-S1) — REJECTED
+
+* **Evidence:** low-funding perps beat high-funding perps by 72 bp/3d (t 2.7) in 2020-02..2022-12,
+  surviving a past-return control; by year it was strong in 2020–21, zero in 2022, and **zero in
+  2023–24 (−2 bp, t −0.1)**. Strategy net SR 1.79 → −0.53.
+* **What persists:** the funding carry itself (shorting high-funding names collects ~9–19%/yr
+  gross). This is carry / squeeze-risk compensation, not price predictability, and at daily
+  rebalancing it does not cover costs.
+* **Interpretation:** the price effect looks like a feature of the 2020–21 retail-leverage
+  boom (crowded alt-coin longs, frequent liquidations), consistent with a crowding mechanism
+  that requires a crowd. Alternatively it was arbitraged away as funding-arb capital grew.
+* **Methodological lesson:** permutation nulls that keep costs but destroy the signal test
+  "better than random", not "profitable"; always report net P&L against zero as well.
+* **Next:** low-turnover funding-carry as an explicitly *carry* product (risk premium study:
+  tail risk, squeeze drawdowns, capacity); funding *changes* and open-interest shocks
+  (metrics data not yet downloaded).
+
+---
+
+## Synthesis after session 1 (2026-11-29)
+
+1. Unconditional linear predictability in BTC/ETH is small and has been decaying: 1-minute
+   bounce, BTC→ETH lead–lag, 24h echo and cross-sectional funding reversal all weakened or
+   disappeared over 2017 → 2026. This is consistent with markets that are becoming more
+   efficient as arbitrage capital grows, and it is a warning that any effect estimated on
+   2018–2021 data is biased upward relative to today.
+2. The one effect that held up across three independent periods is *conditional*: the sign of
+   short-horizon autocorrelation depends on the volatility state. Conditional structure may be
+   more persistent than unconditional structure, because it comes from how the market works
+   (who supplies liquidity, and when) rather than from a mispricing someone can simply trade away.
+3. Statistical replication ≠ economic value. Two strategies (TSMOM, funding book) passed
+   validation and failed later: their gross edges were real but thin relative to turnover
+   costs, and dependent on regime (bull trends; leverage booms).

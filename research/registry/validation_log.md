@@ -30,3 +30,19 @@ Holdout status after HO1–HO4: spent for the hourly momentum / reversal / volat
 Any new hypothesis in that family that was conceived after seeing these results can only be
 confirmed PROSPECTIVELY (2026-11 onward). The holdout remains unspent for unrelated families
 (funding/basis, cross-sectional, microstructure), subject to the same single-test rule.
+
+## Validation tests — funding family (run 2026-11-29, code commit e8b12d9)
+
+| # | Hypothesis | Statistic | Discovery | Validation | Test | Verdict |
+|---|-----------|-----------|-----------|------------|------|---------|
+| V5 | H004 | Q1−Q5 3d price spread | +71.7 bp (t 2.72) | −2.3 bp (t −0.13) | NW t ≥ 1.65 required | REJECTED (falsification met: spread ≤ 0) |
+| V6 | H004-S1 | net SR (base) | 1.79 | −0.53 (opt 0.05, pess −1.76) | ≥ 0.5 required | REJECTED (falsified: ≤ 0) |
+
+Decomposition of V6: price leg +0.4%/yr, funding leg +9.3%/yr, costs −16.9%/yr (turnover 113×).
+By year: 2023 SR 0.05, 2024 SR −1.04. Permutation p = 0.005 despite negative net: the null
+(random cross-sectional books) also pays costs but earns no funding, so "better than random"
+≠ "profitable". Lesson recorded in research/findings/F004.
+
+Validation family now m = 5 statistical tests (V1, V2, V3, V5 + strategy V6 tracked separately).
+BH over {V1 0.020, V2 0.030, V3 0.027, V5 ≈0.55}: V1–V3 remain at q ≈ 0.04.
+H004 holdout NOT used (failed validation). Holdout remains unspent for the funding family.
