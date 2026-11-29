@@ -407,3 +407,18 @@ Evidence: shortable instruments decayed at every liquidity tier after 2021 (H004
   (one sweeping order becomes several aggTrades), so size buckets do not separate trader types.
   Proposed H014b: reconstruct taker orders by grouping aggTrades with identical timestamp and side
   (raw retained: ETH 2018–24, BTC 2018–20 and 2023–24), then re-test with a non-ratio statistic.
+
+## H014b — Information content of large vs small TAKER ORDERS (reconstructed) (registered 2026-11-29, before computation)
+
+* **Order reconstruction:** aggTrades with identical transact timestamp (ms) and side = one taker order
+  (feasibility, ETH 2020-03: 31% of aggTrades are in multi-fill groups, 91% of those span > 1 price level;
+  ≥ $100k share of notional rises 0.6% → 2.0%). Buckets by ORDER notional: small < $10k, mid $10k–100k,
+  large ≥ $100k.
+* **Model (per asset-month, pooled):** r_t = a + Σ_bucket Σ_{k=0..30} b_{bucket,k}·Q_{bucket,t−k}, Q = signed
+  order notional in $M per minute. b0 = immediate impact per $1M, B30 = cumulative; persistence
+  π_bucket = B30/b0. Statistic: mean over asset-months of (π_large − π_small), NW t (lag 2).
+* **Exclusion / well-posedness:** asset-months with b0 ≤ 0 for small or large are excluded; if > 20% are
+  excluded in either partition → INCONCLUSIVE (ill-posed), registered now.
+* **Two-sided:** discovery (ETH 2018–2022 + BTC 2018–2020; BTC 2021–22 raw was deleted) fixes the sign;
+  **validation (BTC + ETH 2023–24) must show the same sign with t ≥ 1.65.** Secondary (descriptive):
+  impact per $1M by bucket (square-root-law concavity), and π by vol regime.
