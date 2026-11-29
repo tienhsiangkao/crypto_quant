@@ -56,3 +56,12 @@ H004 holdout NOT used (failed validation). Holdout remains unspent for the fundi
 
 By year: 2020 13.2%, 2021 32.4%, 2022 2.5%, 2023 8.2%, 2024 12.5%, 2025 4.8%, 2026 (10 mo) 2.2%.
 Holdout status: now spent for the funding/carry family as well.
+
+## Cross-sectional family (run 2026-11-29, registration commit c89d4f7)
+
+| # | Hypothesis | Discovery | Validation 2023–24 | Verdict |
+|---|-----------|-----------|--------------------|---------|
+| V8 | H007 FM slope (bp/7d) | 212.4 (t 3.30) | 24.4 (t 0.47); 2023 −10, 2024 +60; decile median −12.7 bp; ex-top-5 −24 | NOT REPLICATED (success needs ≥ 71 & t ≥ 1.65; not falsified since > 0) |
+| V9 | H007-S net SR (base) | 1.50 | 0.07 (opt 0.32, pess −0.47); gross 8.6%/yr, costs 8.5%/yr; 2023 −0.96, 2024 +0.83 | NOT REPLICATED (needs ≥ 0.5; not falsified since > 0) |
+
+Holdout NOT used for H007/H007-S → remains unspent for the cross-sectional family.

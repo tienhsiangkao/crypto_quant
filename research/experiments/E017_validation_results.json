@@ -1,0 +1,51 @@
+{
+ "primary_resid": {
+  "mean_bp": 24.4,
+  "t": 0.47,
+  "n": 723
+ },
+ "by_year": {
+  "2023": {
+   "mean_bp": -10.4,
+   "t": -0.2,
+   "n": 365
+  },
+  "2024": {
+   "mean_bp": 59.9,
+   "t": 0.67,
+   "n": 358
+  }
+ },
+ "winsorized": {
+  "mean_bp": 23.2,
+  "t": 0.46,
+  "n": 723
+ },
+ "raw_target": {
+  "mean_bp": 25.2,
+  "t": 0.51,
+  "n": 723
+ },
+ "delay_1d": {
+  "mean_bp": 19.8,
+  "t": 0.4,
+  "n": 723
+ },
+ "decile_spread_7d": {
+  "mean_bp": 32.4,
+  "t": 0.52,
+  "median_of_medians_bp": -12.7
+ },
+ "excluding_top5_contributors": {
+  "coins": [
+   "FETUSDT",
+   "XRPUSDT",
+   "PEPEUSDT",
+   "HBARUSDT",
+   "MKRUSDT"
+  ],
+  "mean_bp": -24.1,
+  "t": -0.5,
+  "n": 723
+ }
+}
