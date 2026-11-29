@@ -70,6 +70,7 @@ if __name__ == "__main__":
         except Exception as e:  # noqa: BLE001
             return j, "ERROR " + repr(e)
 
-    with ThreadPoolExecutor(3) as ex:
+    import os
+    with ThreadPoolExecutor(int(os.environ.get("ORDER_WORKERS", "3"))) as ex:
         for (sym, ym), st in ex.map(one, jobs):
             print(sym, ym, st, flush=True)

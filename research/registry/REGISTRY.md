@@ -422,3 +422,7 @@ Evidence: shortable instruments decayed at every liquidity tier after 2021 (H004
 * **Two-sided:** discovery (ETH 2018–2022 + BTC 2018–2020; BTC 2021–22 raw was deleted) fixes the sign;
   **validation (BTC + ETH 2023–24) must show the same sign with t ≥ 1.65.** Secondary (descriptive):
   impact per $1M by bucket (square-root-law concavity), and π by vol regime.
+* **H014b discovery (2026-11-29; ETH 2018–22 + BTC 2018–20, 96 asset-months, 5.2% excluded → well-posed):**
+  π_small 0.60, π_mid 0.63, **π_large 0.79**; gap +0.19 (NW t 1.65), median +0.29, 76% of months > 0;
+  BTC +0.18, ETH +0.20. Impact per $1M (b0): small 32 bp, mid 37, large 22 (concave). **Sign fixed: +**
+  → validation (BTC + ETH 2023–24) must show gap > 0 with t ≥ 1.65.

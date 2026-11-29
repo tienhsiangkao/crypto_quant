@@ -1,0 +1,37 @@
+{
+ "partition": "discovery",
+ "n_asset_months": 96,
+ "excluded_frac": 0.052,
+ "ill_posed": false,
+ "gap_mean": 0.1915,
+ "gap_t": 1.65,
+ "gap_median": 0.2902,
+ "frac_months_gap_pos": 0.758,
+ "pi_mean": {
+  "Q_small": 0.603,
+  "Q_mid": 0.632,
+  "Q_large": 0.79
+ },
+ "impact_bp_per_$1M_b0": {
+  "Q_small": 32.444,
+  "Q_mid": 37.029,
+  "Q_large": 22.274
+ },
+ "impact_bp_per_$1M_B30": {
+  "Q_small": 15.456,
+  "Q_mid": 19.238,
+  "Q_large": 12.892
+ },
+ "gap_hi_vol": 0.3398,
+ "gap_lo_vol": -0.7237,
+ "by_sym": {
+  "BTCUSDT": {
+   "gap": 0.1763,
+   "n": 36
+  },
+  "ETHUSDT": {
+   "gap": 0.2001,
+   "n": 60
+  }
+ }
+}
