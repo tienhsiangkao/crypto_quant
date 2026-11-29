@@ -19,9 +19,13 @@ import pandas as pd
 from src.data.store import HOLD, PROC
 
 
-def build_panel(include_holdout: bool = False, horizons=(1, 3, 7)) -> pd.DataFrame:
+def build_panel(include_holdout: bool = False, horizons=(1, 3, 7), symbols: str = "original") -> pd.DataFrame:
+    """symbols='original' = the 87 session-1 perps (frozen H004); 'all' = incl. 374 tail perps."""
+    from src.data.xs_panel import ORIGINAL
     rows = []
     syms = sorted(p.name.split("_")[1] for p in PROC.glob("um_*_1h.parquet"))
+    if symbols == "original":
+        syms = [s for s in syms if s in ORIGINAL]
     for s in syms:
         k = pd.read_parquet(PROC / f"um_{s}_1h.parquet")
         fpath = PROC / f"um_{s}_funding.parquet"
@@ -59,7 +63,7 @@ def build_panel(include_holdout: bool = False, horizons=(1, 3, 7)) -> pd.DataFra
     return P
 
 
-def universe(P: pd.DataFrame, top_n: int = 40, min_age: int = 30) -> pd.DataFrame:
+def universe(P: pd.DataFrame, top_n: int = 40, min_age: int = 30, rank_min: int = 1) -> pd.DataFrame:
     e = P[(P.age >= min_age) & P.qv30.notna() & P.f24.notna() & (P.qv30 > 0)].copy()
     e["vrank"] = e.groupby("date").qv30.rank(ascending=False)
-    return e[e.vrank <= top_n]
+    return e[(e.vrank <= top_n) & (e.vrank >= rank_min)]

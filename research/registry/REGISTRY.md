@@ -375,3 +375,14 @@ discovery. Validation will still be run once as registered.
   return rises with the vol shock irrespective of the move's sign).
 * **Success (validation 2023–24, pooled assets):** b2 > 0 with t ≥ 1.65 overall, and b2 > 0 in both sign
   subsamples. **Falsified if** overall b2 ≤ 0. Discovery 2018–2022 reported first.
+
+## H016 — Funding crowding reversal survives in tail perps (M1 prediction; registered 2026-11-29 before any tail-funding computation)
+
+* **Prediction from M1:** H004 died among the top-40 perps after 2021 because arbitrage capital arrived;
+  among less-liquid perps (perp-volume ranks 41–150) the low-minus-high funding effect should persist.
+* **Statistic:** E008 (`variant=tail`): daily quintile sort on f24 within ranks 41–150; mean 3-day
+  forward perp price spread Q1(low f) − Q5(high f), NW t. Economics: E009 (`variant=tail`), same rules
+  as H004-S except universe; costs 8/15/30 bp per side (as H004-S; tail slippage likely higher).
+* **Success (validation 2023–24):** spread ≥ max(24 bp, one third of the discovery spread) and NW t ≥ 1.65.
+  Economic: E009 tail base net SR ≥ 0.5. **Falsified if** validation spread ≤ 0.
+* **Holdout:** funding family holdout spent (HO5) → prospective only beyond validation.

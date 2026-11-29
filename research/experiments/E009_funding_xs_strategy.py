@@ -27,10 +27,13 @@ COSTS = {"opt": 8.0, "base": 15.0, "pess": 30.0}
 TOP_N, MIN_AGE, STAGGER = 40, 30, 3
 
 
-def load_hourly(include_holdout):
+def load_hourly(include_holdout, symbols="original"):
+    from src.data.xs_panel import ORIGINAL
     px, qv, fu, first = {}, {}, {}, {}
     for p in sorted(PROC.glob("um_*_1h.parquet")):
         s = p.name.split("_")[1]
+        if symbols == "original" and s not in ORIGINAL:
+            continue
         k = pd.read_parquet(p)
         fpath = PROC / f"um_{s}_funding.parquet"
         if not fpath.exists():
@@ -49,12 +52,12 @@ def load_hourly(include_holdout):
     return px, qv, fu, first
 
 
-def run(partition="discovery", n_perm=200):
+def run(partition="discovery", n_perm=200, variant="top40"):
     ho = partition == "holdout"
     if ho:
         with LOG.open("a") as fh:
             fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tall_um_1h_and_funding\tH004-S1 final holdout test (registry)\n")
-    px, qv, fu, first = load_hourly(ho)
+    px, qv, fu, first = load_hourly(ho, "original" if variant == "top40" else "all")
     days = pd.date_range("2020-01-01", "2026-11-01" if ho else "2025-01-01", freq="1D", tz="UTC")
     syms = sorted(px)
     P0 = pd.DataFrame({s: px[s].reindex(days) for s in syms})                         # 00:00 price
@@ -68,7 +71,7 @@ def run(partition="discovery", n_perm=200):
     age = pd.DataFrame({s: (days - first[s]).days for s in syms}, index=days)
     elig = (age >= MIN_AGE) & qv30.notna() & f24.notna() & P1.notna() & (qv30 > 0)
     vr = qv30.where(elig).rank(axis=1, ascending=False)
-    inU = elig & (vr <= TOP_N)
+    inU = elig & (vr <= TOP_N) if variant == "top40" else elig & (vr <= 150) & (vr >= 41)
     # funding earned by a position held from 01:00 d to 01:00 d+1 = settlements at 08:00, 16:00 d and 00:00 d+1
     fund_next = Fd.shift(-1).fillna(0.0)
     ret_next = (P1.shift(-1) / P1 - 1)
@@ -139,10 +142,10 @@ def run(partition="discovery", n_perm=200):
     ax.set_yscale("log")
     ax.set_title(f"E009 cross-sectional funding book — {partition}")
     ax.legend(fontsize=7)
-    fig.savefig(ROOT / f"figures/E009_funding_xs_{partition}.png")
-    (ROOT / f"research/experiments/E009_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
+    fig.savefig(ROOT / f"figures/E009{"" if variant == "top40" else "_" + variant}_funding_xs_{partition}.png")
+    (ROOT / f"research/experiments/E009{"" if variant == "top40" else "_" + variant}_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
     return res
 
 
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "discovery")
+    run(sys.argv[1] if len(sys.argv) > 1 else "discovery", variant=sys.argv[2] if len(sys.argv) > 2 else "top40")
