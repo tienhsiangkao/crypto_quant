@@ -57,15 +57,21 @@ def run(partition="discovery"):
     rows = []
     for c, p in MAP.items():
         f = PROC / f"um_{p}_1h.parquet"
-        if not f.exists() or c not in R.columns:
-            continue
-        k = pd.read_parquet(f)
         fr = PROC / f"um_{p}_funding.parquet"
-        fu = pd.read_parquet(fr).funding_rate if fr.exists() else pd.Series(dtype=float)
-        if ho and (HOLD / f.name).exists():
-            k = pd.concat([k, pd.read_parquet(HOLD / f.name)])
+        if c not in R.columns:
+            continue
+        # perps first listed inside the holdout exist only under data/holdout (fix 2026-11-29)
+        parts_k = [pd.read_parquet(f)] if f.exists() else []
+        parts_f = [pd.read_parquet(fr).funding_rate] if fr.exists() else []
+        if ho:
+            if (HOLD / f.name).exists():
+                parts_k.append(pd.read_parquet(HOLD / f.name))
             if (HOLD / fr.name).exists():
-                fu = pd.concat([fu, pd.read_parquet(HOLD / fr.name).funding_rate])
+                parts_f.append(pd.read_parquet(HOLD / fr.name).funding_rate)
+        if not parts_k:
+            continue
+        k = pd.concat(parts_k)
+        fu = pd.concat(parts_f) if parts_f else pd.Series(dtype=float)
         d0 = k.index[0].floor("1D")
         if not (lo <= d0 < hi):
             continue

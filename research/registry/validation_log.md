@@ -92,3 +92,8 @@ run-up +36.6% (t 5.6) and announcement +15.5% (t 4.9) replicate strongly. Fundin
 −2.0%/30d in validation (shorts paid on average) vs +4.0% in discovery.
 Caveat: BTC-hedged P&L includes generic alt-vs-BTC underperformance in 2023–24; the listing-specific
 (market-adjusted) component is −6.8% (all) / −10.2% (high run-up).
+
+Holdout attempt 1 for H010/H010-S (2026-11-29T13:50Z) crashed before computing any statistic: zero
+events loaded because perps first listed in 2025–26 have no file under data/processed (loader bug).
+No holdout output was produced or viewed. Loader fixed (no change to statistics/thresholds;
+discovery and validation outputs verified identical after the fix); single rerun follows.
