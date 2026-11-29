@@ -112,6 +112,20 @@ def load(market: str, symbol: str, interval: str, until: str | None = None) -> p
     return df
 
 
+def load_through_holdout(market: str, symbol: str, interval: str, reason: str) -> pd.DataFrame:
+    """Processed + holdout concatenated (for warm-up continuity). Logged as a holdout access."""
+    return pd.concat([load(market, symbol, interval), load_holdout(market, symbol, interval, reason)])
+
+
+def load_funding(symbol: str, holdout_reason: str | None = None) -> pd.Series:
+    f = pd.read_parquet(PROC / f"um_{symbol}_funding.parquet").funding_rate
+    if holdout_reason:
+        with LOG.open("a") as fh:
+            fh.write(f"{dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}\tum_{symbol}_funding\t{holdout_reason}\n")
+        f = pd.concat([f, pd.read_parquet(HOLD / f"um_{symbol}_funding.parquet").funding_rate])
+    return f
+
+
 def load_holdout(market: str, symbol: str, interval: str, reason: str) -> pd.DataFrame:
     LOG.parent.mkdir(parents=True, exist_ok=True)
     with LOG.open("a") as f:
