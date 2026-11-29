@@ -1,0 +1,37 @@
+{
+ "partition": "validation",
+ "n_asset_months": 48,
+ "excluded_frac": 0.0,
+ "ill_posed": false,
+ "gap_mean": 0.3358,
+ "gap_t": 7.53,
+ "gap_median": 0.3717,
+ "frac_months_gap_pos": 0.958,
+ "pi_mean": {
+  "Q_small": 0.48,
+  "Q_mid": 0.51,
+  "Q_large": 0.816
+ },
+ "impact_bp_per_$1M_b0": {
+  "Q_small": 12.712,
+  "Q_mid": 10.81,
+  "Q_large": 3.674
+ },
+ "impact_bp_per_$1M_B30": {
+  "Q_small": 5.241,
+  "Q_mid": 5.542,
+  "Q_large": 3.115
+ },
+ "gap_hi_vol": 0.3002,
+ "gap_lo_vol": 0.4023,
+ "by_sym": {
+  "BTCUSDT": {
+   "gap": 0.2685,
+   "n": 24
+  },
+  "ETHUSDT": {
+   "gap": 0.4031,
+   "n": 24
+  }
+ }
+}

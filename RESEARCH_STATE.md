@@ -43,7 +43,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H013 | Temporary impact share rises in high vol (H003 mechanism) | Δτ −0.007 | Δτ −0.022 (t −1.74) | — | Falsified |
 | H015 | Volatility feedback premium | b_v t 0.82 | b_v +0.043 (t 2.25), both signs | — | Replicated (tentative); does not explain H003 |
 | H016 | Funding crowding in tail perps (41–150) | +61 bp/3d (t 2.7), SR 1.07 | +5 bp (t 0.4), SR −0.64 | — | Not replicated |
-| H014 / H014b | Trade-size impact (aggTrades → reconstructed taker orders) | H014 ill-posed; H014b large orders more permanent (π 0.79 vs 0.60, t 1.65) | H014b running | — | H014 inconclusive; H014b pending |
+| H014 / H014b | Trade-size impact (reconstructed taker orders) | π large 0.79 vs small 0.60 (t 1.65) | **π 0.82 vs 0.48, gap +0.34 (t 7.5)** | — | **H014b REPLICATED** (large orders informed) |
 | H017 | Long-horizon trend, top-50, monthly | SR 0.94 vs 0.74, DD −11% vs −47% | α −5.4% (bull mkt), DD −15% vs −22% | — | Inconclusive (crash insurance) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |

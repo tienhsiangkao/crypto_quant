@@ -188,3 +188,8 @@ conditional); H004 dead; H002 regime dependence reversed.
 |---|-----------|---------------------------|---------|
 | HO8 | H021a / H021b | **0 regime-ON days of 669** (median LEV 3.3%/yr) — gated books would be flat throughout | INCONCLUSIVE (< 60 ON days, rule registered in advance) |
 Only the regime series (funding of the original 87 perps) was read from the holdout for this test.
+
+## H014b — reconstructed taker orders (run 2026-11-30; all 48 asset-months present, 0% excluded)
+| # | Test | Discovery | Validation 2023–24 | Verdict |
+|---|------|-----------|--------------------|---------|
+| V24 | π_large − π_small (sign +) | +0.19 (t 1.65) | **+0.336 (t 7.53)**, median +0.37, 96% of months > 0; BTC +0.27, ETH +0.40; π small 0.48 / mid 0.51 / large 0.82 | **REPLICATED** |
