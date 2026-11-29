@@ -222,3 +222,28 @@ thin (less liquid coins), at the cost of higher trading costs and lower capacity
 * **Economic caveat registered now:** tail costs assumed 30 bp/side (base) and 60 bp (pess.);
   many tail coins lack perps, so shorting may be unavailable → economic test (if any) will be a
   long-only top-quintile tail basket hedged with BTC/ETH perps.
+
+### H008 discovery (descriptive, reported before validation as registered) — E019, 2026-11-29
+Full-universe top-50: +141 bp (t 2.44). Tail 51–200: **−145 bp (t −2.62)**; 51–100 −45 (t −0.7);
+101–200 −260 (t −4.53). The tail shows *reversal*, contradicting prediction (a) of H008 already in
+discovery. Validation will still be run once as registered.
+
+## H009 — Long-tail winner fade (registered 2026-11-29 from DISCOVERY only, before any tail validation read)
+
+* **Question:** do recent outperformers among less-liquid coins (volume ranks 51–200) subsequently
+  underperform?
+* **Formulation:** same H007 composite S (BTC-residual, L ∈ {3,7,14,30}), universe ranks 51–200
+  (window fixed a priori as H008's, not the strongest sub-window). Primary statistic: FM slope of 7-day
+  residual forward return on rank-centred S (E019 `tail51_200`). Secondary: demeaned 7-day residual
+  forward return of the top decile of S (E020).
+* **Mechanism candidates:** (i) liquidity provision — price pressure from attention-driven buying in
+  thin books reverts (Avramov–Chordia–Goyal 2006: reversal concentrated in illiquid assets);
+  (ii) pump-and-dump / coordinated pumps in small caps; (iii) supply events (unlocks, emissions)
+  sold into strength. All predict the effect sits in winners, not losers — which discovery shows.
+* **Discovery (2019-06..2022-12):** slope −145 bp (t −2.62); winner decile −160 bp/7d (t −4.13,
+  median-of-medians −387 bp); loser decile −31 bp (no bounce). Winner decile by year: 2020 −47,
+  2021 −201, 2022 −223 (strengthening, unlike every top-50 effect).
+* **Success (validation 2023–24):** primary slope ≤ −48 bp and NW t ≤ −1.65; secondary winner-decile
+  mean ≤ −53 bp. **Falsified if** primary slope ≥ 0.
+* **Economic note:** exploiting it requires shorting tail winners (perps where listed, or margin);
+  an executable test needs tail perp data (not yet downloaded) — to be registered separately.
