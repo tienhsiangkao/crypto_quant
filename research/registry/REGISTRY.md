@@ -495,3 +495,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   effect has the registered sign, is ≥ one third of its overall discovery effect, has t ≥ 1.65, and exceeds
   its OFF-regime value. **Falsified ("dead")** if all three ON-regime validation effects are ≤ 0.
   INCONCLUSIVE if validation has < 60 ON days.
+* **H020 discovery (2020-01..2022-12; ON 372 / OFF 717 days):** H004 ON +214 bp/3d (t 3.89) vs OFF +8 (t 0.28),
+  diff t 3.38; H016 ON +210 (t 3.80) vs OFF ≈ 0, diff t 3.70; H007 ON +375 bp/7d (t 3.49) vs OFF +175 (t 1.82),
+  diff t 1.43; H002 ON slope 0.134 (t 3.43) vs OFF 0.050 (t 1.88). Effects concentrated in the ON regime.
