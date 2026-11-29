@@ -271,3 +271,12 @@ tested next on the long tail (H008).
   strategy SR 1.07 → −0.64. Same death as in the top-40 (H004).
 * Combined with F011–F013: the surviving crypto inefficiencies sit behind *mechanical* arbitrage
   barriers (no shorting instrument), not merely low liquidity. Revised theory M1' in the registry.
+
+## F018 — Trade-level data: minute-scale impact is carried by small aggTrades; aggTrade size is not order size (H014, E028)
+* Pipeline: 168 months of Binance spot aggTrades (BTC, ETH 2018–2024, ~69 GB processed) → per-minute
+  aggressor-signed flow by trade size; reconciles exactly with official klines (close, taker-buy, volume).
+* Small-aggTrade flow (< $10k) has the largest immediate impact (~5–6 bp per std unit, ~42% persisting at
+  30 min); mid ($10k–100k) is ~85–90% permanent; large (≥ $100k) flow moves prices on its own (b0 +1.7,
+  ~77% permanent) but adds ≈ nothing once small flow is controlled.
+* H014 (trade-size heterogeneity of τ) was ill-posed (ratio with near-zero denominator) → INCONCLUSIVE,
+  validation unspent. Real fix: reconstruct taker orders from same-timestamp aggTrades (H014b).

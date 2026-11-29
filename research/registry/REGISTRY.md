@@ -398,3 +398,12 @@ Evidence: shortable instruments decayed at every liquidity tier after 2021 (H004
 −201 bp/wk non-shortable vs −12 bp shortable) and correct exactly when shorting becomes possible
 (H010/H011, placebo-confirmed). Prediction for future work: look for other mechanical barriers
 (no perp/borrow, capital controls across venues, withdrawal/deposit frictions, lock-ups/unlocks).
+* **H014 status 2026-11-29: INCONCLUSIVE — ill-posed at discovery; validation NOT spent.**
+  τ_large undefined: in the joint per-day regression median b0(large) < 0 (BTC −3.6e-5), so the ratio
+  explodes (mean τ_large 3.0; gap mean +2.3 vs median −0.4; only 495 valid days). Diagnostics (pooled,
+  BTC 2020–21): large flow alone b0 +1.71 bp/std, B30 +1.31 (≈77% permanent); jointly with small flow
+  b0 −0.21, B30 +0.21 (≈ 0); corr(small, large) 0.41. The strongly negative per-day joint means
+  (−0.6/−0.7 bp) are an estimation artifact. **Methodological flaw:** aggTrade size ≠ taker order size
+  (one sweeping order becomes several aggTrades), so size buckets do not separate trader types.
+  Proposed H014b: reconstruct taker orders by grouping aggTrades with identical timestamp and side
+  (raw retained: ETH 2018–24, BTC 2018–20 and 2023–24), then re-test with a non-ratio statistic.
