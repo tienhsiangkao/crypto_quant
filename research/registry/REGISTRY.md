@@ -390,3 +390,11 @@ discovery. Validation will still be run once as registered.
   FM slope −52 bp (t −1.76). E009 tail: net SR base 1.07 (opt 1.54, pess 0.06), by year 2.22/1.51/−0.34.
   → validation bar: spread ≥ 24 bp, t ≥ 1.65; economic SR ≥ 0.5. (E008 tail variant skips days with < 15
   members, fixed before results were read; top-40 path unchanged.)
+* **H016 status: NOT REPLICATED** (validation spread +4.9 bp, t 0.39; strategy SR −0.64).
+
+## M1 revised (2026-11-29) → M1': inefficiency survives where arbitrage is *mechanically blocked*, not merely where capital is thin
+Evidence: shortable instruments decayed at every liquidity tier after 2021 (H004 top-40, H016 ranks
+41–150, H007 top-50); the effects that survive are confined to coins that cannot be shorted (H009:
+−201 bp/wk non-shortable vs −12 bp shortable) and correct exactly when shorting becomes possible
+(H010/H011, placebo-confirmed). Prediction for future work: look for other mechanical barriers
+(no perp/borrow, capital controls across venues, withdrawal/deposit frictions, lock-ups/unlocks).

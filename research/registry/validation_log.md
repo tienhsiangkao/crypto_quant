@@ -151,3 +151,10 @@ slightly in validation. Minute-scale liquidity provision does not explain H003.
 
 Key side result: H003's u×high-vol term stays significant controlling for the vol shock (discovery t −6.1,
 validation t −3.0) → volatility feedback is a separate, small premium and does not explain H003.
+
+## H016 — funding crowding in tail perps (ranks 41–150) (run 2026-11-29)
+
+| # | Test | Discovery | Validation 2023–24 | Verdict |
+|---|------|-----------|--------------------|---------|
+| V19 | Q1−Q5 3d price spread | +61.3 bp (t 2.72) | +4.9 bp (t 0.39); 1d −5.5 bp | NOT REPLICATED (fails bar; not falsified since > 0) |
+| V20 | E009 tail net SR (base) | 1.07 | −0.64 (opt 0.26, pess −2.55); 2023 −1.51, 2024 +0.03 | FAIL |

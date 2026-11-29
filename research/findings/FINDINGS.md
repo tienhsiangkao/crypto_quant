@@ -265,3 +265,9 @@ tested next on the long tail (H008).
   in minute-level flow, OI, or the vol shock. Candidates: slower-moving discretionary dip-buying /
   rebalancing flows (e.g. funds rebalancing to target weights after drawdowns), or cross-venue
   arbitrage lags (Binance vs. other venues) during stress. Trade-size analysis (H014) is next.
+
+## F017 — Thin liquidity alone does not preserve inefficiency; blocked shorting does (H016, M1')
+* Funding crowding among perps ranked 41–150: +61 bp/3d (t 2.7) in 2020–22, +5 bp (t 0.4) in 2023–24;
+  strategy SR 1.07 → −0.64. Same death as in the top-40 (H004).
+* Combined with F011–F013: the surviving crypto inefficiencies sit behind *mechanical* arbitrage
+  barriers (no shorting instrument), not merely low liquidity. Revised theory M1' in the registry.
