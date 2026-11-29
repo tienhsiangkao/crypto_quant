@@ -307,3 +307,14 @@ discovery. Validation will still be run once as registered.
 * **Holdout:** spent for this family (HO6) → confirmation beyond validation is prospective only.
 * **Limitations registered now:** FTX/OKX/other venues not covered (some FIRST events are not truly
   first); Bybit archive starts ~2020-03; tradable proxy uses Binance spot returns and omits funding.
+
+## H011-S — Tail-controlled first-shortability short (E025, 2026-11-29) — REJECTED at discovery, no validation spent
+
+* Hourly-path simulation of FIRST events (2020–22): stops {15, 25, 40%, none} × selection {HIGH, ALL}
+  × entry day {1, 3, 7} = **24 configurations** (entry-day dimension added after the first 8; documented).
+  Stop fills at max(stop, hour close) + 1%; BTC beta hedge; Binance funding where available; 30 bp/side.
+* Best configuration: HIGH, entry day 7, no stop — mean +7.4%, median +14.2%, hit 83%, worst −154%,
+  mean R +0.07 (t 1.24) — within the range expected for the maximum of 24 noisy configurations.
+  All stop rules: mean R between −0.12 and +0.15 (|t| < 1); stops are hit in 31–71% of trades because
+  prices squeeze further before declining. Annual return at 1% risk per event: −1.8% … +4.6%.
+* No rule meets a reasonable bar → not registered for validation.

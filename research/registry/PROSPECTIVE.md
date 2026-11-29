@@ -24,3 +24,9 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Prediction: rule return ≥ max(T-bill, always-on carry) − 0.5%. This tests whether funding
   spikes are predictable enough (persistence of funding) to time the premium.
 * Requires: T-bill series (not yet acquired; FRED DTB3 is public).
+
+## P004 — First-shortability decline continues (registered 2026-11-29; holdout spent for the family)
+* Events: E024 FIRST rules on Binance ∪ Bybit (Bybit dates re-scraped from public.bybit.com at scoring
+  time), day 0 from 2026-11-01. Statistic: mean CAR_mkt[+1,+30] (all FIRST) and PLACEBO mean.
+* Prediction: FIRST mean < 0 and PLACEBO mean > FIRST mean. Score when ≥ 20 FIRST events have
+  matured (expected 2027–2028 given the current listing rate). No trading rule is attached (E025).

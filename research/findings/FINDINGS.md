@@ -228,3 +228,18 @@ tested next on the long tail (H008).
   is near zero to modest because of rare violent squeezes (−50% to −110%). A tradable version needs
   explicit tail control (stop-loss or capped-risk instruments), position sizing across many events,
   and multi-venue monitoring; the event rate on Binance alone is falling (~6/yr in 2025–26).
+
+## F014 — The first-shortability decline cannot be harvested with simple stop rules (E025)
+* 24 configurations of a squeeze-controlled short (stops, run-up filter, delayed entry) on 2020–22:
+  none has a meaningful risk-adjusted edge (best mean R +0.07, t 1.24, from 24 tries). Stops trigger in
+  31–71% of trades because prices often squeeze higher before the decline; without stops single events
+  lose 150–260%.
+* Interpretation (theory): this is limits to arbitrage in its textbook form — De Long, Shleifer,
+  Summers & Waldmann (1990) noise-trader risk and Shleifer & Vishny (1997): the mispricing is real and
+  its average correction is predictable, but the path risk borne by the arbitrageur (squeezes, margin
+  calls) is large enough that capital-constrained shorts cannot extract it. The same forces that
+  create the overpricing (crowded optimists, scarce shorts) generate the squeeze risk. This is also
+  why the effect survives.
+* What would be needed to harvest it: capped-loss instruments (puts — not listed for alts on major
+  venues), a hedge against the squeeze factor (e.g. long other newly-listed/crowded coins), or very
+  wide diversification across venues and events. None is available in the current data.
