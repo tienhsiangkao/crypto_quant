@@ -112,3 +112,12 @@ stablecoin and counterparty risks not modeled.
    ≥ 60 days of spot history; record run-up, entry price at 01:00 UTC day+1, and 30-day outcome.
 2. Survey other venues' public archives (Bybit, OKX) for perp-listing dates to enlarge the H010 sample.
 3. Score P001–P003 when 2026-11.. data arrive (interim descriptive look at 2027-05).
+
+## Session-end note (2026-11-30)
+* **In flight:** background chain re-downloading BTC aggTrades 2023-09, 2023-11, 2024-03..06, stream-building
+  the 7 missing BTC order months (`ORDER_STREAM=1`), then running the single H014b validation
+  (`E030_order_size_impact validation` → `logs/E030_validation.log`) only if all 48 BTC+ETH months exist.
+* **Next actions:** (1) check `logs/E030_validation.log`; if absent, rerun the chain in
+  `logs/build_orders_validation.log` context; record V24 (H014b: gap > 0, t ≥ 1.65 required; discovery +0.19).
+  (2) Long-side short-constraint filter (avoid non-shortable recent tail winners). (3) Forward-testing job
+  scoring P001–P005 monthly. (4) Synthesis report.
