@@ -1,97 +1,89 @@
 # RESEARCH_STATE — authoritative continuity document
 
-Last updated: 2026-11-29 (end of session 1). Append a dated section per session; do not delete
-earlier conclusions — mark them superseded.
+Last updated: 2026-11-29 (session 2). Earlier conclusions are preserved in
+`research/findings/FINDINGS.md` and the registry; this file is the current snapshot.
 
 ## 1. Current research questions
-1. What explains the volatility-regime dependence of short-horizon autocorrelation (H003), and is
-   its high-vol reversal leg driven by forced selling (liquidations) in perps?
-2. Is the remaining time-series momentum (H002, decaying 0.105 → 0.071 → 0.054) a durable
-   phenomenon or a bull-market artifact, and can a low-turnover form clear costs?
-3. Is funding *carry* (not funding-predicted price moves) a stable risk premium, and what are
-   its tail/squeeze risks and capacity?
-4. Meta-question raised by session 1: most unconditional effects have decayed 2017 → 2026.
-   Is *conditional* structure (state-dependent effects) systematically more persistent?
+1. **Where does exploitable inefficiency survive after the 2022 regime break?** Every unconditional
+   predictor and simple premium on liquid coins decayed (see §3). Working theory M1: inefficiency
+   persists where arbitrage capital is thin.
+2. **Is the long-tail winner fade (H009) executable?** Recently pumped coins in volume ranks 51–200
+   underperform by ~1%/week (replicated 2023–24 on the decile statistic). Requires shorting via perps;
+   funding paid on shorts and squeeze risk are the open questions. E021 spec frozen.
+3. Mechanism of H003 (vol-regime sign switch): liquidation story rejected; volatility-feedback vs
+   spot liquidity absorption remain.
 
 ## 2. Phase
-Phase I (atlas) done for BTC/ETH/ETHBTC. Phase II (conditional expectancy) started on hourly
-data. Phase III families touched: momentum/reversal, volatility regimes, funding (cross-section).
-Not yet touched: cross-sectional spot momentum/residuals, microstructure (trades/books), OI,
-liquidations, basis/term structure, cross-exchange.
+Phase III (mechanism families). Families examined: hourly momentum/reversal/vol-regime, funding
+(cross-section and carry), OI/liquidations, cross-sectional momentum (top-50 and long tail).
+Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unlocks), options.
 
-## 3. Established findings (details: `research/findings/FINDINGS.md`)
-| ID | Finding | Class |
-|----|---------|-------|
-| F001 | Heavy tails (Hill α≈2.7–3.7), H≈0.48, long-memory vol, pooled-ACF artifacts, BTC→ETH 1m lead-lag decayed 0.085→0.018 | Descriptive |
-| F004 / H003 | Short-horizon (1–4h) slopes: continuation in calm regimes, reversal in turbulent ones. D = 0.048 / 0.033 / 0.033 across discovery / validation / holdout (p 0.03 each, out of sample) | **REPLICATED** (validation + holdout) |
-| F004 (E010) | High-vol reversal follows down-moves only; calmest-decile continuation is the largest piece | EXPLORATORY |
-| F003 / H002 | Multi-scale TSMOM (stat.) positive but decaying; holdout p = 0.075 | INCONCLUSIVE (holdout) |
+## 3. Status of every registered hypothesis
+| ID | Short name | Discovery | Validation 2023–24 | Holdout 2025–26 | Status |
+|----|-----------|-----------|--------------------|-----------------|--------|
+| H001 | 24h echo reversal | z 5.3 | pass | **fail** | Failed in holdout |
+| H002 | Hourly TSMOM (stat) | z 4.1 | pass | p 0.075 | Inconclusive |
+| H002-S1 | TSMOM perp strategy | SR 1.07 | SR 1.09 | **SR −0.22** | Falsified |
+| H003 | Vol-regime sign switch | z 4.8 | pass | **pass** | **REPLICATED** (small; not tradable alone) |
+| H004 / -S | Funding X-section | t 2.7 / SR 1.79 | **fail** | — | Rejected |
+| H005 | Liquidation overshoot | fail (BTC/ETH, 22 perps) | — | — | Rejected |
+| H006 | Short-squeeze fade | 2 crash days | — | — | Rejected |
+| C001-S | BTC/ETH cash-and-carry | 16.0%/yr | 10.3%/yr pass | 3.8%/yr (< 4% rf) | Inconclusive: premium ≈ risk-free now |
+| H007 / -S | X-sectional momentum top-50 | t 3.3 / SR 1.50 | t 0.47 / SR 0.07 | — | Not replicated |
+| H008 | Momentum in long tail | reversal instead | falsified | — | Falsified |
+| **H009** | **Long-tail winner fade** | slope t −2.6; winner decile −160 bp/7d (t −4.1) | slope t −1.35 (fails t bar); **winner decile −109 bp (t −3.5)** | unspent | **Inconclusive by rule; effect replicated on registered secondary** |
+| M1 | Inefficiency ∝ 1/arb capital | — | — | — | Supported qualitatively (tail effect alive, top-50 dead) |
 
-## 4. Rejected / failed
-| ID | What | Why |
-|----|------|-----|
-| H001 | 24-hour echo reversal | Replicated 2023–24, **gone in 2025–26** (ρ24 = +0.005) |
-| H002-S1 | Vol-targeted TSMOM perp strategy | Net SR 1.07 → 1.09 → **−0.22** in holdout; long leg did all the work; costs > gross in range-bound market |
-| H004 | Cross-sectional funding crowding reversal | Strong 2020–21, zero 2022, **zero in validation** (t −0.13) |
-| H004-S1 | Funding cross-section book | Net SR 1.79 → −0.53; only funding carry remains, less than costs at 113× turnover |
+Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).
 
-## 5. Active experiments
-None running. Prospective pre-registrations P001 (H003) and P002 (H002) await data
-2026-11..2027-10 (`research/registry/PROSPECTIVE.md`).
+## 4. Active experiments
+* Tail perp download (374 symbols, 1h klines + funding) → build → run E021 discovery → register
+  H009-S criteria → validation → (if pass) single holdout run. Spec frozen in commit b92f473.
 
-## 6. Dataset inventory (Binance public archive, SHA256-verified, `data/manifests/downloads.jsonl`)
-| Dataset | Coverage | Location |
-|---------|----------|----------|
-| Spot 1m klines BTCUSDT, ETHUSDT, ETHBTC | 2017-08 .. 2026-10 | `data/processed/spot_*_1m.parquet` (+ holdout part) |
-| Spot 1h klines, 92-symbol candidate universe incl. delisted (LUNA, FTT, XMR, WAVES…) | listing .. 2026-10 | `spot_*_1h.parquet` |
-| USD-M perp 1h klines + funding, 87 symbols | 2020-01 .. 2026-10 | `um_*_1h.parquet`, `um_*_funding.parquet` |
-| USD-M perp 1m klines BTC/ETH; premium index 1h BTC/ETH | 2020-01 .. 2026-10 | raw only (premium) / `um_*_1m.parquet` |
-Raw 1.3 GB, processed 1.2 GB, holdout 0.36 GB. Disk free ≈ 36 GB.
-QC: `data/manifests/qc_processed.json`. Known gaps: ~8.5k missing minutes in spot 1m (exchange
-outages, left as NaN; hourly bars with < 90% coverage zeroed); Binance switched spot timestamps to
-microseconds on 2025-01-01 (handled in `store._to_utc`); some delisted perps have flat tails.
-Not yet downloaded: `metrics` (open interest, long/short ratios, 5-min, daily files from ~2021-12),
-aggTrades, bookTicker, other exchanges.
+## 5. Dataset inventory (Binance archive, SHA256-verified; provenance `data/manifests/`)
+| Dataset | Coverage | Notes |
+|---------|----------|-------|
+| Spot 1m BTCUSDT/ETHUSDT/ETHBTC | 2017-08..2026-10 | |
+| Spot 1h, **588-symbol USDT universe** | listing..2026-10 | list scraped via browser 2026-11-29; excludes leveraged, stable/fiat, wrapped/gold, tokenized equities |
+| USD-M perp 1h + funding | 87 symbols (2020-01..) + 374 tail symbols (downloading) | spot→perp map incl. 1000x contracts |
+| USD-M metrics (5-min OI, ratios) | BTC 2020-09.., ETH + 20 alts 2021-12.. | off-grid/zero OI handled |
+| Perp 1m BTC/ETH, premium index 1h | 2020-01.. | |
+Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
+page via the built-in browser.
 
-## 7. Holdout status
-Holdout reads: 9 logged lines (`data/manifests/holdout_access.log`), all for registered single
-tests HO1–HO4. **Spent for the hourly momentum / reversal / volatility-regime family** —
-confirmation in that family is now prospective only. Unspent for funding/basis, cross-sectional,
-microstructure, OI/liquidation families.
+## 6. Holdout status (2025-01..2026-10)
+Spent: hourly momentum/reversal/vol-regime family (HO1–HO4), funding/carry family (HO5).
+**Unspent: cross-sectional family (top-50 and long tail)**, microstructure, events.
 
-## 8. Open methodological issues
-* Validation family multiplicity: BH used (protocol); Holm would not reject V1–V3 (adj. p 0.06).
-* Permutation/shift nulls at fixed costs test "better than random", not "profitable" — always pair
-  with net-vs-zero criteria (adopted in H004-S1).
-* The vol estimator is the same across experiments (EWMA hl 72h); sensitivity to this choice not
-  yet tested for H003.
-* Cost model is a schedule-based assumption (no order-book data yet); slippage for alts uncertain.
-* Pooled per-asset statistics are not independent across BTC/ETH (corr ≈ 0.8) — shared-sign
-  nulls account for it in the pooled test.
+## 7. Open methodological issues
+* **Numerical safety:** numexpr 2.14 + numpy 2.4 miscomputes large pandas ops intermittently.
+  Disabled in `src/__init__.py`; test guard; audit clean. Rule: registry results must reproduce in two
+  fresh processes.
+* H009's primary statistic (linear slope) was mis-specified for a decile-concentrated effect; the
+  registered rule is honoured (INCONCLUSIVE). Future hypotheses should pre-specify a statistic
+  matching the predicted shape.
+* Permutation nulls at fixed costs test "better than random", not "profitable" — always pair with
+  net-vs-zero.
+* Event strategies: always report median trade and top-day share (H006 lesson).
+* BH used for the validation family; Holm would be stricter.
+* `xs_panel.build()` defaults to the original 92-symbol list (frozen H007); full universe via
+  `symbols="all"`.
 
-## 9. Known limitations
-Single venue (Binance). OHLCV only — no intrabar paths, no queue/fill modeling. Spot shorting
-assumed via perps. Funding before 2020 not available in archive. Universe candidate list is a
-hand-curated superset (point-in-time membership by volume rank mitigates but does not remove
-selection of which coins were ever candidates).
+## 8. Known limitations
+Single venue (Binance). OHLCV only; taker costs are schedule-based assumptions; tail-coin slippage
+uncertain (30 bp/side base is a guess). No borrow availability data beyond perp listing. Exchange,
+stablecoin and counterparty risks not modeled.
 
-## 10. Ranked research priorities
-1. **H003 mechanism, liquidation leg** — download perp `metrics` (OI) for BTC/ETH (+~20 alts);
-   test whether high-vol reversal after down-moves concentrates after OI drops (forced
-   deleveraging) and whether it is stronger in perp than spot. High information gain; the only
-   replicated effect.
-2. **Funding carry as a risk premium** — low-turnover (weekly) delta-neutral carry; measure
-   squeeze/tail drawdowns, capacity. Holdout unspent for this family.
-3. **Cross-sectional spot residual momentum/reversal** in the 92-coin universe (BTC-beta-adjusted),
-   point-in-time; family untouched, holdout unspent.
-4. **Low-turnover TSMOM (long-biased)** — only as a new prospectively-confirmed hypothesis.
-5. **Microstructure** (aggTrades: order-flow imbalance, impact) — after checking size (~GBs/month).
+## 9. Ranked priorities
+1. **H009-S executability** (E021): funding on shorts, squeeze risk, capacity. Highest exploitation value.
+2. If H009-S survives: mechanism discrimination (pump-and-dump vs liquidity vs supply/unlocks) —
+   e.g. condition on volume spikes, listing age, perp-vs-spot availability.
+3. Long-tail extension of other effects (H003 in tail coins; funding crowding in tail perps) — the
+   capital-scarcity theory predicts they survive there.
+4. Microstructure (aggTrades) for H003 mechanism; event studies (listings, unlocks).
 
-## 11. Exact next actions
-1. Download `futures/um/daily/metrics` for BTCUSDT, ETHUSDT (2021-12 → 2026-10; ~1,800 small
-   daily files each). Build OI-change features at 5m/1h; restrict analysis to discovery
-   (≤ 2022-12, so only ~1 year of OI discovery data — consider redefining a funding/OI-family
-   discovery window and document it in PROTOCOL v1.1 before testing).
-2. Run E011: high-vol down-move reversal conditional on Δ OI (discovery), spot vs perp.
-3. Run E012: weekly funding-carry book on discovery; register before validation.
-4. At 2027-05: descriptive interim look for P001/P002; at 2027-11: score them.
+## 10. Exact next actions
+1. When `logs/acq_tail_perps.log` shows completion: build processed perps
+   (`build_klines("um", s, "1h")`, `build_funding(s)` for the 374 new symbols).
+2. `python -m research.experiments.E021_tail_fade_strategy discovery` (twice, fresh processes).
+3. Register H009-S thresholds in REGISTRY.md, commit, run validation once, then holdout once if pass.
