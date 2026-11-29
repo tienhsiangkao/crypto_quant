@@ -15,13 +15,20 @@ import pandas as pd
 from src.data.store import HOLD, PROC
 
 STABLE = {"USDCUSDT", "BUSDUSDT", "TUSDUSDT", "FDUSDUSDT", "DAIUSDT", "USDPUSDT"}
+# The hand-curated session-1 candidate list (scripts/acquire_initial.py UNIVERSE). H007/E016-E018 are
+# frozen on this list; the full 588-symbol universe (H008) must be requested explicitly.
+ORIGINAL = {c + "USDT" for c in """BTC ETH BNB XRP ADA SOL DOGE DOT MATIC POL LTC TRX AVAX LINK ATOM XLM ETC BCH UNI FIL
+NEAR ALGO VET ICP EOS XTZ THETA AAVE XMR LUNA LUNC FTT MKR COMP SNX SUSHI CRV KSM ZEC DASH NEO IOTA
+WAVES ZIL ONT QTUM BAT ENJ MANA SAND AXS CHZ GRT FTM EGLD HBAR APT ARB OP SUI INJ PEPE SHIB SEI TIA
+WLD RUNE ORDI STX IMX LDO RNDR RENDER JUP WIF BONK TON ENA FET AR GALA FLOW KAVA 1INCH YFI OMG
+HNT BTT WIN DENT SXP CAKE""".split()}
 
 
-def build(include_holdout=False, top_n=50):
+def build(include_holdout=False, top_n=50, rank_min=1, symbols="original"):
     px, qv = {}, {}
     for p in sorted(PROC.glob("spot_*_1h.parquet")):
         s = p.name.split("_")[1]
-        if s in STABLE:
+        if s in STABLE or (symbols == "original" and s not in ORIGINAL):
             continue
         k = pd.read_parquet(p)
         if include_holdout and (HOLD / p.name).exists():
@@ -54,7 +61,7 @@ def build(include_holdout=False, top_n=50):
     qv30 = QV.rolling(30, min_periods=20).mean()
     elig = (age >= 60) & P.notna() & qv30.notna()
     rank = qv30.where(elig).rank(axis=1, ascending=False)
-    U = elig & (rank <= top_n)
+    U = elig & (rank <= top_n) & (rank >= rank_min)
     rb = R["BTCUSDT"]
     cov = R.rolling(60, min_periods=40).cov(rb)
     beta = cov.div(rb.rolling(60, min_periods=40).var(), axis=0).shift(1)
