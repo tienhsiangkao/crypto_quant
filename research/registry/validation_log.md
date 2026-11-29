@@ -65,3 +65,16 @@ Holdout status: now spent for the funding/carry family as well.
 | V9 | H007-S net SR (base) | 1.50 | 0.07 (opt 0.32, pess −0.47); gross 8.6%/yr, costs 8.5%/yr; 2023 −0.96, 2024 +0.83 | NOT REPLICATED (needs ≥ 0.5; not falsified since > 0) |
 
 Holdout NOT used for H007/H007-S → remains unspent for the cross-sectional family.
+
+## Long-tail family (run 2026-11-29, registration commits f875a3f (H008) and d04e1da (H009))
+
+| # | Hypothesis | Discovery | Validation 2023–24 | Verdict |
+|---|-----------|-----------|--------------------|---------|
+| V10 | H008 tail momentum, slope ranks 51–200 | −144.9 bp (t −2.62) | −54.3 bp (t −1.35) | FALSIFIED (predicted ≥ 71 bp; slope ≤ 0) |
+| V11 | H009 primary: slope ranks 51–200 (reversal) | −144.9 (t −2.62) | −54.3 (t −1.35; winsorized t −1.86); 2023 −117 (t −2.9), 2024 +9 | Size criterion met, t criterion NOT met → INCONCLUSIVE |
+| V12 | H009 secondary: winner-decile demeaned 7d return | −159.7 (t −4.13) | **−109.1 (t −3.51)**; 2023 −114, 2024 −104; median-of-medians −278 | PASS |
+
+Overall H009 status: INCONCLUSIVE by the registered rule (primary failed its t threshold); the effect
+located by the registered secondary statistic (winner fade) replicated in both validation years.
+Full-universe top-50 composite in validation: −38 bp (t −0.6) — no momentum among liquid coins.
+Holdout remains unspent for the cross-sectional family.
