@@ -1,0 +1,43 @@
+{
+ "universe_mean_resid_vs_BTC": {
+  "mean_bp": -22.8,
+  "t": -0.27,
+  "n": 1055
+ },
+ "winners_resid_vs_BTC": {
+  "mean_bp": -179.2,
+  "t": -1.89,
+  "n": 1055
+ },
+ "winners_vs_tail_universe": {
+  "mean_bp": -156.4,
+  "t": -4.06,
+  "n": 1055
+ },
+ "winners_WITH_perp_vs_universe": {
+  "mean_bp": -11.5,
+  "t": -0.13,
+  "n": 783
+ },
+ "winners_WITHOUT_perp_vs_universe": {
+  "mean_bp": -200.8,
+  "t": -4.58,
+  "n": 1055
+ },
+ "frac_winners_shortable": 0.285,
+ "by_year_universe_resid_bp": {
+  "2020": -216.5,
+  "2021": 256.8,
+  "2022": -127.9
+ },
+ "by_year_winners_with_perp_dm_bp": {
+  "2020": 503.9,
+  "2021": 30.4,
+  "2022": -149.1
+ },
+ "by_year_winners_without_perp_dm_bp": {
+  "2020": -47.0,
+  "2021": -277.0,
+  "2022": -266.3
+ }
+}

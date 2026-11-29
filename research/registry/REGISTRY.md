@@ -262,3 +262,6 @@ discovery. Validation will still be run once as registered.
   tradability filter — a coin is shortable on day d only if |log(perp / (scale·spot))| < 10% at d.
   Reason: 17/461 spot–perp pairs show delisting dislocations or token-identity breaks (BTCST, STRAX,
   LUNA, CVC, FTT …) that would create fictitious P&L. Thresholds unchanged.
+* **H009-S discovery result (E021, 2026-11-29, reproduced in 2 processes):** base net SR −1.30,
+  maxDD −99%, short leg −110%/yr, hedge leg +27%/yr; by year 2020 +1.86, **2021 −3.37**, 2022 +0.28;
+  permutation null median −1.14 (p 0.91). **Fails the discovery gate → REJECTED; no validation spent.**

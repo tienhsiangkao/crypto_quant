@@ -187,3 +187,17 @@ after the 2020–21 retail/leverage boom; the only stable regularity is *conditi
 small. Working theory (M1): crypto inefficiency on Binance majors was a capital-scarcity phenomenon
 that closed as arbitrage capital arrived; if true, it should survive where capital is still thin —
 tested next on the long tail (H008).
+
+## F011 — Long-tail winner fade is a short-sale-constraint effect (H009, E020–E022)
+* Tail (volume ranks 51–200) composite winners underperform the tail by −160 bp/7d (discovery,
+  t −4.1) and −109 bp (validation, t −3.5). The registered H009 primary (linear slope) missed its t bar
+  → INCONCLUSIVE by rule.
+* **Decomposition (E022, discovery):** winners WITHOUT a perp −201 bp (t −4.6); winners WITH a
+  perp −12 bp (t −0.13). Only 28.5% of winners are shortable.
+* Executable BTC-hedged short book (H009-S): net SR −1.30, maxDD −99% (2021 alt season) → REJECTED
+  at the discovery gate.
+* Interpretation: Miller (1977) overpricing under short-sale constraints — the inefficiency exists
+  exactly where it cannot be arbitraged. Strong mechanistic support for M1. Practical use: an
+  avoidance filter for long tail exposure, not a short strategy.
+* Implied testable event: perp listing removes the constraint → overpricing should correct at launch,
+  more so after a run-up (E023, H010).
