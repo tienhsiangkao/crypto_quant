@@ -1,0 +1,27 @@
+{
+ "partition": "validation",
+ "n_months": 23,
+ "avg_n": 78.6,
+ "slope": {
+  "mean": -0.0551,
+  "t": -2.13,
+  "frac_pos": 0.304
+ },
+ "slope_res": {
+  "mean": -0.0526,
+  "t": -2.26,
+  "frac_pos": 0.261
+ },
+ "spread_net": {
+  "mean": -0.0505,
+  "t": -1.22,
+  "frac_pos": 0.478
+ },
+ "spread_ann_sharpe": -0.905,
+ "top_quintile_mean_month": 0.0327,
+ "bottom_quintile_mean_month": 0.0839,
+ "by_year_slope": {
+  "2023": -0.0385,
+  "2024": -0.0732
+ }
+}

@@ -23,7 +23,13 @@ LS = (90, 180, 365)
 
 
 def run(partition="discovery"):
-    X = build(top_n=100, rank_min=1, symbols="all")
+    ho = partition == "holdout"
+    if ho:
+        from src.data.store import LOG
+        with LOG.open("a") as fh:
+            fh.write(f"{pd.Timestamp.utcnow().isoformat()}	spot_1h_all_universe	H018/H018-S final holdout test (registry)
+")
+    X = build(top_n=100, rank_min=1, symbols="all", include_holdout=ho)
     P, R, U, beta, qv30 = X["P"], X["R"], X["U"], X["beta"], X["qv30"]
     lp = np.log(P)
     hist_ok = R.rolling(372, min_periods=340).count() >= 340
@@ -31,7 +37,8 @@ def run(partition="discovery"):
     S = sum(ranks) / len(ranks)
     vrank = qv30.where(U).rank(axis=1, ascending=False)
     lo, hi = {"discovery": (pd.Timestamp("2019-01-01", tz="UTC"), DISCOVERY_END),
-              "validation": (DISCOVERY_END, HOLDOUT_START)}[partition]
+              "validation": (DISCOVERY_END, HOLDOUT_START),
+              "holdout": (HOLDOUT_START, pd.Timestamp("2026-11-01", tz="UTC"))}[partition]
     rows = []
     for d in [d for d in P.index if d.day == 1 and lo <= d and d + pd.Timedelta(days=31) < hi]:
         s = S.loc[d].dropna()

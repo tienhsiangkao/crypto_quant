@@ -467,3 +467,12 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H018 discovery (33 months 2020–22):** slope −5.7% (t −2.43), residual −7.9% (t −3.04) → **sign fixed:
   negative (reversal)**; economic quintile spread (simple returns, net) +0.3%/month (t 0.07) — winners are
   more right-skewed, so the log-return reversal does not translate into an arithmetic long-short edge.
+* **H017 validation:** INCONCLUSIVE (α −5.4%/yr; drawdown −14.7% vs −22.2%). **H018 validation: REPLICATED**
+  (slope −5.5%, t −2.13).
+
+## H018-S — Monthly long-losers / short-winners (3–12-month signal) (registered 2026-11-30, before holdout)
+* Book: long bottom quintile, short top quintile of the H018 signal among top-100 coins, equal weight,
+  monthly, net of 15/30 bp per side (E032 `spread_net` with the sign flipped). Caveat recorded: shortability
+  of every top-quintile coin is assumed (most top-100 coins have perps; not verified coin-by-coin).
+* **Holdout (2025-01..2026-10), single run:** H018 slope < 0 with t ≤ −1.65 (stat); H018-S mean monthly
+  net spread (losers − winners) > 0 with annualized Sharpe ≥ 0.5 (economic). Falsified if slope ≥ 0.

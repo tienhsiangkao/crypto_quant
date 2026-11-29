@@ -158,3 +158,12 @@ validation t −3.0) → volatility feedback is a separate, small premium and do
 |---|------|-----------|--------------------|---------|
 | V19 | Q1−Q5 3d price spread | +61.3 bp (t 2.72) | +4.9 bp (t 0.39); 1d −5.5 bp | NOT REPLICATED (fails bar; not falsified since > 0) |
 | V20 | E009 tail net SR (base) | 1.07 | −0.64 (opt 0.26, pess −2.55); 2023 −1.51, 2024 +0.03 | FAIL |
+
+## Long-horizon family (run 2026-11-30, registration cfd970e)
+
+| # | Hypothesis | Discovery | Validation 2023–24 | Verdict |
+|---|-----------|-----------|--------------------|---------|
+| V21 | H017 long/flat trend α vs vol-matched long | α +6.8%/yr (t 1.37), DD −11% vs −47% | α −5.4%/yr (t −1.13), DD −14.7% vs −22.2% | INCONCLUSIVE (DD criterion met, α not) |
+| V22 | H018 3–12m XS slope (sign −) | −5.7% (t −2.43) | **−5.5% (t −2.13)**; residual −5.3% (t −2.26) | **REPLICATED** |
+
+H018 economics: winners-minus-losers simple-return spread net +0.3%/mo (disc.) vs −5.1%/mo (val., t −1.22).
