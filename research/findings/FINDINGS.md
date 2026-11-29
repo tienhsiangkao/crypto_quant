@@ -201,3 +201,17 @@ tested next on the long tail (H008).
   avoidance filter for long tail exposure, not a short strategy.
 * Implied testable event: perp listing removes the constraint → overpricing should correct at launch,
   more so after a run-up (E023, H010).
+
+## F012 — Perp listings: short-constraint removal (H010, H010-S, E023)
+* Coins that get a Binance perp after ≥ 60 days of spot trading run up into the listing (+44% / +37% /
+  +17% market-adjusted over 30 days in discovery / validation / holdout; announcement window +15–18%,
+  t 2.9–4.9 in every period) and then fall (post-30-day market-adjusted −10.4% / −6.8% / −6.5%).
+* High-run-up events: −26.5% (t −3.4) discovery, −10.2% (t −1.39) validation → stat INCONCLUSIVE.
+* Tradable BTC-hedged 30-day short of the new perp (net of 30 bp/side and actual funding): high run-up
+  +19.4% (disc.), **+19.2% mean / +19.2% median / 72% hit (validation, PASS)**; holdout had 1 event.
+  All-event version: +18.4% (val., t 4.4), +27% (holdout, 12 events). Worst single events −51% to −111%.
+* Caveats: (1) BTC hedge leaves alt-vs-BTC beta, which paid in 2022–26 and would hurt in alt seasons;
+  (2) per-event tail risk is extreme (needs small sizing and a stop); (3) **the event population is
+  disappearing** as Binance lists perps at/before spot — the exploitable opportunity set is shrinking.
+* Mechanistic picture with F011: overpricing accumulates where shorting is impossible and corrects
+  when shorting becomes possible. This is the clearest "why" found so far for a crypto inefficiency.

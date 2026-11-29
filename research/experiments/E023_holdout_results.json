@@ -1,0 +1,142 @@
+{
+ "partition": "holdout",
+ "n_events": 12,
+ "runup_btc": {
+  "mean_bp": 518.3,
+  "t": 1.34,
+  "median_bp": -88.0
+ },
+ "runup_mkt": {
+  "mean_bp": 1725.4,
+  "t": 2.89,
+  "median_bp": 1357.9
+ },
+ "ann_btc": {
+  "mean_bp": 1450.0,
+  "t": 5.28,
+  "median_bp": 1221.6
+ },
+ "ann_mkt": {
+  "mean_bp": 1693.6,
+  "t": 3.78,
+  "median_bp": 1021.4
+ },
+ "d0_mkt": {
+  "mean_bp": 1646.0,
+  "t": 2.2,
+  "median_bp": 174.6
+ },
+ "post7_btc": {
+  "mean_bp": 371.5,
+  "t": 0.46,
+  "median_bp": 733.3
+ },
+ "post7_mkt": {
+  "mean_bp": 684.2,
+  "t": 1.05,
+  "median_bp": 699.8
+ },
+ "post30_btc": {
+  "mean_bp": -1749.1,
+  "t": -2.04,
+  "median_bp": -1904.4
+ },
+ "post30_mkt": {
+  "mean_bp": -645.5,
+  "t": -0.91,
+  "median_bp": -1034.5
+ },
+ "short7_gross": {
+  "mean_bp": 1322.3,
+  "t": 2.46,
+  "median_bp": 1559.2,
+  "hit": 0.833,
+  "n": 12
+ },
+ "short7_funding": {
+  "mean_bp": -623.8,
+  "t": -1.52,
+  "median_bp": -52.6,
+  "hit": 0.333,
+  "n": 12
+ },
+ "short7_net": {
+  "mean_bp": 638.4,
+  "t": 1.07,
+  "median_bp": 1372.3,
+  "hit": 0.833,
+  "n": 12
+ },
+ "short7_net_btc_hedged": {
+  "mean_bp": 732.7,
+  "t": 1.15,
+  "median_bp": 1502.3,
+  "hit": 0.833,
+  "n": 12
+ },
+ "short30_gross": {
+  "mean_bp": 2965.4,
+  "t": 4.84,
+  "median_bp": 2755.0,
+  "hit": 0.833,
+  "n": 12
+ },
+ "short30_funding": {
+  "mean_bp": -807.4,
+  "t": -1.88,
+  "median_bp": -120.7,
+  "hit": 0.417,
+  "n": 12
+ },
+ "short30_net": {
+  "mean_bp": 2098.0,
+  "t": 4.81,
+  "median_bp": 2747.2,
+  "hit": 0.833,
+  "n": 12
+ },
+ "short30_net_btc_hedged": {
+  "mean_bp": 2700.0,
+  "t": 8.15,
+  "median_bp": 3304.8,
+  "hit": 0.833,
+  "n": 12
+ },
+ "post30_mkt_by_runup": {
+  "low": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  },
+  "mid": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  },
+  "high": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  }
+ },
+ "short30_net_by_runup": {
+  "low": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  },
+  "mid": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  },
+  "high": {
+   "mean_bp": NaN,
+   "t": NaN,
+   "n": 4
+  }
+ },
+ "by_year_post30_mkt_bp": {
+  "2025": -645.5
+ }
+}

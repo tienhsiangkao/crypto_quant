@@ -97,3 +97,16 @@ Holdout attempt 1 for H010/H010-S (2026-11-29T13:50Z) crashed before computing a
 events loaded because perps first listed in 2025–26 have no file under data/processed (loader bug).
 No holdout output was produced or viewed. Loader fixed (no change to statistics/thresholds;
 discovery and validation outputs verified identical after the fix); single rerun follows.
+
+## Holdout — H010 / H010-S (2026-11-29, attempt 2, code after commit fixing the loader)
+
+| # | Hypothesis | Holdout (2025-01..2026-09 day 0) | Verdict |
+|---|-----------|-----------------------------------|---------|
+| HO6 | H010 / H010-S | 12 events total; **1** high-run-up event (FUNUSDT, CAR_mkt −9.6%, hedged short −53.6%) | INCONCLUSIVE — insufficient sample (< 10 high-run-up events, rule registered in advance) |
+
+Descriptive (all 12 events): run-up +17.3% (t 2.9), announcement +16.9% (t 3.8), post CAR_mkt[+1,+30]
+−6.5% (t −0.9, median −10.3%); BTC-hedged 30d short net mean +27.0%, median +33.0%, hit 83%; shorts
+paid funding −8.1%/30d on average. Structural change: Binance now mostly lists perps at or before
+spot listing, so the "constraint removal" event has nearly vanished — the opportunity set shrank
+from ~45 events/yr (2020) to ~6/yr (2025–26).
+Holdout status: spent for the perp-listing event family.
