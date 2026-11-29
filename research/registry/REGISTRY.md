@@ -330,3 +330,22 @@ discovery. Validation will still be run once as registered.
   winners faded, H009).
 * **Success (validation):** primary mean > 0 with t ≥ 1.65, median > 0, worst ≥ −60%.
   **Falsified if** primary mean ≤ 0.
+
+---
+
+## H013 — Microstructure mechanism of H003: temporary price impact rises with volatility (registered 2026-11-29, before any computation)
+
+* **Model (per UTC day, 1-minute bars):** r_t = a + Σ_{k=0}^{30} b_k q_{t−k} + e_t, with
+  q_t = (2·taker_buy_base − volume)_t / rolling-1-day std(q) (aggressor-signed volume) and r_t the
+  1-minute log return. Immediate impact b_0; cumulative impact B30 = Σ_{k=0}^{30} b_k.
+  Temporary share τ = 1 − B30 / b_0 (fraction of the immediate impact that reverses within 30 min).
+* **Regimes:** day is high-vol if its realized 1-minute volatility exceeds the trailing-90-day median
+  (ex-ante median, same idea as H003).
+* **Prediction (liquidity-provision explanation of H003):** mean τ(high-vol days) − mean τ(low-vol
+  days) > 0. Vol-feedback explanation predicts ≈ 0 (reversal unrelated to flow).
+* **Data:** Binance spot 1m klines, BTCUSDT and ETHUSDT (pooled). Discovery 2018-01..2022-12; one
+  validation run 2023–24. Day-level inference: Welch t on day-level τ, plus block bootstrap by month.
+* **Success (validation):** pooled Δτ > 0 with t ≥ 1.65 and same sign in both assets.
+  **Falsified if** pooled Δτ ≤ 0.
+* **Trade-level extension (exploratory, E028):** sampled aggTrades days; split q into large
+  (≥ $100k notional per aggregated trade) and small flow; report τ by size bucket and regime.
