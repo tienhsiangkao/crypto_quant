@@ -62,3 +62,18 @@ bootstrap (`research/experiments/E005_null_calibration.py`), 400 draws.
 * Q-xsec: cross-sectional residual momentum / reversal in a point-in-time liquid universe.
 * Q-leadlag: BTC→ETH 1-minute lead (E001: 0.085 in 2018 → 0.018 in 2022; decaying efficiency).
 * Q-funding-hours: lag-24 reversal strongest at 00:00 and 16:00 UTC target hours (funding times).
+
+---
+
+## H002-S1 — TSMOM perp strategy, economic test (registered 2026-11-29, after V1–V3)
+
+* **Spec (frozen = `research/experiments/E006_tsmom_economics.py` at registration commit):**
+  w* = clip(S/2,−1,1)·min(2, 0.40/σ_ann); taker at close t+1; no-trade band 0.25; costs
+  3/5.5/8 bp per side; actual Binance USD-M funding. BTCUSDT and ETHUSDT perps, 50/50.
+* **Discovery (2020–2022):** net SR (base) BTC 0.94, ETH 0.96, portfolio 1.07; beta ≈ 0;
+  shifted-signal-null p 0.015 / 0.045. By year: 2020 ≈ 2.0, 2021 ≈ 0.0, 2022 0.4–0.8.
+  Band sensitivity non-monotone (0 → 0.03/0.32; 0.5 → 0.56/0.43): costs matter a lot.
+* **Success (validation 2023–2024):** portfolio net SR (base) ≥ 0.5, portfolio net SR
+  (pessimistic) ≥ 0, and shifted-signal-null p < 0.10 for ≥ 1 asset with the other's SR > 0.
+* **Falsified if:** portfolio net SR (base) ≤ 0.
+* Holdout use: only if success; a single run of the identical spec on 2025-01..2026-10.
