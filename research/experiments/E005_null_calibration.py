@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from src.data.store import DISCOVERY_END, load
+from src.data.store import DISCOVERY_END, HOLDOUT_START, load, load_through_holdout
 from src.signals.hourly import STATS, highvol_flag, hourly_returns, sigma
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,11 +27,14 @@ def frame(partition):
         # include 90 days of warm-up before the partition start for sigma / vol-regime
         if partition == "discovery":
             df = df[(df.index >= "2017-10-01") & (df.index < DISCOVERY_END)]
-        else:
+        elif partition == "validation":
             df = df[df.index >= DISCOVERY_END - pd.Timedelta(days=95)]
+        else:  # holdout: single registered final test
+            df = load_through_holdout("spot", a, "1m", "H001-H003 final holdout test (registry)")
+            df = df[df.index >= HOLDOUT_START - pd.Timedelta(days=95)]
         rs[a] = hourly_returns(df)
     R = pd.DataFrame(rs).fillna(0.0)
-    start = pd.Timestamp("2018-01-01", tz="UTC") if partition == "discovery" else DISCOVERY_END
+    start = {"discovery": pd.Timestamp("2018-01-01", tz="UTC"), "validation": DISCOVERY_END, "holdout": HOLDOUT_START}[partition]
     return R, start
 
 

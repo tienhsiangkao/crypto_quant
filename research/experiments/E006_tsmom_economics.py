@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 from src.backtesting.hourly_bt import run, summary
-from src.data.store import DISCOVERY_END, load
+from src.data.store import DISCOVERY_END, HOLDOUT_START, load, load_funding, load_through_holdout
 from src.signals.hourly import H002_LS, hourly_returns, sigma, window_sum
 from src.statistics.plotstyle import ASSET_COLOR, INK2, plt
 
@@ -28,8 +28,11 @@ COSTS = {"opt": 3.0, "base": 5.5, "pess": 8.0}
 BAND = 0.25
 
 
-def signal_frame(a):
-    df = load("spot", a, "1m")
+REASON = "H002-S1 final holdout test (registry)"
+
+
+def signal_frame(a, partition="discovery"):
+    df = load_through_holdout("spot", a, "1m", REASON) if partition == "holdout" else load("spot", a, "1m")
     r = hourly_returns(df[df.index >= "2017-10-01"])
     sig = sigma(r.values)
     S = np.mean([window_sum(r.values, L) / (sig * np.sqrt(L)) for L in H002_LS], axis=0)
@@ -39,8 +42,9 @@ def signal_frame(a):
 
 
 def window(partition):
-    return ((pd.Timestamp("2020-01-01", tz="UTC"), DISCOVERY_END) if partition == "discovery"
-            else (DISCOVERY_END, pd.Timestamp("2025-01-01", tz="UTC")))
+    return {"discovery": (pd.Timestamp("2020-01-01", tz="UTC"), DISCOVERY_END),
+            "validation": (DISCOVERY_END, HOLDOUT_START),
+            "holdout": (HOLDOUT_START, pd.Timestamp("2026-11-01", tz="UTC"))}[partition]
 
 
 def main(partition="discovery"):
@@ -50,9 +54,10 @@ def main(partition="discovery"):
     fig, axs = plt.subplots(1, 3, figsize=(13, 3.6))
     port = {}
     for a in ASSETS:
-        sf = signal_frame(a)
-        px = load("um", a, "1h").close
-        fu = pd.read_parquet(ROOT / f"data/processed/um_{a}_funding.parquet").funding_rate
+        sf = signal_frame(a, partition)
+        ho = partition == "holdout"
+        px = (load_through_holdout("um", a, "1h", REASON) if ho else load("um", a, "1h")).close
+        fu = load_funding(a, REASON if ho else None)
         sl = slice(t0, t1 - pd.Timedelta(hours=1))
         px = px.loc[sl]
         fu = fu.loc[sl]
