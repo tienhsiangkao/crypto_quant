@@ -1,0 +1,60 @@
+{
+ "partition": "validation",
+ "long_flat": {
+  "ann_ret": 0.0595,
+  "ann_vol": 0.1502,
+  "sharpe": 0.456,
+  "maxdd": -0.1471,
+  "n_months": 24,
+  "avg_gross_exposure": 0.164,
+  "alpha_ann": -0.0541,
+  "alpha_t": -1.13,
+  "beta_to_bench": 0.364,
+  "by_year_ret": {
+   "2023": 0.142,
+   "2024": -0.017
+  }
+ },
+ "long_short": {
+  "ann_ret": -0.0468,
+  "ann_vol": 0.1618,
+  "sharpe": -0.218,
+  "maxdd": -0.1724,
+  "n_months": 24,
+  "avg_gross_exposure": 0.271,
+  "alpha_ann": -0.073,
+  "alpha_t": -0.86,
+  "beta_to_bench": 0.112,
+  "by_year_ret": {
+   "2023": -0.001,
+   "2024": -0.091
+  }
+ },
+ "benchmark": {
+  "ann_ret": 0.3267,
+  "ann_vol": 0.334,
+  "sharpe": 1.007,
+  "maxdd": -0.2221,
+  "n_months": 24,
+  "avg_gross_exposure": 0.469,
+  "by_year_ret": {
+   "2023": 0.397,
+   "2024": 0.26
+  }
+ },
+ "avg_universe_n": 38.6,
+ "btc_200dma_long_flat": {
+  "ann_ret": 0.6529,
+  "ann_vol": 0.5016,
+  "sharpe": 1.237,
+  "maxdd": -0.281,
+  "n_months": 24
+ },
+ "btc_buy_hold": {
+  "ann_ret": 1.3638,
+  "ann_vol": 0.5298,
+  "sharpe": 1.903,
+  "maxdd": -0.1503,
+  "n_months": 24
+ }
+}

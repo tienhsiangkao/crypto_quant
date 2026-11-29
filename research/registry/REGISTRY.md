@@ -462,3 +462,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * For BTC, ETH and the equal-weight top-50: distribution of next 30/90/180-day returns conditional on
   drawdown from the running all-time high (buckets 0–20%, 20–50%, 50–80%, > 80%) and on price vs its
   200-day moving average. Reported with the number of independent episodes, not just observations.
+* **H017 discovery (2019–22, 48 months):** long/flat SR 0.94 vs benchmark 0.74, maxDD −11% vs −47%, α +6.8%/yr
+  (t 1.37); long/short α +10.6% (t 1.24); 2022 −8% vs −43%.
+* **H018 discovery (33 months 2020–22):** slope −5.7% (t −2.43), residual −7.9% (t −3.04) → **sign fixed:
+  negative (reversal)**; economic quintile spread (simple returns, net) +0.3%/month (t 0.07) — winners are
+  more right-skewed, so the log-return reversal does not translate into an arithmetic long-short edge.
