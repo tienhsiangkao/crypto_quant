@@ -142,3 +142,12 @@ Hedge effectiveness when basket drift is absent: pair std 0.36 vs naked 0.52; wo
 τ ≈ 0.35–0.46 in both regimes (≈ 40% of 1-minute impact reverses within 30 min). Impact per unit of
 standardized flow is ~1.7–2× larger on high-vol days, but the temporary share does not rise — it falls
 slightly in validation. Minute-scale liquidity provision does not explain H003.
+
+## H015 — volatility feedback (run 2026-11-29, registration commit before E029 output)
+
+| # | Test | Discovery 2018–22 | Validation 2023–24 | Verdict |
+|---|------|-------------------|--------------------|---------|
+| V18 | b_v (y4 on vol shock, controlling u, u×hv) | +0.013 (t 0.82); up +0.014, down +0.013 | **+0.043 (t 2.25)**; up +0.023, down +0.031; BTC t 1.54, ETH t 1.70 | PASS by registered rule (tentative: discovery t < 1) |
+
+Key side result: H003's u×high-vol term stays significant controlling for the vol shock (discovery t −6.1,
+validation t −3.0) → volatility feedback is a separate, small premium and does not explain H003.

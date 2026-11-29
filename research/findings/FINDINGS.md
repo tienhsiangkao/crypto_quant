@@ -253,3 +253,15 @@ tested next on the long tail (H008).
   idiosyncratic squeeze risk remains too large relative to the ~5–10% expected decline.
 * Lesson: any "hedge" with its own expected return must be decomposed leg by leg before believing the
   combined result.
+
+## F016 — H003's mechanism: three candidate explanations tested, none explains it (H005, H013, H015)
+* Liquidation overshoot (H005, OI data): rejected on BTC/ETH and 22 perps.
+* Minute-scale liquidity provision (H013, 1-minute impact decomposition, 2018–2024): the temporary share
+  of aggressive-flow impact is ≈ 40% in both regimes and slightly *lower* on turbulent days
+  (validation Δτ −0.022, t −1.74) → falsified. Turbulent-market flow is more informative, not less.
+* Volatility feedback (H015): a small premium exists (validation b_v +0.043, t 2.25, both move signs),
+  but H003's reversal term is unchanged when controlling for it.
+* What remains: H003 operates at 1–4h horizons, is asymmetric (after down-moves), and is not visible
+  in minute-level flow, OI, or the vol shock. Candidates: slower-moving discretionary dip-buying /
+  rebalancing flows (e.g. funds rebalancing to target weights after drawdowns), or cross-venue
+  arbitrage lags (Binance vs. other venues) during stress. Trade-size analysis (H014) is next.

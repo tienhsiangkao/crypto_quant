@@ -4,3 +4,12 @@
 {"sym": "ETHUSDT", "month": "2018-03", "raw_rows": 3420674, "raw_bytes": 52878207, "raw_retained": true, "free_gb_after": 59.8, "utc": "2026-11-29T14:35:01+00:00"}
 {"sym": "ETHUSDT", "month": "2018-06", "raw_rows": 2813220, "raw_bytes": 44495491, "raw_retained": true, "free_gb_after": 59.8, "utc": "2026-11-29T14:35:31+00:00"}
 {"sym": "ETHUSDT", "month": "2018-07", "raw_rows": 2972871, "raw_bytes": 47699382, "raw_retained": true, "free_gb_after": 59.7, "utc": "2026-11-29T14:35:38+00:00"}
+{"sym": "ETHUSDT", "month": "2018-08", "raw_rows": 3908977, "raw_bytes": 63325857, "raw_retained": true, "free_gb_after": 59.6, "utc": "2026-11-29T14:35:44+00:00"}
+{"sym": "ETHUSDT", "month": "2018-10", "raw_rows": 2130368, "raw_bytes": 33838037, "raw_retained": true, "free_gb_after": 59.6, "utc": "2026-11-29T14:35:51+00:00"}
+{"sym": "ETHUSDT", "month": "2018-05", "raw_rows": 3573184, "raw_bytes": 56064748, "raw_retained": true, "free_gb_after": 59.5, "utc": "2026-11-29T14:35:57+00:00"}
+{"sym": "ETHUSDT", "month": "2018-04", "raw_rows": 3195703, "raw_bytes": 49860214, "raw_retained": true, "free_gb_after": 59.5, "utc": "2026-11-29T14:35:57+00:00"}
+{"sym": "ETHUSDT", "month": "2018-09", "raw_rows": 4525454, "raw_bytes": 72593440, "raw_retained": true, "free_gb_after": 59.4, "utc": "2026-11-29T14:35:59+00:00"}
+{"sym": "ETHUSDT", "month": "2018-11", "raw_rows": 3784669, "raw_bytes": 60484943, "raw_retained": true, "free_gb_after": 59.4, "utc": "2026-11-29T14:36:03+00:00"}
+{"sym": "ETHUSDT", "month": "2019-02", "raw_rows": 3519858, "raw_bytes": 56542067, "raw_retained": true, "free_gb_after": 59.3, "utc": "2026-11-29T14:36:12+00:00"}
+{"sym": "ETHUSDT", "month": "2019-04", "raw_rows": 3892716, "raw_bytes": 62915700, "raw_retained": true, "free_gb_after": 59.2, "utc": "2026-11-29T14:36:15+00:00"}
+{"sym": "ETHUSDT", "month": "2019-01", "raw_rows": 4271063, "raw_bytes": 68058927, "raw_retained": true, "free_gb_after": 59.2, "utc": "2026-11-29T14:36:21+00:00"}
