@@ -39,6 +39,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | **H010-S** | **BTC-hedged 30d short of newly listed perp** | +19.4% mean, 88% hit | **+19.2% mean/median, 72% hit — PASS** | 1 event (−54%) | **Validated; holdout inconclusive (event population vanished)** |
 | **H011** | **Multi-venue first-shortability + placebo** | FIRST −10.6% (t −2.1); placebo +8.5% (n 6) | **placebo +1.9% (n 29) vs FIRST −5.7% (t −2.1): mechanism PASS**; high run-up −10.4% (t −1.58) | spent (family) | **Mechanism confirmed; effect-size inconclusive** |
 | H011-S | Tail-controlled first-shortability short | 24 configs, best mean R +0.07 (t 1.24) | — | — | Rejected at discovery (squeeze path risk) |
+| H012-S | Squeeze-hedged pair (short event, long pumped basket) | +42.5%/ev (t 2.6) but = 2021 basket drift | +4.5% (t 0.59), worst −65% | — | Failed (predicted) |
 | M1 | Inefficiency ∝ 1/arb capital | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
 Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).
@@ -83,9 +84,11 @@ stablecoin and counterparty risks not modeled.
 
 ## 9. Ranked priorities
 0. (session 2 end) Tail-controlled short was tested (E025) and rejected: the mispricing is real but its
-   path risk makes it unharvestable with stops (limits to arbitrage). Remaining exploitation ideas for
-   this mechanism need a squeeze hedge (long a basket of other crowded/new listings while short the
-   event coin — test on discovery) or capped-loss instruments. Prospective P004 monitors the effect.
+   path risk makes it unharvestable with stops (limits to arbitrage). The pumped-basket squeeze hedge
+   (E026/H012-S) also failed in validation. The mechanism is established knowledge (F011–F015); no
+   harvesting rule survives with OHLCV + taker execution. Prospective P004 monitors the effect.
+   Recommended pivot: new data types (order book / aggTrades for microstructure, on-chain or unlock
+   calendars for supply events) or new venues, rather than more rules on the same events.
 
 1. **Short-constraint events beyond Binance perps:** perp listings on other venues (Bybit/OKX/Hyperliquid
    archives), Binance margin-borrow additions, spot listings that precede derivatives — larger event

@@ -243,3 +243,13 @@ tested next on the long tail (H008).
 * What would be needed to harvest it: capped-loss instruments (puts — not listed for alts on major
   venues), a hedge against the squeeze factor (e.g. long other newly-listed/crowded coins), or very
   wide diversification across venues and events. None is available in the current data.
+
+## F015 — A pumped-coin basket hedges squeezes only partially; discovery "success" was alt-season drift (H012-S, E026)
+* Pair = short first-shortable coin + long equal-weight basket of the 20 most-pumped other coins.
+* Discovery passed its gate (+42.5%/event, t 2.6) but the basket leg supplied +37% (2021 alone +53%):
+  long exposure to the 2021 alt-season momentum factor, not hedging. Recorded before validation.
+* Validation (as predicted) failed: +4.5%/event, t 0.59, worst −65%. With the drift gone, the basket
+  does reduce variance (pair std 0.36 vs 0.52) — hourly correlation coin-vs-basket 0.47–0.62 — but
+  idiosyncratic squeeze risk remains too large relative to the ~5–10% expected decline.
+* Lesson: any "hedge" with its own expected return must be decomposed leg by leg before believing the
+  combined result.

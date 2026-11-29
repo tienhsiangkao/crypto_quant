@@ -123,3 +123,12 @@ Placebo coins had the same pre-listing run-up (+30.7%) and announcement pop (+18
 n 42), Bybit-first −3.0% (t −0.65, n 43). Tradable proxy (spot-based, no funding): high run-up
 median +20.0%, hit 83%, mean +1.8% (tail squeezes dominate the mean).
 Overall H011: mechanism confirmed (V15b); effect-size test inconclusive (V15a).
+
+## H012-S — squeeze-hedged pair (run 2026-11-29; registration recorded confound + predicted failure)
+
+| # | Test | Discovery | Validation 2023–24 | Verdict |
+|---|------|-----------|--------------------|---------|
+| V16 | HIGH / pair stop 40% | mean +42.5% (t 2.6), median +29.0%, worst −46.8% | mean +4.5% (t 0.59), median +13.1%, hit 74%, worst −65.3% | FAIL (t and worst-event criteria not met; not falsified, mean > 0) — as predicted |
+
+Leg decomposition (no stop): discovery short +3.7% / basket +37.0%; validation short +5.5% / basket +3.8%.
+Hedge effectiveness when basket drift is absent: pair std 0.36 vs naked 0.52; worst no-stop −134% vs −185%.
