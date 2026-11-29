@@ -46,3 +46,13 @@ By year: 2023 SR 0.05, 2024 SR −1.04. Permutation p = 0.005 despite negative n
 Validation family now m = 5 statistical tests (V1, V2, V3, V5 + strategy V6 tracked separately).
 BH over {V1 0.020, V2 0.030, V3 0.027, V5 ≈0.55}: V1–V3 remain at q ≈ 0.04.
 H004 holdout NOT used (failed validation). Holdout remains unspent for the funding family.
+
+## Carry family (run 2026-11-29, code 0829e01 + registration 2fdfd0d); each result reproduced in 2 fresh processes
+
+| # | Hypothesis | Discovery | Validation 2023–24 | Holdout 2025-01..2026-10 | Verdict |
+|---|-----------|-----------|--------------------|--------------------------|---------|
+| V7 | C001-S BTC/ETH cash-and-carry, net/yr (base) | 16.0% (wSR 4.4, DD −0.8%) | **10.3%** (wSR 7.5, DD −1.6%) ≥ 5% hurdle → PASS | — | REPLICATED (validation) |
+| HO5 | C001-S | — | — | **3.77%** (wSR 8.1, DD −0.5%) < 4.0% hurdle, ≥ 2% | INCONCLUSIVE (holdout): positive but no excess over risk-free |
+
+By year: 2020 13.2%, 2021 32.4%, 2022 2.5%, 2023 8.2%, 2024 12.5%, 2025 4.8%, 2026 (10 mo) 2.2%.
+Holdout status: now spent for the funding/carry family as well.

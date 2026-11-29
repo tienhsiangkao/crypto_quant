@@ -16,3 +16,11 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Statistic: `stat_h002` pooled, same null, same window as P001.
 * Prediction: b > 0. Success: b ≥ 0.035 and p < 0.10. Falsified if b ≤ 0.
   Trend: 0.105 → 0.071 → 0.054; a continued decline to ≤ 0 would end this line of research.
+
+## P003 — Risk-free-aware conditional carry (registered 2026-11-29, conceived after HO5 → prospective only)
+* Rule: each Monday, for BTC and ETH separately, hold cash-and-carry if the trailing-28-day funding,
+  annualized, exceeds (3-month T-bill yield + 2%); otherwise hold T-bills. Costs as C001-S.
+* Window: 2026-11-01 .. 2027-10-31. Benchmark: T-bills only, and C001-S always-on.
+* Prediction: rule return ≥ max(T-bill, always-on carry) − 0.5%. This tests whether funding
+  spikes are predictable enough (persistence of funding) to time the premium.
+* Requires: T-bill series (not yet acquired; FRED DTB3 is public).
