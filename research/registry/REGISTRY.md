@@ -498,3 +498,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H020 discovery (2020-01..2022-12; ON 372 / OFF 717 days):** H004 ON +214 bp/3d (t 3.89) vs OFF +8 (t 0.28),
   diff t 3.38; H016 ON +210 (t 3.80) vs OFF ≈ 0, diff t 3.70; H007 ON +375 bp/7d (t 3.49) vs OFF +175 (t 1.82),
   diff t 1.43; H002 ON slope 0.134 (t 3.43) vs OFF 0.050 (t 1.88). Effects concentrated in the ON regime.
+* **H020 validation: INCONCLUSIVE overall** (1/3 core). Effect-level: H007 ON +455 bp (t 2.75) vs OFF −67;
+  H016 ON +113 (t 3.19) vs OFF −18; H004 and H002 fail.

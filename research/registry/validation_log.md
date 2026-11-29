@@ -170,3 +170,15 @@ H018 economics: winners-minus-losers simple-return spread net +0.3%/mo (disc.) v
 | HO7 | H018 / H018-S holdout (2025-01..2026-10, 21 months, ~90 coins) | — | slope +0.5% (t 0.15); residual −0.8% (t −0.29); losers−winners net +0.1%/mo, SR −0.03 | **FALSIFIED** (slope ≥ 0); H018-S fails |
 
 Holdout status: now spent for the long-horizon cross-sectional family (caveat recorded at registration).
+
+## H020 — dead or dormant (run 2026-11-30, registration 14ba73f)
+
+| # | Effect | Disc. ON / OFF | Val. ON / OFF (127 ON days) | Criterion |
+|---|--------|----------------|-----------------------------|-----------|
+| V23a | H007 | +375 (t 3.5) / +175 (t 1.8) bp/7d | **+455 (t 2.75) / −67 (t −1.6)**, diff t 3.29 | PASS |
+| V23b | H004 | +214 (t 3.9) / +8 bp/3d | −68 (t −1.16) / +12 | FAIL |
+| V23c | H002 | 0.134 (t 3.4) / 0.050 | −0.077 (t −1.19) / **+0.115 (t 3.46)** | FAIL |
+| V23d | H016 (secondary) | +210 (t 3.8) / ≈0 | **+113 (t 3.19) / −18**, diff t 3.61 | (secondary) pass |
+
+Overall H020: INCONCLUSIVE (1 of 3 core effects; not falsified). Effect-level: H007 and H016 dormant (regime-
+conditional); H004 dead; H002 regime dependence reversed.
