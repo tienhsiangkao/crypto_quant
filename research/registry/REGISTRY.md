@@ -477,3 +477,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Holdout (2025-01..2026-10), single run:** H018 slope < 0 with t ≤ −1.65 (stat); H018-S mean monthly
   net spread (losers − winners) > 0 with annualized Sharpe ≥ 0.5 (economic). Falsified if slope ≥ 0.
 * **H018 holdout: FALSIFIED** (slope +0.5%, t 0.15; 2025 +4.1%, 2026 −4.2%). H018-S fails (SR −0.03).
+
+---
+
+## H020 — Dead or dormant? Effects reactivate in a retail-leverage regime (registered 2026-11-30, before computation)
+
+* **Regime indicator (fixed a priori, not tuned):** LEV_d = median across the original 87 USD-M perps of
+  the trailing-7-day summed funding, annualized (×365/7), using settlements up to 00:00 UTC of day d.
+  Binance's neutral funding is 0.01%/8h ≈ 11%/yr; **regime ON if LEV_d ≥ 15%/yr** (persistent excess
+  long demand). Available from 2020-01.
+* **Effects (each with its own registered statistic and direction):** H007 (X-sectional residual momentum,
+  daily FM slope, +), H004 (funding crowding Q1−Q5 3-day spread, +), H002 (hourly multi-scale TSMOM slope,
+  +; regime mapped to hours by day), H016 (tail funding spread, +).
+* **Discovery (2020–2022):** report each effect in ON vs OFF days (HAC regression of the per-day statistic
+  on the ON dummy). Dormancy theory predicts effects concentrated in ON.
+* **Success (validation 2023–24):** for at least 2 of the 3 core effects (H007, H004, H002), the ON-regime
+  effect has the registered sign, is ≥ one third of its overall discovery effect, has t ≥ 1.65, and exceeds
+  its OFF-regime value. **Falsified ("dead")** if all three ON-regime validation effects are ≤ 0.
+  INCONCLUSIVE if validation has < 60 ON days.
