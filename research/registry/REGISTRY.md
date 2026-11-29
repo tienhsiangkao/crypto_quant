@@ -426,3 +426,39 @@ Evidence: shortable instruments decayed at every liquidity tier after 2021 (H004
   π_small 0.60, π_mid 0.63, **π_large 0.79**; gap +0.19 (NW t 1.65), median +0.29, 76% of months > 0;
   BTC +0.18, ETH +0.20. Impact per $1M (b0): small 32 bp, mid 37, large 22 (concave). **Sign fixed: +**
   → validation (BTC + ETH 2023–24) must show gap > 0 with t ≥ 1.65.
+
+---
+
+# Long-horizon family (registered 2026-11-30, before any computation)
+
+Common: daily 00:00 UTC spot prices from the full 588-symbol universe (`xs_panel.build(symbols="all")`),
+point-in-time volume ranks, delisted coins included. Monthly rebalancing on the first day of each month,
+executed at the NEXT day's price (1-day delay). Costs 15 bp/side (top-50), 30 bp/side (ranks 51–100).
+Partitions: discovery 2018–2022 (effective start 2019-01 because 12-month lookbacks need history),
+validation 2023–24. Holdout 2025-01..2026-10: eligible for this family with a recorded caveat — BTC/ETH
+2025–26 paths were observed in HO1–HO5, the multi-coin long-horizon cross-section was not.
+Power note recorded now: 24 validation months give low power; criteria below are set accordingly.
+
+## H017 — Long-horizon time-series trend, multi-asset
+* Universe: top-50 by 30d volume, age ≥ 365 days. Signal (fixed, no search): s_i = mean of sign(log return
+  over L) for L ∈ {30, 90, 180, 365} days. Vol σ_i = 60-day daily std × √365.
+* **Primary (long/flat):** w_i = max(s_i, 0) · (0.40/σ_i) / N. **Benchmark:** always-long w_i = (0.40/σ_i)/N
+  (same vol scaling). Secondary: long/short w_i = s_i·(0.40/σ_i)/N; BTC-only 200-day-MA long/flat
+  (descriptive).
+* **Statistic:** α of strategy monthly net returns on benchmark monthly net returns (HAC lag 3), plus
+  Sharpe and max drawdown of both.
+* **Success (validation):** α > 0 AND strategy maxDD shallower than benchmark maxDD.
+  **Falsified if** α ≤ 0 and drawdown not reduced.
+
+## H018 — Cross-sectional 3–12-month momentum
+* Universe: top-100 by volume, age ≥ 372 days. Signal: mean rank of log returns over (d−L−7, d−7],
+  L ∈ {90, 180, 365}. Target: next-30-day log return, cross-sectionally demeaned (primary) and BTC-beta
+  residual (secondary). Non-overlapping month-start dates.
+* **Statistic:** mean monthly Fama–MacBeth slope on rank-centred signal, t (NW lag 1). Economic:
+  top-minus-bottom quintile, equal weight, net of costs.
+* **Two-sided:** discovery fixes the sign; **validation must show the same sign with t ≥ 1.65**.
+
+## H019 — Drawdown and trend-state conditional returns (DESCRIPTIVE only, no confirmatory claim)
+* For BTC, ETH and the equal-weight top-50: distribution of next 30/90/180-day returns conditional on
+  drawdown from the running all-time high (buckets 0–20%, 20–50%, 50–80%, > 80%) and on price vs its
+  200-day moving average. Reported with the number of independent episodes, not just observations.
