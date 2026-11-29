@@ -1,0 +1,143 @@
+{
+ "partition": "validation",
+ "n_events": 86,
+ "runup_btc": {
+  "mean_bp": 3241.6,
+  "t": 4.55,
+  "median_bp": 2531.0
+ },
+ "runup_mkt": {
+  "mean_bp": 3663.5,
+  "t": 5.61,
+  "median_bp": 2612.4
+ },
+ "ann_btc": {
+  "mean_bp": 1564.3,
+  "t": 5.1,
+  "median_bp": 619.2
+ },
+ "ann_mkt": {
+  "mean_bp": 1554.1,
+  "t": 4.94,
+  "median_bp": 953.9
+ },
+ "d0_mkt": {
+  "mean_bp": 862.4,
+  "t": 3.76,
+  "median_bp": 404.6
+ },
+ "post7_btc": {
+  "mean_bp": 739.8,
+  "t": 1.63,
+  "median_bp": 460.5
+ },
+ "post7_mkt": {
+  "mean_bp": 683.5,
+  "t": 1.47,
+  "median_bp": 497.2
+ },
+ "post30_btc": {
+  "mean_bp": -830.9,
+  "t": -1.91,
+  "median_bp": -963.8
+ },
+ "post30_mkt": {
+  "mean_bp": -675.4,
+  "t": -1.52,
+  "median_bp": -767.0
+ },
+ "short7_gross": {
+  "mean_bp": 500.2,
+  "t": 2.01,
+  "median_bp": 1097.5,
+  "hit": 0.674,
+  "n": 86
+ },
+ "short7_funding": {
+  "mean_bp": -212.5,
+  "t": -2.37,
+  "median_bp": 6.3,
+  "hit": 0.512,
+  "n": 86
+ },
+ "short7_net": {
+  "mean_bp": 227.7,
+  "t": 0.79,
+  "median_bp": 899.8,
+  "hit": 0.64,
+  "n": 86
+ },
+ "short7_net_btc_hedged": {
+  "mean_bp": 348.0,
+  "t": 1.33,
+  "median_bp": 778.7,
+  "hit": 0.651,
+  "n": 86
+ },
+ "short30_gross": {
+  "mean_bp": 1252.6,
+  "t": 2.86,
+  "median_bp": 1553.2,
+  "hit": 0.756,
+  "n": 86
+ },
+ "short30_funding": {
+  "mean_bp": -196.8,
+  "t": -1.69,
+  "median_bp": 47.7,
+  "hit": 0.581,
+  "n": 86
+ },
+ "short30_net": {
+  "mean_bp": 995.7,
+  "t": 2.04,
+  "median_bp": 1538.9,
+  "hit": 0.709,
+  "n": 86
+ },
+ "short30_net_btc_hedged": {
+  "mean_bp": 1839.8,
+  "t": 4.44,
+  "median_bp": 2163.6,
+  "hit": 0.814,
+  "n": 86
+ },
+ "post30_mkt_by_runup": {
+  "low": {
+   "mean_bp": 196.6,
+   "t": 0.4,
+   "n": 29
+  },
+  "mid": {
+   "mean_bp": -1004.3,
+   "t": -1.5,
+   "n": 28
+  },
+  "high": {
+   "mean_bp": -1229.9,
+   "t": -1.8,
+   "n": 29
+  }
+ },
+ "short30_net_by_runup": {
+  "low": {
+   "mean_bp": 460.9,
+   "t": 0.8,
+   "n": 29
+  },
+  "mid": {
+   "mean_bp": 1400.9,
+   "t": 2.6,
+   "n": 28
+  },
+  "high": {
+   "mean_bp": 1139.4,
+   "t": 1.5,
+   "n": 29
+  }
+ },
+ "by_year_post30_mkt_bp": {
+  "2023": -1172.7,
+  "2024": 252.8
+ }
+}

@@ -78,3 +78,17 @@ Overall H009 status: INCONCLUSIVE by the registered rule (primary failed its t t
 located by the registered secondary statistic (winner fade) replicated in both validation years.
 Full-universe top-50 composite in validation: −38 bp (t −0.6) — no momentum among liquid coins.
 Holdout remains unspent for the cross-sectional family.
+
+## Event family — perp listing (run 2026-11-29, registration commit a494437; reproduced in 2 processes)
+
+| # | Hypothesis | Discovery (94 ev.) | Validation (86 ev., 25 high run-up) | Verdict |
+|---|-----------|--------------------|---------------------------------------|---------|
+| V13 | H010 high-run-up CAR_mkt[+1,+30] | −26.5% (t −3.4) | −10.2% (t −1.39), median −16.3% | INCONCLUSIVE (size ok, t fails) |
+| V13b | H010 secondary all-event CAR_mkt[+1,+30] < 0 | −10.4% | −6.75% (t −1.52) | pass |
+| V14 | H010-S BTC-hedged 30d short, net (high run-up) | mean +19.4%, med +22.2%, hit 88% | **mean +19.2%, median +19.2%, hit 72%**, clustered t 2.62, worst −51%, best +92% | **PASS** |
+
+Validation also: all 86 events, hedged short net mean +18.4%, median +21.6%, hit 81% (t 4.44);
+run-up +36.6% (t 5.6) and announcement +15.5% (t 4.9) replicate strongly. Funding on shorts was
+−2.0%/30d in validation (shorts paid on average) vs +4.0% in discovery.
+Caveat: BTC-hedged P&L includes generic alt-vs-BTC underperformance in 2023–24; the listing-specific
+(market-adjusted) component is −6.8% (all) / −10.2% (high run-up).
