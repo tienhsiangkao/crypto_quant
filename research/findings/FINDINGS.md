@@ -85,6 +85,16 @@ experiment IDs (`research/experiments/E0xx_*`) and figures (`figures/E0xx_*`).
   = +0.09 (BTC), +0.03 (ETH), +0.06 (ETHBTC) vs ≈ 0 after up-moves. This favours forced-selling /
   liquidation overshoot over the symmetric two-component model for the high-vol leg; the calm-leg
   continuation is symmetric. See `figures/E010_slope_by_vol_decile.png`.
+* **Estimator robustness (E013, discovery):** pooled D ∈ [0.034, 0.054] over 15 vol-estimator
+  variants (EWMA halflife 12h–2w × regime window 30–180d); all 45 asset-level values positive.
+  The registered spec (0.048) is mid-range.
+* **Liquidation mechanism tested and rejected for BTC/ETH (E011/E011b, H005):** high-vol
+  reversal after down-moves is *not* concentrated in hours with sharp open-interest drops
+  (dOI_z < −2: −0.02σ/+0.03σ vs −0.05σ/−0.06σ otherwise), and aggressive taker flow beyond the
+  move predicts more continuation, not overshoot. Whatever supplies the reversal, it is not
+  visible as perp deleveraging. Remaining candidates: spot dip-buying / market-maker inventory
+  absorption independent of derivatives positioning; volatility-estimator mean reversion
+  interacting with the asymmetric vol response (leverage effect) — to be tested.
 * **Economics:** not yet assessed. Effect sizes (|slope| 0.01–0.07 at 1–4h) are small relative
   to taker costs; most plausible use is as a conditioning input (e.g. avoid chasing in high vol,
   execution timing), not a standalone strategy.

@@ -57,3 +57,23 @@ confirmation must be prospective).
   i.e. transient *selling* pressure (liquidations, stop cascades, margin calls) that reverts, while
   buying pressure in high vol is closer to informative. Next test: condition on perp open-interest
   drops / liquidation proxies (requires `metrics` data) and compare spot vs perp.
+
+## Update after E011/E011b (2026-11-29)
+
+**Liquidation overshoot rejected for BTC/ETH** (H005): high-vol down-move reversal does not
+concentrate in hours with sharp OI declines. Two remaining candidate mechanisms:
+
+1. *Standardization artifact?* Ruled out analytically: y_{t+1} = r_{t+1}/σ_t with σ_t ∈ F_t, so
+   under a martingale E[y_{t+1} | F_t] = E[r_{t+1} | F_t]/σ_t = 0 for any σ_t, including under the
+   leverage effect (asymmetric variance response changes second moments, not the conditional mean).
+   Note the sign-flip null does *not* preserve the leverage effect, but it does not need to for a
+   test of the conditional mean.
+2. *Volatility feedback* (Campbell & Hentschel 1992; French, Schwert & Stambaugh 1987): a positive
+   vol shock raises required returns, so prices fall now and expected returns rise afterwards.
+   In this model the "reversal" is a time-varying risk premium, not liquidity provision.
+   Distinguishing predictions: (a) rebound size scales with the *increase* in σ (Δlog σ_t), not with
+   |u_t| per se; (b) it is a market-factor phenomenon — present in BTC and in alts' beta component,
+   absent in BTC-residual returns; (c) it should appear after down-moves only (the leverage effect
+   makes down-moves the vol-raising ones), which matches E010.
+3. *Inventory absorption by spot liquidity providers* (Grossman–Miller): predicts rebound scales
+   with volume/depth imbalance and is faster (minutes) — testable with aggTrades.
