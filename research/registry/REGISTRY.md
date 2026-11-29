@@ -500,3 +500,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   diff t 1.43; H002 ON slope 0.134 (t 3.43) vs OFF 0.050 (t 1.88). Effects concentrated in the ON regime.
 * **H020 validation: INCONCLUSIVE overall** (1/3 core). Effect-level: H007 ON +455 bp (t 2.75) vs OFF −67;
   H016 ON +113 (t 3.19) vs OFF −18; H004 and H002 fail.
+
+## H021 — Regime-gated strategies (registered 2026-11-30, before any holdout read)
+
+* **Specs (frozen):** H021a = E018 (H007-S beta-neutral perp book) with target weights multiplied by the
+  E034 regime flag (LEV ≥ 15%/yr); H021b = E009 tail variant (H016 funding book, ranks 41–150) gated the
+  same way. Costs and execution unchanged from E018/E009.
+* **Provenance warning:** the gating idea was conceived after the H020 validation results, so 2020–24
+  numbers are descriptive only: H021a SR 1.45 (2020–22) / 1.56 (2023–24); H021b SR 1.63 / 1.23.
+* **Holdout (2025-01..2026-10), single run each:** success if base net SR ≥ 0.5, pessimistic net SR ≥ 0,
+  and net return > 0. INCONCLUSIVE if the holdout has < 60 regime-ON days. Falsified if base net SR ≤ 0.
+* **Holdout caveats recorded:** H007 coins' 2025–26 monthly returns were seen in aggregate via H018 (HO7);
+  the funding family holdout was used for BTC/ETH carry (HO5) and listing events (HO6), not for tail
+  cross-sectional funding.

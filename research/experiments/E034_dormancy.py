@@ -30,13 +30,16 @@ WIN = {"discovery": (pd.Timestamp("2020-01-08", tz="UTC"), DISCOVERY_END),
        "validation": (DISCOVERY_END, HOLDOUT_START)}
 
 
-def regime():
+def regime(include_holdout=False):
+    from src.data.store import HOLD
     f7 = {}
     for p in PROC.glob("um_*_funding.parquet"):
         s = p.name.split("_")[1]
         if s not in ORIGINAL:
             continue
         f = pd.read_parquet(p).funding_rate
+        if include_holdout and (HOLD / p.name).exists():
+            f = pd.concat([f, pd.read_parquet(HOLD / p.name).funding_rate])
         f.index = f.index.floor("h")
         d = f.groupby(f.index.ceil("1D")).sum()
         d = d.asfreq("1D", fill_value=0.0)

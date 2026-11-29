@@ -53,7 +53,7 @@ def perp_daily(include_holdout):
     return pd.DataFrame(px), pd.DataFrame(fu), first
 
 
-def run(partition="discovery", n_perm=100):
+def run(partition="discovery", n_perm=100, gate=False):
     ho = partition == "holdout"
     if ho:
         with LOG.open("a") as fh:
@@ -78,6 +78,10 @@ def run(partition="discovery", n_perm=100):
         hedge = -(w * beta[cols].reindex_like(w).fillna(1.0)).sum(axis=1)
         W = w.reindex(columns=PX.columns, fill_value=0.0)
         W["BTCUSDT"] = W["BTCUSDT"] + hedge
+        if gate:  # H021: trade only on leverage-regime ON days (E034 regime, LEV >= 15%/yr)
+            from research.experiments.E034_dormancy import regime
+            on = (regime(include_holdout=ho) >= 0.15).astype(float).reindex(W.index).fillna(0.0)
+            W = W.mul(on, axis=0)
         return W
 
     def book(sig):
@@ -139,9 +143,9 @@ def run(partition="discovery", n_perm=100):
     ax.set_yscale("log")
     ax.legend(fontsize=7)
     ax.set_title(f"E018 X-sectional residual momentum, beta-neutral perp book — {partition}")
-    fig.savefig(ROOT / f"figures/E018_xsmom_{partition}.png")
-    (ROOT / f"research/experiments/E018_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
+    fig.savefig(ROOT / f"figures/E018{'_gated' if gate else ''}_xsmom_{partition}.png")
+    (ROOT / f"research/experiments/E018{'_gated' if gate else ''}_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
 
 
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "discovery")
+    run(sys.argv[1] if len(sys.argv) > 1 else "discovery", gate=len(sys.argv) > 2 and sys.argv[2] == "gated")

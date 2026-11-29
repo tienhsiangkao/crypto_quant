@@ -52,7 +52,7 @@ def load_hourly(include_holdout, symbols="original"):
     return px, qv, fu, first
 
 
-def run(partition="discovery", n_perm=200, variant="top40"):
+def run(partition="discovery", n_perm=200, variant="top40", gate=False):
     ho = partition == "holdout"
     if ho:
         with LOG.open("a") as fh:
@@ -80,6 +80,10 @@ def run(partition="discovery", n_perm=200, variant="top40"):
         rc = sig.where(inU).rank(axis=1, pct=True).sub(0.5)
         rc = rc.sub(rc.mean(axis=1), axis=0)
         w = -rc.div(rc.abs().sum(axis=1), axis=0)
+        if gate:  # H021: trade only on leverage-regime ON days
+            from research.experiments.E034_dormancy import regime
+            on = (regime(include_holdout=ho) >= 0.15).astype(float).reindex(w.index).fillna(0.0)
+            w = w.mul(on, axis=0)
         return w.fillna(0.0)
 
     def book(sig):
@@ -142,10 +146,10 @@ def run(partition="discovery", n_perm=200, variant="top40"):
     ax.set_yscale("log")
     ax.set_title(f"E009 cross-sectional funding book — {partition}")
     ax.legend(fontsize=7)
-    fig.savefig(ROOT / f"figures/E009{"" if variant == "top40" else "_" + variant}_funding_xs_{partition}.png")
-    (ROOT / f"research/experiments/E009{"" if variant == "top40" else "_" + variant}_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
+    fig.savefig(ROOT / f"figures/E009{"" if variant == "top40" else "_" + variant}{"_gated" if gate else ""}_funding_xs_{partition}.png")
+    (ROOT / f"research/experiments/E009{"" if variant == "top40" else "_" + variant}{"_gated" if gate else ""}_{partition}_results.json").write_text(json.dumps(res, indent=1, default=float))
     return res
 
 
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "discovery", variant=sys.argv[2] if len(sys.argv) > 2 else "top40")
+    run(sys.argv[1] if len(sys.argv) > 1 else "discovery", variant=sys.argv[2] if len(sys.argv) > 2 else "top40", gate=len(sys.argv) > 3 and sys.argv[3] == "gated")
