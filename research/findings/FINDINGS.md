@@ -134,3 +134,56 @@ experiment IDs (`research/experiments/E0xx_*`) and figures (`figures/E0xx_*`).
 3. Statistical replication ≠ economic value. Two strategies (TSMOM, funding book) passed
    validation and failed later: their gross edges were real but thin relative to turnover
    costs, and dependent on regime (bull trends; leverage booms).
+
+---
+
+# Session 2 (2026-11-29, continued)
+
+## F006 — Liquidation overshoot does not explain the H003 reversal (H005) — REJECTED
+* BTC/ETH (E011/E011b) and 22 perps (E012): reversal after high-vol down-moves is *not* concentrated
+  in hours with sharp OI declines (22-perp alts-only diff −0.05σ, p 0.24–0.33). Aggressive taker flow
+  beyond the move predicts slightly more continuation (informed flow), not overshoot.
+* H003 itself is robust to the vol estimator (E013: 15 variants, D ∈ [0.034, 0.054]) and replicates
+  cross-sectionally in 22 perps (E012 T3: −0.031, CI [−0.058, −0.006]).
+
+## F007 — "Short-squeeze fade" was two crash days (H006) — REJECTED
+* Shorting high-vol up-moves with sharp OI drops: mean +40 bp net, median −0.1 bp, hit rate 50%;
+  LUNA (2022-05-11) and FTX (2022-11-08) days produce > 100% of P&L; ex-those two days ≈ −11,500 bp.
+* Lesson: report the median trade and the top-day share for every event strategy.
+
+## F008 — BTC/ETH cash-and-carry: a real premium, compressing toward the risk-free rate (C001-S)
+* Net 16.0% (2020–22) → 10.3% (2023–24) → 3.8% (2025-01..2026-10); weekly Sharpe 4–8, drawdowns
+  < 2%. Excess over T-bills ≈ 15% → 5% → ≈ 0. Selecting high-funding alts adds cost and basis risk
+  and was worse (9.9% vs 16.0% in discovery); a simple funding filter was also worse.
+* Interpretation: the price of leverage paid by long-biased perp traders has been competed down by
+  growth in delta-neutral basis capital. Still the cleanest risk premium found, but at ≈ risk-free.
+* Unmodeled risks: exchange default, collateral on the short leg, stablecoin de-peg.
+
+## F009 — Cross-sectional residual momentum: strong 2018–2021, gone 2023–24 (H007, H007-S)
+* 80-cell surface all positive in discovery (no 1-week reversal unlike equities); composite slope
+  212 bp/7d (t 3.3), robust to winsorizing, delay, coin exclusion. Beta-neutral perp book: SR 1.50.
+* Validation: slope 24 bp (t 0.47), book SR 0.07. 2022 already ≈ 0 in discovery.
+
+## F010 — Numerical incident: numexpr + numpy 2.4 silently miscomputes large pandas ops
+* pandas routes arithmetic on ≥ 1M-element frames to numexpr (16 threads); in this environment that
+  returned wrong values ~1 in a few hundred operations, varying by process (E014 basis leg −79% vs −1%).
+* Fixed globally (`src/__init__.py`), guarded by `tests/test_numerics.py`. Audit: all 2,067 recorded
+  values of E001/E005/E006/E008/E009 reproduce exactly (their arrays were below the threshold).
+* New rule: results entering the registry must reproduce in two fresh processes.
+
+## Synthesis after session 2 — the 2022 regime break
+
+| Effect | 2018/20–2021 | 2022 | 2023–24 | 2025–26 |
+|---|---|---|---|---|
+| 24h echo ρ (H001) | −0.03 | −0.02 | −0.02 | +0.01 |
+| TSMOM strategy SR (H002-S1) | 2.0 / 0.0 | 0.4–0.8 | 1.1 | −0.2 |
+| Funding X-section book SR (H004-S1) | 2.8 / 2.5 | −0.2 | −0.5 | — |
+| X-sectional momentum book SR (H007-S) | 2.8 / 1.6 | −0.2 | 0.07 | — |
+| BTC/ETH carry excess over T-bills | ~13–32% | ~1% | ~5% | ~0% |
+| Vol-regime sign switch D (H003) | 0.05 | 0.03 | 0.03 | 0.03 |
+
+Every *unconditional* return predictor and every premium with a simple harvesting rule decayed
+after the 2020–21 retail/leverage boom; the only stable regularity is *conditional* (H003) and is
+small. Working theory (M1): crypto inefficiency on Binance majors was a capital-scarcity phenomenon
+that closed as arbitrage capital arrived; if true, it should survive where capital is still thin —
+tested next on the long tail (H008).
