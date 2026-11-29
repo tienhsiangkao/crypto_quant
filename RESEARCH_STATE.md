@@ -40,7 +40,11 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | **H011** | **Multi-venue first-shortability + placebo** | FIRST −10.6% (t −2.1); placebo +8.5% (n 6) | **placebo +1.9% (n 29) vs FIRST −5.7% (t −2.1): mechanism PASS**; high run-up −10.4% (t −1.58) | spent (family) | **Mechanism confirmed; effect-size inconclusive** |
 | H011-S | Tail-controlled first-shortability short | 24 configs, best mean R +0.07 (t 1.24) | — | — | Rejected at discovery (squeeze path risk) |
 | H012-S | Squeeze-hedged pair (short event, long pumped basket) | +42.5%/ev (t 2.6) but = 2021 basket drift | +4.5% (t 0.59), worst −65% | — | Failed (predicted) |
-| M1 | Inefficiency ∝ 1/arb capital | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
+| H013 | Temporary impact share rises in high vol (H003 mechanism) | Δτ −0.007 | Δτ −0.022 (t −1.74) | — | Falsified |
+| H015 | Volatility feedback premium | b_v t 0.82 | b_v +0.043 (t 2.25), both signs | — | Replicated (tentative); does not explain H003 |
+| H016 | Funding crowding in tail perps (41–150) | +61 bp/3d (t 2.7), SR 1.07 | +5 bp (t 0.4), SR −0.64 | — | Not replicated |
+| H014 | Trade-size heterogeneity of impact | pending aggTrades | — | — | Registered, E028 ready |
+| M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
 Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry).
 
