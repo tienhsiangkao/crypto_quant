@@ -131,3 +131,40 @@ with the decline in effect size; no re-specification is allowed on the holdout a
   Pending cross-sectional replication on 20 alt perps (E012) before closing the family.
 * **Exploratory by-product (not a registered hypothesis):** high-vol *up*-moves with extreme OI drop
   (short squeezes, n = 124) reverted −0.22σ over 4h. Selected from ~40 cells.
+
+---
+
+## H006 — Short-squeeze fade (exploratory from E011b; tested E012 T2, E015) — REJECTED at discovery (2026-11-29)
+
+* Event: perp hour with u > 1, high-vol regime, dOI_z < −2; short one bar later, cover 3h later.
+* E012 alts-only pre-stated test: −0.25σ (4h) vs −0.08σ, day-clustered p = 0.17.
+* E015 economics (22 perps, 2020-10..2022-12, base costs): mean net +40 bp, **median −0.1 bp**,
+  hit rate 50%. Total +23,269 bp of which **2022-05-11 (LUNA) +23,187 and 2022-11-08 (FTX)
+  +11,541**; ex-these two days the strategy loses ≈ −11,500 bp. Top-10 days = 208% of P&L.
+* Verdict: the apparent edge is two crash days. No validation spent.
+
+## H005 update (E012, 22 perps): liquidation leg again unsupported (alts-only p 0.24–0.33). CLOSED.
+## H003 cross-sectional replication (E012 T3, discovery): u×highvol = −0.031, 95% CI [−0.058, −0.006].
+
+---
+
+## C001-S — BTC/ETH cash-and-carry funding harvest (registered 2026-11-29)
+
+* **Nature:** risk premium / structural carry, not a mispricing. Long spot, short USD-M perp,
+  50/50 BTC and ETH, always on, entered once (spec: `E014_cash_and_carry.py`, variant
+  `majors_always`; costs BTC/ETH spot 8 bp + perp 5.5 bp per side; actual funding; forced exit if
+  a leg stops trading; numerics fix of commit 0829e01).
+* **Economic mechanism:** leverage-constrained / retail demand for long exposure via perps pays a
+  funding premium to whoever supplies the short side (funding ≈ price of leverage). Persists while
+  that demand exceeds arbitrage capital; compresses when carry capital grows or demand falls.
+* **Discovery (2020-03..2022-12):** net 16.0%/yr, funding 18.1%, basis ≈ 0, weekly SR ≈ 4.4,
+  maxDD −0.8%; 2022 only +2.5% (bear-market funding near zero/negative).
+  Variant with funding filter (`majors_filtered`, enter f7 ≥ 0.05%, exit f7 < 0): 15.1% — worse.
+* **Success (validation 2023–2024):** net ≥ 5.0%/yr (≈ the USD risk-free rate in 2023–24, i.e.
+  positive excess return), weekly Sharpe ≥ 1.0 *of the raw P&L*, maxDD > −10%.
+  **Falsified if** net < 2%/yr (clearly below risk-free).
+* **Holdout:** single run of the identical spec if validation succeeds; same thresholds except the
+  risk-free hurdle is 4.0%/yr for 2025–26.
+* **Known non-modeled risks:** exchange counterparty (cf. FTX 2022), collateral/margin on the
+  short leg during rallies (capital efficiency ≈ 1/(1+margin)), stablecoin de-peg, funding-rate
+  regime change (e.g. fee/formula changes). These are not in the backtest.
