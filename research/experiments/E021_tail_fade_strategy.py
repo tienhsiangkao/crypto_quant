@@ -5,6 +5,8 @@ Spec (fixed 2026-11-29 BEFORE the tail perp data was downloaded or any P&L seen)
   signal    H007 composite S on BTC-residual spot returns (E017/E020), ranked within that universe
   short     coins in the top decile of S that have a tradable perp (perp listed >= 30 days, priced at
             01:00 UTC); equal weight, gross short notional = 1
+  integrity (amendment v2, 2026-11-29, before any output) shortable only if |log(perp/(scale*spot))| < 10%
+            at d (scale 1e3/1e6 for 1000x contracts) — excludes delisting dislocations / token mismatches
   hedge     long BTC perp, notional = sum_i |w_i| * beta_i (beta: trailing-60d BTC beta, floored at 0)
   holding   staggered 7 days: book_d = mean(target_d .. target_{d-6})
   execution 01:00 UTC perp close (1h after signal), taker; costs per side: tail 15/30/60 bp
@@ -73,7 +75,11 @@ def run(partition="discovery", n_perm=100):
     F = pd.DataFrame({c: FU[MAP[c]] if MAP[c] in FU else 0.0 for c in P.columns}, index=days)
     age = pd.DataFrame({c: (days - first[MAP[c]]).days for c in P.columns}, index=days)
     cols = list(P.columns)
-    trad = U[cols] & P.notna() & (age >= 30)
+    # integrity (amendment v2, before any output): perp must track its spot coin on day d
+    spot_px = X["P"][cols]
+    scale = pd.Series({c: (1e6 if MAP[c].startswith("1000000") else 1e3 if MAP[c].startswith("1000") and not c.startswith("1000") else 1.0) for c in cols})
+    basis_ok = (np.log(P / spot_px.mul(scale, axis=1)).abs() < 0.10)
+    trad = U[cols] & P.notna() & (age >= 30) & basis_ok
     btc = PX["BTCUSDT"]
     ret = (P.shift(-1) / P - 1)
     btc_ret = (btc.shift(-1) / btc - 1)

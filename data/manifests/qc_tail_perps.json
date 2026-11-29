@@ -1,0 +1,6734 @@
+[
+ {
+  "symbol": "0GUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9825,
+  "dup": 0,
+  "first": "2025-09-17 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "0GUSDT",
+  "rows": 3808,
+  "first": "2025-09-17 16:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1000BONKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25786,
+  "dup": 0,
+  "first": "2023-11-22 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000BONKUSDT",
+  "rows": 6445,
+  "first": "2023-11-22 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1000BTTCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 1807,
+  "dup": 0,
+  "first": "2022-01-26 03:00:00+00:00",
+  "last": "2022-04-11 09:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000BTTCUSDT",
+  "rows": 235,
+  "first": "2022-01-26 08:00:00.001000+00:00",
+  "last": "2022-04-14 08:00:00+00:00"
+ },
+ {
+  "symbol": "1000CATUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17772,
+  "dup": 0,
+  "first": "2024-10-21 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000CATUSDT",
+  "rows": 4441,
+  "first": "2024-10-21 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1000CHEEMSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16933,
+  "dup": 0,
+  "first": "2024-11-25 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "1000CHEEMSUSDT",
+  "rows": 4232,
+  "first": "2024-11-25 12:00:00.008000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1000FLOKIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30584,
+  "dup": 0,
+  "first": "2023-05-06 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000FLOKIUSDT",
+  "rows": 3823,
+  "first": "2023-05-06 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "1000LUNCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 36323,
+  "dup": 0,
+  "first": "2022-09-09 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000LUNCUSDT",
+  "rows": 4540,
+  "first": "2022-09-09 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "1000PEPEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30608,
+  "dup": 0,
+  "first": "2023-05-05 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000PEPEUSDT",
+  "rows": 3826,
+  "first": "2023-05-05 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "1000SATSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25306,
+  "dup": 0,
+  "first": "2023-12-12 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000SATSUSDT",
+  "rows": 6325,
+  "first": "2023-12-12 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1000SHIBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48007,
+  "dup": 0,
+  "first": "2021-05-10 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000SHIBUSDT",
+  "rows": 6001,
+  "first": "2021-05-10 16:00:00.013000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "1000XECUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 44901,
+  "dup": 0,
+  "first": "2021-09-17 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1000XECUSDT",
+  "rows": 6116,
+  "first": "2021-09-17 08:00:00.047000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "1MBABYDOGEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18613,
+  "dup": 0,
+  "first": "2024-09-16 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "1MBABYDOGEUSDT",
+  "rows": 4652,
+  "first": "2024-09-16 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "2ZUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9468,
+  "dup": 0,
+  "first": "2025-10-02 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "2ZUSDT",
+  "rows": 2367,
+  "first": "2025-10-02 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "A2ZUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11008,
+  "dup": 0,
+  "first": "2025-07-30 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 5318
+ },
+ {
+  "symbol": "A2ZUSDT",
+  "rows": 1423,
+  "first": "2025-07-30 08:00:00+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "ACEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25166,
+  "dup": 0,
+  "first": "2023-12-18 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ACEUSDT",
+  "rows": 6547,
+  "first": "2023-12-18 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ACHUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32338,
+  "dup": 0,
+  "first": "2023-02-22 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ACHUSDT",
+  "rows": 4043,
+  "first": "2023-02-22 08:00:00.010000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "ACTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17268,
+  "dup": 0,
+  "first": "2024-11-11 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ACTUSDT",
+  "rows": 4315,
+  "first": "2024-11-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ACXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16665,
+  "dup": 0,
+  "first": "2024-12-06 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2055
+ },
+ {
+  "symbol": "ACXUSDT",
+  "rows": 3652,
+  "first": "2024-12-06 16:00:00+00:00",
+  "last": "2026-08-07 08:00:00+00:00"
+ },
+ {
+  "symbol": "AERGOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15793,
+  "dup": 0,
+  "first": "2024-09-10 12:00:00+00:00",
+  "last": "2026-06-30 23:00:00+00:00",
+  "missing": 11,
+  "bad_ohlc": 0,
+  "zero_vol": 471
+ },
+ {
+  "symbol": "AERGOUSDT",
+  "rows": 4002,
+  "first": "2024-09-10 16:00:00+00:00",
+  "last": "2026-06-30 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AEROUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16714,
+  "dup": 0,
+  "first": "2024-12-04 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AEROUSDT",
+  "rows": 4177,
+  "first": "2024-12-04 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AEVOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23099,
+  "dup": 0,
+  "first": "2024-03-13 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "AEVOUSDT",
+  "rows": 5773,
+  "first": "2024-03-13 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AGIXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32482,
+  "dup": 0,
+  "first": "2023-02-16 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 20606
+ },
+ {
+  "symbol": "AGIXUSDT",
+  "rows": 2565,
+  "first": "2023-02-15 16:00:00.005000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AGLDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28582,
+  "dup": 0,
+  "first": "2023-07-29 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "AGLDUSDT",
+  "rows": 3574,
+  "first": "2023-07-28 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "AIGENSYNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 4450,
+  "dup": 0,
+  "first": "2026-04-29 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AIGENSYNUSDT",
+  "rows": 1111,
+  "first": "2026-04-29 16:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24660,
+  "dup": 0,
+  "first": "2024-01-08 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4478
+ },
+ {
+  "symbol": "AIUSDT",
+  "rows": 5045,
+  "first": "2024-01-08 16:00:00+00:00",
+  "last": "2026-04-28 08:00:00+00:00"
+ },
+ {
+  "symbol": "AIXBTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16326,
+  "dup": 0,
+  "first": "2024-12-20 18:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AIXBTUSDT",
+  "rows": 4080,
+  "first": "2024-12-20 20:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AKROUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11835,
+  "dup": 0,
+  "first": "2021-01-19 07:00:00+00:00",
+  "last": "2022-05-27 09:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3
+ },
+ {
+  "symbol": "AKROUSDT",
+  "rows": 1480,
+  "first": "2021-01-19 08:00:00.005000+00:00",
+  "last": "2022-05-27 08:00:00.008000+00:00"
+ },
+ {
+  "symbol": "ALICEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49341,
+  "dup": 0,
+  "first": "2021-03-16 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ALICEUSDT",
+  "rows": 6966,
+  "first": "2021-03-15 16:00:00.030000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ALLOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8506,
+  "dup": 0,
+  "first": "2025-11-11 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ALLOUSDT",
+  "rows": 2126,
+  "first": "2025-11-11 12:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ALPACAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19214,
+  "dup": 0,
+  "first": "2024-08-22 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13191
+ },
+ {
+  "symbol": "ALPACAUSDT",
+  "rows": 2801,
+  "first": "2024-08-22 12:00:00.001000+00:00",
+  "last": "2025-06-19 09:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ALPHAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52049,
+  "dup": 0,
+  "first": "2020-11-23 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 9687
+ },
+ {
+  "symbol": "ALPHAUSDT",
+  "rows": 5296,
+  "first": "2020-11-23 08:00:00+00:00",
+  "last": "2025-09-23 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "ALPINEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13047,
+  "dup": 0,
+  "first": "2025-05-06 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ALPINEUSDT",
+  "rows": 3260,
+  "first": "2025-05-06 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ALTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24250,
+  "dup": 0,
+  "first": "2024-01-25 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ALTUSDT",
+  "rows": 6061,
+  "first": "2024-01-25 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AMBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31476,
+  "dup": 0,
+  "first": "2023-03-30 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 14824
+ },
+ {
+  "symbol": "AMBUSDT",
+  "rows": 4285,
+  "first": "2023-03-30 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ANCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 1588,
+  "dup": 0,
+  "first": "2022-03-08 03:00:00+00:00",
+  "last": "2022-05-13 06:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2
+ },
+ {
+  "symbol": "ANCUSDT",
+  "rows": 198,
+  "first": "2022-03-08 08:00:00.002000+00:00",
+  "last": "2022-05-13 00:00:00.014000+00:00"
+ },
+ {
+  "symbol": "ANIMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15511,
+  "dup": 0,
+  "first": "2025-01-23 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ANIMEUSDT",
+  "rows": 4156,
+  "first": "2025-01-23 20:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ANKRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 50513,
+  "dup": 0,
+  "first": "2021-01-26 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ANKRUSDT",
+  "rows": 7030,
+  "first": "2021-01-25 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ANTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 21196,
+  "dup": 0,
+  "first": "2021-12-27 04:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1367
+ },
+ {
+  "symbol": "ANTUSDT",
+  "rows": 2805,
+  "first": "2021-12-27 08:00:00.005000+00:00",
+  "last": "2024-07-19 00:00:00+00:00"
+ },
+ {
+  "symbol": "APEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 40545,
+  "dup": 0,
+  "first": "2022-03-17 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "APEUSDT",
+  "rows": 5068,
+  "first": "2022-03-17 16:00:00.004000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "API3USDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 41109,
+  "dup": 0,
+  "first": "2022-02-22 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "API3USDT",
+  "rows": 9075,
+  "first": "2022-02-21 16:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ARKMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28606,
+  "dup": 0,
+  "first": "2023-07-28 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ARKMUSDT",
+  "rows": 3577,
+  "first": "2023-07-27 16:00:00.001000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "ARKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 27320,
+  "dup": 0,
+  "first": "2023-09-19 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ARKUSDT",
+  "rows": 5546,
+  "first": "2023-09-19 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ARPAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 44133,
+  "dup": 0,
+  "first": "2021-10-19 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ARPAUSDT",
+  "rows": 5516,
+  "first": "2021-10-19 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "ASRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13047,
+  "dup": 0,
+  "first": "2025-05-06 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ASRUSDT",
+  "rows": 3260,
+  "first": "2025-05-06 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ASTERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9780,
+  "dup": 0,
+  "first": "2025-09-19 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ASTERUSDT",
+  "rows": 2444,
+  "first": "2025-09-19 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ASTRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32542,
+  "dup": 0,
+  "first": "2023-02-14 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ASTRUSDT",
+  "rows": 4070,
+  "first": "2023-02-13 08:00:00.008000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "ATAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45309,
+  "dup": 0,
+  "first": "2021-08-31 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3975
+ },
+ {
+  "symbol": "ATAUSDT",
+  "rows": 5170,
+  "first": "2021-08-30 08:00:00.008000+00:00",
+  "last": "2026-05-19 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "ATUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8821,
+  "dup": 0,
+  "first": "2025-10-29 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ATUSDT",
+  "rows": 2204,
+  "first": "2025-10-29 12:00:00.011000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AUCTIONUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25235,
+  "dup": 0,
+  "first": "2023-12-15 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "AUCTIONUSDT",
+  "rows": 6369,
+  "first": "2023-12-15 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AUDIOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24317,
+  "dup": 0,
+  "first": "2021-08-19 03:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 286
+ },
+ {
+  "symbol": "AUDIOUSDT",
+  "rows": 3195,
+  "first": "2021-08-19 08:00:00.014000+00:00",
+  "last": "2024-07-19 00:00:00+00:00"
+ },
+ {
+  "symbol": "AUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12520,
+  "dup": 0,
+  "first": "2025-05-28 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AUSDT",
+  "rows": 3129,
+  "first": "2025-05-28 08:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AVAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16499,
+  "dup": 0,
+  "first": "2024-12-13 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AVAUSDT",
+  "rows": 4123,
+  "first": "2024-12-13 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AVNTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10017,
+  "dup": 0,
+  "first": "2025-09-09 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AVNTUSDT",
+  "rows": 2503,
+  "first": "2025-09-09 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AWEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12688,
+  "dup": 0,
+  "first": "2025-05-21 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "AWEUSDT",
+  "rows": 3171,
+  "first": "2025-05-21 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "AXLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23385,
+  "dup": 0,
+  "first": "2024-03-01 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "AXLUSDT",
+  "rows": 6535,
+  "first": "2024-03-01 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BABYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13787,
+  "dup": 0,
+  "first": "2025-04-05 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BABYUSDT",
+  "rows": 3493,
+  "first": "2025-04-05 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BADGERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26100,
+  "dup": 0,
+  "first": "2023-11-09 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13575
+ },
+ {
+  "symbol": "BADGERUSDT",
+  "rows": 3528,
+  "first": "2023-11-09 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BAKEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 47801,
+  "dup": 0,
+  "first": "2021-05-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 9448
+ },
+ {
+  "symbol": "BAKEUSDT",
+  "rows": 4795,
+  "first": "2021-05-19 08:00:00.003000+00:00",
+  "last": "2025-10-03 08:00:00.006000+00:00"
+ },
+ {
+  "symbol": "BALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 54041,
+  "dup": 0,
+  "first": "2020-09-01 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13575
+ },
+ {
+  "symbol": "BALUSDT",
+  "rows": 5257,
+  "first": "2020-09-01 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BANANAS31USDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14127,
+  "dup": 0,
+  "first": "2025-03-22 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BANANAS31USDT",
+  "rows": 3536,
+  "first": "2025-03-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BANANAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19390,
+  "dup": 0,
+  "first": "2024-08-15 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BANANAUSDT",
+  "rows": 5001,
+  "first": "2024-08-14 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BANDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 54857,
+  "dup": 0,
+  "first": "2020-07-29 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BANDUSDT",
+  "rows": 6857,
+  "first": "2020-07-29 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "BANKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13470,
+  "dup": 0,
+  "first": "2025-04-18 18:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BANKUSDT",
+  "rows": 3469,
+  "first": "2025-04-18 20:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BARDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9805,
+  "dup": 0,
+  "first": "2025-09-18 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BARDUSDT",
+  "rows": 3102,
+  "first": "2025-09-18 08:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 21636,
+  "dup": 0,
+  "first": "2024-05-13 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BBUSDT",
+  "rows": 5407,
+  "first": "2024-05-13 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BEAMXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25907,
+  "dup": 0,
+  "first": "2023-11-17 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BEAMXUSDT",
+  "rows": 6476,
+  "first": "2023-11-17 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BELUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52169,
+  "dup": 0,
+  "first": "2020-11-18 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BELUSDT",
+  "rows": 6521,
+  "first": "2020-11-18 08:00:00.006000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "BERAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15177,
+  "dup": 0,
+  "first": "2025-02-06 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BERAUSDT",
+  "rows": 3793,
+  "first": "2025-02-06 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BICOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 27108,
+  "dup": 0,
+  "first": "2023-09-28 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BICOUSDT",
+  "rows": 3389,
+  "first": "2023-09-28 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "BIGTIMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26770,
+  "dup": 0,
+  "first": "2023-10-12 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BIGTIMEUSDT",
+  "rows": 6691,
+  "first": "2023-10-12 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BIOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15996,
+  "dup": 0,
+  "first": "2025-01-03 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BIOUSDT",
+  "rows": 4809,
+  "first": "2025-01-03 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BLURUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30780,
+  "dup": 0,
+  "first": "2023-04-28 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BLURUSDT",
+  "rows": 4533,
+  "first": "2023-04-27 16:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BLZUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53657,
+  "dup": 0,
+  "first": "2020-09-17 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16265
+ },
+ {
+  "symbol": "BLZUSDT",
+  "rows": 7133,
+  "first": "2020-09-16 16:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BMTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14243,
+  "dup": 0,
+  "first": "2025-03-17 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BMTUSDT",
+  "rows": 3661,
+  "first": "2025-03-17 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BNTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28284,
+  "dup": 0,
+  "first": "2023-08-10 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BNTUSDT",
+  "rows": 3889,
+  "first": "2021-01-01 00:00:00.002000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "BNXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 39559,
+  "dup": 0,
+  "first": "2022-04-01 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 638,
+  "bad_ohlc": 0,
+  "zero_vol": 14247
+ },
+ {
+  "symbol": "BNXUSDT",
+  "rows": 2998,
+  "first": "2023-02-01 00:00:00.013000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BOMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23028,
+  "dup": 0,
+  "first": "2024-03-16 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BOMEUSDT",
+  "rows": 5757,
+  "first": "2024-03-16 00:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BONDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26698,
+  "dup": 0,
+  "first": "2023-10-15 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16432
+ },
+ {
+  "symbol": "BONDUSDT",
+  "rows": 3677,
+  "first": "2023-10-15 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BREVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 7334,
+  "dup": 0,
+  "first": "2025-12-30 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BREVUSDT",
+  "rows": 1832,
+  "first": "2025-12-30 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BROCCOLI714USDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14151,
+  "dup": 0,
+  "first": "2025-03-21 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "BROCCOLI714USDT",
+  "rows": 3572,
+  "first": "2025-03-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "BSWUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18882,
+  "dup": 0,
+  "first": "2024-09-05 06:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 9880
+ },
+ {
+  "symbol": "BSWUSDT",
+  "rows": 2251,
+  "first": "2024-09-05 08:00:00+00:00",
+  "last": "2025-09-15 08:00:00.002000+00:00"
+ },
+ {
+  "symbol": "BTCSTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 46673,
+  "dup": 0,
+  "first": "2021-03-04 07:00:00+00:00",
+  "last": "2026-06-30 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 46486
+ },
+ {
+  "symbol": "BTCSTUSDT",
+  "rows": 5631,
+  "first": "2021-03-04 08:00:00.015000+00:00",
+  "last": "2026-06-30 16:00:00.005000+00:00"
+ },
+ {
+  "symbol": "BTSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29089,
+  "dup": 0,
+  "first": "2021-02-01 07:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 15575
+ },
+ {
+  "symbol": "BTSUSDT",
+  "rows": 3874,
+  "first": "2021-02-01 08:00:00.014000+00:00",
+  "last": "2024-08-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "BZRXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11280,
+  "dup": 0,
+  "first": "2020-09-05 03:00:00+00:00",
+  "last": "2021-12-19 02:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "BZRXUSDT",
+  "rows": 1445,
+  "first": "2020-09-04 16:00:00.006000+00:00",
+  "last": "2021-12-30 00:00:00.003000+00:00"
+ },
+ {
+  "symbol": "C98USDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45477,
+  "dup": 0,
+  "first": "2021-08-24 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "C98USDT",
+  "rows": 5684,
+  "first": "2021-08-24 08:00:00.004000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CATIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18517,
+  "dup": 0,
+  "first": "2024-09-20 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CATIUSDT",
+  "rows": 4634,
+  "first": "2024-09-18 16:00:00.004000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CELOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 44661,
+  "dup": 0,
+  "first": "2021-09-27 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CELOUSDT",
+  "rows": 5582,
+  "first": "2021-09-27 08:00:00.001000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CELRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49025,
+  "dup": 0,
+  "first": "2021-03-29 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CELRUSDT",
+  "rows": 6128,
+  "first": "2021-03-29 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CETUSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17386,
+  "dup": 0,
+  "first": "2024-11-06 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "CETUSUSDT",
+  "rows": 4345,
+  "first": "2024-11-06 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CFGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 5507,
+  "dup": 0,
+  "first": "2026-03-16 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "CFGUSDT",
+  "rows": 1375,
+  "first": "2026-03-16 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CFXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32386,
+  "dup": 0,
+  "first": "2023-02-20 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CFXUSDT",
+  "rows": 4049,
+  "first": "2023-02-20 08:00:00.008000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CGPTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16325,
+  "dup": 0,
+  "first": "2024-12-20 19:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "CGPTUSDT",
+  "rows": 4080,
+  "first": "2024-12-20 20:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CHESSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19049,
+  "dup": 0,
+  "first": "2024-08-29 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 6423
+ },
+ {
+  "symbol": "CHESSUSDT",
+  "rows": 3157,
+  "first": "2024-08-29 08:00:00.001000+00:00",
+  "last": "2026-02-06 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "CHRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49433,
+  "dup": 0,
+  "first": "2021-03-12 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CHRUSDT",
+  "rows": 6179,
+  "first": "2021-03-12 08:00:00.005000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CKBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32196,
+  "dup": 0,
+  "first": "2023-02-28 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CKBUSDT",
+  "rows": 4025,
+  "first": "2023-02-28 08:00:00.018000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "COMBOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29940,
+  "dup": 0,
+  "first": "2023-06-02 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 14007
+ },
+ {
+  "symbol": "COMBOUSDT",
+  "rows": 2245,
+  "first": "2023-06-02 08:00:00.006000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "COOKIEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15901,
+  "dup": 0,
+  "first": "2025-01-07 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "COOKIEUSDT",
+  "rows": 3974,
+  "first": "2025-01-07 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "COSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18275,
+  "dup": 0,
+  "first": "2024-09-30 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3424
+ },
+ {
+  "symbol": "COSUSDT",
+  "rows": 3794,
+  "first": "2024-09-30 16:00:00+00:00",
+  "last": "2026-06-11 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "COTIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49481,
+  "dup": 0,
+  "first": "2021-03-10 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "COTIUSDT",
+  "rows": 7100,
+  "first": "2021-03-10 08:00:00.006000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "COWUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17387,
+  "dup": 0,
+  "first": "2024-11-06 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "COWUSDT",
+  "rows": 4345,
+  "first": "2024-11-06 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CTKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52135,
+  "dup": 0,
+  "first": "2020-11-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 10,
+  "bad_ohlc": 0,
+  "zero_vol": 9448
+ },
+ {
+  "symbol": "CTKUSDT",
+  "rows": 8166,
+  "first": "2020-11-19 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CTSIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 43965,
+  "dup": 0,
+  "first": "2021-10-26 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CTSIUSDT",
+  "rows": 5495,
+  "first": "2021-10-26 08:00:00.016000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "CVCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52329,
+  "dup": 0,
+  "first": "2020-11-11 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 8,
+  "bad_ohlc": 0,
+  "zero_vol": 21567
+ },
+ {
+  "symbol": "CVCUSDT",
+  "rows": 8684,
+  "first": "2020-11-11 08:00:00.009000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CVXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 36001,
+  "dup": 0,
+  "first": "2022-09-22 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 11,
+  "bad_ohlc": 0,
+  "zero_vol": 10430
+ },
+ {
+  "symbol": "CVXUSDT",
+  "rows": 5797,
+  "first": "2022-09-22 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "CYBERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28020,
+  "dup": 0,
+  "first": "2023-08-21 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "CYBERUSDT",
+  "rows": 6887,
+  "first": "2023-08-16 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DARUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 39525,
+  "dup": 0,
+  "first": "2022-04-29 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16191
+ },
+ {
+  "symbol": "DARUSDT",
+  "rows": 3442,
+  "first": "2022-04-29 08:00:00.016000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DEGOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16499,
+  "dup": 0,
+  "first": "2024-12-13 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4647
+ },
+ {
+  "symbol": "DEGOUSDT",
+  "rows": 2996,
+  "first": "2024-12-13 16:00:00.001000+00:00",
+  "last": "2026-04-21 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "DEXEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16237,
+  "dup": 0,
+  "first": "2024-12-24 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "DEXEUSDT",
+  "rows": 4363,
+  "first": "2024-12-24 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DFUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16093,
+  "dup": 0,
+  "first": "2024-12-30 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 6423
+ },
+ {
+  "symbol": "DFUSDT",
+  "rows": 2418,
+  "first": "2024-12-30 12:00:00+00:00",
+  "last": "2026-02-06 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "DGBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48477,
+  "dup": 0,
+  "first": "2021-04-21 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 22646
+ },
+ {
+  "symbol": "DGBUSDT",
+  "rows": 4563,
+  "first": "2021-04-20 16:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DIAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18228,
+  "dup": 0,
+  "first": "2024-10-02 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "DIAUSDT",
+  "rows": 4555,
+  "first": "2024-10-02 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DOGSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19116,
+  "dup": 0,
+  "first": "2024-08-26 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "DOGSUSDT",
+  "rows": 4777,
+  "first": "2024-08-26 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DOLOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13173,
+  "dup": 0,
+  "first": "2025-05-01 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "DOLOUSDT",
+  "rows": 3293,
+  "first": "2025-05-01 00:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DUSKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 42213,
+  "dup": 0,
+  "first": "2022-01-07 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "DUSKUSDT",
+  "rows": 6218,
+  "first": "2022-01-06 16:00:00.006000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "DYDXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45069,
+  "dup": 0,
+  "first": "2021-09-10 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "DYDXUSDT",
+  "rows": 5635,
+  "first": "2021-09-09 16:00:00.002000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "DYMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23945,
+  "dup": 0,
+  "first": "2024-02-07 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "DYMUSDT",
+  "rows": 5985,
+  "first": "2024-02-07 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "EDENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9517,
+  "dup": 0,
+  "first": "2025-09-30 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "EDENUSDT",
+  "rows": 2379,
+  "first": "2025-09-30 08:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "EDUUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30732,
+  "dup": 0,
+  "first": "2023-04-30 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "EDUUSDT",
+  "rows": 3847,
+  "first": "2023-04-28 16:00:00.006000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "EIGENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18258,
+  "dup": 0,
+  "first": "2024-10-01 06:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "EIGENUSDT",
+  "rows": 4563,
+  "first": "2024-10-01 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ENSOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9183,
+  "dup": 0,
+  "first": "2025-10-14 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ENSOUSDT",
+  "rows": 2436,
+  "first": "2025-10-14 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ENSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 43125,
+  "dup": 0,
+  "first": "2021-11-30 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ENSUSDT",
+  "rows": 5392,
+  "first": "2021-11-29 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "EPICUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14344,
+  "dup": 0,
+  "first": "2025-03-13 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 278
+ },
+ {
+  "symbol": "EPICUSDT",
+  "rows": 3560,
+  "first": "2025-03-13 08:00:00+00:00",
+  "last": "2026-10-20 08:00:00.005000+00:00"
+ },
+ {
+  "symbol": "ERAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11313,
+  "dup": 0,
+  "first": "2025-07-17 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ERAUSDT",
+  "rows": 3427,
+  "first": "2025-07-17 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ESPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 6328,
+  "dup": 0,
+  "first": "2026-02-10 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ESPUSDT",
+  "rows": 1752,
+  "first": "2026-02-10 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ETHFIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22977,
+  "dup": 0,
+  "first": "2024-03-18 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ETHFIUSDT",
+  "rows": 5743,
+  "first": "2024-03-18 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "EULUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9202,
+  "dup": 0,
+  "first": "2025-10-13 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "EULUSDT",
+  "rows": 2300,
+  "first": "2025-10-13 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FFUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9539,
+  "dup": 0,
+  "first": "2025-09-29 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "FFUSDT",
+  "rows": 2384,
+  "first": "2025-09-29 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FIDAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18540,
+  "dup": 0,
+  "first": "2024-09-19 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "FIDAUSDT",
+  "rows": 4674,
+  "first": "2024-09-19 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FIOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18517,
+  "dup": 0,
+  "first": "2024-09-20 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4792
+ },
+ {
+  "symbol": "FIOUSDT",
+  "rows": 3456,
+  "first": "2024-09-20 12:00:00+00:00",
+  "last": "2026-04-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "FISUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13313,
+  "dup": 0,
+  "first": "2025-04-25 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 7815
+ },
+ {
+  "symbol": "FISUSDT",
+  "rows": 1375,
+  "first": "2025-04-25 08:00:00.002000+00:00",
+  "last": "2025-12-10 08:00:00.002000+00:00"
+ },
+ {
+  "symbol": "FLMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53249,
+  "dup": 0,
+  "first": "2020-09-29 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 8272
+ },
+ {
+  "symbol": "FLMUSDT",
+  "rows": 8483,
+  "first": "2020-09-29 08:00:00+00:00",
+  "last": "2025-11-21 08:00:00+00:00"
+ },
+ {
+  "symbol": "FLUXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18929,
+  "dup": 0,
+  "first": "2024-09-03 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "FLUXUSDT",
+  "rows": 4731,
+  "first": "2024-09-03 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FOGOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 7066,
+  "dup": 0,
+  "first": "2026-01-10 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "FOGOUSDT",
+  "rows": 1765,
+  "first": "2026-01-10 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FORMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14200,
+  "dup": 0,
+  "first": "2025-03-19 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "FORMUSDT",
+  "rows": 3549,
+  "first": "2025-03-19 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "FORTHUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13720,
+  "dup": 0,
+  "first": "2025-04-08 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 5318
+ },
+ {
+  "symbol": "FORTHUSDT",
+  "rows": 2101,
+  "first": "2025-04-08 08:00:00+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "FRONTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8516,
+  "dup": 0,
+  "first": "2023-09-22 14:00:00+00:00",
+  "last": "2024-09-11 09:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 457
+ },
+ {
+  "symbol": "FRONTUSDT",
+  "rows": 3406,
+  "first": "2023-09-22 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "FUNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13912,
+  "dup": 0,
+  "first": "2025-03-31 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4790
+ },
+ {
+  "symbol": "FUNUSDT",
+  "rows": 2823,
+  "first": "2025-03-31 12:00:00+00:00",
+  "last": "2026-04-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "FXSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 33141,
+  "dup": 0,
+  "first": "2023-01-20 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 7168
+ },
+ {
+  "symbol": "FXSUSDT",
+  "rows": 3247,
+  "first": "2023-01-20 08:00:00+00:00",
+  "last": "2026-01-06 08:00:00+00:00"
+ },
+ {
+  "symbol": "GALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19601,
+  "dup": 0,
+  "first": "2022-05-05 14:00:00+00:00",
+  "last": "2024-07-30 06:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 453
+ },
+ {
+  "symbol": "GALUSDT",
+  "rows": 2499,
+  "first": "2022-05-05 16:00:00.005000+00:00",
+  "last": "2024-08-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "GASUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26470,
+  "dup": 0,
+  "first": "2023-10-25 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "GASUSDT",
+  "rows": 6655,
+  "first": "2023-10-24 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GHSTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18443,
+  "dup": 0,
+  "first": "2024-09-23 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 6424
+ },
+ {
+  "symbol": "GHSTUSDT",
+  "rows": 3005,
+  "first": "2024-09-23 16:00:00+00:00",
+  "last": "2026-02-06 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "GIGGLEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9303,
+  "dup": 0,
+  "first": "2025-10-09 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "GIGGLEUSDT",
+  "rows": 2325,
+  "first": "2025-10-09 12:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GLMRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 27167,
+  "dup": 0,
+  "first": "2023-09-26 01:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 21590
+ },
+ {
+  "symbol": "GLMRUSDT",
+  "rows": 1899,
+  "first": "2023-09-25 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GLMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23582,
+  "dup": 0,
+  "first": "2024-02-22 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "GLMUSDT",
+  "rows": 5895,
+  "first": "2024-02-22 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GMTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 40556,
+  "dup": 0,
+  "first": "2022-03-15 04:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 48,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "GMTUSDT",
+  "rows": 6052,
+  "first": "2022-03-14 16:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GMXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32458,
+  "dup": 0,
+  "first": "2023-02-17 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "GMXUSDT",
+  "rows": 4058,
+  "first": "2023-02-17 08:00:00.016000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "GTCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 47133,
+  "dup": 0,
+  "first": "2021-06-11 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "GTCUSDT",
+  "rows": 5991,
+  "first": "2021-06-11 08:00:00.007000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "GUNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13907,
+  "dup": 0,
+  "first": "2025-03-31 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "GUNUSDT",
+  "rows": 3475,
+  "first": "2025-03-31 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HAEDALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13173,
+  "dup": 0,
+  "first": "2025-05-01 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HAEDALUSDT",
+  "rows": 3293,
+  "first": "2025-05-01 00:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HEIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15015,
+  "dup": 0,
+  "first": "2025-02-13 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HEIUSDT",
+  "rows": 3766,
+  "first": "2025-02-13 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HEMIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10292,
+  "dup": 0,
+  "first": "2025-08-29 04:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HEMIUSDT",
+  "rows": 2574,
+  "first": "2025-08-28 20:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HFTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31308,
+  "dup": 0,
+  "first": "2023-04-06 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2055
+ },
+ {
+  "symbol": "HFTUSDT",
+  "rows": 3667,
+  "first": "2023-04-05 16:00:00.004000+00:00",
+  "last": "2026-08-07 08:00:00+00:00"
+ },
+ {
+  "symbol": "HIFIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 27394,
+  "dup": 0,
+  "first": "2023-09-16 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 9447
+ },
+ {
+  "symbol": "HIFIUSDT",
+  "rows": 4414,
+  "first": "2023-09-16 08:00:00+00:00",
+  "last": "2025-10-03 08:00:00.006000+00:00"
+ },
+ {
+  "symbol": "HIGHUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32710,
+  "dup": 0,
+  "first": "2023-02-07 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3423
+ },
+ {
+  "symbol": "HIGHUSDT",
+  "rows": 3673,
+  "first": "2023-02-03 08:00:00+00:00",
+  "last": "2026-06-11 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "HIVEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16261,
+  "dup": 0,
+  "first": "2024-12-23 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HIVEUSDT",
+  "rows": 4147,
+  "first": "2024-12-23 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HMSTRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18372,
+  "dup": 0,
+  "first": "2024-09-26 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "HMSTRUSDT",
+  "rows": 4591,
+  "first": "2024-09-26 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HOLOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9972,
+  "dup": 0,
+  "first": "2025-09-11 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HOLOUSDT",
+  "rows": 2493,
+  "first": "2025-09-11 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HOMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12205,
+  "dup": 0,
+  "first": "2025-06-10 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HOMEUSDT",
+  "rows": 3395,
+  "first": "2025-06-10 12:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HOOKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 33069,
+  "dup": 0,
+  "first": "2023-01-23 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 5319
+ },
+ {
+  "symbol": "HOOKUSDT",
+  "rows": 3478,
+  "first": "2023-01-20 08:00:00+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "HOTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48881,
+  "dup": 0,
+  "first": "2021-03-30 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "HOTUSDT",
+  "rows": 6125,
+  "first": "2021-03-30 08:00:00.012000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "HUMAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12563,
+  "dup": 0,
+  "first": "2025-05-26 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HUMAUSDT",
+  "rows": 3139,
+  "first": "2025-05-26 16:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "HYPERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13379,
+  "dup": 0,
+  "first": "2025-04-22 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "HYPERUSDT",
+  "rows": 3493,
+  "first": "2025-04-22 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ICXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53706,
+  "dup": 0,
+  "first": "2020-09-15 06:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1600
+ },
+ {
+  "symbol": "ICXUSDT",
+  "rows": 7052,
+  "first": "2020-09-14 16:00:00+00:00",
+  "last": "2026-08-26 08:00:00.005000+00:00"
+ },
+ {
+  "symbol": "IDEXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30660,
+  "dup": 0,
+  "first": "2023-05-03 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 21590
+ },
+ {
+  "symbol": "IDEXUSDT",
+  "rows": 2338,
+  "first": "2023-05-02 08:00:00.018000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "IDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31642,
+  "dup": 0,
+  "first": "2023-03-23 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "IDUSDT",
+  "rows": 4493,
+  "first": "2023-03-23 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ILVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26072,
+  "dup": 0,
+  "first": "2023-11-10 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ILVUSDT",
+  "rows": 6517,
+  "first": "2023-11-10 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "INITUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13530,
+  "dup": 0,
+  "first": "2025-04-16 06:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "INITUSDT",
+  "rows": 3439,
+  "first": "2025-04-16 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "IOSTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 58672,
+  "dup": 0,
+  "first": "2020-02-21 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "IOSTUSDT",
+  "rows": 7718,
+  "first": "2020-02-21 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "IOTXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45765,
+  "dup": 0,
+  "first": "2021-08-12 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "IOTXUSDT",
+  "rows": 5722,
+  "first": "2021-08-11 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "IOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 20938,
+  "dup": 0,
+  "first": "2024-06-11 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "IOUSDT",
+  "rows": 5233,
+  "first": "2024-06-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "JASMYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 39741,
+  "dup": 0,
+  "first": "2022-04-20 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "JASMYUSDT",
+  "rows": 4970,
+  "first": "2022-04-19 08:00:00.031000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "JOEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31500,
+  "dup": 0,
+  "first": "2023-03-29 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "JOEUSDT",
+  "rows": 3940,
+  "first": "2023-03-28 16:00:00.013000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "JSTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13239,
+  "dup": 0,
+  "first": "2025-04-28 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "JSTUSDT",
+  "rows": 3308,
+  "first": "2025-04-28 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "JTOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25406,
+  "dup": 0,
+  "first": "2023-12-08 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "JTOUSDT",
+  "rows": 6350,
+  "first": "2023-12-08 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KAIAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16714,
+  "dup": 0,
+  "first": "2024-12-04 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KAIAUSDT",
+  "rows": 4262,
+  "first": "2024-12-04 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KAITOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14843,
+  "dup": 0,
+  "first": "2025-02-20 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KAITOUSDT",
+  "rows": 3709,
+  "first": "2025-02-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KDAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18563,
+  "dup": 0,
+  "first": "2024-09-18 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 8631
+ },
+ {
+  "symbol": "KDAUSDT",
+  "rows": 2483,
+  "first": "2024-09-18 16:00:00.004000+00:00",
+  "last": "2025-11-06 08:00:00+00:00"
+ },
+ {
+  "symbol": "KEEPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 5712,
+  "dup": 0,
+  "first": "2021-06-22 03:00:00+00:00",
+  "last": "2022-02-15 02:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KEEPUSDT",
+  "rows": 714,
+  "first": "2021-06-22 08:00:00.009000+00:00",
+  "last": "2022-02-15 00:00:00.012000+00:00"
+ },
+ {
+  "symbol": "KERNELUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13572,
+  "dup": 0,
+  "first": "2025-04-14 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KERNELUSDT",
+  "rows": 3391,
+  "first": "2025-04-14 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KEYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30156,
+  "dup": 0,
+  "first": "2023-05-24 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16744
+ },
+ {
+  "symbol": "KEYUSDT",
+  "rows": 2274,
+  "first": "2023-05-23 16:00:00.008000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KITEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8822,
+  "dup": 0,
+  "first": "2025-10-29 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KITEUSDT",
+  "rows": 2204,
+  "first": "2025-10-29 12:00:00.011000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KLAYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 44301,
+  "dup": 0,
+  "first": "2021-10-12 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 17751
+ },
+ {
+  "symbol": "KLAYUSDT",
+  "rows": 4041,
+  "first": "2021-10-11 16:00:00.006000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KMNOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16325,
+  "dup": 0,
+  "first": "2024-12-20 19:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "KMNOUSDT",
+  "rows": 4080,
+  "first": "2024-12-20 20:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "KNCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 55624,
+  "dup": 0,
+  "first": "2020-06-22 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "KNCUSDT",
+  "rows": 6968,
+  "first": "2020-06-22 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "LAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12327,
+  "dup": 0,
+  "first": "2025-06-05 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "LAUSDT",
+  "rows": 4834,
+  "first": "2025-06-05 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LAYERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15057,
+  "dup": 0,
+  "first": "2025-02-11 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "LAYERUSDT",
+  "rows": 5880,
+  "first": "2025-02-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LENDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 2640,
+  "dup": 0,
+  "first": "2020-07-23 09:00:00+00:00",
+  "last": "2020-11-10 08:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 753
+ },
+ {
+  "symbol": "LENDUSDT",
+  "rows": 243,
+  "first": "2020-07-21 08:00:00.001000+00:00",
+  "last": "2020-10-10 00:00:00.005000+00:00"
+ },
+ {
+  "symbol": "LEVERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31476,
+  "dup": 0,
+  "first": "2023-03-30 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 10168
+ },
+ {
+  "symbol": "LEVERUSDT",
+  "rows": 2665,
+  "first": "2023-03-30 08:00:00+00:00",
+  "last": "2025-09-03 08:00:00.002000+00:00"
+ },
+ {
+  "symbol": "LINAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49145,
+  "dup": 0,
+  "first": "2021-03-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 14007
+ },
+ {
+  "symbol": "LINAUSDT",
+  "rows": 4660,
+  "first": "2021-03-19 08:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LINEAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10216,
+  "dup": 0,
+  "first": "2025-09-01 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "LINEAUSDT",
+  "rows": 2552,
+  "first": "2025-09-01 12:00:00.014000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LISTAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 20724,
+  "dup": 0,
+  "first": "2024-06-20 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "LISTAUSDT",
+  "rows": 5179,
+  "first": "2024-06-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LITUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49824,
+  "dup": 0,
+  "first": "2021-02-18 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 137,
+  "bad_ohlc": 0,
+  "zero_vol": 7817
+ },
+ {
+  "symbol": "LITUSDT",
+  "rows": 6619,
+  "first": "2021-02-18 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LOKAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18421,
+  "dup": 0,
+  "first": "2024-09-24 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 11224
+ },
+ {
+  "symbol": "LOKAUSDT",
+  "rows": 1800,
+  "first": "2024-09-24 12:00:00.001000+00:00",
+  "last": "2025-07-21 08:00:00+00:00"
+ },
+ {
+  "symbol": "LOOMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26794,
+  "dup": 0,
+  "first": "2023-10-11 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16600
+ },
+ {
+  "symbol": "LOOMUSDT",
+  "rows": 3702,
+  "first": "2023-10-11 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LPTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 43581,
+  "dup": 0,
+  "first": "2021-11-11 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "LPTUSDT",
+  "rows": 9705,
+  "first": "2021-11-11 08:00:00.012000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LQTYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31956,
+  "dup": 0,
+  "first": "2023-03-10 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "LQTYUSDT",
+  "rows": 3997,
+  "first": "2023-03-09 16:00:00.002000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "LRCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52769,
+  "dup": 0,
+  "first": "2020-10-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 5319
+ },
+ {
+  "symbol": "LRCUSDT",
+  "rows": 6662,
+  "first": "2020-10-19 08:00:00+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "LSKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24250,
+  "dup": 0,
+  "first": "2024-01-25 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "LSKUSDT",
+  "rows": 7212,
+  "first": "2024-01-25 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "LUMIAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16381,
+  "dup": 0,
+  "first": "2024-12-18 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "LUMIAUSDT",
+  "rows": 4094,
+  "first": "2024-12-18 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MAGICUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 33021,
+  "dup": 0,
+  "first": "2023-01-25 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MAGICUSDT",
+  "rows": 5806,
+  "first": "2023-01-23 16:00:00.016000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MANTAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24418,
+  "dup": 0,
+  "first": "2024-01-18 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MANTAUSDT",
+  "rows": 6103,
+  "first": "2024-01-18 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MANTRAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 5800,
+  "dup": 0,
+  "first": "2026-03-04 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MANTRAUSDT",
+  "rows": 1449,
+  "first": "2026-03-04 08:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MARSCOINUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 1455,
+  "dup": 0,
+  "first": "2026-09-01 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MARSCOINUSDT",
+  "rows": 363,
+  "first": "2026-09-01 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MASKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45285,
+  "dup": 0,
+  "first": "2021-08-27 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MASKUSDT",
+  "rows": 7963,
+  "first": "2021-08-26 08:00:00.016000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MAVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29292,
+  "dup": 0,
+  "first": "2023-06-29 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MAVUSDT",
+  "rows": 3664,
+  "first": "2023-06-28 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "MBLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 4697,
+  "dup": 0,
+  "first": "2023-11-14 15:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 359
+ },
+ {
+  "symbol": "MBLUSDT",
+  "rows": 1486,
+  "first": "2023-11-14 16:00:00.001000+00:00",
+  "last": "2024-07-19 04:00:00+00:00"
+ },
+ {
+  "symbol": "MBOXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19071,
+  "dup": 0,
+  "first": "2024-08-28 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3423
+ },
+ {
+  "symbol": "MBOXUSDT",
+  "rows": 3978,
+  "first": "2024-08-28 12:00:00+00:00",
+  "last": "2026-06-11 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "MDTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29067,
+  "dup": 0,
+  "first": "2023-06-30 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 201,
+  "bad_ohlc": 0,
+  "zero_vol": 21111
+ },
+ {
+  "symbol": "MDTUSDT",
+  "rows": 2195,
+  "first": "2023-06-29 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00.001000+00:00"
+ },
+ {
+  "symbol": "MEGAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 6588,
+  "dup": 0,
+  "first": "2026-01-30 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MEGAUSDT",
+  "rows": 1646,
+  "first": "2026-01-30 12:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MEMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26244,
+  "dup": 0,
+  "first": "2023-11-03 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MEMEUSDT",
+  "rows": 6559,
+  "first": "2023-11-03 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "METISUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23128,
+  "dup": 0,
+  "first": "2024-03-12 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "METISUSDT",
+  "rows": 5783,
+  "first": "2024-03-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "METUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9252,
+  "dup": 0,
+  "first": "2025-10-11 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "METUSDT",
+  "rows": 2312,
+  "first": "2025-10-11 12:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16567,
+  "dup": 0,
+  "first": "2024-12-10 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MEUSDT",
+  "rows": 5384,
+  "first": "2024-12-10 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MINAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32701,
+  "dup": 0,
+  "first": "2023-02-07 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MINAUSDT",
+  "rows": 4100,
+  "first": "2023-02-03 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "MIRAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9612,
+  "dup": 0,
+  "first": "2025-09-26 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MIRAUSDT",
+  "rows": 2636,
+  "first": "2025-09-26 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MITOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10304,
+  "dup": 0,
+  "first": "2025-08-28 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 207
+ },
+ {
+  "symbol": "MITOUSDT",
+  "rows": 2525,
+  "first": "2025-08-28 12:00:00+00:00",
+  "last": "2026-10-23 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "MLNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13912,
+  "dup": 0,
+  "first": "2025-03-31 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3974
+ },
+ {
+  "symbol": "MLNUSDT",
+  "rows": 2484,
+  "first": "2025-03-31 12:00:00+00:00",
+  "last": "2026-05-19 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "MMTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8676,
+  "dup": 0,
+  "first": "2025-11-04 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MMTUSDT",
+  "rows": 2168,
+  "first": "2025-11-04 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MORPHOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16882,
+  "dup": 0,
+  "first": "2024-11-27 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MORPHOUSDT",
+  "rows": 4219,
+  "first": "2024-11-27 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MOVEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16594,
+  "dup": 0,
+  "first": "2024-12-09 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MOVEUSDT",
+  "rows": 4183,
+  "first": "2024-12-09 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MOVRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24972,
+  "dup": 0,
+  "first": "2023-12-26 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MOVRUSDT",
+  "rows": 6241,
+  "first": "2023-12-26 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MTLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48977,
+  "dup": 0,
+  "first": "2021-03-31 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "MTLUSDT",
+  "rows": 6383,
+  "first": "2021-03-30 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "MUBARAKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14243,
+  "dup": 0,
+  "first": "2025-03-17 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "MUBARAKUSDT",
+  "rows": 3559,
+  "first": "2025-03-17 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NEIROUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18613,
+  "dup": 0,
+  "first": "2024-09-16 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "NEIROUSDT",
+  "rows": 4652,
+  "first": "2024-09-16 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NEWTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11986,
+  "dup": 0,
+  "first": "2025-06-19 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "NEWTUSDT",
+  "rows": 3427,
+  "first": "2025-06-19 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NFPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24947,
+  "dup": 0,
+  "first": "2023-12-27 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2919
+ },
+ {
+  "symbol": "NFPUSDT",
+  "rows": 5521,
+  "first": "2023-12-27 16:00:00+00:00",
+  "last": "2026-07-02 08:00:00+00:00"
+ },
+ {
+  "symbol": "NIGHTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 7813,
+  "dup": 0,
+  "first": "2025-12-10 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "NIGHTUSDT",
+  "rows": 1952,
+  "first": "2025-12-10 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NILUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14075,
+  "dup": 0,
+  "first": "2025-03-24 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "NILUSDT",
+  "rows": 3518,
+  "first": "2025-03-24 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NKNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48761,
+  "dup": 0,
+  "first": "2021-04-09 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 6423
+ },
+ {
+  "symbol": "NKNUSDT",
+  "rows": 6169,
+  "first": "2021-04-09 08:00:00.004000+00:00",
+  "last": "2026-02-06 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "NMRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29460,
+  "dup": 0,
+  "first": "2023-06-22 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "NMRUSDT",
+  "rows": 7056,
+  "first": "2023-06-21 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NOTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 21562,
+  "dup": 0,
+  "first": "2024-05-16 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "NOTUSDT",
+  "rows": 5389,
+  "first": "2024-05-16 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NTRNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25980,
+  "dup": 0,
+  "first": "2023-11-14 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 5319
+ },
+ {
+  "symbol": "NTRNUSDT",
+  "rows": 5166,
+  "first": "2023-11-14 08:00:00+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "NULSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19120,
+  "dup": 0,
+  "first": "2024-08-26 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13575
+ },
+ {
+  "symbol": "NULSUSDT",
+  "rows": 1783,
+  "first": "2024-08-26 08:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "NUUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 2808,
+  "dup": 0,
+  "first": "2021-10-21 03:00:00+00:00",
+  "last": "2022-02-15 02:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "NUUSDT",
+  "rows": 357,
+  "first": "2021-10-19 08:00:00+00:00",
+  "last": "2022-02-15 00:00:00.012000+00:00"
+ },
+ {
+  "symbol": "NXPCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12834,
+  "dup": 0,
+  "first": "2025-05-15 06:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "NXPCUSDT",
+  "rows": 3207,
+  "first": "2025-05-15 08:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OCEANUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52409,
+  "dup": 0,
+  "first": "2020-11-03 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 20606
+ },
+ {
+  "symbol": "OCEANUSDT",
+  "rows": 5070,
+  "first": "2020-11-02 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OGNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48833,
+  "dup": 0,
+  "first": "2021-04-01 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "OGNUSDT",
+  "rows": 6865,
+  "first": "2021-04-01 08:00:00.011000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12903,
+  "dup": 0,
+  "first": "2025-05-12 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "OGUSDT",
+  "rows": 3224,
+  "first": "2025-05-12 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OMNIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22258,
+  "dup": 0,
+  "first": "2024-04-17 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 9711
+ },
+ {
+  "symbol": "OMNIUSDT",
+  "rows": 3371,
+  "first": "2024-04-17 16:00:00+00:00",
+  "last": "2025-09-22 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23794,
+  "dup": 0,
+  "first": "2024-02-13 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 6015
+ },
+ {
+  "symbol": "OMUSDT",
+  "rows": 4623,
+  "first": "2024-02-13 08:00:00+00:00",
+  "last": "2026-02-23 08:00:00+00:00"
+ },
+ {
+  "symbol": "ONDOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24371,
+  "dup": 0,
+  "first": "2024-01-20 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ONDOUSDT",
+  "rows": 6091,
+  "first": "2024-01-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ONEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49169,
+  "dup": 0,
+  "first": "2021-03-18 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ONEUSDT",
+  "rows": 6510,
+  "first": "2021-03-18 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ONGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25667,
+  "dup": 0,
+  "first": "2023-11-27 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ONGUSDT",
+  "rows": 6831,
+  "first": "2023-11-27 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OPENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10043,
+  "dup": 0,
+  "first": "2025-09-08 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "OPENUSDT",
+  "rows": 2533,
+  "first": "2025-09-04 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OPGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 4617,
+  "dup": 0,
+  "first": "2026-04-22 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "OPGUSDT",
+  "rows": 1153,
+  "first": "2026-04-22 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OPNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 6057,
+  "dup": 0,
+  "first": "2026-02-21 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "OPNUSDT",
+  "rows": 1513,
+  "first": "2026-02-21 16:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ORCAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16665,
+  "dup": 0,
+  "first": "2024-12-06 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ORCAUSDT",
+  "rows": 5183,
+  "first": "2024-12-06 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "OXTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28260,
+  "dup": 0,
+  "first": "2023-08-11 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4791
+ },
+ {
+  "symbol": "OXTUSDT",
+  "rows": 2937,
+  "first": "2023-08-10 16:00:00+00:00",
+  "last": "2026-04-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "PARTIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14051,
+  "dup": 0,
+  "first": "2025-03-25 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PARTIUSDT",
+  "rows": 3533,
+  "first": "2025-03-25 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PENDLEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28606,
+  "dup": 0,
+  "first": "2023-07-28 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "PENDLEUSDT",
+  "rows": 3583,
+  "first": "2023-07-25 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "PENGUUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16400,
+  "dup": 0,
+  "first": "2024-12-17 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PENGUUSDT",
+  "rows": 4099,
+  "first": "2024-12-17 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PEOPLEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 42428,
+  "dup": 0,
+  "first": "2021-12-24 04:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "PEOPLEUSDT",
+  "rows": 5320,
+  "first": "2021-12-23 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "PERPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32052,
+  "dup": 0,
+  "first": "2023-03-06 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 8271
+ },
+ {
+  "symbol": "PERPUSDT",
+  "rows": 5295,
+  "first": "2023-03-03 16:00:00+00:00",
+  "last": "2025-11-21 08:00:00+00:00"
+ },
+ {
+  "symbol": "PHAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16093,
+  "dup": 0,
+  "first": "2024-12-30 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PHAUSDT",
+  "rows": 4022,
+  "first": "2024-12-30 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PHBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32482,
+  "dup": 0,
+  "first": "2023-02-16 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3975
+ },
+ {
+  "symbol": "PHBUSDT",
+  "rows": 3567,
+  "first": "2023-02-15 16:00:00.005000+00:00",
+  "last": "2026-05-19 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "PIXELUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23649,
+  "dup": 0,
+  "first": "2024-02-19 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "PIXELUSDT",
+  "rows": 5950,
+  "first": "2024-02-19 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PLUMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14147,
+  "dup": 0,
+  "first": "2025-03-21 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PLUMEUSDT",
+  "rows": 4163,
+  "first": "2025-03-21 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PNUTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17268,
+  "dup": 0,
+  "first": "2024-11-11 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PNUTUSDT",
+  "rows": 4315,
+  "first": "2024-11-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "POLYXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26470,
+  "dup": 0,
+  "first": "2023-10-25 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "POLYXUSDT",
+  "rows": 6717,
+  "first": "2023-10-24 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PORTALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23409,
+  "dup": 0,
+  "first": "2024-02-29 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "PORTALUSDT",
+  "rows": 5851,
+  "first": "2024-02-29 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "POWRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26422,
+  "dup": 0,
+  "first": "2023-10-27 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "POWRUSDT",
+  "rows": 6606,
+  "first": "2023-10-26 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PROMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15708,
+  "dup": 0,
+  "first": "2025-01-15 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PROMUSDT",
+  "rows": 3984,
+  "first": "2025-01-15 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PROVEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10855,
+  "dup": 0,
+  "first": "2025-08-05 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PROVEUSDT",
+  "rows": 2746,
+  "first": "2025-08-05 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PUMPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13611,
+  "dup": 0,
+  "first": "2025-04-12 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 7,
+  "bad_ohlc": 0,
+  "zero_vol": 639
+ },
+ {
+  "symbol": "PUMPUSDT",
+  "rows": 3278,
+  "first": "2025-04-12 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PUNDIXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13190,
+  "dup": 0,
+  "first": "2025-04-30 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "PUNDIXUSDT",
+  "rows": 3296,
+  "first": "2025-04-30 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "PYTHUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25786,
+  "dup": 0,
+  "first": "2023-11-22 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "PYTHUSDT",
+  "rows": 6445,
+  "first": "2023-11-22 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "QNTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 35350,
+  "dup": 0,
+  "first": "2022-10-20 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "QNTUSDT",
+  "rows": 4418,
+  "first": "2022-10-20 08:00:00.013000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "QUICKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18859,
+  "dup": 0,
+  "first": "2024-09-06 05:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 8103
+ },
+ {
+  "symbol": "QUICKUSDT",
+  "rows": 2689,
+  "first": "2024-09-06 08:00:00.001000+00:00",
+  "last": "2025-11-28 08:00:00+00:00"
+ },
+ {
+  "symbol": "RADUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30492,
+  "dup": 0,
+  "first": "2023-05-10 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 21614
+ },
+ {
+  "symbol": "RADUSDT",
+  "rows": 2328,
+  "first": "2023-05-05 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RAREUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19379,
+  "dup": 0,
+  "first": "2024-08-15 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RAREUSDT",
+  "rows": 4843,
+  "first": "2024-08-15 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RAYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45573,
+  "dup": 0,
+  "first": "2021-08-20 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 34723
+ },
+ {
+  "symbol": "RAYUSDT",
+  "rows": 4773,
+  "first": "2021-08-19 08:00:00.014000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RDNTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31332,
+  "dup": 0,
+  "first": "2023-04-05 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 5319
+ },
+ {
+  "symbol": "RDNTUSDT",
+  "rows": 3311,
+  "first": "2023-04-04 16:00:00.008000+00:00",
+  "last": "2026-03-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "REDUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14504,
+  "dup": 0,
+  "first": "2025-03-06 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "REDUSDT",
+  "rows": 4024,
+  "first": "2025-03-06 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "REEFUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49865,
+  "dup": 0,
+  "first": "2021-02-22 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 15543
+ },
+ {
+  "symbol": "REEFUSDT",
+  "rows": 5473,
+  "first": "2021-02-22 08:00:00.002000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "REIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18349,
+  "dup": 0,
+  "first": "2024-09-27 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 7815
+ },
+ {
+  "symbol": "REIUSDT",
+  "rows": 2634,
+  "first": "2024-09-27 12:00:00+00:00",
+  "last": "2025-12-10 08:00:00.002000+00:00"
+ },
+ {
+  "symbol": "RENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53033,
+  "dup": 0,
+  "first": "2020-10-13 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 16743
+ },
+ {
+  "symbol": "RENUSDT",
+  "rows": 5131,
+  "first": "2020-10-13 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RESOLVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12203,
+  "dup": 0,
+  "first": "2025-06-10 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "RESOLVUSDT",
+  "rows": 3827,
+  "first": "2025-06-10 12:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "REUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 3250,
+  "dup": 0,
+  "first": "2026-06-18 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "REUSDT",
+  "rows": 811,
+  "first": "2026-06-18 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "REZUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 21946,
+  "dup": 0,
+  "first": "2024-04-30 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "REZUSDT",
+  "rows": 5485,
+  "first": "2024-04-30 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RIFUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26556,
+  "dup": 0,
+  "first": "2023-10-21 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RIFUSDT",
+  "rows": 6668,
+  "first": "2023-10-21 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RLCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 54689,
+  "dup": 0,
+  "first": "2020-07-31 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RLCUSDT",
+  "rows": 6990,
+  "first": "2020-07-31 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ROBOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 5920,
+  "dup": 0,
+  "first": "2026-02-27 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ROBOUSDT",
+  "rows": 1478,
+  "first": "2026-02-27 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RONINUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23972,
+  "dup": 0,
+  "first": "2024-02-06 04:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RONINUSDT",
+  "rows": 5993,
+  "first": "2024-02-05 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ROSEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 42261,
+  "dup": 0,
+  "first": "2021-12-31 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ROSEUSDT",
+  "rows": 5300,
+  "first": "2021-12-30 08:00:00.001000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "RPLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 18780,
+  "dup": 0,
+  "first": "2024-09-09 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RPLUSDT",
+  "rows": 4796,
+  "first": "2024-09-09 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "RSRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 52769,
+  "dup": 0,
+  "first": "2020-10-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RSRUSDT",
+  "rows": 6611,
+  "first": "2020-10-19 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "RVNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49721,
+  "dup": 0,
+  "first": "2021-02-23 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "RVNUSDT",
+  "rows": 8543,
+  "first": "2021-02-23 08:00:00.006000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SAGAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22454,
+  "dup": 0,
+  "first": "2024-04-09 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SAGAUSDT",
+  "rows": 5614,
+  "first": "2024-04-09 00:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SAHARAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11820,
+  "dup": 0,
+  "first": "2025-06-26 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SAHARAUSDT",
+  "rows": 3789,
+  "first": "2025-06-26 12:00:00.005000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SANTOSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17602,
+  "dup": 0,
+  "first": "2024-10-28 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SANTOSUSDT",
+  "rows": 4399,
+  "first": "2024-10-28 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SAPIENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10495,
+  "dup": 0,
+  "first": "2025-08-20 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SAPIENUSDT",
+  "rows": 2622,
+  "first": "2025-08-20 20:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SCRTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17029,
+  "dup": 0,
+  "first": "2024-11-21 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1598
+ },
+ {
+  "symbol": "SCRTUSDT",
+  "rows": 3857,
+  "first": "2024-11-21 12:00:00+00:00",
+  "last": "2026-08-26 08:00:00.005000+00:00"
+ },
+ {
+  "symbol": "SCRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17750,
+  "dup": 0,
+  "first": "2024-10-22 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SCRUSDT",
+  "rows": 4436,
+  "first": "2024-10-22 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 48689,
+  "dup": 0,
+  "first": "2021-04-12 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 38343
+ },
+ {
+  "symbol": "SCUSDT",
+  "rows": 4588,
+  "first": "2021-04-12 08:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SENTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8436,
+  "dup": 0,
+  "first": "2025-11-14 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SENTUSDT",
+  "rows": 2586,
+  "first": "2025-11-14 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SFPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49817,
+  "dup": 0,
+  "first": "2021-02-24 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SFPUSDT",
+  "rows": 6227,
+  "first": "2021-02-24 08:00:00.016000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "SHELLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14911,
+  "dup": 0,
+  "first": "2025-02-17 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SHELLUSDT",
+  "rows": 3726,
+  "first": "2025-02-17 20:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SIGNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13237,
+  "dup": 0,
+  "first": "2025-04-28 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SIGNUSDT",
+  "rows": 4894,
+  "first": "2025-04-28 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SKLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 51569,
+  "dup": 0,
+  "first": "2020-12-08 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SKLUSDT",
+  "rows": 7670,
+  "first": "2020-12-08 08:00:00.003000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SKYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10025,
+  "dup": 0,
+  "first": "2025-09-09 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SKYUSDT",
+  "rows": 2505,
+  "first": "2025-09-09 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SLPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26303,
+  "dup": 0,
+  "first": "2023-10-31 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 11,
+  "bad_ohlc": 0,
+  "zero_vol": 10406
+ },
+ {
+  "symbol": "SLPUSDT",
+  "rows": 6375,
+  "first": "2023-10-31 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SNTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26268,
+  "dup": 0,
+  "first": "2023-11-02 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 21639
+ },
+ {
+  "symbol": "SNTUSDT",
+  "rows": 3570,
+  "first": "2023-11-02 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SOLVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15660,
+  "dup": 0,
+  "first": "2025-01-17 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SOLVUSDT",
+  "rows": 3913,
+  "first": "2025-01-17 16:00:00.008000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SOMIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10383,
+  "dup": 0,
+  "first": "2025-08-25 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SOMIUSDT",
+  "rows": 2594,
+  "first": "2025-08-25 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SOPHUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12515,
+  "dup": 0,
+  "first": "2025-05-28 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SOPHUSDT",
+  "rows": 4343,
+  "first": "2025-05-28 16:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SPELLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 36396,
+  "dup": 0,
+  "first": "2022-09-06 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SPELLUSDT",
+  "rows": 4549,
+  "first": "2022-09-06 16:00:00.028000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "SPKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 12039,
+  "dup": 0,
+  "first": "2025-06-17 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SPKUSDT",
+  "rows": 3008,
+  "first": "2025-06-17 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SRMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32670,
+  "dup": 0,
+  "first": "2020-09-05 02:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13443
+ },
+ {
+  "symbol": "SRMUSDT",
+  "rows": 4241,
+  "first": "2020-09-04 16:00:00.006000+00:00",
+  "last": "2024-07-19 00:00:00+00:00"
+ },
+ {
+  "symbol": "SSVUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32292,
+  "dup": 0,
+  "first": "2023-02-24 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SSVUSDT",
+  "rows": 4040,
+  "first": "2023-02-23 08:00:00.005000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "STEEMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26122,
+  "dup": 0,
+  "first": "2023-11-08 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "STEEMUSDT",
+  "rows": 6695,
+  "first": "2023-11-08 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "STGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 36684,
+  "dup": 0,
+  "first": "2022-08-25 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 904
+ },
+ {
+  "symbol": "STGUSDT",
+  "rows": 4864,
+  "first": "2022-08-25 16:00:00.004000+00:00",
+  "last": "2026-09-24 08:00:00+00:00"
+ },
+ {
+  "symbol": "STMXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49193,
+  "dup": 0,
+  "first": "2021-03-22 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 14823
+ },
+ {
+  "symbol": "STMXUSDT",
+  "rows": 6519,
+  "first": "2021-03-22 08:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "STORJUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53561,
+  "dup": 0,
+  "first": "2020-09-16 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1599
+ },
+ {
+  "symbol": "STORJUSDT",
+  "rows": 7368,
+  "first": "2020-09-15 16:00:00.003000+00:00",
+  "last": "2026-08-26 08:00:00.005000+00:00"
+ },
+ {
+  "symbol": "STOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13618,
+  "dup": 0,
+  "first": "2025-04-12 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "STOUSDT",
+  "rows": 3525,
+  "first": "2025-04-12 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "STPTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26626,
+  "dup": 0,
+  "first": "2023-10-18 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 21639
+ },
+ {
+  "symbol": "STPTUSDT",
+  "rows": 3660,
+  "first": "2023-10-18 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "STRAXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26806,
+  "dup": 0,
+  "first": "2023-10-11 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 23055
+ },
+ {
+  "symbol": "STRAXUSDT",
+  "rows": 3706,
+  "first": "2023-10-10 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "STRKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23623,
+  "dup": 0,
+  "first": "2024-02-20 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "STRKUSDT",
+  "rows": 5905,
+  "first": "2024-02-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SUNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19211,
+  "dup": 0,
+  "first": "2024-08-22 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SUNUSDT",
+  "rows": 4801,
+  "first": "2024-08-22 16:00:00.008000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SUPERUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25691,
+  "dup": 0,
+  "first": "2023-11-26 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SUPERUSDT",
+  "rows": 7747,
+  "first": "2023-11-26 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15686,
+  "dup": 0,
+  "first": "2025-01-16 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SUSDT",
+  "rows": 3920,
+  "first": "2025-01-16 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SXTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13144,
+  "dup": 0,
+  "first": "2025-05-02 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "SXTUSDT",
+  "rows": 3285,
+  "first": "2025-05-02 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SYNUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19356,
+  "dup": 0,
+  "first": "2024-08-16 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "SYNUSDT",
+  "rows": 4837,
+  "first": "2024-08-16 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "SYSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19284,
+  "dup": 0,
+  "first": "2024-08-19 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 3975
+ },
+ {
+  "symbol": "SYSUSDT",
+  "rows": 3828,
+  "first": "2024-08-19 08:00:00+00:00",
+  "last": "2026-05-19 08:00:00.001000+00:00"
+ },
+ {
+  "symbol": "TAOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22402,
+  "dup": 0,
+  "first": "2024-04-11 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TAOUSDT",
+  "rows": 5599,
+  "first": "2024-04-11 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "THEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16884,
+  "dup": 0,
+  "first": "2024-11-27 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "THEUSDT",
+  "rows": 4219,
+  "first": "2024-11-27 16:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TLMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 45705,
+  "dup": 0,
+  "first": "2021-07-16 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 708,
+  "bad_ohlc": 0,
+  "zero_vol": 6352
+ },
+ {
+  "symbol": "TLMUSDT",
+  "rows": 4775,
+  "first": "2023-03-01 00:00:00.016000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TNSRUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22471,
+  "dup": 0,
+  "first": "2024-04-08 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TNSRUSDT",
+  "rows": 6405,
+  "first": "2024-04-08 20:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TOMOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31777,
+  "dup": 0,
+  "first": "2020-10-12 07:00:00+00:00",
+  "last": "2024-05-28 07:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4703
+ },
+ {
+  "symbol": "TOMOUSDT",
+  "rows": 4210,
+  "first": "2020-10-12 08:00:00+00:00",
+  "last": "2024-08-15 08:00:00+00:00"
+ },
+ {
+  "symbol": "TOWNSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10858,
+  "dup": 0,
+  "first": "2025-08-05 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TOWNSUSDT",
+  "rows": 2713,
+  "first": "2025-08-05 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TRBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 53873,
+  "dup": 0,
+  "first": "2020-09-03 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TRBUSDT",
+  "rows": 10095,
+  "first": "2020-09-03 08:00:00.004000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TREEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 11026,
+  "dup": 0,
+  "first": "2025-07-29 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TREEUSDT",
+  "rows": 2815,
+  "first": "2025-07-29 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TROYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 17531,
+  "dup": 0,
+  "first": "2024-10-31 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13574
+ },
+ {
+  "symbol": "TROYUSDT",
+  "rows": 1805,
+  "first": "2024-10-31 16:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TRUMPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15635,
+  "dup": 0,
+  "first": "2025-01-18 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TRUMPUSDT",
+  "rows": 3907,
+  "first": "2025-01-18 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TRUUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32028,
+  "dup": 0,
+  "first": "2023-03-07 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 4647
+ },
+ {
+  "symbol": "TRUUSDT",
+  "rows": 3426,
+  "first": "2023-03-06 16:00:00+00:00",
+  "last": "2026-04-21 08:00:00.004000+00:00"
+ },
+ {
+  "symbol": "TSTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15107,
+  "dup": 0,
+  "first": "2025-02-09 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TSTUSDT",
+  "rows": 3775,
+  "first": "2025-02-09 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TURBOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 21225,
+  "dup": 0,
+  "first": "2024-05-30 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TURBOUSDT",
+  "rows": 5305,
+  "first": "2024-05-30 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TURTLEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 8985,
+  "dup": 0,
+  "first": "2025-10-22 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TURTLEUSDT",
+  "rows": 2286,
+  "first": "2025-10-22 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 32843,
+  "dup": 0,
+  "first": "2023-02-01 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TUSDT",
+  "rows": 6356,
+  "first": "2023-02-01 00:00:00.013000+00:00",
+  "last": "2026-10-31 23:00:00+00:00"
+ },
+ {
+  "symbol": "TUTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14175,
+  "dup": 0,
+  "first": "2025-03-20 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "TUTUSDT",
+  "rows": 3542,
+  "first": "2025-03-20 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "TWTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26242,
+  "dup": 0,
+  "first": "2023-11-03 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "TWTUSDT",
+  "rows": 6560,
+  "first": "2023-11-03 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "UMAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 30492,
+  "dup": 0,
+  "first": "2023-05-10 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "UMAUSDT",
+  "rows": 6862,
+  "first": "2023-05-09 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "UNFIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49817,
+  "dup": 0,
+  "first": "2021-02-19 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 17559
+ },
+ {
+  "symbol": "UNFIUSDT",
+  "rows": 6647,
+  "first": "2021-02-01 00:00:00.001000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "USTCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 25668,
+  "dup": 0,
+  "first": "2023-11-27 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "USTCUSDT",
+  "rows": 6416,
+  "first": "2023-11-27 08:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "USUALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16379,
+  "dup": 0,
+  "first": "2024-12-18 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "USUALUSDT",
+  "rows": 4093,
+  "first": "2024-12-18 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "VANAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16427,
+  "dup": 0,
+  "first": "2024-12-16 13:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "VANAUSDT",
+  "rows": 4105,
+  "first": "2024-12-16 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "VANRYUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 23095,
+  "dup": 0,
+  "first": "2024-03-13 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2055
+ },
+ {
+  "symbol": "VANRYUSDT",
+  "rows": 5341,
+  "first": "2024-03-13 16:00:00+00:00",
+  "last": "2026-08-07 08:00:00+00:00"
+ },
+ {
+  "symbol": "VELODROMEUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16496,
+  "dup": 0,
+  "first": "2024-12-13 16:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 87
+ },
+ {
+  "symbol": "VELODROMEUSDT",
+  "rows": 4102,
+  "first": "2024-12-13 16:00:00.001000+00:00",
+  "last": "2026-10-28 08:00:00+00:00"
+ },
+ {
+  "symbol": "VICUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14359,
+  "dup": 0,
+  "first": "2025-03-12 17:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 2054
+ },
+ {
+  "symbol": "VICUSDT",
+  "rows": 3279,
+  "first": "2025-03-12 20:00:00+00:00",
+  "last": "2026-08-07 08:00:00+00:00"
+ },
+ {
+  "symbol": "VIDTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19191,
+  "dup": 0,
+  "first": "2024-08-23 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 13575
+ },
+ {
+  "symbol": "VIDTUSDT",
+  "rows": 2227,
+  "first": "2024-08-23 08:00:00+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "VIRTUALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 16572,
+  "dup": 0,
+  "first": "2024-12-10 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "VIRTUALUSDT",
+  "rows": 4141,
+  "first": "2024-12-10 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "VOXELUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 19262,
+  "dup": 0,
+  "first": "2024-08-20 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 7816
+ },
+ {
+  "symbol": "VOXELUSDT",
+  "rows": 4475,
+  "first": "2024-08-20 12:00:00+00:00",
+  "last": "2025-12-10 08:00:00.002000+00:00"
+ },
+ {
+  "symbol": "VTHOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 15543,
+  "dup": 0,
+  "first": "2025-01-22 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "VTHOUSDT",
+  "rows": 3884,
+  "first": "2025-01-22 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "WALUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 14001,
+  "dup": 0,
+  "first": "2025-03-27 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "WALUSDT",
+  "rows": 3499,
+  "first": "2025-03-27 16:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "WAXPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 26626,
+  "dup": 0,
+  "first": "2023-10-18 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "WAXPUSDT",
+  "rows": 6698,
+  "first": "2023-10-18 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "WCTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13549,
+  "dup": 0,
+  "first": "2025-04-15 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "WCTUSDT",
+  "rows": 4253,
+  "first": "2025-04-15 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "WLFIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10432,
+  "dup": 0,
+  "first": "2025-08-23 08:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "WLFIUSDT",
+  "rows": 2606,
+  "first": "2025-08-23 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "WOOUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 40029,
+  "dup": 0,
+  "first": "2022-04-08 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "WOOUSDT",
+  "rows": 5005,
+  "first": "2022-04-07 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "WUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 22593,
+  "dup": 0,
+  "first": "2024-04-03 15:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "WUSDT",
+  "rows": 5647,
+  "first": "2024-04-03 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "XAIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 24634,
+  "dup": 0,
+  "first": "2024-01-09 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "XAIUSDT",
+  "rows": 6157,
+  "first": "2024-01-09 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "XEMUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 49529,
+  "dup": 0,
+  "first": "2021-03-03 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 16599
+ },
+ {
+  "symbol": "XEMUSDT",
+  "rows": 4708,
+  "first": "2021-03-03 08:00:00.016000+00:00",
+  "last": "2025-06-19 08:00:00.003000+00:00"
+ },
+ {
+  "symbol": "XPLUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 10455,
+  "dup": 0,
+  "first": "2025-08-22 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "XPLUSDT",
+  "rows": 2612,
+  "first": "2025-08-22 12:00:00.001000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "XVGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 29148,
+  "dup": 0,
+  "first": "2023-07-05 12:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "XVGUSDT",
+  "rows": 3660,
+  "first": "2023-07-04 16:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "XVSUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 31150,
+  "dup": 0,
+  "first": "2023-04-13 02:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "XVSUSDT",
+  "rows": 3896,
+  "first": "2023-04-12 08:00:00.008000+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "YBUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9274,
+  "dup": 0,
+  "first": "2025-10-10 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "YBUSDT",
+  "rows": 2317,
+  "first": "2025-10-10 16:00:00.014000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "YFIIUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 13947,
+  "dup": 0,
+  "first": "2020-09-03 07:00:00+00:00",
+  "last": "2022-04-12 09:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "YFIIUSDT",
+  "rows": 1765,
+  "first": "2020-09-03 08:00:00.004000+00:00",
+  "last": "2022-04-14 08:00:00+00:00"
+ },
+ {
+  "symbol": "YGGUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 28413,
+  "dup": 0,
+  "first": "2023-08-05 03:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "YGGUSDT",
+  "rows": 6908,
+  "first": "2023-08-04 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZAMAUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 7095,
+  "dup": 0,
+  "first": "2026-01-09 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ZAMAUSDT",
+  "rows": 1772,
+  "first": "2026-01-09 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZBTUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9109,
+  "dup": 0,
+  "first": "2025-10-17 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ZBTUSDT",
+  "rows": 2660,
+  "first": "2025-10-17 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZENUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 51905,
+  "dup": 0,
+  "first": "2020-11-24 07:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 120,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ZENUSDT",
+  "rows": 6503,
+  "first": "2020-11-24 08:00:00+00:00",
+  "last": "2026-10-31 16:00:00+00:00"
+ },
+ {
+  "symbol": "ZKCUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 9874,
+  "dup": 0,
+  "first": "2025-09-15 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ZKCUSDT",
+  "rows": 2527,
+  "first": "2025-09-15 08:00:00.002000+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZKPUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 7550,
+  "dup": 0,
+  "first": "2025-12-21 10:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 0
+ },
+ {
+  "symbol": "ZKPUSDT",
+  "rows": 2268,
+  "first": "2025-12-21 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZKUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 20797,
+  "dup": 0,
+  "first": "2024-06-17 11:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ZKUSDT",
+  "rows": 5243,
+  "first": "2024-06-17 12:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZROUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 20722,
+  "dup": 0,
+  "first": "2024-06-20 14:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ZROUSDT",
+  "rows": 5179,
+  "first": "2024-06-20 16:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ },
+ {
+  "symbol": "ZRXUSDT",
+  "market": "um",
+  "interval": "1h",
+  "rows": 55695,
+  "dup": 0,
+  "first": "2020-06-24 09:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "missing": 0,
+  "bad_ohlc": 0,
+  "zero_vol": 1
+ },
+ {
+  "symbol": "ZRXUSDT",
+  "rows": 8010,
+  "first": "2020-06-24 08:00:00+00:00",
+  "last": "2026-10-31 20:00:00.003000+00:00"
+ }
+]

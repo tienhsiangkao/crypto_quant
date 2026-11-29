@@ -258,3 +258,7 @@ discovery. Validation will still be run once as registered.
 * **Success (validation 2023–24):** base net SR ≥ 0.5; pessimistic net SR ≥ 0; permutation p < 0.10;
   top-10-day share < 50%. **Falsified if** base net SR ≤ 0.
 * **Holdout (2025-01..2026-10):** single run if validation succeeds; same thresholds.
+* **Spec amendment v2 (2026-11-29, before any E021 output was produced):** add a data-integrity
+  tradability filter — a coin is shortable on day d only if |log(perp / (scale·spot))| < 10% at d.
+  Reason: 17/461 spot–perp pairs show delisting dislocations or token-identity breaks (BTCST, STRAX,
+  LUNA, CVC, FTT …) that would create fictitious P&L. Thresholds unchanged.
