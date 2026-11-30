@@ -1,0 +1,19 @@
+{
+ "partition": "discovery",
+ "n_weeks": 151,
+ "avg_universe": 118.2,
+ "avg_excluded": 7.97,
+ "diff_mean_bp_week": 2.48,
+ "diff_t": 0.29,
+ "diff_ann": 0.0129,
+ "frac_weeks_pos": 0.563,
+ "excluded_coins_mean_ret_bp": 113.6,
+ "basket_mean_ret_bp": 218.1,
+ "base_ann": 0.7322,
+ "filt_ann": 0.7486,
+ "by_year_diff_bp": {
+  "2020": -14.5,
+  "2021": 18.1,
+  "2022": 2.6
+ }
+}

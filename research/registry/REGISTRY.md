@@ -528,3 +528,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   changes for both baskets; NW t (lag 1). Prediction: positive.
 * **Success (validation 2023–24):** mean weekly difference > 0 with t ≥ 1.65.
   **Falsified if** mean difference ≤ 0. Discovery 2019-06..2022-12 reported first.
+* **H022 amendment (2026-11-30):** the first discovery run was dominated by token redenominations (COCOS
+  2021-01 +161,800%/week, DREP 2021-03 +12,000%/week) bridged by a forward-fill. Weekly returns are now built
+  from daily log returns with all 7 days traded (xs_panel integrity rules); coin-weeks across halts dropped.
+  Applied to all partitions; criteria unchanged. The pre-fix discovery output is kept in git history.
