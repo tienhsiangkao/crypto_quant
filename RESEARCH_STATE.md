@@ -126,3 +126,6 @@ stablecoin and counterparty risks not modeled.
   runs `scripts/forward_update.py` on the 3rd of each month at 10:00 local (as user admin, only while logged
   on); output appends to `logs/forward_update.log`, status in `research/registry/prospective_status.md`.
   Remove with: `schtasks /Delete /TN CryptoQuantLab_ForwardUpdate /F`.
+* **Remote (2026-11-30):** pushed to https://github.com/tienhsiangkao/crypto_quant (branch `master`). Data folders
+  (`data/raw`, `processed`, `holdout`, `prospective`, `paper`) are git-ignored and stay local; manifests,
+  code, registry, findings, figures and reports are versioned. Push after each session: `git push`.
