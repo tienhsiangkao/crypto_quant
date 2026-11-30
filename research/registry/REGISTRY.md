@@ -532,3 +532,24 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2021-01 +161,800%/week, DREP 2021-03 +12,000%/week) bridged by a forward-fill. Weekly returns are now built
   from daily log returns with all 7 days traded (xs_panel integrity rules); coin-weeks across halts dropped.
   Applied to all partitions; criteria unchanged. The pre-fix discovery output is kept in git history.
+
+---
+
+## H023 — Insider/investor token unlocks depress prices (registered 2026-11-30, before any return computation)
+
+* **Data:** DeFiLlama emission schedules (375 protocols, fetched 2026-11-30; manifest
+  `data/manifests/defillama_emissions_2026-11-30.json`), mapped to Binance spot tickers (`src/data/unlocks.py`;
+  ambiguous tickers dropped). **Caveat:** schedules are documented as of the fetch date; revisions after
+  the event are possible (look-ahead risk), mitigated by using cliff dates, which are typically contractual.
+* **Events (SELLER):** UTC day with cliff unlocks to insiders/privateSale ≥ 2% of documented unlocked supply on
+  the prior day; coin traded on Binance spot ≥ 60 days before d0. Multiple events of a coin within 30 days:
+  keep the first. **Control (OTHER):** cliff unlocks ≥ 2% to non-seller categories with seller share < 0.5%.
+* **Mechanism:** recipients with low cost basis sell; anticipation and pre-hedging (shorting perps) move
+  prices before the unlock. Miller angle: where a perp exists, pressure should appear earlier (hedging);
+  where none exists, at or after the unlock.
+* **Primary statistic:** mean CAR_mkt over [−30, +5] days (log return minus equal-weight top-200 universe),
+  month-clustered t. Secondary: [−30, −1] vs [0, +30]; size buckets 2–5%, 5–20%, > 20%; shortable (perp listed
+  ≥ 30d before d0) vs not; SELLER vs OTHER difference.
+* **Success (validation, d0 2023-01..2024-11):** SELLER primary ≤ −2% with t ≤ −1.65 and SELLER more negative than
+  OTHER. **Falsified if** SELLER primary ≥ 0. **Holdout (d0 2025-01..2026-09):** single run if validation
+  succeeds, same thresholds. Discovery: d0 < 2022-12-01.

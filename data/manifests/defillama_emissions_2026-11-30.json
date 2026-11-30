@@ -1,0 +1,9 @@
+{
+ "source": "https://defillama-datasets.llama.fi/emissions/<protocol> and https://api.llama.fi/protocols",
+ "fetched_utc": "2026-11-30T02:02:27+00:00",
+ "n_list": 375,
+ "status": {
+  "ok": 375
+ },
+ "caveat": "schedules are documented as of fetch date; may include revisions made after the events (look-ahead risk)"
+}
