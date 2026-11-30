@@ -2,7 +2,7 @@
 
 Retention policy (owner approved ~50 GB, 2026-11-29): keep raw zips for ETHUSDT 2018-2024 and
 BTCUSDT 2018-2020, 2023-2024; BTCUSDT 2021-2022 are processed then deleted (URL + SHA256 remain in
-data/manifests/downloads.jsonl and aggtrades_retention.jsonl, so they are exactly re-downloadable).
+data/manifests/downloads/YYYY-MM.jsonl and aggtrades_retention.jsonl, so they are exactly re-downloadable).
 Raw retention also stops whenever free disk < 12 GB.
 Holdout months (>= 2025-01) are not processed here.
 

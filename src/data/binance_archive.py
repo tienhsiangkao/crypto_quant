@@ -2,7 +2,8 @@
 
 Raw zip files are preserved untouched under data/raw/binance/... and verified
 against the archive's published SHA256 .CHECKSUM files. Every download is
-appended to data/manifests/downloads.jsonl (provenance log).
+appended to the provenance log data/manifests/downloads/YYYY-MM.jsonl, sharded by the data period's month
+(the single downloads.jsonl reached 62 MB and was split on 2026-12-01; record order within a shard is kept).
 
 Usage examples:
   python -m src.data.binance_archive spot klines BTCUSDT 1m 2017-08 2026-10
@@ -12,6 +13,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+import re
 import json
 import sys
 import threading
@@ -23,11 +25,17 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw" / "binance"
-MANIFEST = ROOT / "data" / "manifests" / "downloads.jsonl"
+MANIFEST_DIR = ROOT / "data" / "manifests" / "downloads"
 BASE = "https://data.binance.vision/data"
 _lock = threading.Lock()
 _session = requests.Session()
 _session.headers["User-Agent"] = "research-client/0.1"
+
+
+def manifest_shard(rel: str) -> Path:
+    """Shard of the download log for an archive path: by the YYYY-MM of the file's data period."""
+    m = re.search(r"-(\d{4}-\d{2})(?:-\d{2})?\.zip$", rel)
+    return MANIFEST_DIR / f"{m.group(1) if m else 'other'}.jsonl"
 
 
 def months(start: str, end: str) -> list[str]:
@@ -98,8 +106,9 @@ def fetch(market, dtype, symbol, interval, period, freq="monthly", verify=True) 
                fetched_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                status=status)
     with _lock:
-        MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-        with MANIFEST.open("a") as f:
+        shard = manifest_shard(rec["path"])
+        shard.parent.mkdir(parents=True, exist_ok=True)
+        with shard.open("a") as f:
             f.write(json.dumps(rec) + "\n")
     return status
 
