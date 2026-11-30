@@ -129,3 +129,7 @@ stablecoin and counterparty risks not modeled.
 * **Remote (2026-11-30):** pushed to https://github.com/tienhsiangkao/crypto_quant (branch `master`). Data folders
   (`data/raw`, `processed`, `holdout`, `prospective`, `paper`) are git-ignored and stay local; manifests,
   code, registry, findings, figures and reports are versioned. Push after each session: `git push`.
+* **Daily paper signals (2026-11-30):** Windows task `CryptoQuantLab_PaperSignals` runs
+  `scripts/paper_signals.py` daily 12:00 local → `logs/paper_signals.log`, `research/registry/paper_status.md`,
+  `data/paper/YYYY-MM-DD.json`. Remove: `schtasks /Delete /TN CryptoQuantLab_PaperSignals /F`.
+  P005 should be scored from these logged books once the regime has ≥ 60 ON days.

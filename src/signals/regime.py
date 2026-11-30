@@ -14,13 +14,31 @@ I8 = 0.0001
 CLAMP = 0.0005
 
 
-def funding_from_premium(prem_close: pd.Series) -> pd.Series:
+def funding_from_premium(prem_close: pd.Series, interval_h: int = 8) -> pd.Series:
     """prem_close: hourly premium-index close indexed by bar open time (UTC). Returns approx funding per
-    settlement, indexed by settlement time (00/08/16 UTC), covering the 8 hourly bars before it."""
+    settlement (every `interval_h` hours, aligned to 00:00 UTC), covering the hourly bars before it.
+    Interest component scales with the interval (0.01% per 8h); the +-0.05% clamp is per settlement."""
     p = prem_close.dropna()
-    settle = (p.index + pd.Timedelta(hours=1)).ceil("8h")  # bar [t, t+1h) belongs to the next settlement
+    settle = (p.index + pd.Timedelta(hours=1)).ceil(f"{int(interval_h)}h")  # bar [t, t+1h) -> next settlement
     P = p.groupby(settle).mean()
-    return P + (I8 - P).clip(-CLAMP, CLAMP)
+    i = I8 * interval_h / 8
+    return P + (i - P).clip(-CLAMP, CLAMP)
+
+
+def funding_interval(perp: str, asof) -> int:
+    """Latest known funding interval (hours) for a perp at/before `asof`, from monthly funding files."""
+    from src.data.store import HOLD, PROC
+    asof = pd.Timestamp(asof)
+    asof = asof.tz_localize("UTC") if asof.tzinfo is None else asof
+    best = None
+    for root in (PROC, HOLD):
+        f = root / f"um_{perp}_funding.parquet"
+        if f.exists():
+            x = pd.read_parquet(f, columns=["funding_interval_hours"])
+            x = x[x.index <= asof]
+            if len(x):
+                best = int(x.funding_interval_hours.iloc[-1])
+    return best or 8
 
 
 def lev_from_funding(per_symbol: dict[str, pd.Series]) -> pd.Series:

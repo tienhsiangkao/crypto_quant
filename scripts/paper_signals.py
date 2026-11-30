@@ -30,7 +30,7 @@ from research.experiments.E017_xs_mom_robustness import composite  # noqa: E402
 from src.data.binance_archive import fetch, remote_path  # noqa: E402
 from src.data.store import KCOLS, _to_utc  # noqa: E402
 from src.data.xs_panel import ORIGINAL  # noqa: E402
-from src.signals.regime import funding_from_premium, lev_from_funding  # noqa: E402
+from src.signals.regime import funding_from_premium, funding_interval, lev_from_funding  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "paper"
@@ -64,14 +64,17 @@ def daily_close(k):
 
 
 def run(asof: dt.date):
+    if asof >= dt.date(2025, 1, 1):  # funding-interval metadata comes from data/holdout funding files
+        with (ROOT / "data/manifests/holdout_access.log").open("a") as fh:
+            fh.write(f"{dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}\tum_*_funding (interval metadata)\tpaper_signals operational use (families already tested)\n")
     days = [(asof - dt.timedelta(days=i)).isoformat() for i in range(WINDOW, 0, -1)]  # completed days before D
     D = pd.Timestamp(asof, tz="UTC")
     # ---------------- regime nowcast
     prem = {}
     for s in sorted(ORIGINAL):
-        k = series("um", "premiumIndexKlines", s, "1h", days[-10:])
+        k = series("um", "premiumIndexKlines", s, "1h", days[-20:])  # 20d: LEV defined for every stagger day
         if k is not None:
-            prem[s] = funding_from_premium(k.close)
+            prem[s] = funding_from_premium(k.close, funding_interval(s, asof))
     lev = lev_from_funding(prem)
     lev_D = float(lev.dropna().iloc[-1]) if len(lev.dropna()) else float("nan")
     on = lev >= THRESH
@@ -90,7 +93,8 @@ def run(asof: dt.date):
     E = R - beta.mul(rb, axis=0)
     U["BTCUSDT"] = False
     S = composite(E, U)
-    perps_a = {c: series("um", "klines", PERP_MAP[c], "1h", days[-40:]) for c in S.columns if c in PERP_MAP}
+    # same-ticker perps only, as in E018 (it matches spot and perp by identical symbol)
+    perps_a = {c: series("um", "klines", c, "1h", days[-40:]) for c in S.columns if PERP_MAP.get(c) == c}
     PX = pd.DataFrame({c: (lambda x: x[x.index.hour == 1])(daily_close(k)) for c, k in perps_a.items() if k is not None})
     PX.index = PX.index.floor("1D")
     PX = PX.reindex(S.index)
@@ -121,7 +125,7 @@ def run(asof: dt.date):
         p1[p] = c
         pk = series("um", "premiumIndexKlines", p, "1h", days[-4:])
         if pk is not None:
-            fs = funding_from_premium(pk.close)
+            fs = funding_from_premium(pk.close, funding_interval(p, asof))
             fs.index = fs.index.floor("h")
             f24[p] = fs.groupby(fs.index.ceil("1D")).sum()
     VQ = pd.DataFrame(vol).rolling(30, min_periods=20).mean()
@@ -150,7 +154,7 @@ def run(asof: dt.date):
               f"Leverage regime (nowcast): **{lev_D:.1%}/yr → {'ON' if lev_D >= THRESH else 'OFF'}** (threshold 15%).", "",
               f"H021a momentum book: gross {rec['h021a_gross']:.2f}, {len(rec['h021a_book'])} positions (tradable universe {rec['universe_a']}).",
               f"H021b small-perp funding book: gross {rec['h021b_gross']:.2f}, {len(rec['h021b_book'])} positions (universe {rec['universe_b']}).", "",
-              "Books are target weights (fraction of capital, + long / − short) for paper tracking only; full detail in "
+              "Books are target weights (fraction of capital, + long / - short) for paper tracking only; full detail in "
               f"`data/paper/{asof}.json`. Positions are zero while the regime is OFF."]
     (ROOT / "research/registry/paper_status.md").write_text("\n".join(status), encoding="utf-8")
     print("\n".join(status))
@@ -158,4 +162,5 @@ def run(asof: dt.date):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     run(dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today())

@@ -338,3 +338,14 @@ tested next on the long tail (H008).
 * BTC bull market (above 200d MA): similar to leverage in 2020–22, but in 2023–24 (80% of days "bull")
   H007 ON only +67 bp (t 1.16) vs +456 bp under the leverage regime → the driver is expensive leverage
   (crowded leveraged longs), not uptrends.
+
+## F024 — Daily paper-trading signal for the gated strategies (2026-11-30)
+* `scripts/paper_signals.py` rebuilds both gated books daily from Binance daily archive files and logs
+  the regime state and target positions (no orders). Scheduled daily at 12:00 local (Windows task
+  `CryptoQuantLab_PaperSignals`); output `data/paper/`, `research/registry/paper_status.md`.
+* Funding nowcast from premium-index klines (Binance formula, interval-aware: 31/112 tail perps settle
+  every 4h): daily LEV corr 0.997 with actual funding and 100% ON/OFF agreement (Jan–Mar 2024).
+* Equivalence vs research code on 2024-03-11 (ON day): H021a momentum book identical (46/46 positions,
+  weight corr 1.000, same gross); H021b small-perp funding book corr 0.937, sign agreement 88% (nowcast
+  error vs actual monthly funding). One documented deviation: tradability uses the perp's 01:00 price on
+  D−1, because the day-D bar is unpublished when the signal is computed.
