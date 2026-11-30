@@ -1,0 +1,18 @@
+{
+ "partition": "validation",
+ "n_weeks": 104,
+ "avg_universe": 149.5,
+ "avg_excluded": 4.65,
+ "diff_mean_bp_week": 2.27,
+ "diff_t": 0.82,
+ "diff_ann": 0.0118,
+ "frac_weeks_pos": 0.567,
+ "excluded_coins_mean_ret_bp": 90.7,
+ "basket_mean_ret_bp": 115.1,
+ "base_ann": 0.3592,
+ "filt_ann": 0.3658,
+ "by_year_diff_bp": {
+  "2023": 2.2,
+  "2024": 2.3
+ }
+}

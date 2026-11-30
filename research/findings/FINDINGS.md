@@ -306,3 +306,14 @@ tested next on the long tail (H008).
   1.23, drawdowns 3–13%. Holdout untestable (no ON days) → prospective P005.
 * Reinterpretation of the "2022 regime break": much of the apparent decay is regime absence. Effects
   driven by leveraged retail demand switch off when that demand disappears and may return with it.
+
+## F021 — Large taker orders are the informed side (H014b) and avoidance of overpriced coins is too small to matter (H022)
+* H014b (reconstructed taker orders, BTC+ETH): share of impact persisting 30 min — large 0.79 / 0.82 vs
+  small 0.60 / 0.48 (2018–22 / 2023–24); gap t 1.65 → **7.5 (96% of months)**. Large orders also have
+  ~3–4× lower impact per dollar. Small-order flow is about half transient (noise); large-order flow is
+  informed. REPLICATED. Knowledge about price formation, not a standalone strategy.
+* H022: excluding non-shortable recent tail winners from an equal-weight tail basket adds ≈ +1.2–1.3%/yr
+  (t 0.3–0.8) — the excluded set is only 3–7% of holdings and the simple-return gap is much smaller than the
+  log-return fade (right skew again). INCONCLUSIVE; not worth implementing on its own.
+* Data lesson: token swaps/redenominations (COCOS, DREP) create +10,000% fake weekly returns across trading
+  halts; always build multi-day returns from daily returns with full trading coverage.

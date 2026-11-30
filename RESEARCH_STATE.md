@@ -45,6 +45,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H016 | Funding crowding in tail perps (41–150) | +61 bp/3d (t 2.7), SR 1.07 | +5 bp (t 0.4), SR −0.64 | — | Not replicated |
 | H014 / H014b | Trade-size impact (reconstructed taker orders) | π large 0.79 vs small 0.60 (t 1.65) | **π 0.82 vs 0.48, gap +0.34 (t 7.5)** | — | **H014b REPLICATED** (large orders informed) |
 | H017 | Long-horizon trend, top-50, monthly | SR 0.94 vs 0.74, DD −11% vs −47% | α −5.4% (bull mkt), DD −15% vs −22% | — | Inconclusive (crash insurance) |
+| H022 | Avoid non-shortable tail winners (long-only) | +2.5 bp/wk (t 0.3) | +2.3 bp/wk (t 0.8) | — | Inconclusive; trivial size |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

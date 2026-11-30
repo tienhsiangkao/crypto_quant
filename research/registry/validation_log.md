@@ -193,3 +193,10 @@ Only the regime series (funding of the original 87 perps) was read from the hold
 | # | Test | Discovery | Validation 2023–24 | Verdict |
 |---|------|-----------|--------------------|---------|
 | V24 | π_large − π_small (sign +) | +0.19 (t 1.65) | **+0.336 (t 7.53)**, median +0.37, 96% of months > 0; BTC +0.27, ETH +0.40; π small 0.48 / mid 0.51 / large 0.82 | **REPLICATED** |
+
+## H022 — avoid non-shortable tail winners (run 2026-11-30, registration ad4158f, integrity amendment logged)
+| # | Test | Discovery 2019-06..2022 | Validation 2023–24 | Verdict |
+|---|------|-------------------------|--------------------|---------|
+| V25 | weekly filtered − baseline, net | +2.5 bp (t 0.29) | +2.3 bp (t 0.82), 57% weeks > 0; ≈ +1.2%/yr | INCONCLUSIVE (> 0 but t < 1.65); economically trivial |
+Excluded share ≈ 7% (disc.) / 3% (val.) of the basket; excluded coins' simple weekly return +114 / +91 bp
+vs basket +218 / +115 bp.
