@@ -1,0 +1,175 @@
+{
+ "partition": "discovery",
+ "SELLER": {
+  "n": 109,
+  "car_m30_p5": {
+   "mean_bp": -38.9,
+   "t": -0.11,
+   "median_bp": -442.5
+  },
+  "car_m30_m1": {
+   "mean_bp": 18.1,
+   "t": 0.05,
+   "median_bp": -532.5
+  },
+  "car_m5_p5": {
+   "mean_bp": -184.8,
+   "t": -1.23,
+   "median_bp": -281.9
+  },
+  "car_0_p30": {
+   "mean_bp": 117.6,
+   "t": 0.86,
+   "median_bp": 16.4
+  }
+ },
+ "SELLER_by_size": {
+  "2-5%": {
+   "n": 65,
+   "car_m30_p5": {
+    "mean_bp": -375.0,
+    "t": -1.57,
+    "median_bp": -714.7
+   },
+   "car_m30_m1": {
+    "mean_bp": -212.0,
+    "t": -1.02,
+    "median_bp": -618.2
+   },
+   "car_m5_p5": {
+    "mean_bp": -388.0,
+    "t": -2.13,
+    "median_bp": -316.4
+   },
+   "car_0_p30": {
+    "mean_bp": 112.2,
+    "t": 0.56,
+    "median_bp": 83.8
+   }
+  },
+  "5-20%": {
+   "n": 33,
+   "car_m30_p5": {
+    "mean_bp": -56.0,
+    "t": -0.12,
+    "median_bp": -193.4
+   },
+   "car_m30_m1": {
+    "mean_bp": -67.9,
+    "t": -0.12,
+    "median_bp": -151.8
+   },
+   "car_m5_p5": {
+    "mean_bp": -214.8,
+    "t": -0.94,
+    "median_bp": -281.9
+   },
+   "car_0_p30": {
+    "mean_bp": -80.4,
+    "t": -0.24,
+    "median_bp": -314.3
+   }
+  },
+  ">20%": {
+   "n": 11,
+   "car_m30_p5": {
+    "mean_bp": 1998.8,
+    "t": 0.81,
+    "median_bp": -442.5
+   },
+   "car_m30_m1": {
+    "mean_bp": 1635.5,
+    "t": 0.71,
+    "median_bp": -750.7
+   },
+   "car_m5_p5": {
+    "mean_bp": 1105.7,
+    "t": 1.61,
+    "median_bp": 237.9
+   },
+   "car_0_p30": {
+    "mean_bp": 743.7,
+    "t": 0.81,
+    "median_bp": 1284.7
+   }
+  }
+ },
+ "SELLER_by_shortable": {
+  "not_shortable": {
+   "n": 64,
+   "car_m30_p5": {
+    "mean_bp": -470.6,
+    "t": -1.33,
+    "median_bp": -648.7
+   },
+   "car_m30_m1": {
+    "mean_bp": -257.9,
+    "t": -0.73,
+    "median_bp": -771.1
+   },
+   "car_m5_p5": {
+    "mean_bp": -462.8,
+    "t": -2.41,
+    "median_bp": -376.8
+   },
+   "car_0_p30": {
+    "mean_bp": -133.1,
+    "t": -0.55,
+    "median_bp": -260.2
+   }
+  },
+  "shortable": {
+   "n": 45,
+   "car_m30_p5": {
+    "mean_bp": 575.1,
+    "t": 0.8,
+    "median_bp": -201.3
+   },
+   "car_m30_m1": {
+    "mean_bp": 410.5,
+    "t": 0.6,
+    "median_bp": -151.8
+   },
+   "car_m5_p5": {
+    "mean_bp": 210.5,
+    "t": 0.78,
+    "median_bp": -145.3
+   },
+   "car_0_p30": {
+    "mean_bp": 474.3,
+    "t": 2.42,
+    "median_bp": 425.1
+   }
+  }
+ },
+ "SELLER_by_year_car_m30_p5_bp": {
+  "2018": -1030.8,
+  "2019": 980.8,
+  "2020": -761.3,
+  "2021": 571.2,
+  "2022": -384.0
+ },
+ "OTHER": {
+  "n": 70,
+  "car_m30_p5": {
+   "mean_bp": -582.6,
+   "t": -1.56,
+   "median_bp": -681.1
+  },
+  "car_m30_m1": {
+   "mean_bp": -338.0,
+   "t": -0.99,
+   "median_bp": -33.2
+  },
+  "car_m5_p5": {
+   "mean_bp": -482.4,
+   "t": -2.74,
+   "median_bp": -336.1
+  },
+  "car_0_p30": {
+   "mean_bp": -643.8,
+   "t": -2.24,
+   "median_bp": -428.2
+  }
+ }
+}

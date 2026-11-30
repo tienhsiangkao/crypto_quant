@@ -553,3 +553,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Success (validation, d0 2023-01..2024-11):** SELLER primary ≤ −2% with t ≤ −1.65 and SELLER more negative than
   OTHER. **Falsified if** SELLER primary ≥ 0. **Holdout (d0 2025-01..2026-09):** single run if validation
   succeeds, same thresholds. Discovery: d0 < 2022-12-01.
+* **H023 discovery (d0 < 2022-12, n 109 SELLER / 70 OTHER):** SELLER CAR[−30,+5] −0.4% (t −0.11, median −4.4%);
+  OTHER −5.8% (t −1.56). CAR[−5,+5]: SELLER −1.8% (t −1.23), OTHER −4.8% (t −2.74). SELLER not shortable −4.6%
+  (t −2.41) vs shortable +2.1%; shortable post [0,+30] +4.7% (t 2.42). Means dominated by > 20% unlocks.
+
+## H024 — Unlock-window dip, strongest where the coin cannot be shorted (registered 2026-11-30 from DISCOVERY only, before any validation read)
+* **Events:** union of H023 SELLER and OTHER events (large cliff unlocks ≥ 2% of unlocked supply, same filters).
+* **Primary:** mean CAR_mkt[−5, +5] < 0; success (validation) ≤ −1% with month-clustered t ≤ −1.65.
+  Secondary: non-shortable mean CAR[−5,+5] more negative than shortable. Falsified if primary ≥ 0.
+* **Holdout:** single run if validation succeeds (unlock family holdout unspent). Discovery pooled value is
+  computed in the same E038 run outputs (events CSV) and reported with the validation result.
