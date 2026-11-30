@@ -329,3 +329,12 @@ tested next on the long tail (H008).
 * Reading: only the ungated top-40 funding and X-sectional momentum books would need maker-only / VIP pricing
   (≤ 3 bp all-in, unrealistic for alts). Low fees are not the binding constraint for the strategies with the
   best evidence; the presence of the leverage regime is.
+
+## F023 — The leverage-regime result is robust and specific to leverage (E037)
+* All pre-declared variants reported. Funding thresholds 12–25%/yr: both H007 and H016 concentrate in ON
+  days in 2020–22 and 2023–24 (2023–24 ON t: H007 2.45 / 2.75 / 1.78 / 1.55; H016 2.82 / 3.19 / 2.07 / 1.56 for
+  12 / 15 / 20 / 25%); 10% is too loose (ON 43% of 2023–24 days, effects diluted).
+* Alt-season alone (alts beating BTC over 30d): no concentration (H007 diff t −0.4 / −0.1).
+* BTC bull market (above 200d MA): similar to leverage in 2020–22, but in 2023–24 (80% of days "bull")
+  H007 ON only +67 bp (t 1.16) vs +456 bp under the leverage regime → the driver is expensive leverage
+  (crowded leveraged longs), not uptrends.
