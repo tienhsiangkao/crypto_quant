@@ -317,3 +317,15 @@ tested next on the long tail (H008).
   log-return fade (right skew again). INCONCLUSIVE; not worth implementing on its own.
 * Data lesson: token swaps/redenominations (COCOS, DREP) create +10,000% fake weekly returns across trading
   halts; always build multi-day returns from daily returns with full trading coverage.
+
+## F022 — Break-even trading costs: fees rescue little; the regime matters more (E036)
+* Per-side break-even cost / cost for net SR 0.5, 2023–24: top-40 funding book 8.6 / 2.6 bp; small-perp
+  funding book 10 / 6 bp; X-sectional momentum 16 / 3 bp; hourly trend BTC 18 / 13 bp (but 2025–26: 1.2 / −2 bp
+  — the gross edge collapsed, so no fee level rescues it).
+* Gated (leverage-regime) books: small-perp funding 43 / 32 bp, X-sectional momentum 144 / 102 bp — robust to
+  any realistic cost, because they trade 12–34× a year instead of 59–126×.
+* Reference costs (approximate, venue schedules change): Binance USD-M taker ≈ 5 bp, maker ≈ 2 bp at entry
+  level; plus spread/slippage ≈ 0.5–1 bp (BTC/ETH) to 5–20+ bp (small coins).
+* Reading: only the ungated top-40 funding and X-sectional momentum books would need maker-only / VIP pricing
+  (≤ 3 bp all-in, unrealistic for alts). Low fees are not the binding constraint for the strategies with the
+  best evidence; the presence of the leverage regime is.

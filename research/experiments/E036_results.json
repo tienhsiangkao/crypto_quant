@@ -1,0 +1,146 @@
+[
+ {
+  "strategy": "H002-S1 hourly trend (BTC)",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.2576,
+  "turnover_ann": 115.9,
+  "vol_ann": 0.2058,
+  "breakeven_bp": 22.2,
+  "sharpe05_bp": 13.4
+ },
+ {
+  "strategy": "H002-S1 hourly trend (ETH)",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.2253,
+  "turnover_ann": 69.5,
+  "vol_ann": 0.1941,
+  "breakeven_bp": 32.4,
+  "sharpe05_bp": 18.5
+ },
+ {
+  "strategy": "H002-S1 hourly trend (BTC)",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.3671,
+  "turnover_ann": 203.9,
+  "vol_ann": 0.2025,
+  "breakeven_bp": 18.0,
+  "sharpe05_bp": 13.0
+ },
+ {
+  "strategy": "H002-S1 hourly trend (ETH)",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.2419,
+  "turnover_ann": 167.6,
+  "vol_ann": 0.1978,
+  "breakeven_bp": 14.4,
+  "sharpe05_bp": 8.5
+ },
+ {
+  "strategy": "H002-S1 hourly trend (BTC)",
+  "period": "2025\u201326",
+  "pre_cost_ann": 0.0292,
+  "turnover_ann": 242.4,
+  "vol_ann": 0.175,
+  "breakeven_bp": 1.2,
+  "sharpe05_bp": -2.4
+ },
+ {
+  "strategy": "H002-S1 hourly trend (ETH)",
+  "period": "2025\u201326",
+  "pre_cost_ann": 0.0937,
+  "turnover_ann": 112.7,
+  "vol_ann": 0.1862,
+  "breakeven_bp": 8.3,
+  "sharpe05_bp": 0.0
+ },
+ {
+  "strategy": "H004-S funding book, top-40",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.5338,
+  "turnover_ann": 109.1,
+  "vol_ann": 0.2067,
+  "breakeven_bp": 48.9,
+  "sharpe05_bp": 39.4
+ },
+ {
+  "strategy": "H004-S funding book, top-40",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.0973,
+  "turnover_ann": 112.6,
+  "vol_ann": 0.1362,
+  "breakeven_bp": 8.6,
+  "sharpe05_bp": 2.6
+ },
+ {
+  "strategy": "H016 funding book, small perps",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.3006,
+  "turnover_ann": 97.6,
+  "vol_ann": 0.1444,
+  "breakeven_bp": 30.8,
+  "sharpe05_bp": 23.4
+ },
+ {
+  "strategy": "H016 funding book, small perps",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.1259,
+  "turnover_ann": 125.5,
+  "vol_ann": 0.098,
+  "breakeven_bp": 10.0,
+  "sharpe05_bp": 6.1
+ },
+ {
+  "strategy": "H021b small-perp funding, gated",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.2321,
+  "turnover_ann": 34.1,
+  "vol_ann": 0.1108,
+  "breakeven_bp": 68.0,
+  "sharpe05_bp": 51.8
+ },
+ {
+  "strategy": "H021b small-perp funding, gated",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.1022,
+  "turnover_ann": 23.8,
+  "vol_ann": 0.0541,
+  "breakeven_bp": 42.9,
+  "sharpe05_bp": 31.5
+ },
+ {
+  "strategy": "H007-S X-sectional momentum",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.4495,
+  "turnover_ann": 57.1,
+  "vol_ann": 0.2445,
+  "breakeven_bp": 78.7,
+  "sharpe05_bp": 57.3
+ },
+ {
+  "strategy": "H007-S X-sectional momentum",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.0956,
+  "turnover_ann": 59.3,
+  "vol_ann": 0.1554,
+  "breakeven_bp": 16.1,
+  "sharpe05_bp": 3.0
+ },
+ {
+  "strategy": "H021a X-sectional momentum, gated",
+  "period": "2020\u201322",
+  "pre_cost_ann": 0.2824,
+  "turnover_ann": 22.4,
+  "vol_ann": 0.1725,
+  "breakeven_bp": 125.8,
+  "sharpe05_bp": 87.4
+ },
+ {
+  "strategy": "H021a X-sectional momentum, gated",
+  "period": "2023\u201324",
+  "pre_cost_ann": 0.1722,
+  "turnover_ann": 12.0,
+  "vol_ann": 0.0996,
+  "breakeven_bp": 143.6,
+  "sharpe05_bp": 102.1
+ }
+]
