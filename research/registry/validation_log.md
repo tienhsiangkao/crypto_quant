@@ -200,3 +200,11 @@ Only the regime series (funding of the original 87 perps) was read from the hold
 | V25 | weekly filtered − baseline, net | +2.5 bp (t 0.29) | +2.3 bp (t 0.82), 57% weeks > 0; ≈ +1.2%/yr | INCONCLUSIVE (> 0 but t < 1.65); economically trivial |
 Excluded share ≈ 7% (disc.) / 3% (val.) of the basket; excluded coins' simple weekly return +114 / +91 bp
 vs basket +218 / +115 bp.
+
+## Unlock family (run 2026-11-30; registrations db76f49 (H023) and the H024 commit before validation)
+
+| # | Test | Discovery | Validation 2023–24 | Verdict |
+|---|------|-----------|--------------------|---------|
+| V26 | H023 SELLER CAR[−30,+5] | −0.4% (t −0.11, n 109) | −3.1% (t −1.49, n 139), median −4.6%; OTHER −1.8% | INCONCLUSIVE (t fails) |
+| V27 | H024 pooled CAR[−5,+5] | −3.0% (t −2.38, n 179) | **−1.82% (t −1.652, n 194)**, median −2.5% | PASS (marginal) |
+| V27b | H024 secondary: non-shortable < shortable | −4.9% vs −0.5% | +0.5% (n 29) vs −2.2% (n 165) | reversed |
