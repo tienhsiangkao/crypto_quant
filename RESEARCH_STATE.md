@@ -122,3 +122,7 @@ stablecoin and counterparty risks not modeled.
   `logs/build_orders_validation.log` context; record V24 (H014b: gap > 0, t ≥ 1.65 required; discovery +0.19).
   (2) Long-side short-constraint filter (avoid non-shortable recent tail winners). (3) Forward-testing job
   scoring P001–P005 monthly. (4) Synthesis report.
+* **Scheduled (2026-11-30, owner-approved):** Windows Task Scheduler task `CryptoQuantLab_ForwardUpdate`
+  runs `scripts/forward_update.py` on the 3rd of each month at 10:00 local (as user admin, only while logged
+  on); output appends to `logs/forward_update.log`, status in `research/registry/prospective_status.md`.
+  Remove with: `schtasks /Delete /TN CryptoQuantLab_ForwardUpdate /F`.
