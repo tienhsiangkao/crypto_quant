@@ -105,6 +105,9 @@ def run(partition="discovery", n_perm=100, gate=False):
               "holdout": (HOLDOUT_START, pd.Timestamp("2026-10-30", tz="UTC"))}[partition]
     sl = slice(t0, t1 - pd.Timedelta(days=1))
     W = book(S)
+    import os as _os
+    if _os.environ.get("DUMP_BOOK"):  # optional: save daily target books for paper-signal equivalence checks
+        W.to_parquet(ROOT / f"data/paper/research_book_{Path(__file__).stem}_{partition}.parquet")
     res = {"partition": partition, "avg_tradable": float(trad.loc[sl].sum(axis=1).mean())}
     for k, (ca, cb) in COSTS.items():
         d = pnl(W, ca, cb).loc[sl]
