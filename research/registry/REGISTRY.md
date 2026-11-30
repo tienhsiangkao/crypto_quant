@@ -563,3 +563,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
   Secondary: non-shortable mean CAR[−5,+5] more negative than shortable. Falsified if primary ≥ 0.
 * **Holdout:** single run if validation succeeds (unlock family holdout unspent). Discovery pooled value is
   computed in the same E038 run outputs (events CSV) and reported with the validation result.
+* **H023: INCONCLUSIVE** (validation t −1.49; insider unlocks not worse than others in holdout). **H024: REPLICATED in
+  validation (marginal, t −1.652) and holdout (t −1.82).**

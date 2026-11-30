@@ -36,3 +36,11 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score E018-gated and E009-tail-gated (frozen code at commit 6dfa2d6) over the data through the end of
   that episode + 30 days. Success: base net SR ≥ 0.5 and pessimistic ≥ 0 over ON days; falsified if ≤ 0.
 * Also log LEV monthly so the regime state is visible even while dormant.
+
+## P006 — Unlock-window short (registered 2026-11-30; unlock-family holdout spent)
+* Each month, re-fetch DeFiLlama emission schedules; events = H024 rules (cliff ≥ 2% of unlocked supply, coin on
+  Binance ≥ 60d). Paper trade: short the coin vs the equal-weight top-200 basket from the 00:00 UTC close of d0−5
+  to the close of d0+5, equal small size per event, costs 15 bp/side, actual funding where a perp is used.
+* Score after ≥ 100 matured events: success if mean net > 0 and median > 0 with hit rate ≥ 55%; report worst
+  event and top-5 share. Historical (three periods): mean +0.7–1.5%, median +2.2–2.9%, hit 61–63%, worst −62% to
+  −102%, top-5 share 62–98% (descriptive).

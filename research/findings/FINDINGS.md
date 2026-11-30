@@ -349,3 +349,17 @@ tested next on the long tail (H008).
   weight corr 1.000, same gross); H021b small-perp funding book corr 0.937, sign agreement 88% (nowcast
   error vs actual monthly funding). One documented deviation: tradability uses the perp's 01:00 price on
   D−1, because the day-D bar is unpublished when the signal is computed.
+
+## F025 — Prices dip around large token unlocks; replicated through the 2025–26 holdout (H023, H024, E038)
+* Data: DeFiLlama emission schedules (375 protocols) mapped to 110 Binance coins; events = cliff unlocks ≥ 2% of
+  already-unlocked supply (~580 events 2018–2026).
+* **H024:** market-adjusted CAR over days −5..+5: −3.0% (t −2.38, 2017–22), −1.8% (t −1.65, 2023–24), **−2.1%
+  (t −1.82, 2025–26 holdout)**; medians −2.5% to −3.2%. First trading-relevant effect in the project to pass
+  discovery, validation and holdout.
+* Not specific to insider selling (H023 inconclusive; in the holdout community/airdrop unlocks fell more). The
+  Miller split (non-shortable coins dip more) held in 2017–22 but reversed in 2023–24 when nearly all such coins
+  had perps.
+* Economics (short vs market, days −5..+5, net 30 bp): mean +0.7–1.5% per event, median +2.2–2.9%, hit 61–63%,
+  but worst events −62% to −102% and the top 5 events carry 62–98% of profit → roughly Sharpe 0.5–0.9 annualized
+  with tiny equal sizing, before funding. Real but modest and tail-heavy; prospective paper test P006.
+* Caveat: unlock schedules are documented as of 2026-11-30 (possible later revisions).

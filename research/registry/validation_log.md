@@ -208,3 +208,6 @@ vs basket +218 / +115 bp.
 | V26 | H023 SELLER CAR[−30,+5] | −0.4% (t −0.11, n 109) | −3.1% (t −1.49, n 139), median −4.6%; OTHER −1.8% | INCONCLUSIVE (t fails) |
 | V27 | H024 pooled CAR[−5,+5] | −3.0% (t −2.38, n 179) | **−1.82% (t −1.652, n 194)**, median −2.5% | PASS (marginal) |
 | V27b | H024 secondary: non-shortable < shortable | −4.9% vs −0.5% | +0.5% (n 29) vs −2.2% (n 165) | reversed |
+| HO9 | H024 pooled CAR[−5,+5], holdout 2025-01..2026-09 | — | **−2.07% (t −1.82, n 202)**, median −3.2%, 64% < 0; 2025 −2.6%, 2026 −1.2%; SELLER −1.3% (n 169), OTHER −6.0% (n 35) | **REPLICATED (holdout)** |
+(The holdout_access.log line reads "H023 final holdout test" because H023/H024 share E038; it is this single run.)
+Holdout status: spent for the unlock family.
