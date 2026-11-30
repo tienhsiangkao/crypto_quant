@@ -44,3 +44,8 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after ≥ 100 matured events: success if mean net > 0 and median > 0 with hit rate ≥ 55%; report worst
   event and top-5 share. Historical (three periods): mean +0.7–1.5%, median +2.2–2.9%, hit 61–63%, worst −62% to
   −102%, top-5 share 62–98% (descriptive).
+* Operational note (2026-12-01, no criteria changed): implemented in `scripts/unlock_paper.py`. Snapshot refresh
+  on the first daily run of each calendar month; an event is traded only if d0−5 is after the snapshot date.
+  "Close of d" is read in the xs_panel convention (00:00 UTC price at d), so the trade earns 10 daily returns —
+  the tested CAR[−5,+5] included one more day before entry. Funding: summed actual rates on the same-coin perp if
+  listed at entry, else 0 (spot short).

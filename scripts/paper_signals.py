@@ -11,6 +11,9 @@ Deviation from E018/E009 (live feasibility): tradability uses the perp's 01:00 p
 day-D 01:00 bar is not in any completed daily file when the signal is computed.
 Data window: the last 130 days of daily files (spot 1h for the original universe, perp 1h + premium index).
 Output: data/paper/YYYY-MM-DD.json, research/registry/paper_status.md, data/manifests/paper_signals.jsonl.
+Default as-of day: the latest UTC day D whose D-1 daily files (BTCUSDT spot 1h, perp 1h, premium index) are
+published (the 2026-11-30 run used local today before the perp file was out, which emptied the H021a universe).
+Also runs the P006 unlock-window paper ledger (scripts/unlock_paper.py) for the same as-of day.
 Usage: python scripts/paper_signals.py [YYYY-MM-DD]
 """
 import datetime as dt
@@ -27,7 +30,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import src  # noqa: F401,E402
 from research.experiments.E017_xs_mom_robustness import composite  # noqa: E402
-from src.data.binance_archive import fetch, remote_path  # noqa: E402
+from src.data.binance_archive import fetch, latest_complete_day, remote_path  # noqa: E402
 from src.data.store import KCOLS, _to_utc  # noqa: E402
 from src.data.xs_panel import ORIGINAL  # noqa: E402
 from src.signals.regime import funding_from_premium, funding_interval, lev_from_funding  # noqa: E402
@@ -161,6 +164,22 @@ def run(asof: dt.date):
     return rec
 
 
+CHECKS = [("spot", "klines", "BTCUSDT", "1h"), ("um", "klines", "BTCUSDT", "1h"),
+          ("um", "premiumIndexKlines", "BTCUSDT", "1h"), ("spot", "klines", "BTCUSDT", "1d")]
+
 if __name__ == "__main__":
+    import traceback
     sys.stdout.reconfigure(encoding="utf-8")
-    run(dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date.today())
+    asof = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else latest_complete_day(CHECKS)
+    print(f"=== run {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')} as-of {asof}")
+    try:
+        run(asof)
+    except Exception:  # noqa: BLE001  keep the unlock ledger running even if the regime books fail
+        traceback.print_exc()
+    if len(sys.argv) == 1:  # live runs only: a historical as-of must not touch the forward ledger
+        try:
+            sys.path.insert(0, str(ROOT / "scripts"))
+            import unlock_paper
+            unlock_paper.run(asof)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()

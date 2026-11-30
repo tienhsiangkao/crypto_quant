@@ -26,16 +26,18 @@ def _ts(x):
     return pd.Timestamp(int(float(x)), unit="s", tz="UTC").floor("1D")
 
 
-def _symbol_map():
-    P = json.loads((RAW / "protocols.json").read_text(encoding="utf-8"))
+def _symbol_map(raw=RAW):
+    P = json.loads((Path(raw) / "protocols.json").read_text(encoding="utf-8"))
     return {str(p.get("id")): (p.get("symbol") or "").upper() for p in P}
 
 
-def build_events() -> pd.DataFrame:
-    sym = _symbol_map()
+def build_events(raw=RAW) -> pd.DataFrame:
+    """raw: a snapshot directory holding protocols.json and emissions/*.json (default: research snapshot)."""
+    raw = Path(raw)
+    sym = _symbol_map(raw)
     claims = defaultdict(set)
     datasets = {}
-    for f in sorted((RAW / "emissions").glob("*.json")):
+    for f in sorted((raw / "emissions").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         syms = {sym.get(str(i).split("#")[-1]) or sym.get(str(i)) for i in d.get("defillamaIds") or []}
         syms = {s for s in syms if s and s not in ("-", "")}
@@ -73,3 +75,55 @@ def build_events() -> pd.DataFrame:
                              seller_pct=v["seller"] / base if base and base > 0 else np.nan,
                              other_pct=v["other"] / base if base and base > 0 else np.nan))
     return pd.DataFrame(rows).sort_values(["day", "ticker"]).reset_index(drop=True)
+
+
+LIST_URL = "https://defillama-datasets.llama.fi/emissionsProtocolsList"
+EMI_URL = "https://defillama-datasets.llama.fi/emissions/{}"
+PROTO_URL = "https://api.llama.fi/protocols"
+
+
+def fetch_snapshot(dest: Path, workers: int = 8) -> dict:
+    """Download the emission-schedule list, every listed dataset and the protocol list into `dest`."""
+    import datetime as dt
+    from concurrent.futures import ThreadPoolExecutor
+
+    import requests
+    ses = requests.Session()
+    ses.headers["User-Agent"] = "research-client/0.1"
+
+    def get(url):
+        for k in range(4):
+            try:
+                r = ses.get(url, timeout=60)
+                if r.status_code == 404:
+                    return None
+                r.raise_for_status()
+                return r.content
+            except requests.RequestException:
+                import time
+                time.sleep(2 * (k + 1))
+        return None
+
+    dest = Path(dest)
+    (dest / "emissions").mkdir(parents=True, exist_ok=True)
+    lst, proto = get(LIST_URL), get(PROTO_URL)
+    if lst is None or proto is None:
+        raise RuntimeError("DeFiLlama list/protocols fetch failed")
+    (dest / "emissionsProtocolsList.json").write_bytes(lst)
+    (dest / "protocols.json").write_bytes(proto)
+    names = json.loads(lst)
+
+    def one(n):
+        b = get(EMI_URL.format(n))
+        if b is None:
+            return "missing"
+        (dest / "emissions" / f"{n}.json").write_bytes(b)
+        return "ok"
+
+    with ThreadPoolExecutor(workers) as ex:
+        st = list(ex.map(one, names))
+    man = dict(source=f"{EMI_URL.format('<protocol>')} and {PROTO_URL}",
+               fetched_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), n_list=len(names),
+               status={k: st.count(k) for k in set(st)})
+    (dest / "manifest.json").write_text(json.dumps(man, indent=1), encoding="utf-8")
+    return man

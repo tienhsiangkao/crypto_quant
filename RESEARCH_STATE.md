@@ -135,3 +135,9 @@ stablecoin and counterparty risks not modeled.
   `scripts/paper_signals.py` daily 12:00 local → `logs/paper_signals.log`, `research/registry/paper_status.md`,
   `data/paper/YYYY-MM-DD.json`. Remove: `schtasks /Delete /TN CryptoQuantLab_PaperSignals /F`.
   P005 should be scored from these logged books once the regime has ≥ 60 ON days.
+* **P006 unlock ledger (2026-12-01):** the same daily task runs `scripts/unlock_paper.py` (live runs only):
+  monthly DeFiLlama snapshot → `data/raw/defillama/snapshots/YYYY-MM-DD/`; ledger
+  `research/registry/unlock_paper_ledger.csv` (scheduled → open → closed / skipped / cancelled); status
+  `research/registry/unlock_paper_status.md`. Price/market pipeline matches xs_panel (market corr 0.99999, event
+  excess-return corr 0.99997 on Apr–Jun 2024). As-of day is now the latest UTC day whose prior-day files are
+  published (the 2026-11-30 run had an empty H021a universe because the perp file was not yet out; regime OFF).

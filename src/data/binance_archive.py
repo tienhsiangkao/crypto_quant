@@ -104,6 +104,18 @@ def fetch(market, dtype, symbol, interval, period, freq="monthly", verify=True) 
     return status
 
 
+def latest_complete_day(checks, today=None, max_back=3) -> dt.date:
+    """Latest as-of day D (<= today, UTC) such that the daily archive file for D-1 exists for every
+    (market, dtype, symbol, interval) in `checks`. Binance publishes a day's files some hours after it ends."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    for k in range(max_back + 1):
+        D = today - dt.timedelta(days=k)
+        prev = (D - dt.timedelta(days=1)).isoformat()
+        if all(fetch(m, t, s, i, prev, "daily") != "missing" for m, t, s, i in checks):
+            return D
+    raise RuntimeError(f"no complete daily files in the last {max_back} days")
+
+
 def fetch_many(jobs: list[tuple], workers: int = 12) -> dict:
     stats: dict[str, int] = {}
     with ThreadPoolExecutor(workers) as ex:
