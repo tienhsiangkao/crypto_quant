@@ -513,3 +513,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Holdout caveats recorded:** H007 coins' 2025–26 monthly returns were seen in aggregate via H018 (HO7);
   the funding family holdout was used for BTC/ETH carry (HO5) and listing events (HO6), not for tail
   cross-sectional funding.
+
+---
+
+## H022 — Long-side use of the short-sale constraint: avoid non-shortable recent winners (registered 2026-11-30, before computation)
+
+* **Motivation:** E022 (discovery) — tail winners without a perp underperform the tail by −201 bp/7d; with a
+  perp −12 bp. Shorting them is squeeze-prone (H009-S, H011-S); *avoiding* them requires no short.
+* **Universe/baseline:** spot volume ranks 51–200 (full universe, point-in-time, age ≥ 60d); equal-weight
+  basket rebalanced every Monday 00:00 UTC, executed at the next day's 00:00 price, held 7 days.
+* **Filtered basket:** same, excluding coins that are in the top decile of the H007 composite AND have no
+  Binance USD-M perp listed ≥ 30 days at the rebalance date.
+* **Statistic:** weekly net return difference (filtered − baseline), costs 30 bp per side on weight
+  changes for both baskets; NW t (lag 1). Prediction: positive.
+* **Success (validation 2023–24):** mean weekly difference > 0 with t ≥ 1.65.
+  **Falsified if** mean difference ≤ 0. Discovery 2019-06..2022-12 reported first.
