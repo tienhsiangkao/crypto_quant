@@ -808,3 +808,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   falsified if slope ≤ 0 → holdout (2025-01..2026-09) single run. Each hypothesis judged separately.
 * **Secondary:** quintile spreads (top − bottom); H034 controlling for 30-day volume rank (two-regressor FM); H035
   controlling for log price; economics of quintile spread with 15 bp per side on turnover.
+* **H034/H035 discovery (E048, 45 months with ≥ 20 coins, 2019–2022, ~118 coins/month): BOTH GATES FAILED → not
+  supported; no validation spent.** H034 price-rank slope −0.44%/month (t −0.12; volume-controlled t −0.03;
+  quintile spread t −0.04). H035 Amihud slope +0.53%/month (t 0.20; price-controlled t −0.22; quintile t 0.64).
+  Year signs flip for both. Neither unit bias nor an illiquidity premium is visible in the Binance cross-section.

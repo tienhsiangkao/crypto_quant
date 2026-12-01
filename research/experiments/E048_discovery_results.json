@@ -1,0 +1,35 @@
+{
+ "partition": "discovery",
+ "months": 54,
+ "coins_per_month": 117.9,
+ "H034_price": {
+  "primary_mean_pct": -0.44,
+  "t": -0.12,
+  "months": 45,
+  "controlled_mean_pct": -0.1,
+  "controlled_t": -0.03,
+  "quintile_top_minus_bottom_pct": -0.14,
+  "quintile_t": -0.04,
+  "by_year_pct": {
+   "2019": 10.19,
+   "2020": 1.61,
+   "2021": -12.49,
+   "2022": 1.58
+  }
+ },
+ "H035_amihud": {
+  "primary_mean_pct": 0.53,
+  "t": 0.2,
+  "months": 45,
+  "controlled_mean_pct": -0.41,
+  "controlled_t": -0.22,
+  "quintile_top_minus_bottom_pct": 1.41,
+  "quintile_t": 0.64,
+  "by_year_pct": {
+   "2019": -8.44,
+   "2020": 0.18,
+   "2021": 6.18,
+   "2022": 1.97
+  }
+ }
+}

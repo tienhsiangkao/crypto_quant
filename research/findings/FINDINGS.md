@@ -410,3 +410,11 @@ tested next on the long tail (H008).
 * Book view (descriptive, from the registered runs' per-event outputs; 5% of capital per listing, short perp /
   long basket, P&L booked at exit): 2023–24 ≈ +4%/yr, Sharpe 0.16, max drawdown −37%; 2025–26 ≈ +37%/yr,
   Sharpe 1.9, max drawdown −10%. Strongly period-dependent; P007 will show which regime persists.
+
+## F030 — Classic cross-sectional anomalies are absent (H027–H029, H033–H035), 2026-12-01
+* Discovery gates failed for: scheduled linear-vesting "inflation" factor (t −0.04), betting against beta (t 1.29,
+  leverage split reversed), volatility-managed BTC/ETH/top-20 (α t ≤ 0.3), retail long/short-ratio contrarian (t −0.8),
+  nominal-price unit bias (t −0.1), Amihud illiquidity premium (t 0.2). Also F026/F027: funding-settlement and
+  expiry-window timing.
+* Contrast with what works: event-driven supply and attention shocks (token unlocks F025, new listings F028/F029)
+  produce large, replicated drifts; slow-moving characteristics do not.
