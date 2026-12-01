@@ -62,8 +62,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 69 tested hypotheses say about crypto market inefficiency</h1>
-  <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest and listings across 588 coins. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
+  <h1>What 74 tested hypotheses say about crypto market inefficiency</h1>
+  <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest, order-book depth and listings across 588 coins, plus stablecoin supply. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
 <section class="verdict prose">
@@ -109,6 +109,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <div class="card wide"><h3>New listings fade for two months</h3>
     <p>From two days after a coin first trades on Binance spot to day 62, it lags the equal-weight top-200 market: −25% (2017–22, 346 listings), −15% (2023–24, 100) and −33% (2025–26 holdout, 117), t −6.0 / −3.5 / −7.2. Around 80% of listings end below the market in every period, and the fade is the same whether or not the coin pumped on listing. Perp-only listings show the same drift.</p>
     <p>Shorting the perp against the market netted +11.6% per listing in 2025–26 (median +21.8%, 73% winners) but only +2.7% in 2023–24. A few listings that multiply several times (one perp-only coin rose 29× in two months) can wipe out many winners, and crowded shorts often pay funding. A 50% stop-loss did not fix this. Book-level, at 5% per listing: about +37% a year in 2025–26, about +4% in 2023–24.</p>
+    <p>Order-book depth puts a size on it: new perps hold a median $321k of bids within 1% of the price at entry, so a $100k position costs about 0.34% round trip in market impact and $250k about 0.84%. Up to roughly $100k per listing, liquidity is not what limits the strategy; the squeeze-prone average is.</p>
     <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">paper test running (P007)</span></p></div>
   <div class="card wide"><h3>Prices dip around large token unlocks</h3>
     <p>When a scheduled cliff unlock releases at least 2% of a coin's circulating supply, the coin underperforms the market by 2–3% over days −5 to +5: t −2.4, −1.65 and −1.8 across 2017–22, 2023–24 and the 2025–26 holdout. Airdrop and community unlocks fall at least as much as insider ones.</p>
@@ -158,6 +159,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">H042–H047</td><td>Locked-supply overhang, volume spikes, listing waves, taker imbalance, BTC volatility premium, turn-of-month</td><td>Discovery or validation failures; turn-of-month reversed sign in 2023–24 (t −2.5)</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H049–H052</td><td>Hourly skewness, monthly funding level, factors confined to unshortable coins, tail-robust age + volatility books</td><td>Discovery t −1.5, −0.8, n/a and 0.9. The volatility effect is as strong among shortable coins; a long-only tilt or inverse-volatility weighting adds only +1–2% a month, not significant</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H053–H057</td><td>Factor books outside leverage regimes, BTC variance premium, pre-FOMC drift, open-interest build-up, same-hour periodicity</td><td>Calm-regime book −0.1%/month; variance premium t 1.5 in holdout; pre-FOMC drift +106 bp in 2017–22 (t 1.8) but −40 bp in 2023–24; OI t −1.2; periodicity t 4.2 → 0.9</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H058, H060, H061</td><td>Order-book imbalance, the funding gap between coin- and USDT-margined perps, stablecoin issuance</td><td>New data, same answer. Book imbalance mostly mirrors the last hour's move (t 1.4; about 1 bp gross against 5 bp cost). The margin-pool funding gap is 1–5% a year and flips too often to collect (t −0.4; post-hoc static pair t 1.1). Stablecoin issuance has the wrong sign (t −1.9)</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H022</td><td>Avoid non-shortable recent winners (long-only)</td><td>Real but ≈ +1.2%/yr; too few coins excluded</td><td><span class="chip mid">trivial</span></td></tr>
 </tbody></table></div>
 
@@ -212,5 +214,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F036). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F037). Historical results only; no live trading was performed.</p>
 </div>
