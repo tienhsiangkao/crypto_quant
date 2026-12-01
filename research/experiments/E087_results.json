@@ -1,0 +1,48 @@
+{
+ "events": 85,
+ "with_funding": 82,
+ "f0_median_ann_pct": 10.5,
+ "share_negative_f0": 0.463,
+ "primary": {
+  "slope": 0.037,
+  "t_hc3": 0.6,
+  "spearman": 0.14,
+  "spearman_p": 0.209
+ },
+ "keep_f0_ge_0": {
+  "n": 44,
+  "mean_pct": 11.9,
+  "median_pct": 27.4,
+  "worst_pct": -396.2,
+  "hit": 0.818
+ },
+ "skip_f0_lt_0": {
+  "n": 38,
+  "mean_pct": 9.1,
+  "median_pct": 27.4,
+  "worst_pct": -155.7,
+  "hit": 0.737
+ },
+ "discovery": {
+  "n": 21,
+  "slope": 0.032,
+  "t": 0.77,
+  "spearman": 0.019
+ },
+ "validation": {
+  "n": 61,
+  "slope": 0.174,
+  "t": 1.5,
+  "spearman": 0.266
+ },
+ "with_runup": {
+  "f0": {
+   "coef": 0.036,
+   "t": 0.57
+  },
+  "runup": {
+   "coef": 0.083,
+   "t": 1.63
+  }
+ }
+}

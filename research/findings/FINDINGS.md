@@ -558,3 +558,13 @@ tested next on the long tail (H008).
   cross (t −3.4, every year negative), and near-misses continued.
 * The post-hoc reversal held in 2023 (t −3.3) but vanished in 2024 (+0.9 bp); validation t −1.37 overall. A 4-hour fade
   earns ≈ 3 bp gross against a 10 bp round trip. Another hourly regularity that was real, small, and is gone.
+
+## F040 — Three conditioning ideas fail: leverage does not shrink the variance premium, seasonality and entry funding say nothing (H067–H069), 2026-12-01
+* **Leverage and the variance premium (H067):** in 2023–24 the BTC and ETH variance premium was *largest* after high-funding
+  weeks (forward premium 0.12 / 0.10 in the top funding tercile vs 0.09 / 0.07 in the bottom); slopes t 0.6 / 0.06.
+  Skipping high-leverage months would have cut BTC's short-variance Sharpe from 1.9 to 0.6. P011/P012 stay unconditional.
+* **Calendar seasonality (H068):** a coin's return in the same calendar month of earlier years does not predict this month
+  (t −0.5, 2019–22).
+* **Crowded-short listings (H069):** negative funding when the listing short is entered does not mark worse outcomes
+  (t 0.6 over 82 events); the largest squeeze came with positive funding. The listing short's tail is not forecastable from
+  funding.

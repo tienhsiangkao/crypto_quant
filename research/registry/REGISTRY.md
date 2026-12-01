@@ -1549,3 +1549,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Primary:** OLS slope of short_net on f0 with HC3 t, and Spearman ρ; pass if both > 0 and OLS t ≥ 2.0. **Decision rule
   evaluated:** skip events with f0 < 0 — mean / median / worst short_net of kept vs skipped events.
 * **Secondary:** run-up over d0..a (listing pump) and its interaction; discovery and validation separately.
+* **H069 result (E087, 82 events with entry funding, 2020–24): NOT SUPPORTED** (OLS t < 2.0). Slope +0.037 (HC3 t 0.60),
+  Spearman +0.14 (p 0.21); discovery t 0.77 (n 21), validation t 1.50 (n 61, ρ 0.27). Entry funding was negative for 46% of
+  events (median +10.5%/yr). Skip rule f0 < 0: kept events mean +11.9% / median +27.4% / worst −396% / hit 82%; skipped
+  events +9.1% / +27.4% / −156% / 74% — the worst squeeze had non-negative funding. No P007 variant is registered.
