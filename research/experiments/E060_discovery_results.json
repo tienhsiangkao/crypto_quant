@@ -1,0 +1,26 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 146.6,
+ "mean_share": 0.4924,
+ "primary": {
+  "share": {
+   "mean_pct": 2.45,
+   "t": 1.87
+  }
+ },
+ "controlled": {
+  "share": {
+   "mean_pct": 1.05,
+   "t": 0.72
+  },
+  "logage": {
+   "mean_pct": 6.17,
+   "t": 3.79
+  },
+  "r1": {
+   "mean_pct": -0.63,
+   "t": -0.48
+  }
+ }
+}

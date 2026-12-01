@@ -999,3 +999,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Primary:** FM slope on its demeaned rank > 0, NW t (3 lags). Secondary: controlling for age and past 1-month
   return (imbalance co-moves with returns).
 * **Gates:** discovery 2019-07..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 (falsified if ≤ 0) → holdout single run.
+* **H045 discovery (E060, 42 months, ~147 coins/month): GATE FAILED (narrowly) → not supported.** Taker-buy-share
+  slope +2.45%/month (t 1.87 vs 2.0); with age and 1-month return controls +1.05% (t 0.72) while age stays +6.2%
+  (t 3.79). Order imbalance adds little beyond age.
