@@ -170,6 +170,8 @@ stablecoin and counterparty risks not modeled.
   long-oldest / short-youngest quintile book on the first of each month, marks it at the next month start;
   ledger `research/registry/age_paper_ledger.csv`, status `research/registry/age_paper_status.md`. Not beta-hedged
   (young coins have higher beta, so single months swing ±10–15%).
+* **P009 liquid coin-age book (2026-12-01):** same script, top-50 universe (≈ 10 per leg); ledger
+  `research/registry/age_paper_top50_ledger.csv`, status `age_paper_top50_status.md`.
 * **P007 new-listing ledger (2026-12-01):** the daily task also runs `scripts/listing_paper.py` (live runs only):
   detects new spot USDT symbols via data-api.binance.vision (public mirror, no keys; seen-set
   `data/manifests/spot_symbols_seen.json`), paper-shorts the perp vs the basket from d0+2 to d0+62; ledger
