@@ -1043,3 +1043,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H041d result (E063): PASSED — stronger among liquid coins.** Top-50 universe (~49 coins/month): age slope +7.93%/month
   (t 2.53) in discovery, +8.12% (t 2.98) in validation; oldest − youngest quintile (≈ 10 coins each) +7.15% (t 2.68) /
   +6.84% (t 2.86).
+
+## H048 — Idiosyncratic-volatility (lottery) effect, and whether it explains age (registered 2026-12-01, before computation)
+
+* **Mechanism:** investors with lottery preferences overpay for coins with high idiosyncratic volatility (Ang et al.
+  2006; Bali–Cakici–Whitelaw 2011), so high-IVOL coins underperform. Young coins are more volatile; if IVOL absorbs
+  age, the age effect is a lottery effect.
+* **Design:** H041 universe/target. IVOL = std of residuals of the coin's daily log return on the equal-weight market
+  over the previous 30 days (≥ 20 days). **Primary:** FM slope on demeaned IVOL rank < 0, NW t (3 lags).
+  **Gates:** discovery 2019-07..2022-12 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run.
+* **Secondary (mechanism):** joint FM with log age (reported in every partition run); MAX (largest daily return in the
+  previous 30 days) in place of IVOL.
