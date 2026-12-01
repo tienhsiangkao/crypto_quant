@@ -277,3 +277,7 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H079 | Hourly crash (r < −15%, volume > 10×) → rebound h+2..h+73, discovery 2018–22 (435 events) | mean > 0 & t ≥ 2.0 | −10.07% (t −2.42): continuation | REJECTED (wrong sign) |
 | D-H080 | Perp-over-spot basis deviation → spot bar h+2 (skip one), discovery 2020–22 | slope > 0 & t ≥ 2.0 | −0.35 bp (t −1.10); unskipped +9.8 bp (t 25.8) | REJECTED |
 | D-H081 | Pump events → CAR days 4–30, discovery 2018–22 (1,194 first-in-30d) | mean < 0 & t ≤ −2.0 | −0.27% (t −0.25); median −3.9% | REJECTED |
+| V46 | H079b (post-hoc) crash continuation h+2..h+73, validation 2023–24 (305 events) | mean < 0 & t ≤ −1.65 | −9.15% (t −9.14) | **PASS** |
+| V47 | H079b-S BTC-hedged perp short after crashes, validation 2023–24 (158 trades) | mean > 0 & monthly t ≥ 2.0 | +3.55%/trade, monthly t 4.45; worst −80% | **PASS** (design gate) |
+| HO17 | H079b crash continuation, holdout 2025-01..2026-10 (829 events) | mean < 0 & t ≤ −1.65 | event mean **+2.62%**, daily-mean t −4.29; 290 events on 2025-10-10 rebounded +19.3% | **FAIL → NOT REPLICATED** |
+| HO18 | H079b-S perp short after crashes, holdout (697 trades) | mean > 0 & monthly t ≥ 1.65 | **−11.19%/trade**, monthly t −1.80; worst −674%; funding −1.65%/trade | **FAIL** |

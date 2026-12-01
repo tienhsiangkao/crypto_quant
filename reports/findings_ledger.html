@@ -62,7 +62,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 93 tested hypotheses say about crypto market inefficiency</h1>
+  <h1>What 98 tested hypotheses say about crypto market inefficiency</h1>
   <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest, order-book depth and listings across 588 coins, plus stablecoin supply. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
@@ -93,6 +93,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td>BTC implied minus later realized volatility (H054)</td><td class="num">—</td><td class="num">+8.4 pts (t 3.4)</td><td class="num">+5.5 pts (t 1.5)</td><td><span class="chip mid">fragile premium</span></td></tr>
 <tr><td>ETH implied minus later realized volatility (H063)</td><td class="num">—</td><td class="num">+6.0 pts (t 2.2)</td><td class="num">not read</td><td><span class="chip mid">premium, paper test</span></td></tr>
 <tr><td>72-hour fall vs BTC after an hourly pump (H078)</td><td class="num">−8.0% (t −5.2)</td><td class="num">−8.2% (t −9.9)</td><td class="num">−11.4% (t −10.9)</td><td><span class="chip ok">replicated</span></td></tr>
+<tr><td>72-hour fall vs BTC after an hourly crash (H079b, post-hoc)</td><td class="num">−10.1% (t −2.4)</td><td class="num">−9.2% (t −9.1)</td><td class="num">+2.6% (one cascade day)</td><td><span class="chip no">broke in holdout</span></td></tr>
 <tr><td>Same-hour periodicity, top-50, bp/hour (H057)</td><td class="num">+1.8</td><td class="num">+0.4</td><td class="num">—</td><td><span class="chip no">faded</span></td></tr>
 <tr><td>Leverage-regime days (share of days)</td><td class="num">34%</td><td class="num">17%</td><td class="num">0%</td><td><span class="chip na">regime</span></td></tr>
 </tbody></table></div>
@@ -175,6 +176,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">H074, H074b</td><td>Coins near their 52-week high keep rising (anchoring)</td><td>Alone t 0.6 over 2020–22. A version controlling for past return and volatility reached t 2.0 there, then t 0.1 in 2023–24</td><td><span class="chip no">not replicated</span></td></tr>
 <tr><td class="id">H075</td><td>Coins that fall hardest when BTC falls (downside beta) pay a premium</td><td>−1.1% a month (t −0.4), nothing beyond ordinary beta</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H076–H077</td><td>Liquid coins reverse last week's move, and less so when the move came on heavy volume</td><td>No weekly reversal (t −0.2). Heavy-volume moves reversed <em>more</em>, the opposite of the stock-market result (t −1.5)</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H079, H079b</td><td>Small coins that crash within an hour rebound (H079); then, after seeing the opposite, that they keep falling (H079b)</td><td>No rebound: they kept falling 9–10% over three days in 2017–24, and a hedged perp short made +3.6% a trade in 2023–24. In the 2025–26 holdout one market-wide cascade (10 Oct 2025, 290 coins) rebounded 19% and the short lost 11% a trade, worst −674%. Forward test of the coin-specific version (P014)</td><td><span class="chip no">not replicated</span></td></tr>
+<tr><td class="id">H080</td><td>Perp prices lead spot prices in altcoins</td><td>Spot catches up within the next hour, then nothing (t −1.1); the one-hour gap is smaller than trading costs</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H081</td><td>Pumped coins keep lagging for a month</td><td>Flat from day 4 to day 30 (t −0.3): the giveback is a three-day effect</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H022</td><td>Avoid non-shortable recent winners (long-only)</td><td>Real but ≈ +1.2%/yr; too few coins excluded</td><td><span class="chip mid">trivial</span></td></tr>
 </tbody></table></div>
 
@@ -195,7 +199,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <ul>
   <li>Holding BTC/ETH with a trend filter and parking idle capital in carry or T-bills is the most defensible package found. It manages risk; it is not an edge.</li>
   <li>Watch the leverage indicator. If median funding stays above 15% a year, the gated momentum and small-perp funding strategies are the candidates with the best historical evidence.</li>
-  <li>Avoid shorting newly shortable or pumped small coins without capped-loss instruments, however good the median trade looks.</li>
+  <li>Avoid shorting newly shortable, pumped or crashing small coins without capped-loss instruments, however good the median trade looks. A short after a crash lost 11% a trade in 2025–26, wiped out by one market-wide cascade.</li>
   <li>Young and volatile coins have worse typical outcomes. Avoiding them improves the median month, but it is not yet a proven source of extra average return: the rare explosions they produce are what a short book would have to pay for.</li>
   <li>Don't buy new listings in their first two months: about 80% of them lag the market. Shorting them only makes sense as a diversified basket of small positions, never concentrated.</li>
   <li>Large unlocks are a reason to delay buying, or to trim, a coin in the week before the unlock. As a short strategy, only small equal sizes across many events are defensible.</li>
@@ -218,6 +222,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">P006</td><td>Short each large unlock against the market, days −5 to +5, net positive</td><td>≥ 100 closed events (~mid-2027)</td></tr>
 <tr><td class="id">P011–P012</td><td>Monthly short 30-day BTC and ETH variance, net of option costs, stays positive</td><td>after 24 months</td></tr>
 <tr><td class="id">P013</td><td>BTC-hedged perp short one hour after each pump, 72 hours, net of funding and costs</td><td class="num">after 2027-11</td></tr>
+<tr><td class="id">P014</td><td>Coin-specific hourly crashes (excluding market-wide hours) keep falling; hedged perp short net positive</td><td class="num">after 2027-11</td></tr>
 </tbody></table></div>
 
 <h2>How the evidence was handled</h2>
@@ -231,5 +236,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F043). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F044). Historical results only; no live trading was performed.</p>
 </div>

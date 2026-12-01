@@ -113,12 +113,16 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H076/H077 | Weekly reversal (top-100); volume × return interaction | −9 bp (t −0.16); interaction −249 bp (t −1.49, wrong sign) | — | — | Rejected at discovery |
 | **H078** | **Hourly pump reversal (r > 15%, volume > 10×), CAR h+2..h+73** | −8.0% (t −5.2) | −8.2% (t −9.9) | **−11.4% (t −10.9)** | **REPLICATED (holdout)** |
 | H078-S | BTC-hedged perp short after pumps (perp prices + funding) | — | +2.4%/trade, monthly t 1.89 (gate 2.0); funding −1.0%/trade | not run | Failed design gate → prospective P013 |
+| H079 | Hourly crash rebound (small coins) | −10.1% (t −2.42): continuation | — | — | Rejected (wrong sign) |
+| H079b/-S | Crash continuation (post-hoc); perp short after crashes | — | −9.2% (t −9.1); short +3.6%/trade (monthly t 4.45) | **mean +2.6%** (2025-10-10 cascade, 290 events, +19%); short **−11.2%/trade** | **Not replicated / failed** → P014 (ex market-wide hours) |
+| H080 | Perp-over-spot basis leads spot (skip one bar) | −0.35 bp (t −1.1); unskipped +9.8 bp (t 25.8) | — | — | Rejected |
+| H081 | Post-pump drift, days 4–30 | −0.27% (t −0.25) | — | — | Rejected |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
-Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short, from 2026-11).
+Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), both from 2026-11.
 
 ## 4. Active experiments
 * None running. Prospective: P001–P003 (from 2026-11 data).
@@ -178,7 +182,9 @@ stablecoin and counterparty risks not modeled.
    events (too rare), alt-season persistence, perp/spot volume ratio.
    Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042).
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
-   funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
+   funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
+8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify
+   cluster handling (F044). Idiosyncratic version forward-scored as P014. P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.

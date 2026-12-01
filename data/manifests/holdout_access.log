@@ -26,3 +26,5 @@
 2026-12-01T04:14:14.653802+00:00	spot_1h_all_universe	H048 final holdout test (registry)
 2026-12-01T09:39:49.393452+00:00	option_BTCBVOL_daily, spot_BTCUSDT_1h	H054 final holdout test (registry)
 2026-12-01T17:25:46.567724+00:00	spot_*_1h (all) + um_*_1h starts	H078 final holdout test (registry)
+2026-12-01T17:36:03.524816+00:00	spot_*_1h (all) + um_*_1h starts	H079 final holdout test (registry)
+2026-12-01T17:36:27.451985+00:00	um_*_1h + um_*_funding + spot_BTCUSDT_1h	H079b-S final holdout test (registry)

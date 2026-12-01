@@ -1842,3 +1842,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   4.45** (gate ≥ 2.0); 81.8% of months positive; worst −80.2%; 1 trade lost > 50%; top-5 trades 33% of P&L. Funding cost
   −0.55%/trade; perp return −4.47%. 2023 +3.23%, 2024 +3.91%. (E096 was generalised to take the event source; the H078-S
   validation result reproduces exactly: +2.38%, monthly t 1.89.) Holdout single runs of H079b and H079b-S follow.
+
+## H079b / H079b-S holdout (single runs, 2026-12-02; access logged): **NOT REPLICATED / FAILED**
+
+* **H079b (E097 holdout, 829 events in 399 coins 2025-01..2026-10):** event-mean CAR h+2..h+73 **+2.62%** (median +6.53%, 41.4%
+  negative) while the daily-mean NW t is −4.29 (mean of daily means −6.75%). The registered pass needs mean < 0 **and** t ≤ −1.65:
+  **the mean condition fails → NOT REPLICATED.** Post-run diagnostic on the saved event file (no further holdout read): 290 events
+  fell on 2025-10-10 (market-wide liquidation cascade) and rebounded +19.3% on average; days with ≥ 20 events hold 320 events;
+  the other 509 events average −7.51%. 2025 +8.27% event mean, 2026 −8.04% (t −3.61). With perp +3.70%, without −3.30%.
+* **H079b-S (E096 on holdout crash events, 697 trades in 343 coins): FAILED.** Mean **−11.19%/trade** (t −7.06), median −9.57%,
+  hit 37.6%, worst −673.9%, 28 trades lost > 50%; monthly mean −3.92% (NW t −1.80); funding −1.65%/trade; perp return +9.89%.
+  2025 −15.61%, 2026 −2.78% (median +3.68%). Shorting after crashes is ruinous on market-wide crash days.
+* Lesson (methodological): event studies on thin coins must pre-specify how market-wide clusters are handled; an event-weighted
+  and a day-weighted statistic can disagree in sign when one day contributes a third of all events.

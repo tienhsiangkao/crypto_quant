@@ -113,3 +113,13 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   at −100%. Historical: validation +2.38%/trade (monthly t 1.89), worst −145.8%.
 * Sizing note (design, not scored): one-off losses beyond −100% of notional occur (≈ 3% of trades lost > 50% in 2023–24);
   any live use would need a per-name cap and a hard stop, which this score does not model.
+
+## P014 — Idiosyncratic crash continuation (registered 2026-12-02, after the H079b holdout failure; holdout spent)
+* The H079b holdout failed because one market-wide cascade (2025-10-10, 290 events) rebounded; the remaining events continued
+  down (−7.5%). That split was seen in the holdout, so it can only be tested on new data.
+* Rules: E097 events (r < −0.15, volume > 10× median, 72-hour spacing, ≥ 30 days of history) **excluding** event hours in which
+  (a) BTC's hourly log return < −0.03, or (b) 5 or more symbols meet the event condition in the same hour (counted before the
+  72-hour spacing rule). Event hours 2026-11-01 .. 2027-10-31, from public archive data in `data/prospective/`.
+* Score once after 2027-11-04: **statistical** — event-mean CAR h+2..h+73 < 0 **and** daily-mean NW t ≤ −1.65;
+  **economic** — the E096 perp short on the same events: per-trade mean > 0 and monthly NW t ≥ 1.65. Report both weightings,
+  worst trade, funding, losses > 50%. Historical (not a test): validation −9.15% / +3.55% per trade; holdout ex-cluster −7.5%.

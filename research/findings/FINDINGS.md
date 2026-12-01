@@ -601,3 +601,15 @@ tested next on the long tail (H008).
   to the equity result) — consistent with attention-driven, not information-driven, volume in crypto.
 * Mechanism fit (M1'): in 2018–22 the reversal was cleanest where no perp existed (t −12.8 vs −1.7); by 2025–26 most pumped coins
   already had a perp and the reversal persists there too, so cost and tail risk, not the inability to short, now keep it alive.
+
+## F044 — Crashes in small coins: no rebound, apparent continuation, broken by one market-wide cascade (H079–H081), 2026-12-02
+* A one-hour crash of more than 14% on a volume burst does not rebound (the registered H079 prediction failed, t −2.42 the
+  other way). Crashes kept falling over the next three days by about 9–10% vs BTC in 2018–22 and 2023–24 (t −2.4, −9.1), and a
+  BTC-hedged perp short after them made +3.6% per trade in 2023–24 (monthly t 4.45).
+* The 2025–26 holdout broke it. On 2025-10-10, a market-wide liquidation cascade produced 290 qualifying "crashes" in one day, and
+  they rebounded about 19%. That day turned the event-weighted mean positive (+2.6%) while most other days still showed
+  continuation (−7.5%). The perp short lost 11% per trade with a worst trade of −674%. Verdict by the frozen rule: not replicated,
+  and the short is dangerous exactly when many coins crash together. The idiosyncratic version is forward-scored as P014.
+* Perps do not lead spot by more than an hour: spot closes the basis gap within the next hour (t 26), then nothing (t −1.1); the
+  one-hour gap (12 bp) is below round-trip costs.
+* The pump giveback (H078) is a three-day effect: from day 4 to day 30 pumped coins are flat on average (t −0.25).

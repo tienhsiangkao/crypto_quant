@@ -1,0 +1,32 @@
+{
+ "partition": "holdout",
+ "trades": 697,
+ "dropped_no_perp_price": 4,
+ "coins": 343,
+ "mean_pct": -11.19,
+ "median_pct": -9.57,
+ "hit": 0.376,
+ "worst_pct": -673.9,
+ "t_trade": -7.06,
+ "months": 22,
+ "monthly_mean_pct": -3.92,
+ "t_monthly_gate": -1.8,
+ "share_months_positive": 0.5,
+ "top5_share_of_pnl": NaN,
+ "funding_mean_pct": -1.651,
+ "perp_ret_mean_pct": 9.89,
+ "capped_minus100_mean_pct": -9.03,
+ "losses_worse_than_minus50pct": 28,
+ "by_year": {
+  "2025": {
+   "n": 457,
+   "mean_pct": -15.61,
+   "median_pct": -16.64
+  },
+  "2026": {
+   "n": 240,
+   "mean_pct": -2.78,
+   "median_pct": 3.68
+  }
+ }
+}
