@@ -1,0 +1,22 @@
+{
+ "partition": "holdout",
+ "obs": 1935,
+ "weekends": 32,
+ "symbols": 129,
+ "primary_pooled_slope": -0.0247,
+ "primary_t": -0.31,
+ "xs_slope": -0.0263,
+ "xs_t": -0.36,
+ "market_component": {
+  "slope": -0.3489,
+  "t": -1.21,
+  "n": 32
+ },
+ "fade_book": {
+  "weekends": 26,
+  "mean_bp": -14.8,
+  "t": -0.33,
+  "hit": 0.385
+ },
+ "mean_abs_W_bp": 176.7
+}

@@ -832,3 +832,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** cross-sectional version (W and M demeaned within weekend); market component (weekend means);
   economics: at Monday 09:00 NY short the perps with W in the top third, long the bottom third, exit 16:00 NY,
   5 bp per side; hit rate and mean per weekend.
+* **H036 single test (E049, 32 weekends, 129 US-stock perps): NOT SUPPORTED.** Pooled slope of the Monday-session
+  return on the weekend move −0.025 (t −0.31); cross-sectional −0.026 (t −0.36); market component −0.35 (t −1.21,
+  32 weekends). Weekend perp moves average 177 bp and persist into Monday. Plausible reason: US index futures reopen
+  Sunday 18:00 New York, giving market makers a hedge for most of the weekend, so the barrier is narrower than assumed.
