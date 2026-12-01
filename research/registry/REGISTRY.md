@@ -885,3 +885,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H039 discovery (E052, 179 events d0 < 2022-12): GATE FAILED → not supported; no validation spent.** CAR(d0+6,
   d0+35) −0.26% (t −0.15, median −3.3%); (d0+6, d0+20) +0.03%; shortable +1.6% (t 0.58), not shortable −1.7%. The
   unlock dip does not revert within a month: it is a lasting repricing, not temporary price pressure.
+
+## H040 — Listing-anniversary dip: standard 12-month vesting cliffs (registered 2026-12-01, before any computation)
+
+* **Mechanism:** team and investor allocations commonly vest with a cliff 12 (or 6) months after the token
+  generation event, which usually coincides with the exchange listing. Supply released at the anniversary should
+  depress prices as in H024, without needing a documented schedule.
+* **Events:** H030 spot listings (first-ever 1h spot kline, E044 universe) with d0 ≥ 2019-01-01 (2017–18 USDT-pair
+  artefacts excluded). Window: CAR(d0+350, d0+380) (log excess vs equal-weight top-200, ≥ 80% coverage, events with
+  a daily |log return| > 1.5 in the window dropped). Partition by the anniversary date d0+365: discovery < 2023-01,
+  validation 2023-01..2024-12, holdout 2025-01..2026-10 (single run if validation succeeds; this window family is
+  unread in every partition).
+* **Primary:** mean CAR < 0, month-clustered t (anniversary month). Discovery gate t ≤ −2.0; validation success
+  t ≤ −1.65, falsified if ≥ 0.
+* **Secondary:** 6-month window CAR(d0+170, d0+200); placebo windows CAR(d0+290, d0+320) and (d0+410, d0+440);
+  with-perp subset; economics: short perp vs market d0+350..d0+380, 2 × 15 bp, funding.
