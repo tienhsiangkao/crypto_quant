@@ -1,0 +1,24 @@
+{
+ "partition": "holdout",
+ "months": 21,
+ "coins_per_month": 197.4,
+ "primary": {
+  "mean_pct": 7.72,
+  "t": 3.72,
+  "months": 21
+ },
+ "older_than_120d": {
+  "mean_pct": 8.17,
+  "t": 3.91
+ },
+ "quintile_old_minus_young": {
+  "mean_pct": 6.85,
+  "t": 3.95,
+  "net_mean_pct": 6.7,
+  "net_sharpe": 3.1
+ },
+ "by_year_pct": {
+  "2025": 10.37,
+  "2026": 4.19
+ }
+}

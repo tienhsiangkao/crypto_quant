@@ -59,3 +59,12 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after ≥ 100 closed events: success if mean net > 0, median net > 0 and hit rate ≥ 55%; report worst event,
   top-5 share and total funding paid. Historical (holdout, n 106): mean +11.6%, median +21.8%, hit 73%, worst −225%;
   validation (n 61): mean +2.7%, median +27.4%, hit 75%, worst −396% (descriptive).
+
+## P008 — Coin-age book (registered 2026-12-01; age-factor holdout spent)
+* Monthly at 00:00 UTC on the first day of each month from 2026-12: top-200 universe (equal-weight top-200 basket
+  rules), age = days since the first Binance spot kline. Paper book: long the oldest quintile, short the youngest
+  quintile, equal weight within legs; next-month simple returns, 15 bp per side on turnover; funding ignored for
+  the paper score (reported separately where perps exist).
+* Score after 18 months: success if the mean monthly net spread > 0 with t ≥ 1.65; report Sharpe, worst month,
+  and the share of youngest-quintile coins that have a perp. Historical (FM slope / quintile, descriptive):
+  2019–22 +6.2% / +4.0%, 2023–24 +3.9% / +3.1%, 2025–26 +7.7% / +6.9% per month.

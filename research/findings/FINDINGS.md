@@ -418,3 +418,15 @@ tested next on the long tail (H008).
   expiry-window timing.
 * Contrast with what works: event-driven supply and attention shocks (token unlocks F025, new listings F028/F029)
   produce large, replicated drifts; slow-moving characteristics do not.
+
+## F031 — Coin age is a strong cross-sectional factor: young coins underperform for months (H041, E054) — REPLICATED (holdout)
+* Among Binance's top-200 coins, next-month excess return rises with the coin's age since its first Binance spot
+  listing: FM slope +6.2%/month (2019–22, t 3.8), +3.9% (2023–24, t 1.8), +7.7% (2025–26 holdout, t 3.7). Oldest −
+  youngest quintile +4.0 / +3.1 / +6.9% per month, net of turnover costs Sharpe ≈ 1.0 / 1.0 / 3.1.
+* It is not just the listing drift (F028): restricted to coins listed more than 120 days earlier the slope is
+  +5.8 / +3.5 / +8.2% (t 3.5 / 1.6 / 3.9). Young coins keep a supply overhang (vesting, early holders) and an attention
+  premium that decays for many months.
+* Survivorship: dropped coin-months are concentrated among older coins that crash before delisting; correcting
+  lowers the spread by ≈ 0.3%/month (validation check). Caveat: 2017–18 listings carry their first-USDT-pair date.
+* The most consistent cross-sectional result in the lab and directly tradable as a monthly long-old / short-young
+  perp book (short leg needs perps; young coins usually have them since 2023). Prospective P008.
