@@ -924,3 +924,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H041 discovery (E054, 42 months 2019-07..2022-12, ~147 coins/month): GATE PASSED.** Age-rank slope +6.19%/month
   (NW t 3.83); coins older than 120 days +5.83% (t 3.51); oldest − youngest quintile +3.96%/month (t 2.75), net of
   turnover costs +3.84%, Sharpe 1.03; yearly slopes 2019 +6.6, 2020 +5.1, 2021 +5.7, 2022 +7.5%.
+
+## H041b — The age effect is not beta (registered 2026-12-01, robustness of H041, before computation)
+
+* Two-regressor monthly FM: next-month excess return on demeaned ranks of log age and of 180-day market beta
+  (E042 definition, shrunk). **Criterion:** the age coefficient stays > 0 with NW t ≥ 2.0 in discovery and ≥ 1.65 in
+  validation; otherwise H041 is reclassified as "explained by beta". Holdout not used (spent). Also report the
+  age slope within up-market and down-market months (EW market next-month return > 0 vs ≤ 0).
