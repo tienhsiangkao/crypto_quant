@@ -716,3 +716,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** no Binance perp at d0+2 vs perp available; terciles of scheduled emissions over the next 180
   days (DeFiLlama-mapped coins only); CAR(d0+2, d0+32) and (d0+32, d0+92); listing year; economics: short the
   perp vs market where one exists at entry, 15 bp per side plus actual funding.
+* **H027 discovery (E041, 26 qualifying months 2020-11..2022-12, ~37 coins/month): GATE FAILED → not supported;
+  no validation spent.** Primary LIN-rank slope −12 bp/month (NW t −0.04). Total emission (no exclusion) −61 bp
+  (t −0.17); seller-linear +16 bp (t 0.03); top − bottom tercile −58 bp/month (t 0.23). Year means swing from
+  +1,549 bp (2020, few coins) to −747 bp (2022). Scheduled vesting does not show up as a cross-sectional return
+  factor in discovery; the supply effect found so far is confined to discrete cliff windows (H024).

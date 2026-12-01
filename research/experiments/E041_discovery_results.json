@@ -1,0 +1,39 @@
+{
+ "partition": "discovery",
+ "primary": {
+  "mean_bp": -12.3,
+  "t": -0.04,
+  "months": 26,
+  "coins_per_month": 37.0,
+  "share_LIN_zero": 0.225
+ },
+ "total_no_exclusion": {
+  "mean_bp": -61.0,
+  "t": -0.17,
+  "months": 26
+ },
+ "seller_linear": {
+  "mean_bp": 15.9,
+  "t": 0.03,
+  "months": 26
+ },
+ "LIN_no_exclusion": {
+  "mean_bp": 111.7,
+  "t": 0.53,
+  "months": 26
+ },
+ "tercile": {
+  "spread_top_minus_bottom_bp": -57.9,
+  "months": 26,
+  "ls_gross_bp": 57.9,
+  "ls_net_bp": 46.4,
+  "ls_net_sharpe": 0.12,
+  "ls_t": 0.23,
+  "hit": 0.5
+ },
+ "primary_by_year_bp": {
+  "2020": 1548.5,
+  "2021": 462.1,
+  "2022": -746.8
+ }
+}
