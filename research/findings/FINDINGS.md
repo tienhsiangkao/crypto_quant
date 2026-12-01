@@ -407,3 +407,6 @@ tested next on the long tail (H008).
 * Reading: the typical listing fades, but the distribution of outcomes is lottery-like; the short side is paid a
   premium for carrying unbounded squeeze risk. Same barrier as F021/F028, more extreme. Not tradable without a hard
   loss cap; no prospective test registered.
+* Book view (descriptive, from the registered runs' per-event outputs; 5% of capital per listing, short perp /
+  long basket, P&L booked at exit): 2023–24 ≈ +4%/yr, Sharpe 0.16, max drawdown −37%; 2025–26 ≈ +37%/yr,
+  Sharpe 1.9, max drawdown −10%. Strongly period-dependent; P007 will show which regime persists.
