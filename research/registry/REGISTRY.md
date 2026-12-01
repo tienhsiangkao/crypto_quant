@@ -1029,3 +1029,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Primary:** mean daily return on TOM days minus other days > 0; Welch t on daily returns. **Discovery** 2017-09..2022-12
   gate t ≥ 2.0 → validation 2023–24 t ≥ 1.65 (falsified if ≤ 0) → holdout single run.
 * **Secondary:** ETH, equal-weight top-200; economics: long BTC on TOM days only (≈ 13% of days), 5 bp per side.
+* **H047 discovery (E062, 2017-09..2022-12): GATE PASSED.** BTC TOM +50.2 bp/day vs −0.5 bp (Welch t 2.10, 256 TOM days);
+  ETH +81.1 vs −6.0 (t 2.75); top-200 +59.3 vs −16.3 (t 2.66). TOM-only BTC +22.9%/yr (Sharpe 0.94) vs buy-and-hold
+  +22.4%/yr with 13% of days invested.

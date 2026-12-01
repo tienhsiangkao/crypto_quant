@@ -1,0 +1,27 @@
+{
+ "partition": "discovery",
+ "primary_BTC": {
+  "tom_bp": 50.2,
+  "other_bp": -0.5,
+  "t": 2.1,
+  "n_tom": 256,
+  "n_other": 1688,
+  "tom_only_ann_pct": 22.9,
+  "tom_only_sharpe": 0.94,
+  "buyhold_ann_pct": 22.4
+ },
+ "ETH": {
+  "tom_bp": 81.1,
+  "other_bp": -6.0,
+  "t": 2.75,
+  "n_tom": 256,
+  "n_other": 1688
+ },
+ "TOP200": {
+  "tom_bp": 59.3,
+  "other_bp": -16.3,
+  "t": 2.66,
+  "n_tom": 249,
+  "n_other": 1651
+ }
+}
