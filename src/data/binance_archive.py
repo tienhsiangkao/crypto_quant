@@ -59,7 +59,7 @@ def days(start: str, end: str) -> list[str]:
 def remote_path(market: str, dtype: str, symbol: str, interval: str, period: str,
                 freq: str = "monthly") -> tuple[str, Path]:
     """market: spot | um | cm ; dtype: klines, aggTrades, fundingRate, metrics, premiumIndexKlines ..."""
-    mk = "spot" if market == "spot" else f"futures/{market}"
+    mk = market if market in ("spot", "option") else f"futures/{market}"
     if interval and interval != "-":
         rel = f"{mk}/{freq}/{dtype}/{symbol}/{interval}/{symbol}-{interval}-{period}.zip"
     else:

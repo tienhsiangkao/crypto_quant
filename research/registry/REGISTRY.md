@@ -1002,3 +1002,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H045 discovery (E060, 42 months, ~147 coins/month): GATE FAILED (narrowly) → not supported.** Taker-buy-share
   slope +2.45%/month (t 1.87 vs 2.0); with age and 1-month return controls +1.05% (t 0.72) while age stays +6.2%
   (t 3.79). Order imbalance adds little beyond age.
+
+## H046 — BTC variance risk premium predicts BTC returns (registered 2026-12-01, before downloading the BVOL series beyond one sample day)
+
+* **Mechanism:** the gap between option-implied and realized variance is compensation for bearing variance and
+  crash risk; when it is high, risk-bearing capacity is scarce and expected returns are high (Bollerslev–Tauchen–Zhou
+  2009 for equities). Option sellers are few in crypto (barrier: margin and tail risk).
+* **Data:** Binance BTC volatility index (BVOLIndex, per-second, data/option/daily, from 2023-06-20); BTCUSDT spot.
+  No discovery period exists (index starts mid-2023), so — like H032 — the first test is on validation data with a
+  literature-based prediction; holdout single run if it passes.
+* **Weekly, Monday 00:00 UTC:** VRP = (BVOL/100)² − RV, RV = 365 × mean of squared daily BTC log returns over the
+  previous 30 days. Target: BTC log return over the next 7 days.
+* **Primary:** OLS slope of target on VRP > 0, Newey–West t (4 lags). **Validation** (weeks 2023-07..2024-12): success
+  t ≥ 1.65, falsified if ≤ 0 → **holdout** (2025-01..2026-10) single run.
+* **Secondary:** BVOL² alone; RV alone; 30-day horizon (daily observations, NW 30 lags); timing book (long BTC when VRP
+  above its trailing 52-week median, else flat) vs buy-and-hold, 5 bp per side.
