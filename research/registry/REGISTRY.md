@@ -936,3 +936,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
   monthly corr(age, beta) −0.05 / −0.31. Up vs down market months (age alone): discovery +4.6% (19) / +6.8% (23);
   validation −2.9% (11) / +9.0% (13) — in 2023–24 the factor acted partly as a defensive tilt. (Sample requires ≥ 120
   beta observations, so age-alone values differ slightly from E054.)
+
+## H042 — Supply overhang: coins with more supply still locked underperform (and explain the age effect) (registered 2026-12-01, before computation)
+
+* **Mechanism:** the share of eventual supply not yet unlocked is a stock measure of future selling (unlike H027's
+  30-day flow). If young coins underperform because of overhang, overhang should predict returns and absorb age.
+* **Data:** DeFiLlama documented cumulative unlocked supply (research snapshot; `build_supply`), overhang(d) =
+  1 − cum(d) / cum(last documented date). Universe/target as H041 (top-200, next-month log excess return), mapped
+  coins only (≥ 15 per month).
+* **Primary:** FM slope of the target on the demeaned rank of overhang < 0, NW t (3 lags). **Discovery**
+  (2020-07..2022-12): gate t ≤ −2.0 → validation (2023–24) t ≤ −1.65; holdout single run if validation passes.
+* **Secondary:** joint FM with age (does overhang absorb age within mapped coins?); age slope within mapped coins.

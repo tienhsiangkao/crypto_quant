@@ -437,3 +437,5 @@ tested next on the long tail (H008).
 * Tradability: perp coverage of the youngest quintile rose from 0% (2019) to 94% (2024). Tail: 4% of young-leg
   coin-months more than doubled (max +1,009%, 2021); at 2.5% per name one such month costs ≈ 25% of the short leg —
   painful but bounded by diversification, unlike single-listing shorts.
+* Funding (2023–24, by age quintile, monthly sum): young +0.71%, old +0.75% → the long-old / short-young perp book
+  nets −0.04%/month in funding: negligible.
