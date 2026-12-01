@@ -1360,3 +1360,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   validation (not a registered test; H060 stopped at discovery): +1.6 bp/week (t 0.13); BTC −9.9 and ETH −9.6 bp/week (flip
   costs exceed a gap of 0.1–0.5%/yr). Reading: Binance's two margin pools are well arbitraged; the funding gap is ≈ 1–5%/yr
   in absolute size and flips sign too often to collect.
+
+## H061 — Stablecoin net issuance predicts BTC returns (liquidity inflow) (registered 2026-12-01, before downloading the supply series; one request printed the first two USDT records of 2017-11 to check the format)
+
+* **Mechanism:** new stablecoins are minted when fiat enters the crypto system to buy coins; the minted dollars are spent on
+  BTC and alts over the following days, so supply growth leads prices (dry powder). Competing evidence: Griffin & Shams (2020)
+  find Tether issuance *followed* BTC declines in 2017–18 and was associated with subsequent rises (support buying). Either
+  way the prediction is a positive slope of future returns on recent issuance; the competing story adds that issuance follows
+  past drops (controlled in a secondary).
+* **Data (new type):** DefiLlama public stablecoin history (`stablecoins.llama.fi/stablecoincharts/all`, total circulating
+  USD of all USD-pegged stablecoins, daily from 2017-11; USDT id 1 and USDC id 2 for secondaries). Stored with provenance;
+  split at 2024-12-31 / 2026-10-31 like price data. To avoid timestamp look-ahead the signal is lagged one extra day.
+* **Design (E079):** S(d) = total circulating on DefiLlama date d. G7(d) = log S(d−1) − log S(d−8). Target: BTCUSDT spot log
+  return from 00:00 UTC d to d+7 (E061 price convention). **Primary:** non-overlapping Mondays, OLS slope of the target on G7,
+  Newey–West t (4 lags). **Gates:** discovery 2018-01-01..2022-12-26 slope > 0 and t ≥ 2.0 → validation 2023-01..2024-12
+  t ≥ 1.65 → holdout 2025-01..2026-10 single run (stablecoin-flow family is new; its holdout is unspent).
+* **Economics (A2):** timing book long BTC when G7 is above its trailing 52-week median, else flat; weekly; 5 bp per side;
+  simple returns; vs buy-and-hold (Sharpe and annual return).
+* **Secondary:** control for the previous 7-day BTC return; USDT only, USDC only; the equal-weight top-50 basket as target;
+  30-day growth G30 → next 30 days; by year.
