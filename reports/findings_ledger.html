@@ -62,15 +62,16 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 59 tested hypotheses say about crypto market inefficiency</h1>
+  <h1>What 63 tested hypotheses say about crypto market inefficiency</h1>
   <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest and listings across 588 coins. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
 <section class="verdict prose">
-  <p><strong>Bottom line.</strong> Most simple price, funding and trade signals in public Binance data did not survive out of sample through 2025–26. The exceptions sit on the short side of retail speculation: low-minus-high volatility and long-old / short-young books were profitable in all three periods (net Sharpe roughly 1–3), and new listings and large unlocks reliably lag the market. None of these has been traded live; all three are now running as paper tests.</p>
+  <p><strong>Bottom line.</strong> Most simple price, funding and trade signals in public Binance data did not survive out of sample through 2025–26. The exceptions sit on the short side of retail speculation: volatile and young coins have lower typical returns in all three periods, and new listings and large unlocks reliably lag the market. None of these has been traded live; all are running as paper tests.</p>
+  <p><strong>Correction (1 Dec 2026).</strong> An earlier version of this page reported net Sharpe ratios of 1–3 for the volatility and age books. Those were computed from log returns, which penalise volatile coins mechanically. In simple returns, which are what a long-short book earns, the same books made only +1 to +3.5% a month in 2019–24 with Sharpe 0.15–0.9, and none was statistically reliable. The regularities are real; how much money they leave on the table is not yet established.</p>
   <p>Many effects were real for years, then faded around 2022. A large part of that "decay" turns out to be a <strong>regime that switched off</strong>: two strategies work only when retail traders pay heavy funding to stay long, and that regime never occurred in 2025–26.</p>
   <p>What reliably survives sits behind <strong>mechanical barriers to arbitrage</strong>, mainly coins that cannot be shorted, and the same barrier makes it hard to harvest.</p>
-  <p>The strongest results are two simple characteristics on the short side of retail speculation: <strong>volatile, lottery-like coins underperform</strong> (−7 to −11% a month per unit of rank, t −3.4 to −6.1) and <strong>older coins beat younger coins</strong> (3–8% a month), in every period including the holdout. Two event effects also replicated through the sealed holdout. <strong>New Binance listings lag the market by 20–30% over their first two months</strong>, and <strong>prices dip about 2–3% around large token unlocks</strong>. Both are tradable in principle, but rare explosive winners make shorting them risky, so both are being paper-traded.</p>
+  <p>The strongest results are two simple characteristics on the short side of retail speculation: <strong>volatile, lottery-like coins underperform</strong> (−7 to −11% a month per unit of rank, t −3.4 to −6.1) and <strong>older coins beat younger coins</strong> (3–8% a month), in every period including the holdout, measured in log returns. In money terms both are much weaker: the losers' typical month is bad, but a few explosive months keep their average return close to everyone else's. Two event effects also replicated through the sealed holdout. <strong>New Binance listings lag the market by 20–30% over their first two months</strong>, and <strong>prices dip about 2–3% around large token unlocks</strong>. Both are tradable in principle, but rare explosive winners make shorting them risky, so both are being paper-traded.</p>
 </section>
 
 <h2>Effect strength by period</h2>
@@ -86,6 +87,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td>3–12-month cross-sectional reversal (H018)</td><td class="num">−5.7%/mo</td><td class="num">−5.5%/mo</td><td class="num">+0.5%/mo</td><td><span class="chip no">gone</span></td></tr>
 <tr><td>Idiosyncratic-volatility factor, monthly slope (H048)</td><td class="num">−6.7%/mo</td><td class="num">−6.6%/mo</td><td class="num">−11.1%/mo</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Coin-age factor, monthly slope (H041)</td><td class="num">+6.2%/mo</td><td class="num">+3.9%/mo</td><td class="num">+7.7%/mo</td><td><span class="chip ok">replicated</span></td></tr>
+<tr><td>Age + low-volatility book, simple returns, net (A2)</td><td class="num">+1.9%/mo</td><td class="num">+2.3%/mo</td><td class="num">not re-read</td><td><span class="chip mid">weak in money</span></td></tr>
 <tr><td>New spot listings, days +2 to +62 (H030)</td><td class="num">−25%</td><td class="num">−15%</td><td class="num">−33%</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Unlock-window dip, days −5 to +5 (H024)</td><td class="num">−3.0%</td><td class="num">−1.8%</td><td class="num">−2.1%</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Leverage-regime days (share of days)</td><td class="num">34%</td><td class="num">17%</td><td class="num">0%</td><td><span class="chip na">regime</span></td></tr>
@@ -94,13 +96,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <h2>What is real</h2>
 <div class="grid2">
   <div class="card wide"><h3>Lottery-like coins underperform</h3>
-    <p>Rank the top-200 coins each month by how volatile they were relative to the market over the past 30 days. The least volatile fifth beat the most volatile fifth by +4.7% a month in 2019–22 and +5.3% in 2023–24 (net Sharpe 1.2 and 1.8), and the slope was strongest of all in the 2025–26 holdout (−11.1% a month, t −6.1). Coins with the biggest single-day jump do the same.</p>
+    <p>Rank the top-200 coins each month by how volatile they were relative to the market over the past 30 days. In log returns the least volatile fifth beat the most volatile fifth by about 5% a month in 2019–22 and 2023–24, and the slope was strongest of all in the 2025–26 holdout (−11.1% a month, t −6.1). Coins with the biggest single-day jump do the same.</p>
+    <p>In simple returns the same book made −1.4% a month in 2019–22 and +3.5% in 2023–24 (Sharpe −0.25 and 0.80). Volatile coins lose in most months but occasionally explode, so their average return is close to the market's. Hourly return skewness itself adds nothing beyond volatility (H049).</p>
     <p>This is the classic lottery effect: retail buyers overpay for volatile coins that recently spiked. It overlaps with the age effect, since young coins are often volatile, but each survives the other.</p>
-    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">paper book running (P010)</span></p></div>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">weak in money terms</span> <span class="chip mid">paper book running (P010)</span></p></div>
   <div class="card wide"><h3>Older coins beat younger coins</h3>
-    <p>Each month, rank Binance's top-200 coins by days since their first Binance listing: the oldest fifth beat the youngest fifth by +4.0% a month in 2019–22, +3.1% in 2023–24 and +6.9% in the 2025–26 holdout (t 2.8 / 2.0 / 4.0). After trading costs that is a Sharpe ratio of about 1.0, 1.0 and 3.1.</p>
+    <p>Each month, rank Binance's top-200 coins by days since their first Binance listing: in log returns the oldest fifth beat the youngest fifth by +4.0% a month in 2019–22, +3.1% in 2023–24 and +6.9% in the 2025–26 holdout (t 2.8 / 2.0 / 4.0). In simple returns, after costs, the book made only +0.8% and +1.1% a month in 2019–22 and 2023–24 (Sharpe 0.15 and 0.26); its median month was +3 to +4%.</p>
     <p>It is not the listing drift alone (it holds for coins listed more than 120 days earlier) and it is not beta: controlling for market beta makes it stronger. Young coins carry continuing supply from vesting and early holders and an attention premium that takes many months to decay. In 2023–24 it paid mainly in falling markets.</p>
-    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">paper book running (P008)</span></p></div>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">weak in money terms</span> <span class="chip mid">paper book running (P008)</span></p></div>
   <div class="card wide"><h3>New listings fade for two months</h3>
     <p>From two days after a coin first trades on Binance spot to day 62, it lags the equal-weight top-200 market: −25% (2017–22, 346 listings), −15% (2023–24, 100) and −33% (2025–26 holdout, 117), t −6.0 / −3.5 / −7.2. Around 80% of listings end below the market in every period, and the fade is the same whether or not the coin pumped on listing. Perp-only listings show the same drift.</p>
     <p>Shorting the perp against the market netted +11.6% per listing in 2025–26 (median +21.8%, 73% winners) but only +2.7% in 2023–24. A few listings that multiply several times (one perp-only coin rose 29× in two months) can wipe out many winners, and crowded shorts often pay funding. A 50% stop-loss did not fix this. Book-level, at 5% per listing: about +37% a year in 2025–26, about +4% in 2023–24.</p>
@@ -150,6 +153,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">H037–H038</td><td>BTC leads small alts by an hour; bigger listing pumps fade more</td><td>Wrong sign (t −2.7); fade uniform across pump sizes</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H039–H040</td><td>Prices rebound after unlocks; a 12-month vesting cliff at the listing anniversary</td><td>No rebound (t −0.2): the unlock dip is permanent. No anniversary dip (t −0.6)</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H042–H047</td><td>Locked-supply overhang, volume spikes, listing waves, taker imbalance, BTC volatility premium, turn-of-month</td><td>Discovery or validation failures; turn-of-month reversed sign in 2023–24 (t −2.5)</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H049–H052</td><td>Hourly skewness, monthly funding level, factors confined to unshortable coins, tail-robust age + volatility books</td><td>Discovery t −1.5, −0.8, n/a and 0.9. The volatility effect is as strong among shortable coins; a long-only tilt or inverse-volatility weighting adds only +1–2% a month, not significant</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H022</td><td>Avoid non-shortable recent winners (long-only)</td><td>Real but ≈ +1.2%/yr; too few coins excluded</td><td><span class="chip mid">trivial</span></td></tr>
 </tbody></table></div>
 
@@ -171,7 +175,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li>Holding BTC/ETH with a trend filter and parking idle capital in carry or T-bills is the most defensible package found. It manages risk; it is not an edge.</li>
   <li>Watch the leverage indicator. If median funding stays above 15% a year, the gated momentum and small-perp funding strategies are the candidates with the best historical evidence.</li>
   <li>Avoid shorting newly shortable or pumped small coins without capped-loss instruments, however good the median trade looks.</li>
-  <li>Tilt toward coins that have been listed longer; the youngest fifth of the top 200 has lagged in every period tested.</li>
+  <li>Young and volatile coins have worse typical outcomes. Avoiding them improves the median month, but it is not yet a proven source of extra average return: the rare explosions they produce are what a short book would have to pay for.</li>
   <li>Don't buy new listings in their first two months: about 80% of them lag the market. Shorting them only makes sense as a diversified basket of small positions, never concentrated.</li>
   <li>Large unlocks are a reason to delay buying, or to trim, a coin in the week before the unlock. As a short strategy, only small equal sizes across many events are defensible.</li>
   <li>Treat any backtest built on 2020–21 data with suspicion: that period was unusually inefficient.</li>
@@ -204,5 +208,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F033). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F034). Historical results only; no live trading was performed.</p>
 </div>
