@@ -1,24 +1,27 @@
 # RESEARCH_STATE — authoritative continuity document
 
-Last updated: 2026-11-29 (session 2, late). Earlier conclusions are preserved in
-`research/findings/FINDINGS.md` and the registry; this file is the current snapshot.
+Last updated: 2026-12-01 (session 3). Earlier conclusions are preserved in `research/findings/FINDINGS.md` and
+the registry; this file is the current snapshot.
 
 ## 1. Current research questions
-1. **Where does exploitable inefficiency survive after the 2022 regime break?** Every unconditional
-   predictor and simple premium on liquid coins decayed (see §3). Working theory M1: inefficiency
-   persists where arbitrage capital is thin.
-2. **Short-sale constraints are the clearest mechanism found.** Tail overpricing exists only where coins
-   cannot be shorted (E022) and corrects when a perp is listed (E023). Exploitable form: short newly
-   listed perps after a run-up (H010-S validated) — but Binance now lists perps at/before spot, so the
-   event population has collapsed (~6/yr in 2025–26). Where else are short constraints lifted? (other
-   venues' perp listings, margin-borrow availability, new-exchange listings).
-3. Mechanism of H003 (vol-regime sign switch): liquidation story rejected; volatility-feedback vs
-   spot liquidity absorption remain.
+1. **What survives is tied to coin age and new supply.** Replicated through the holdout: coin-age factor (F031,
+   long-old / short-young, net Sharpe ≈ 1.0 / 1.0 / 3.1, not beta), new-listing fade (F028; perp-only listings
+   F029), unlock-window dip (F025). Slow characteristics (beta, price level, illiquidity, vesting rate, crowd
+   positioning) and clock-timed flows (funding settlement, expiries, weekends, BTC→alt lead) show nothing (F026,
+   F027, F030, H036–H040).
+2. **The barrier is the short side's tail.** Listing and unlock shorts win 60–80% of the time, but rare explosive
+   winners (MYX ×29) and crowded-short funding make concentrated shorts ruinous; a 50% stop does not fix it (H031).
+   Open: capped-loss designs (options are not in public Binance data), diversification rules, and whether the age
+   book's short leg carries the same tail.
+3. Forward evidence: P005 (leverage regime), P006 (unlocks), P007 (new-listing short), P008 (age book) run daily.
+4. Older open items: H003 mechanism (volatility feedback vs liquidity absorption); cross-exchange replication.
 
 ## 2. Phase
-Phase III (mechanism families). Families examined: hourly momentum/reversal/vol-regime, funding
-(cross-section and carry), OI/liquidations, cross-sectional momentum (top-50 and long tail).
-Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unlocks), options.
+Phase IV (event and characteristic families, prospective tracking). Examined: hourly momentum/reversal/vol-regime,
+funding (cross-section, carry, settlement timing), OI/liquidations/positioning, cross-sectional momentum, beta,
+volatility management, price level, illiquidity, age, listings (spot, perp-only, anniversaries), unlocks
+(window, rebound, vesting factor), expiries, stock-perp weekends, order flow (aggTrades, BTC/ETH).
+Not yet: options, cross-exchange prices, on-chain flows.
 
 ## 3. Status of every registered hypothesis
 | ID | Short name | Discovery | Validation 2023–24 | Holdout 2025–26 | Status |
