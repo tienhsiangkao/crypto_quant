@@ -987,3 +987,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Primary:** OLS slope of target on L, Newey–West t (3 lags); prediction < 0. **Discovery** 2020-04..2022-12 gate
   t ≤ −2.0 → validation 2023–24 t ≤ −1.65 (falsified if ≥ 0) → holdout single run. Small samples (33 / 24 / 21
   months): low power acknowledged.
+* **H044 discovery (E059, 33 months 2020-04..2022-12, mean 23 listings per 90 days): GATE FAILED → not supported.**
+  Alt-vs-BTC slope −5.8% per unit of detrended log listings (t −1.04, R² 0.03); EW market +3.4% (t 0.61).
+
+## H045 — Net taker buying predicts next-month returns (order-imbalance persistence) (registered 2026-12-01, before computation)
+
+* **Mechanism:** aggressive (taker) order imbalance reflects informed or persistent demand that is not fully priced
+  within the month (Chordia–Subrahmanyam; H014b found large taker orders informed on BTC/ETH).
+* **Design:** H041 universe/target (top-200 spot, next-month log excess return, ≥ 80% coverage). Characteristic:
+  taker-buy share over the previous 30 days = Σ taker_buy_quote / Σ quote_volume (spot 1h klines, ≥ 20 days).
+  **Primary:** FM slope on its demeaned rank > 0, NW t (3 lags). Secondary: controlling for age and past 1-month
+  return (imbalance co-moves with returns).
+* **Gates:** discovery 2019-07..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 (falsified if ≤ 0) → holdout single run.

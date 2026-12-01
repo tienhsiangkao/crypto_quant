@@ -1,0 +1,15 @@
+{
+ "partition": "discovery",
+ "months": 33,
+ "mean_n90": 23.2,
+ "alt_slope": {
+  "coef_pct": -5.78,
+  "t": -1.04,
+  "r2": 0.03
+ },
+ "mkt_slope": {
+  "coef_pct": 3.41,
+  "t": 0.61,
+  "r2": 0.005
+ }
+}
