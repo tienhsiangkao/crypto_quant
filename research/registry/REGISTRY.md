@@ -1640,3 +1640,31 @@ Power note recorded now: 24 validation months give low power; criteria below are
   predicted > 0. **Gates:** discovery 2019-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
 * **Secondary:** β− alone; joint with β, IVOL, log age; upside beta β+ (Δβ+ = β+ − β, predicted ≤ 0); by year.
 * **Economics (A2):** top-minus-bottom quintile of Δβ, monthly, 15 bp per unit turnover.
+
+## H073–H075 discovery results (2026-12-02)
+
+* **H073 discovery (E091, 258 weeks 2018–22): REJECTED at discovery.** Slope of the CME-week return on the weekend move +0.13
+  (HAC t 0.61; continuation, not reversal); |W| > 1% subsample +0.12 (t 0.58); ETH +0.22 (t 1.30); by year t −0.50, −0.14,
+  +0.71, +1.14, +0.65. Fill rate 74% vs 60% for weekday placebo windows (z 3.56), **but** a post-hoc diagnostic (not registered)
+  shows both are at or below the random-walk fill probability given the move size and trailing hourly volatility (weekend
+  excess −2.8 pp, t −1.19; placebo −6.0 pp): weekend gaps fill more often only because weekend moves are smaller. Fade trade
+  (|W| > 1%, 165 trades): hit 68%, median +2.0%, mean −0.75% (t −1.27), worst −32.7% — the classic high-hit, negative-mean
+  profile. Validation not run.
+* **H074 discovery (E092; 36 months 2020–22 with ≥ 20 coins — 2019 months have < 20 coins with a full year of prices and drop
+  out of the Fama–MacBeth by the standing rule): REJECTED at discovery.** PH slope +1.26%/mo (NW t 0.59); by year +2.5, +3.4,
+  −2.1%. Rank correlation with past 12-month return 0.56. Joint with past 12-month return, IVOL and log age: PH +5.35%/mo
+  (t 2.03), past return −5.4% (t −1.70), IVOL −5.4% (t −3.76). Top-minus-bottom PH book (simple) +6.0%/mo (t 1.45), Sharpe
+  0.73, median +2.1%, worst −63%. Validation of the primary not run.
+* **H075 discovery (E093; 43 months 2019-06..2022-12): REJECTED at discovery.** Relative downside beta slope −1.05%/mo (NW t
+  −0.40); β− alone −2.22% (t −0.93); β alone −0.38% (t −0.24); upside relative beta −0.48% (t −0.21). Joint with β, IVOL, age:
+  Δβ −0.01% (t 0.00). Median β 1.12 vs β− 1.42 (alts fall harder with BTC than they rise). Quintile book −1.25%/mo (t −0.36).
+
+## H074b — Nearness to the 52-week high, conditional on past return, IVOL and age (registered 2026-12-02, post-hoc from H074 discovery secondary; validation untouched)
+
+* **Motivation:** George & Hwang's claim is that the 52-week-high effect dominates momentum; in crypto PH is strongly tied to
+  past 12-month returns (ρ 0.56), which reverse (H018 in discovery/validation). The H074 discovery secondary gave PH +5.35%/mo
+  (t 2.03) holding past return, IVOL and age fixed. This is a post-hoc specification: it gets one validation test only.
+* **Test (E092 `run_b`):** validation 2023–24 monthly Fama–MacBeth on demeaned ranks of [PH, past 12-month return (skip 1 month),
+  IVOL, log age], same rows as E092. **Pass:** PH slope > 0 and NW t (3) ≥ 1.65. If it passes, the holdout is a single run.
+* **Economics (reported either way, A2):** each month, the residual of rank(PH) after cross-sectional OLS on the ranks of the
+  three controls; top-minus-bottom quintile of that residual, simple returns, 15 bp per unit turnover.

@@ -1,0 +1,42 @@
+{
+ "partition": "discovery",
+ "months": 48,
+ "coins_per_month": 85.5,
+ "median_ph": 0.345,
+ "corr_ph_mom12": 0.563,
+ "primary": {
+  "mean_pct": 1.26,
+  "t": 0.59
+ },
+ "by_year_pct": {
+  "2020": 2.51,
+  "2021": 3.39,
+  "2022": -2.12
+ },
+ "joint_ph_mom12_ivol_age": {
+  "ph": {
+   "mean_pct": 5.35,
+   "t": 2.03
+  },
+  "mom12": {
+   "mean_pct": -5.4,
+   "t": -1.7
+  },
+  "ivol": {
+   "mean_pct": -5.37,
+   "t": -3.76
+  },
+  "logage": {
+   "mean_pct": 0.52,
+   "t": 0.21
+  }
+ },
+ "book_top_minus_bottom_ph_simple": {
+  "months": 36,
+  "net_pct": 6.03,
+  "t": 1.45,
+  "sharpe": 0.73,
+  "median_pct": 2.09,
+  "worst_pct": -63.1
+ }
+}
