@@ -1066,3 +1066,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H048b result (E065): PASSED.** Top-50 IVOL slope −9.56%/month (t −3.25) discovery, −7.91% (t −3.46) validation.
   Quintile spreads net of costs (discovery / validation): age +3.84% (SR 1.03) / +2.96% (SR 1.03); low IVOL +4.57%
   (SR 1.25) / +4.90% (SR 1.82); age + low-IVOL composite +6.39% (SR 1.63, worst −24%) / +4.46% (SR 1.55, worst −14%).
+
+## H049 — Realized-skewness (lottery) effect from hourly returns (registered 2026-12-01, before computation)
+
+* **Mechanism:** investors who like lottery payoffs overpay for coins whose returns are positively skewed, so high
+  realized-skewness coins underperform (Amaya, Christoffersen, Jacobs & Vasquez 2015, intraday realized skewness).
+  IVOL and MAX (H048) capture the size of the swings; skewness captures their asymmetry.
+* **Design:** H041 universe/target (top-200, next-month log excess return over the EW market, ≥ 80% coverage).
+  RSKEW = sample skewness of the coin's hourly log returns over the 30 days before the month start (≥ 500 hourly
+  returns). **Primary:** FM slope on demeaned RSKEW rank < 0, NW t (3 lags).
+  **Gates:** discovery 2019-07..2022-12 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run.
+* **Secondary (reported in every partition):** joint FM with IVOL (H048 definition) and log age; realized kurtosis
+  of hourly returns; top-minus-bottom quintile spread net of 15 bp per side on turnover.
+* Note: the IVOL/MAX holdout is spent; the H049 holdout, if reached, tests the skewness statistic only.
