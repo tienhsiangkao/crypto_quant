@@ -1458,3 +1458,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   single run (new characteristic; its holdout is unspent).
 * **Economics (A2):** quintile book long the lowest-LR fifth / short the highest, simple returns, 15 bp per side on turnover.
 * **Secondary:** joint slope with IVOL and log age; rank correlation of LR with 30-day funding and with IVOL; by year.
+* **H065 discovery (E083, 30 months 2020-07..2022-12, 97 coins/month): REJECTED at discovery.** FM slope −2.05%/month (NW t
+  −1.12); by year 2020 −2.7, 2021 −2.5, 2022 −1.3% (sign stable, small). Joint with IVOL and age: LR −1.02% (t −0.37), IVOL
+  −4.47% (t −2.04). LR correlates with IVOL (+0.21), youth (−0.23 with log age) and — unexpectedly — negatively with funding
+  (−0.16). Median perp volume 3.4× spot. Simple-return quintile book +0.95%/month (t 0.25), worst −64%. Validation and holdout
+  not run.

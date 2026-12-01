@@ -255,3 +255,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H062 | Option-cost study for the BTC variance premium (EOHSummary 2023-05..10, 109 days) | design: costs ≥ 4.2 vol pts → 'absorbed' | half-spread 0.50 + fee 0.27 + hedging 0.80 = **1.63 vol pts** | premium survives costs; → P011 |
 | V40 | H063 ETH variance premium (ETHBVOL² − forward RV), validation 2023-07..2024-11 (514 days) | mean > 0 & t ≥ 1.65 | 0.058 (t 2.19), +6.0 vol pts, 66.5% positive; month-start Sharpe 1.03, worst −0.451 | **PASS** → P012 (holdout spent for the family) |
 | D-H064 | Alt-season persistence (top-50 EW alts vs BTC, 28d → next 28d), discovery 2019-07..2022-11 | slope > 0 & t ≥ 2.0 | +0.033 (t 0.34); only 2019 positive (t 3.7) | REJECTED at discovery |
+| D-H065 | Perp/spot volume ratio → next-month excess return, discovery 2020-07..2022-12 | slope < 0 & t ≤ −2.0 | −2.05% (t −1.12); −1.02% (t −0.37) with IVOL and age | REJECTED at discovery |
