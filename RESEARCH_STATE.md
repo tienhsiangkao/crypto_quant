@@ -70,6 +70,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | **H041** | **Coin-age factor (young underperform)** | +6.2%/mo (t 3.8) | +3.9%/mo (t 1.8) | **+7.7%/mo (t 3.7)** | **REPLICATED (holdout)**; quintile net Sharpe 1.0–3.1 → P008 |
 | H041b | Age effect controlling for beta | +6.7%/mo (t 4.4) | +4.6%/mo (t 2.2) | — | Passed: not beta |
 | H041c | Age vs size and past returns | +7.3%/mo (t 3.6) | +4.3%/mo (t 2.0) | — | Passed: not size or momentum |
+| H041d | Age within top-50 liquid coins | +7.9%/mo (t 2.5) | +8.1%/mo (t 3.0) | — | Passed: stronger among liquid coins |
 | H042 | Supply overhang (locked share) | −2.3%/mo (t −0.69), gate failed | not run | — | Not supported; does not absorb age |
 | H043 | Abnormal-volume attention spikes | −1.2%/mo (t −0.68), gate failed | not run | — | Not supported |
 | H044 | Listing waves predict alt-vs-BTC | −5.8% (t −1.04), gate failed | not run | — | Not supported |

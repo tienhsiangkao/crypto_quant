@@ -1040,3 +1040,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * Same as H041 (E054) with the universe restricted to the xs_panel top-50 by 30-day volume. **Criterion:** age FM slope
   > 0 with t ≥ 2.0 (discovery) and ≥ 1.65 (validation); otherwise the effect is reported as confined to smaller coins.
   Quintile spread reported. Holdout spent.
+* **H041d result (E063): PASSED — stronger among liquid coins.** Top-50 universe (~49 coins/month): age slope +7.93%/month
+  (t 2.53) in discovery, +8.12% (t 2.98) in validation; oldest − youngest quintile (≈ 10 coins each) +7.15% (t 2.68) /
+  +6.84% (t 2.86).

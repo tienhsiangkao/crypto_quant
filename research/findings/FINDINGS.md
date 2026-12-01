@@ -456,3 +456,5 @@ tested next on the long tail (H008).
 * Capacity (2023–24): the youngest quintile is as liquid as the oldest in spot (median 30-day mean volume $9.6M vs
   $9.4M/day; 10th percentile $2.4M). At ≤ 1% of daily spot volume per name, 40 names allow ≈ $1M per leg per day
   even at the 10th percentile; perp volumes are usually larger. A multi-million-dollar book looks feasible.
+* Liquid coins (H041d): within the top-50 by volume the age effect is larger — slope +7.9% (t 2.5) in 2019–22 and +8.1%
+  (t 3.0) in 2023–24; oldest − youngest quintile ≈ +7% per month in both. The factor is not a small-coin artefact.

@@ -1,0 +1,18 @@
+{
+ "discovery": {
+  "months": 42,
+  "coins": 49.1,
+  "slope_pct": 7.93,
+  "t": 2.53,
+  "quintile_pct": 7.15,
+  "quintile_t": 2.68
+ },
+ "validation": {
+  "months": 24,
+  "coins": 49.9,
+  "slope_pct": 8.12,
+  "t": 2.98,
+  "quintile_pct": 6.84,
+  "quintile_t": 2.86
+ }
+}
