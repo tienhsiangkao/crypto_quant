@@ -1249,3 +1249,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H056 discovery (E074, 793 days): REJECTED at discovery.** BTC 30-day slope −0.167 (NW t −1.21, R² 0.02); 7-day −0.031
   (t −0.90); simple −0.210 (t −1.36). ETH (337 days from 2022-01) **+0.466 (t 1.82)** — opposite sign. Timing book (long BTC
   when OI growth below its 1-year median) −9.6%/yr vs buy-and-hold +21.7%. Holdout not read.
+
+## H057 — Intraday return periodicity in the cross-section (Heston–Korajczyk–Sadka) (registered 2026-12-01, before computation)
+
+* **Mechanism:** recurring trading at the same clock time (index/basket rebalancing, regional sessions, bots on fixed
+  schedules) creates persistent order imbalance at the same hour each day, so a coin's relative return in hour h repeats on
+  later days (Heston, Korajczyk & Sadka 2010, US equities). Distinct from H001 (one-day lag, time series, reversal sign).
+* **Design (E075):** top-50 universe (xs_panel, membership of the previous 00:00 UTC), hourly spot log returns.
+  S_{i,t} = mean of r_{i,t−24k}, k = 1..20 (≥ 15 available). Each hour: slope of the cross-sectionally demeaned return on the
+  demeaned rank of S (pct − 0.5), ≥ 30 coins. **Primary:** mean hourly slope > 0, Newey–West t (24 lags).
+  **Gates:** discovery 2019-07..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout 2025-01..2026-10 single run.
+* **Secondary:** k = 2..20 only (drops the H001 lag); top-minus-bottom decile spread in bp per hour vs a taker round trip;
+  by year. Prior: likely statistically real and too small to trade at taker cost.
