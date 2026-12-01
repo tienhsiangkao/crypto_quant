@@ -1083,3 +1083,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −3.26%/month (t −1.49); by year 2019 −12.1, 2020 −3.6, 2021 +1.6, 2022 −3.3. Joint with IVOL: RSKEW +1.25% (t 0.47),
   IVOL −7.18% (t −2.85); with IVOL and age: RSKEW +1.76% (t 0.70). Realized kurtosis +2.33% (t 1.18). Low-minus-high skew
   quintile +1.41%/month (t 0.70), net Sharpe 0.25. The lottery effect lives in the size of swings (IVOL/MAX), not their asymmetry.
+
+## H050 — Monthly funding level: coins whose perp longs pay the most underperform next month (registered 2026-12-01, before computation)
+
+* **Mechanism:** a persistently high funding rate means leveraged longs pay up to hold the coin, i.e. speculative
+  demand that the perp basis does not fully arbitrage away; that demand is a monthly-horizon form of the lottery /
+  retail-speculation overpricing behind H041/H048. Distinct from H004 (24-hour funding, 3-day horizon, dead after 2021).
+* **Design:** H041 universe/target restricted to coins with a USDⓈ-M perp (`spot_perp_map`) listed ≥ 30 days before the
+  month start. FUND = mean funding rate per 8 hours (funding events in the 30 days before the month start, rates
+  rescaled by interval/8). **Primary:** FM slope on demeaned FUND rank < 0, NW t (3 lags).
+  **Gates:** discovery 2020-03..2022-12 t ≤ −2.0 → validation 2023–24 t ≤ −1.65.
+  **No holdout:** the funding-family holdout was spent in HO5; if validation passes, H050 goes to a prospective paper book.
+* **Secondary:** joint FM with IVOL and log age; carry-inclusive perp book — long the lowest-FUND quintile, short the
+  highest, monthly, simple price returns plus funding received/paid over the month, net of 15 bp per side on turnover.
