@@ -1193,3 +1193,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** premium in volatility points (BVOL − 100·√RV_fwd); share of days with VRP_fwd > 0; non-overlapping monthly
   sample (month starts): mean, Sharpe of the short-variance payoff, worst month; premium conditional on BVOL above/below its
   trailing 90-day median. Trading costs of options are not in the data: the premium is compared with, not net of, costs.
+* **H054 validation (E072, 514 days 2023-07..2024-11): PASS → holdout.** Mean VRP_fwd 0.080 (NW t 3.42); implied variance
+  0.320 vs forward realized 0.240; median 0.106; 75.7% of days positive; +8.4 volatility points on average (median +11.1).
+  Month-start sample (17): mean 0.069, short-variance Sharpe 1.92, worst −0.216, 76% positive. Premium larger when BVOL is
+  above its 90-day median (0.120 vs 0.033).
