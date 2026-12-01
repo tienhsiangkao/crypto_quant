@@ -48,7 +48,7 @@ def run(partition="discovery"):
     if ho:
         with LOG.open("a") as fh:
             fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_1h_all_universe, um first dates/funding\tH030 final holdout test (registry)\n")
-    X = build(top_n=200, rank_min=1, symbols="all", include_holdout=ho)
+    X = build(top_n=200, rank_min=1, symbols="all", include_holdout=ho, hold_only_symbols=ho)
     R, U, P = X["R"], X["U"], X["P"]
     mkt = R.where(U).mean(axis=1)
     ms = np.expm1(R).where(U).mean(axis=1)                     # amendment A1: simple EW market, compounded daily

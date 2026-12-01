@@ -24,14 +24,20 @@ WLD RUNE ORDI STX IMX LDO RNDR RENDER JUP WIF BONK TON ENA FET AR GALA FLOW KAVA
 HNT BTT WIN DENT SXP CAKE""".split()}
 
 
-def build(include_holdout=False, top_n=50, rank_min=1, symbols="original"):
+def build(include_holdout=False, top_n=50, rank_min=1, symbols="original", hold_only_symbols=False):
+    """hold_only_symbols: with include_holdout, also load symbols first listed in the holdout period (files only
+    in data/holdout). Off by default so earlier holdout runs stay reproducible (added 2026-12-01 for H030)."""
     px, qv = {}, {}
-    for p in sorted(PROC.glob("spot_*_1h.parquet")):
+    files = sorted(PROC.glob("spot_*_1h.parquet"))
+    if include_holdout and hold_only_symbols:
+        have = {f.name for f in files}
+        files += sorted(f for f in HOLD.glob("spot_*_1h.parquet") if f.name not in have)
+    for p in files:
         s = p.name.split("_")[1]
         if s in STABLE or (symbols == "original" and s not in ORIGINAL):
             continue
         k = pd.read_parquet(p)
-        if include_holdout and (HOLD / p.name).exists():
+        if include_holdout and p.parent == PROC and (HOLD / p.name).exists():
             k = pd.concat([k, pd.read_parquet(HOLD / p.name)])
         c = k.close.copy()
         c.index = c.index + pd.Timedelta(hours=1)
