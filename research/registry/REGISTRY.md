@@ -734,3 +734,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   a new USDT pair of a coin already trading on Binance against BTC (e.g. BNB, NEO, LTC); from 2019 Binance listings
   launch with USDT pairs. Reported as is; no events are removed. (3) Economics in validation use simple returns:
   short perp vs long market, net = market simple − coin simple − 2 × 15 bp + funding received.
+
+## H031 — Stop-loss short of new listings (economic test of H030) (registered 2026-12-01, before any computation)
+
+* **Question:** does a fixed stop on the short leg cut the right tail of H030 without destroying the drift?
+* **Events:** E044 H030 events. Discovery: listings 2019-01..2022-10 (2017–18 excluded: USDT-pair artefact), spot
+  prices as a short proxy (few perps existed). Validation: 2023-01..2024-10 listings with a perp at entry. The
+  new-listing holdout is spent; a pass is carried forward prospectively (P007 ledger also records the stopped
+  variant), not tested on 2025–26.
+* **Trade:** at 00:00 UTC d0+2 short the coin and buy the equal-weight top-200 basket (simple, daily rebalanced).
+  Stop: if any hourly high after entry reaches entry × (1 + S), cover at entry × (1 + S) × 1.01 (1% slippage) and
+  close the basket at the next 00:00 UTC. Otherwise exit both legs at 00:00 UTC d0+62. Costs 2 × 15 bp; funding
+  (validation only, perps) summed to the exit or stop time. **Primary S = 50%**; S ∈ {30%, 100%, none} reported.
+* **Primary:** mean net per event with S = 50%, month-clustered t. **Discovery gate:** mean > 0 with t ≥ 2.0 and
+  worst event ≥ −60%. **Validation success:** mean > 0 with t ≥ 1.65; falsified if mean ≤ 0.
+* **Report:** stop-trigger rate, hit rate, median, worst, mean/sd per event, comparison with no stop.
