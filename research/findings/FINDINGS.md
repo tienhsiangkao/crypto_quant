@@ -453,3 +453,6 @@ tested next on the long tail (H008).
   regime-dependent and tail-exposed. All three are in prospective paper tests (P006–P008); none is live.
 * Not yet modelled: market impact for the youngest quintile (thin perps), borrow/short availability outside perps,
   and position limits on new perps.
+* Capacity (2023–24): the youngest quintile is as liquid as the oldest in spot (median 30-day mean volume $9.6M vs
+  $9.4M/day; 10th percentile $2.4M). At ≤ 1% of daily spot volume per name, 40 names allow ≈ $1M per leg per day
+  even at the 10th percentile; perp volumes are usually larger. A multi-million-dollar book looks feasible.
