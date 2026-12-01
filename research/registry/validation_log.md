@@ -220,3 +220,4 @@ Holdout status: spent for the new-listing family.
 Holdout status: spent for the perp-only listing population.
 | HO12 | H036 US-stock perp weekend → Monday-session reversal, single final test, 32 weekends 2026-01..10, 129 perps, 1,935 obs | slope < 0 & t ≤ −1.65 | pooled slope −0.025 (weekend-clustered t −0.31); cross-sectional −0.026 (t −0.36); market component −0.35 (t −1.21, n 32); fade book −14.8 bp/weekend (hit 38%); mean |W| 177 bp | **NOT SUPPORTED** (slope < 0 but far from threshold) |
 (Attempt 1 crashed in result formatting before any statistic was printed; fixed and rerun once. Both attempts logged.)
+| V30 | H041 coin-age factor (FM slope on age rank), validation 2023-01..2024-12 | t ≥ 1.65 | **+3.92%/month (t 1.79, 24 months)**; > 120 days +3.49% (t 1.61); oldest − youngest quintile +3.07% (t 1.98), net Sharpe 1.03; 2023 +3.1, 2024 +4.7 | **PASS** → holdout |

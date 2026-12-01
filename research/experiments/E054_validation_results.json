@@ -1,0 +1,24 @@
+{
+ "partition": "validation",
+ "months": 24,
+ "coins_per_month": 198.1,
+ "primary": {
+  "mean_pct": 3.92,
+  "t": 1.79,
+  "months": 24
+ },
+ "older_than_120d": {
+  "mean_pct": 3.49,
+  "t": 1.61
+ },
+ "quintile_old_minus_young": {
+  "mean_pct": 3.07,
+  "t": 1.98,
+  "net_mean_pct": 2.96,
+  "net_sharpe": 1.03
+ },
+ "by_year_pct": {
+  "2023": 3.13,
+  "2024": 4.71
+ }
+}
