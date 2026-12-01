@@ -189,3 +189,8 @@ if __name__ == "__main__":
             listing_paper.run(asof)
         except Exception:  # noqa: BLE001
             traceback.print_exc()
+        try:
+            import age_paper
+            age_paper.run(asof)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()

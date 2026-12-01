@@ -154,6 +154,10 @@ stablecoin and counterparty risks not modeled.
   `scripts/paper_signals.py` daily 12:00 local → `logs/paper_signals.log`, `research/registry/paper_status.md`,
   `data/paper/YYYY-MM-DD.json`. Remove: `schtasks /Delete /TN CryptoQuantLab_PaperSignals /F`.
   P005 should be scored from these logged books once the regime has ≥ 60 ON days.
+* **P008 coin-age book (2026-12-01):** the daily task also runs `scripts/age_paper.py` (live runs only): forms a
+  long-oldest / short-youngest quintile book on the first of each month, marks it at the next month start;
+  ledger `research/registry/age_paper_ledger.csv`, status `research/registry/age_paper_status.md`. Not beta-hedged
+  (young coins have higher beta, so single months swing ±10–15%).
 * **P007 new-listing ledger (2026-12-01):** the daily task also runs `scripts/listing_paper.py` (live runs only):
   detects new spot USDT symbols via data-api.binance.vision (public mirror, no keys; seen-set
   `data/manifests/spot_symbols_seen.json`), paper-shorts the perp vs the basket from d0+2 to d0+62; ledger
