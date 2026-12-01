@@ -694,3 +694,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** ETH and top-20; Sharpe managed vs unmanaged; appraisal ratio; economics with a feasible c (set so
   the expanding-window mean weight is 1, using only past RV), weight cap 3, costs 5 bp per side on |Δw|, and
   BTC-perp funding paid on the part of the weight above 1.
+* **H029 discovery (E043, 259 weeks 2018–2022): GATE FAILED → not supported; no validation spent.** α HAC t: BTC
+  0.30, ETH 0.11, top-20 −0.41. Sharpe managed vs unmanaged: BTC 0.15 vs 0.06, ETH 0.11 vs 0.10, top-20 −0.46 vs
+  −0.45. Feasible capped version net of costs and funding loses (BTC SR −0.25; drawdowns deeper than buy-and-hold
+  in log terms). Crypto returns after calm periods are not higher per unit of variance than after turbulent ones.

@@ -1,0 +1,45 @@
+{
+ "partition": "discovery",
+ "BTC": {
+  "weeks": 259,
+  "alpha_t": 0.3,
+  "beta": 0.672,
+  "sharpe_unmanaged": 0.06,
+  "sharpe_managed": 0.15,
+  "appraisal_ann": 0.14,
+  "feasible_mean_weight": 1.13,
+  "feasible_net_sharpe": -0.25,
+  "feasible_net_ann_pct": -26.0,
+  "buyhold_ann_pct": 4.4,
+  "feasible_maxdd_pct": -261.5,
+  "buyhold_maxdd_pct": -159.5
+ },
+ "ETH": {
+  "weeks": 259,
+  "alpha_t": 0.11,
+  "beta": 0.792,
+  "sharpe_unmanaged": 0.1,
+  "sharpe_managed": 0.11,
+  "appraisal_ann": 0.05,
+  "feasible_mean_weight": 1.17,
+  "feasible_net_sharpe": -0.31,
+  "feasible_net_ann_pct": -45.5,
+  "buyhold_ann_pct": 10.5,
+  "feasible_maxdd_pct": -558.1,
+  "buyhold_maxdd_pct": -274.9
+ },
+ "TOP20": {
+  "weeks": 259,
+  "alpha_t": -0.41,
+  "beta": 0.803,
+  "sharpe_unmanaged": -0.45,
+  "sharpe_managed": -0.46,
+  "appraisal_ann": -0.17,
+  "feasible_mean_weight": 1.18,
+  "feasible_net_sharpe": -0.73,
+  "feasible_net_ann_pct": -107.9,
+  "buyhold_ann_pct": -50.4,
+  "feasible_maxdd_pct": -505.7,
+  "buyhold_maxdd_pct": -329.0
+ }
+}
