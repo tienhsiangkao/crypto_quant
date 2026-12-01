@@ -1,6 +1,6 @@
 # RESEARCH_STATE — authoritative continuity document
 
-Last updated: 2026-12-01 (session 3). Earlier conclusions are preserved in `research/findings/FINDINGS.md` and
+Last updated: 2026-12-01 (session 5). Earlier conclusions are preserved in `research/findings/FINDINGS.md` and
 the registry; this file is the current snapshot.
 
 ## 1. Current research questions
@@ -23,7 +23,8 @@ Phase IV (event and characteristic families, prospective tracking). Examined: ho
 funding (cross-section, carry, settlement timing), OI/liquidations/positioning, cross-sectional momentum, beta,
 volatility management, price level, illiquidity, age, listings (spot, perp-only, anniversaries), unlocks
 (window, rebound, vesting factor), expiries, stock-perp weekends, order flow (aggTrades, BTC/ETH).
-Not yet: options, cross-exchange prices, on-chain flows.
+Added 2026-12-01: perp order-book depth (bookDepth), coin-margined funding, stablecoin supply (DefiLlama). Not yet:
+option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 
 ## 3. Status of every registered hypothesis
 | ID | Short name | Discovery | Validation 2023–24 | Holdout 2025–26 | Status |
@@ -91,6 +92,10 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H055/H055b | Pre-FOMC drift (BTC; top-50 post-hoc) | BTC +106 bp (t 1.76); top-50 +135 bp (t 2.13) | top-50 −40 bp (t −0.54) | not run | Rejected / falsified in validation |
 | H056 | BTC open-interest build-up → weak returns | slope −0.17 (t −1.2); ETH opposite sign | — | — | Rejected at discovery |
 | H057 | Intraday same-hour periodicity (cross-section) | +1.8 bp/h (t 4.2) | +0.4 bp/h (t 0.9) | not run | Not replicated; decayed like other hourly effects |
+| H058 | Book-depth imbalance (±1%) → next-hour BTC/ETH perp return | — (data from 2023) | +0.73 / +0.54 bp per s.d. (mean t 1.42); gone with lagged-return control | not run | Not passed; net −110% to −140%/yr |
+| H059 | Listing-short capacity from bookDepth (design study) | — | bid depth 1% median $321k; $100k → 34 bp, $250k → 84 bp round trip | not read | Capacity $250k/event; edge, not liquidity, binds |
+| H060/H060b | Coin-margined vs USDT-margined funding gap | dynamic −0.6 bp/wk (t −0.4) | static (post-hoc) +17.8 bp/wk (t 1.12), funding part ≈ 1%/yr | — | Rejected / not replicated |
+| H061 | Stablecoin net issuance → next-week BTC | slope −0.019 (t −1.86), wrong sign | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -109,6 +114,9 @@ Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware
 | USD-M perp 1h + funding | 87 symbols (2020-01..) + 374 tail symbols (downloading) | spot→perp map incl. 1000x contracts |
 | USD-M metrics (5-min OI, ratios) | BTC 2020-09.., ETH + 20 alts 2021-12.. | off-grid/zero OI handled |
 | Perp 1m BTC/ETH, premium index 1h | 2020-01.. | |
+| USD-M bookDepth (±1..5% depth, ~30 s) | BTC/ETH 2023–24; 61 listing-event perps (entry/exit days) | validation only; no holdout depth downloaded |
+| COIN-M perps funding + 1d klines | 49 coins, 2022-07..2024-12 | archive drops records at month ends (per-payment rates averaged per day) |
+| DefiLlama stablecoin supply (all, USDT, USDC) | 2017-11.. (split by partition) | `scripts/fetch_stablecoins.py`; 2018 aggregate has coverage jumps |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
 page via the built-in browser.
 
@@ -148,11 +156,14 @@ stablecoin and counterparty risks not modeled.
    short-constraint events beyond Binance), option quotes (net economics of the variance premium, F035), on-chain flows.
 4. Closed this session (no further work): lottery variants (skewness), monthly funding level, OI build-up, pre-FOMC drift,
    intraday periodicity, tail-robust factor implementations.
+5. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
+   events (too rare). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.
-2. Survey Bybit/OKX public data archives for perp listing dates and klines (size check before download).
-3. Look for public Binance option quote/trade archives to cost the variance premium.
+2. Bybit/OKX are unreachable from the shell (connection resets); Bybit's public archive opens in the in-app browser only
+   (trade files per day, too heavy to pull that way). ETF-flow tables sit behind a bot check — not used.
+3. Binance option `EOHSummary` covers only 2023-05-18..2023-10-23 (147 days) — too short to cost the variance premium.
 
 ## Session-end note (2026-11-30)
 * **In flight:** background chain re-downloading BTC aggTrades 2023-09, 2023-11, 2024-03..06, stream-building

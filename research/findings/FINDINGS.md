@@ -516,3 +516,23 @@ tested next on the long tail (H008).
 * The IVOL and age factors are not confined to unshortable coins (H051): in 2023–24 IVOL was strong inside the shortable
   group (t −4.0). The barrier to harvesting them is the short leg's right tail, not the short-sale constraint.
 * BTC's variance premium (F035) is positive in both periods but significant only in validation.
+
+## F037 — New data types, same answer: depth, margin pools and stablecoin supply carry no tradable signal (H058–H061), 2026-12-01
+* **Order-book depth (Binance perp `bookDepth`, from 2023):** the ±1% bid/ask imbalance at the end of an hour predicts the
+  next hour's BTC/ETH return only weakly (mean t 1.42, below the 2.0 bar) and not at all once the hour's own return is
+  controlled for — the book mostly mirrors the last move. Gross edge ≈ 0.5–1.3 bp per active hour against 5 bp per side:
+  a −110% to −140% per year taker strategy (H058).
+* **Capacity of the new-listing short (H059):** within 1% of mid, newly listed perps hold a median $321k of bids at entry
+  (10th percentile $138k). A $100k position costs ≈ 34 bp round trip in market impact, $250k ≈ 84 bp. Liquidity is not the
+  binding constraint up to ≈ $100k per event; the thin, squeeze-dominated mean is (validation mean +0.96% before impact,
+  +0.62% at $100k; median ≈ +26%).
+* **Coin-margined vs USDT-margined perps (H060/H060b):** the funding gap between Binance's two margin pools is 1–5% a year
+  in absolute size, flips sign a third of the weeks, and costs more to follow than it pays (−0.6 bp/week, t −0.4). The
+  post-hoc static pair's validation +17.8 bp/week (t 1.12) is price noise between illiquid alt contracts, not carry
+  (funding part ≈ 1%/yr). The two pools are well arbitraged.
+* **Stablecoin net issuance (H061, DefiLlama):** weekly growth of stablecoin supply does not predict next-week BTC returns
+  (slope negative, t −1.86; USDT alone t −1.22; no year positive and significant). The "dry powder" story finds no support
+  at weekly horizons in 2018–22.
+* Reading: three new public data types replicate the lab's pattern — signals that are plausible in theory are either
+  absent, already reflected in the last price move, or smaller than costs. Perp delistings (the mirror of F012/F013) are too
+  rare to test (< 10 events with continuing spot trading by 2024).

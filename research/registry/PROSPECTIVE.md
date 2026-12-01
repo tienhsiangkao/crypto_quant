@@ -59,6 +59,8 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after ≥ 100 closed events: success if mean net > 0, median net > 0 and hit rate ≥ 55%; report worst event,
   top-5 share and total funding paid. Historical (holdout, n 106): mean +11.6%, median +21.8%, hit 73%, worst −225%;
   validation (n 61): mean +2.7%, median +27.4%, hit 75%, worst −396% (descriptive).
+* Sizing note (H059, 2026-12-01, validation depth data; scoring rule unchanged): median bid depth within 1% at entry $321k;
+  market impact ≈ 34 bp round trip at $100k per event, 84 bp at $250k (frozen capacity definition: $250k per event).
 
 ## P008 — Coin-age book (registered 2026-12-01; age-factor holdout spent)
 * Monthly at 00:00 UTC on the first day of each month from 2026-12: top-200 universe (equal-weight top-200 basket
