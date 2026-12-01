@@ -1057,3 +1057,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H048 discovery (E064, 42 months): GATE PASSED.** IVOL slope −6.66%/month (t −3.39); MAX −7.00% (t −3.23). Joint with
   age: IVOL −5.53% (t −2.76) and age +4.47% (t 2.76); MAX −6.11% (t −2.73) and age +5.33% (t 3.36). Mean corr(IVOL, log age)
   −0.26: the lottery effect and the age effect are distinct.
+
+## H048b — The IVOL effect within the top-50 liquid coins, and an age+IVOL composite (registered 2026-12-01, robustness of H048, before computation)
+
+* (1) H048 restricted to the top-50 by 30-day volume: IVOL slope < 0 with t ≤ −2.0 (discovery) and ≤ −1.65 (validation).
+  (2) Composite score = mean of the demeaned ranks of log age and −IVOL; report its quintile spread (net of 15 bp per
+  side on turnover) next to the single-factor spreads, top-200 universe. Descriptive for (2). Holdout spent.
