@@ -1054,3 +1054,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Gates:** discovery 2019-07..2022-12 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run.
 * **Secondary (mechanism):** joint FM with log age (reported in every partition run); MAX (largest daily return in the
   previous 30 days) in place of IVOL.
+* **H048 discovery (E064, 42 months): GATE PASSED.** IVOL slope −6.66%/month (t −3.39); MAX −7.00% (t −3.23). Joint with
+  age: IVOL −5.53% (t −2.76) and age +4.47% (t 2.76); MAX −6.11% (t −2.73) and age +5.33% (t 3.36). Mean corr(IVOL, log age)
+  −0.26: the lottery effect and the age effect are distinct.
