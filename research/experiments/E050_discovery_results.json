@@ -1,0 +1,25 @@
+{
+ "partition": "discovery",
+ "hours": 24864,
+ "small_n_mean": 53.0,
+ "primary_small": {
+  "coef_btc": -0.0712,
+  "t_btc": -2.7,
+  "coef_own": 0.0415,
+  "t_own": 1.77,
+  "n": 19391
+ },
+ "large": {
+  "coef_btc": -0.0552,
+  "t_btc": -1.79,
+  "coef_own": 0.0122,
+  "t_own": 0.55,
+  "n": 24863
+ },
+ "timing_trade": {
+  "trades": 3080,
+  "gross_bp_per_trade": 2.24,
+  "breakeven_cost_bp_per_side": 1.12,
+  "hit": 0.498
+ }
+}

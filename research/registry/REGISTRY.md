@@ -852,3 +852,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** same for the large-alt basket (prediction: smaller); cross-sectional version (individual alt
   h+1 return on BTC(h) × its 60-day beta); economics: hold the small-alt basket in hour h+1 with sign of BTC(h)
   when |BTC(h)| > 1%, 5 bp per side, break-even cost.
+* **H037 discovery (E050, 2020-03..2022-12, ~53 small alts/hour): GATE FAILED (wrong sign) → not supported; no
+  validation spent.** Small-alt basket h+1 on BTC(h): −0.071 (NW t −2.70) with own lag +0.042 (t 1.77); large
+  alts −0.055 (t −1.79). No hour-scale BTC→alt diffusion; the negative partial coefficient reflects the near-
+  collinearity of BTC and alt baskets plus short-horizon reversal (cf. H003). Timing trade: 2.2 bp gross per trade,
+  break-even 1.1 bp per side.
