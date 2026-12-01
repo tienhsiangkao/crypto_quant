@@ -1,0 +1,107 @@
+{
+ "partition": "validation",
+ "BTCUSDT": {
+  "hours": 16784,
+  "imb1_mean": 0.0211,
+  "imb1_std": 0.1515,
+  "primary": {
+   "slope_bp": 0.73,
+   "t": 1.76
+  },
+  "h4": {
+   "slope_bp": 0.81,
+   "t": 0.74
+  },
+  "h24": {
+   "slope_bp": -3.92,
+   "t": -1.05
+  },
+  "imb5": {
+   "slope_bp": 1.112,
+   "t": 2.67
+  },
+  "raw_i1": {
+   "slope_bp_per_unit": 4.89,
+   "t": 1.76
+  },
+  "control_r0": {
+   "slope_bp": 0.15,
+   "t": 0.31,
+   "r0_coef": -0.0259,
+   "corr_z1_r0": -0.444
+  },
+  "by_year": {
+   "2023": {
+    "slope_bp": 0.451,
+    "t": 0.76
+   },
+   "2024": {
+    "slope_bp": 0.993,
+    "t": 1.73
+   }
+  },
+  "economics": {
+   "active_share": 0.319,
+   "gross_bp_per_active_hour": 1.31,
+   "net_bp_per_hour": -1.298,
+   "net_t": -5.92,
+   "turnover_per_hour": 0.343,
+   "net_ann_pct": -113.7,
+   "net_sharpe": -3.97
+  }
+ },
+ "ETHUSDT": {
+  "hours": 16808,
+  "imb1_mean": 0.0204,
+  "imb1_std": 0.1147,
+  "primary": {
+   "slope_bp": 0.535,
+   "t": 1.08
+  },
+  "h4": {
+   "slope_bp": -0.54,
+   "t": -0.41
+  },
+  "h24": {
+   "slope_bp": -6.89,
+   "t": -1.54
+  },
+  "imb5": {
+   "slope_bp": 0.272,
+   "t": 0.54
+  },
+  "raw_i1": {
+   "slope_bp_per_unit": 5.56,
+   "t": 1.22
+  },
+  "control_r0": {
+   "slope_bp": -0.054,
+   "t": -0.1,
+   "r0_coef": -0.025,
+   "corr_z1_r0": -0.402
+  },
+  "by_year": {
+   "2023": {
+    "slope_bp": -0.674,
+    "t": -1.18
+   },
+   "2024": {
+    "slope_bp": 1.646,
+    "t": 2.09
+   }
+  },
+  "economics": {
+   "active_share": 0.308,
+   "gross_bp_per_active_hour": 0.48,
+   "net_bp_per_hour": -1.605,
+   "net_t": -5.98,
+   "turnover_per_hour": 0.35,
+   "net_ann_pct": -140.6,
+   "net_sharpe": -4.26
+  }
+ },
+ "verdict_inputs": {
+  "both_positive": true,
+  "mean_t": 1.42
+ }
+}

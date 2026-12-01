@@ -1288,6 +1288,12 @@ Power note recorded now: 24 validation months give low power; criteria below are
   on |Δposition|. ECONOMICALLY VIABLE only if mean net per hour > 0 with t ≥ 2.0 (validation) — reported separately.
 * **Secondary:** 4-hour and 24-hour horizons; ±5% imbalance; raw (unstandardized) I1; slope controlling for the hour-h return;
   by year.
+* **H058 validation (E076, 2023–24, ≈ 16,800 hours per coin): NOT PASSED** (both slopes > 0 but mean t 1.42 < 2.0; not
+  falsified). BTC +0.73 bp per 1-s.d. of z (NW t 1.76), ETH +0.54 bp (t 1.08). With the hour-h return as a control the slope
+  vanishes (BTC +0.15, t 0.31; ETH −0.05, t −0.10): the imbalance mostly mirrors the last hour's move (corr −0.40 to −0.44)
+  plus short-term reversal. ±5% imbalance: BTC t 2.67, ETH t 0.54 (secondary). 4h/24h horizons insignificant. By year: 2024
+  stronger (BTC t 1.73, ETH t 2.09), 2023 flat/negative. Economics: gross +1.3 / +0.5 bp per active hour vs 5 bp per side →
+  net −114% / −141% per year (Sharpe ≈ −4). Holdout not run.
 
 ## H059 — Capacity of the new-listing perp short (P007) from real order-book depth (registered 2026-12-01, design study, before downloading depth data)
 
@@ -1347,3 +1353,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   of each coin, weekly P&L = −(gap + r_cm − r_um), entered once (20 bp round trip charged once per coin on entry/exit, i.e.
   negligible per week); **validation 2023-01..2024-12 single run: mean weekly P&L > 0 with NW t ≥ 1.65**; falsified if ≤ 0.
   Carry-family holdout is spent → a pass leads to a prospective paper book.
+* **H060b validation (E078 weeks file, 104 weeks, 44 coins/week): NOT REPLICATED** (t < 1.65). Mean +17.8 bp/week (NW t
+  1.12; amortized entry/exit cost included), 52% of weeks positive, worst week −424 bp. The funding part is only +2.0 bp/week
+  (≈ 1%/yr); +16.0 bp/week is the basis term (coin-perp minus USDT-perp price changes of illiquid alt contracts), i.e. noise,
+  not carry. BTC −0.2 bp, ETH −1.0 bp/week. 2023 +14.8 (t 1.14), 2024 +20.8 (t 0.72). For reference, H060's dynamic book in
+  validation (not a registered test; H060 stopped at discovery): +1.6 bp/week (t 0.13); BTC −9.9 and ETH −9.6 bp/week (flip
+  costs exceed a gap of 0.1–0.5%/yr). Reading: Binance's two margin pools are well arbitraged; the funding gap is ≈ 1–5%/yr
+  in absolute size and flips sign too often to collect.

@@ -1,0 +1,46 @@
+{
+ "partition": "validation",
+ "coins": 48,
+ "weeks": 104,
+ "coins_per_week": 44.0,
+ "primary": {
+  "mean_weekly_net_bp": 1.62,
+  "t": 0.13,
+  "ann_net_pct": 0.84
+ },
+ "gross_weekly_bp": 8.14,
+ "static_short_um_weekly_bp": -18.0,
+ "static_t": -1.13,
+ "mean_abs_gap_ann_pct": 4.65,
+ "mean_gap_ann_pct": -1.06,
+ "funding_part_weekly_bp": 4.37,
+ "basis_part_weekly_bp": 3.74,
+ "sign_persistence": 0.645,
+ "position_flip_rate": 0.343,
+ "by_coin": {
+  "BTC": {
+   "weeks": 104,
+   "net_bp": -9.87,
+   "t": -4.62,
+   "gap_ann_pct": 0.1
+  },
+  "ETH": {
+   "weeks": 104,
+   "net_bp": -9.57,
+   "t": -5.72,
+   "gap_ann_pct": 0.46
+  }
+ },
+ "by_year": {
+  "2023": {
+   "weeks": 52,
+   "net_bp": 8.11,
+   "t": 0.66
+  },
+  "2024": {
+   "weeks": 52,
+   "net_bp": -4.88,
+   "t": -0.24
+  }
+ }
+}
