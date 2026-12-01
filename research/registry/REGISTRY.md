@@ -1601,3 +1601,42 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H072 discovery (E090, 1,303 weekdays 2018–22): REJECTED at discovery.** OTHER minus US hours +0.72 bp/hour (NW t 0.64);
   US hours −0.52, other weekday hours +0.22, weekends +0.11 bp/hour; by year t +0.28, −0.32, −1.11, +1.82, +0.26. ETH +0.99
   (t 0.74). Strategy flat during US hours: BTC +8.0%/yr (Sharpe 0.12) vs buy-and-hold +31.4% (0.42). Validation not run.
+
+## H073 — CME weekend gap reverses during the following CME week (registered 2026-12-02, before computation)
+
+* **Mechanism (folk claim, "CME gaps get filled"):** CME bitcoin futures stop trading over the weekend; spot moves made while
+  the regulated, institutional venue is closed are made by thinner, retail-heavy books and should partly reverse once CME
+  reopens. The competing null: "gap fills" are what a random walk does near its recent level.
+* **Design (E091):** BTCUSDT spot 1h closes. Friday close F = price at Friday 22:00 UTC; Sunday reopen S = price at Sunday
+  23:00 UTC (fixed UTC times cover both DST regimes of the 16:00/17:00 CT session). Weekend move W = log(S/F). Target Y =
+  log(F_next/S), F_next = following Friday 22:00 UTC. **Primary:** weekly OLS of Y on W, HAC t (2 lags); predicted slope < 0.
+  **Gates:** discovery 2018-01..2022-12 slope < 0 and t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run (new family).
+* **Secondary:** (a) fill rate: share of weeks in which BTC trades back through F (hourly low ≤ F ≤ hourly high) before F_next,
+  vs a placebo of equal-length weekday windows (Tuesday 22:00 → Thursday 23:00, fill within the next 5 days); two-proportion z;
+  (b) |W| > 1% subsample; (c) ETH; (d) by year.
+* **Economics:** fade weekends with |W| > 1%: enter at S against W, exit at the first hourly close beyond F (fill) or at F_next;
+  5 bp per side; mean, median, worst trade, hit rate.
+
+## H074 — Nearness to the 52-week high predicts higher returns (registered 2026-12-02, before computation)
+
+* **Mechanism (George & Hwang 2004):** traders anchor on the 52-week high and under-react to good news that pushes a price near
+  it; coins near their high drift up, coins far below drift down. In crypto the long-run reversal (H018, falsified in holdout)
+  and the lottery effects could produce the opposite sign, so the test is two-sided in spirit but the gate is the paper's sign.
+* **Design (E092):** daily panel (`xs_panel.build`, all symbols, top-200 by 30-day volume). At each month start d: PH = P(d) /
+  max of daily closes over (d−365, d]; requires ≥ 300 non-missing closes in that window. Target: next-month abnormal log return
+  (minus EW universe mean), as in E083. **Primary:** monthly Fama–MacBeth slope on the demeaned rank of PH, NW t (3 lags);
+  predicted > 0. **Gates:** discovery 2019-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
+* **Secondary:** joint with past 12-month return (skip the last month), IVOL and log age; by year.
+* **Economics (A2 simple returns):** top-minus-bottom quintile of PH, monthly rebalance, 15 bp per unit turnover: mean, t, Sharpe,
+  median, worst month.
+
+## H075 — Downside beta to BTC earns a premium (registered 2026-12-02, before computation)
+
+* **Mechanism (Ang, Chen & Xing 2006):** investors dislike assets that fall hardest when the market falls, so coins with high
+  beta on BTC down-days must offer higher expected returns, beyond ordinary beta (betting-against-beta, H028, was not supported).
+* **Design (E093):** same panel and month grid as E092. Over the trailing 180 days (≥ 120 joint observations), β = OLS beta of
+  daily log returns on BTC; β− = beta using only days with BTC return below its 180-day mean (≥ 40 such days). Signal: relative
+  downside beta Δβ = β− − β. Target: next-month abnormal log return. **Primary:** FM slope on the demeaned rank of Δβ, NW t (3);
+  predicted > 0. **Gates:** discovery 2019-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
+* **Secondary:** β− alone; joint with β, IVOL, log age; upside beta β+ (Δβ+ = β+ − β, predicted ≤ 0); by year.
+* **Economics (A2):** top-minus-bottom quintile of Δβ, monthly, 15 bp per unit turnover.
