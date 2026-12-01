@@ -1537,3 +1537,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −0.78%/month (NW t −0.47); lag-12 only −1.72% (t −1.07); non-seasonal control −3.31% (t −1.47); by year 2020 −3.5, 2021
   −0.2, 2022 +0.9 (2019 months have < 20 coins with a year of history). Simple-return book −3.7%/month (t −1.48). No
   calendar seasonality; crypto histories are short (≤ 3 lags). Validation and holdout not run.
+
+## H069 — Crowded-short new listings squeeze: entry funding predicts the listing short's outcome (registered 2026-12-01, before computation)
+
+* **Mechanism:** when a newly listed perp already has negative funding at the short's entry, shorts are crowded; the squeeze
+  risk that F014 identified as the barrier to the listing short is then highest. Prediction: the P007 short's net outcome rises
+  with entry funding (worse when funding is negative). Practical use: a skip rule for P007 (as a separate prospective variant).
+* **Sample:** E044 events with a perp, discovery + validation pooled (2020–2024; n = 24 + 61 = 85; the listing family's
+  holdout is spent). Entry funding f0 = sum of the perp's funding settlements in (a − 24h, a], a = d0 + 2 days (8h-equivalent
+  rates averaged and annualized). Outcome: E044 `short_net` (simple returns, costs and actual funding included).
+* **Primary:** OLS slope of short_net on f0 with HC3 t, and Spearman ρ; pass if both > 0 and OLS t ≥ 2.0. **Decision rule
+  evaluated:** skip events with f0 < 0 — mean / median / worst short_net of kept vs skipped events.
+* **Secondary:** run-up over d0..a (listing pump) and its interaction; discovery and validation separately.
