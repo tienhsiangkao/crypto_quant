@@ -430,3 +430,5 @@ tested next on the long tail (H008).
   lowers the spread by ≈ 0.3%/month (validation check). Caveat: 2017–18 listings carry their first-USDT-pair date.
 * The most consistent cross-sectional result in the lab and directly tradable as a monthly long-old / short-young
   perp book (short leg needs perps; young coins usually have them since 2023). Prospective P008.
+* Robustness (H041b): controlling for market beta strengthens the age effect (+6.7% t 4.4 in 2019–22; +4.6% t 2.2 in
+  2023–24). In 2023–24 it paid only in down-market months (+9.0% vs −2.9%); in 2019–22 in both.

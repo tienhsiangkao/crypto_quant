@@ -1,0 +1,23 @@
+{
+ "partition": "validation",
+ "months": 24,
+ "age_alone": {
+  "mean_pct": 3.54,
+  "t": 1.65
+ },
+ "age_controlling_beta": {
+  "mean_pct": 4.57,
+  "t": 2.2
+ },
+ "beta_controlling_age": {
+  "mean_pct": 3.49,
+  "t": 1.8
+ },
+ "age_up_months": -2.91,
+ "age_down_months": 9.0,
+ "n_up_down": [
+  11,
+  13
+ ],
+ "corr_age_beta_mean": -0.31
+}

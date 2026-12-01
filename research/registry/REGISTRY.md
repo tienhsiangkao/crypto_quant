@@ -931,3 +931,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (E042 definition, shrunk). **Criterion:** the age coefficient stays > 0 with NW t ≥ 2.0 in discovery and ≥ 1.65 in
   validation; otherwise H041 is reclassified as "explained by beta". Holdout not used (spent). Also report the
   age slope within up-market and down-market months (EW market next-month return > 0 vs ≤ 0).
+* **H041b result (E055): PASSED — the age effect is not beta.** Age coefficient controlling for 180-day beta:
+  discovery +6.68%/month (t 4.36), validation +4.57% (t 2.20); beta coefficient −3.5% (t −1.3) / +3.5% (t 1.8). Mean
+  monthly corr(age, beta) −0.05 / −0.31. Up vs down market months (age alone): discovery +4.6% (19) / +6.8% (23);
+  validation −2.9% (11) / +9.0% (13) — in 2023–24 the factor acted partly as a defensive tilt. (Sample requires ≥ 120
+  beta observations, so age-alone values differ slightly from E054.)
