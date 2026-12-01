@@ -1553,3 +1553,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
   Spearman +0.14 (p 0.21); discovery t 0.77 (n 21), validation t 1.50 (n 61, ρ 0.27). Entry funding was negative for 46% of
   events (median +10.5%/yr). Skip rule f0 < 0: kept events mean +11.9% / median +27.4% / worst −396% / hit 82%; skipped
   events +9.1% / +27.4% / −156% / 74% — the worst squeeze had non-negative funding. No P007 variant is registered.
+
+## H070 — Capacity of the unlock-window short (P006) from order-book depth (registered 2026-12-01, design study, before downloading depth data for these events)
+
+* **Question:** as H059 for P006: how large can each unlock short be before market impact eats its small edge (validation
+  shortable events: mean CAR[−5,+5] −2.2%, median −3.1%, log, market-adjusted)? Validation data only.
+* **Events:** E038 validation events with a perp at the event (`shortable`, n 165): entry 00:00 UTC on d0−5 (sell the perp →
+  bid depth), exit 00:00 UTC on d0+5 (buy → ask depth); first-hour median of the perp's `bookDepth` curve on each day.
+* **Impact model:** identical to E077 (linear-interpolated cumulative depth, single sweep, Q > depth at 5% = infeasible).
+* **Frozen definition:** practical per-event capacity = largest Q in {$10k, 25k, 50k, 100k, 250k, 500k, 1M} with ≥ 90% of
+  events feasible and mean round-trip slippage ≤ 50 bp (about a quarter of the mean edge). Edge after slippage reported as
+  −CAR[−5,+5] − 30 bp fees − slippage (log-return edge, descriptive). Sizing note for P006; scoring unchanged.
