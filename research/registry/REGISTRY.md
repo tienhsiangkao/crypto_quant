@@ -951,3 +951,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   Overhang slope −2.3%/month (t −0.69); mean overhang 39%; corr(overhang, log age) −0.49. Joint FM: overhang +0.7%
   (t 0.28), age +5.7% (t 1.98); age alone within mapped coins +5.3% (t 1.50). Documented supply overhang does not
   explain the age effect; the age mechanism is more likely attention/holder-composition than scheduled supply.
+
+## H041c — The age effect survives size and past-return controls (registered 2026-12-01, robustness of H041, before computation)
+
+* Monthly FM of next-month excess return on demeaned ranks of: log age, 30-day mean quote volume (size proxy), past
+  1-month return, past 6-month return (skipping the last month). **Criterion:** age coefficient > 0 with NW t ≥ 2.0
+  (discovery 2019-07..2022-12) and ≥ 1.65 (validation 2023–24); otherwise H041 is reported as subsumed. Holdout spent.
