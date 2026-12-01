@@ -1,0 +1,113 @@
+{
+ "partition": "discovery",
+ "events": 1871,
+ "symbols": 303,
+ "event_hour_ret_median_pct": 21.4,
+ "vol_mult_median": 68.1,
+ "h1_bar": {
+  "events": 1871,
+  "days": 759,
+  "mean_pct": -3.68,
+  "median_pct": -4.72,
+  "share_neg": 0.73,
+  "t_daily": -14.2
+ },
+ "primary_car72": {
+  "events": 1871,
+  "days": 759,
+  "mean_pct": -8.02,
+  "median_pct": -9.73,
+  "share_neg": 0.746,
+  "t_daily": -5.16
+ },
+ "car24": {
+  "events": 1871,
+  "days": 759,
+  "mean_pct": -3.63,
+  "median_pct": -6.16,
+  "share_neg": 0.724,
+  "t_daily": -7.65
+ },
+ "no_perp": {
+  "events": 1528,
+  "days": 718,
+  "mean_pct": -8.08,
+  "median_pct": -10.42,
+  "share_neg": 0.764,
+  "t_daily": -12.78
+ },
+ "with_perp": {
+  "events": 343,
+  "days": 241,
+  "mean_pct": -7.76,
+  "median_pct": -5.94,
+  "share_neg": 0.668,
+  "t_daily": -1.7
+ },
+ "descriptive_simple_ab72_all": {
+  "events": 1869,
+  "days": 757,
+  "mean_pct": -4.72,
+  "median_pct": -9.18,
+  "share_neg": 0.745,
+  "t_daily": -8.63
+ },
+ "descriptive_simple_ab72_no_perp": {
+  "events": 1527,
+  "days": 717,
+  "mean_pct": -5.57,
+  "median_pct": -9.74,
+  "share_neg": 0.763,
+  "t_daily": -8.31
+ },
+ "by_year_car72": {
+  "2018": {
+   "events": 4,
+   "days": 4,
+   "mean_pct": -5.45,
+   "median_pct": -7.59,
+   "share_neg": 0.75,
+   "t_daily": -5.24
+  },
+  "2019": {
+   "events": 32,
+   "days": 25,
+   "mean_pct": -8.63,
+   "median_pct": -9.49,
+   "share_neg": 0.875,
+   "t_daily": -3.87
+  },
+  "2020": {
+   "events": 200,
+   "days": 135,
+   "mean_pct": -6.72,
+   "median_pct": -9.08,
+   "share_neg": 0.735,
+   "t_daily": -3.1
+  },
+  "2021": {
+   "events": 830,
+   "days": 304,
+   "mean_pct": -4.27,
+   "median_pct": -7.8,
+   "share_neg": 0.684,
+   "t_daily": -6.18
+  },
+  "2022": {
+   "events": 805,
+   "days": 291,
+   "mean_pct": -12.19,
+   "median_pct": -10.96,
+   "share_neg": 0.807,
+   "t_daily": -3.41
+  }
+ },
+ "perp_short_btc_hedged_simple": {
+  "n": 342,
+  "mean_pct": 0.45,
+  "median_pct": 4.85,
+  "worst_pct": -126.3,
+  "hit": 0.655,
+  "t": 0.34
+ }
+}

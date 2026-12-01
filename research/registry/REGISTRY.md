@@ -1713,3 +1713,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
   before h; median, share negative.
 * **Economics (perp subset, A2):** short the perp-listed coins from the close of h+1 to h+73, BTC-hedged, simple returns, 20 bp per
   side plus 10 bp hedge costs (funding not modelled; noted): mean, median, worst, hit, t.
+
+## H076–H078 discovery results (2026-12-02)
+
+* **H076 discovery (E094, 207 weeks 2019–22, 82 coins/week): REJECTED at discovery.** Weekly FM slope on past-week return rank
+  −9.2 bp (NW t −0.16); by year −19, +96, −19, −98 bp; 1-day skip −22 bp (t −0.41); top-50 +29 bp (t 0.48). Reversal quintile
+  book (simple, 15 bp/turnover) −1.40%/week (t −2.25), Sharpe −1.08, worst −48.6%: shorting last week's winners loses in simple
+  returns. Validation not run.
+* **H077 discovery (E094): REJECTED at discovery (wrong sign).** Interaction of past return × abnormal volume −249 bp (NW t
+  −1.49), negative in every year: high-volume moves reverse *more*, not less (opposite of Llorente et al.). Abnormal volume alone
+  −102 bp (t −1.52). Reversal book on low-volume moves +0.36%/wk (t 0.42); on high-volume moves −1.76%/wk (t −2.26).
+* **H078 discovery (E095, 1,871 events in 303 coins, 2018–22; event hour median +21.4% on 68× median volume): PASSES discovery
+  gate.** CAR (coin − BTC, log) over h+2..h+73: mean −8.02%, median −9.73%, 74.6% negative, daily-mean NW t −5.16. The h+1 bar
+  alone −3.68% (t −14.2); h+2..h+25 −3.63% (t −7.65). Without a perp: −8.08% (t −12.78, 1,528 events); with a perp: −7.76%
+  (t −1.70, 343 events). By year all negative (t −5.2, −3.9, −3.1, −6.2, −3.4). **Economics:** BTC-hedged perp-subset short
+  (simple, 50 bp round trip, spot prices as proxy, funding not modelled) +0.45%/trade (t 0.34), median +4.85%, hit 65.5%,
+  worst −126%. Descriptive (added before validation, A2; not a gate): simple abnormal 72h return −4.72% (t −8.63) all events,
+  −5.57% without a perp, ≈ −1% with a perp — the money-relevant reversal sits where shorting is impossible (M1').
+  → Validation 2023–24 (t ≤ −1.65) to be run once, after this commit.

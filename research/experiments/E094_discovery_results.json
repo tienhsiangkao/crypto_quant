@@ -1,0 +1,71 @@
+{
+ "partition": "discovery",
+ "weeks": 207,
+ "coins_per_week": 82.0,
+ "H076_primary": {
+  "mean_bp": -9.2,
+  "t": -0.16
+ },
+ "H076_by_year_bp": {
+  "2019": -19.2,
+  "2020": 95.7,
+  "2021": -18.8,
+  "2022": -98.3
+ },
+ "H076_skip1": {
+  "mean_bp": -22.3,
+  "t": -0.41
+ },
+ "H076_top50": {
+  "mean_bp": 28.7,
+  "t": 0.48
+ },
+ "H076_book_simple": {
+  "weeks": 196,
+  "net_pct": -1.4,
+  "t": -2.25,
+  "sharpe": -1.08,
+  "median_pct": -0.61,
+  "worst_pct": -48.6
+ },
+ "H077_primary_interaction": {
+  "mean_bp": -248.9,
+  "t": -1.49
+ },
+ "H077_joint": {
+  "rr": {
+   "mean_bp": 60.1,
+   "t": 1.07
+  },
+  "vv": {
+   "mean_bp": -102.2,
+   "t": -1.52
+  },
+  "rv": {
+   "mean_bp": -248.9,
+   "t": -1.49
+  }
+ },
+ "H077_by_year_bp": {
+  "2019": -193.9,
+  "2020": -146.0,
+  "2021": -438.8,
+  "2022": -204.5
+ },
+ "H077_book_low_volume_moves": {
+  "weeks": 99,
+  "net_pct": 0.36,
+  "t": 0.42,
+  "sharpe": 0.3,
+  "median_pct": 0.14,
+  "worst_pct": -24.6
+ },
+ "H077_book_high_volume_moves": {
+  "weeks": 179,
+  "net_pct": -1.76,
+  "t": -2.26,
+  "sharpe": -1.08,
+  "median_pct": -0.77,
+  "worst_pct": -57.2
+ }
+}
