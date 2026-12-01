@@ -91,3 +91,9 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after 24 monthly observations (from 2028-12): success if the mean net payoff > 0 with t ≥ 1.65 (non-overlapping months);
   report the worst month, share positive and the payoff in volatility points. Historical (month starts): validation mean
   +0.069 gross (Sharpe 1.92), holdout +0.030 gross (Sharpe 0.74, worst −0.419).
+
+## P012 — Short 30-day ETH variance, net of option costs (registered 2026-12-01, from H063; BVOL-family holdout spent)
+* As P011 with ETHBVOLUSDT and ETHUSDT daily log returns; cost 2 × (ETHBVOL_d/100) × 0.0163 (BTC option-cost estimate from
+  H062 applied to ETH; ETH option spreads were not measured).
+* Score after 24 monthly observations: mean net payoff > 0 with t ≥ 1.65; report worst month and payoff in vol points.
+  Historical (validation, month starts): gross mean 0.054, Sharpe 1.03, worst −0.451.

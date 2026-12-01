@@ -1419,6 +1419,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Validation** (d in 2023-07-01..2024-11-30): mean VRP_fwd > 0 with Newey–West t (30 lags) ≥ 1.65; falsified if ≤ 0.
   Secondary as H054 (vol points, share positive, month-start Sharpe and worst month, high/low-IV split), plus the ETH−BTC
   difference in premium. A pass extends prospective P011 to ETH (P012); no holdout run.
+* **H063 validation (E081, 514 days 2023-07..2024-11): PASS.** Mean VRP_fwd **0.058 (NW t 2.19)**; implied 0.395 vs forward
+  realized 0.337; median 0.065; 66.5% of days positive; +6.0 volatility points (median +6.7) vs BTC's +8.4. Month-start sample
+  (17): mean 0.054, Sharpe 1.03, worst −0.451, 76% positive. Larger when ETHBVOL is above its 90-day median (0.071 vs 0.037).
+  The premium is a property of crypto options generally, with the same crash-month exposure. → prospective P012 (no holdout).
 
 ## H064 — Alt-season persistence: the altcoin basket's trend against BTC continues (registered 2026-12-01, before computation)
 
@@ -1433,3 +1437,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   simple returns: basket = mean simple daily return compounded over the week, BTC simple; costs 15 bp per side on the basket and
   5 bp on BTC per flip (charged 2 × (15 + 5) bp per sign change). Report net annual return, Sharpe, worst month.
 * **Secondary:** 7-day and 90-day lookbacks; top-50 vs top-200 basket; by year; the unconditional drift of s.
+* **H064 discovery (E082, 179 Mondays 2019-07..2022-11): REJECTED at discovery.** Top-50 slope +0.033 (NW t 0.34, R² 0.001);
+  7-day lookback t 0.42, 90-day t −0.38. Top-200 basket +0.155 (t 1.23). By year (top-50): 2019 t 3.70, 2020 0.01, 2021 −1.15,
+  2022 −0.61 — only 2019 shows persistence. Weekly ±1 book: +38%/yr (t 1.26, Sharpe 0.64, worst month −36%); top-200 +60%/yr
+  (t 1.61). Drift of the log spread: top-50 alts −81%/yr against BTC (log; daily-rebalanced EW basket, mostly volatility drag).
+  Implementation note: discovery Mondays end 2022-11-28 (registered 12-05) and the holdout window 2026-09-28 so 28-day targets
+  stay inside their partitions. Validation and holdout not run.

@@ -1,0 +1,21 @@
+{
+ "partition": "validation",
+ "days": 514,
+ "mean_iv": 0.3947,
+ "mean_rv_fwd": 0.337,
+ "primary_mean_vrp": 0.0577,
+ "primary_t_nw30": 2.19,
+ "median_vrp": 0.0645,
+ "share_positive": 0.665,
+ "mean_volpts": 6.02,
+ "median_volpts": 6.65,
+ "monthly": {
+  "n": 17,
+  "mean": 0.0535,
+  "sharpe_ann": 1.03,
+  "worst": -0.4509,
+  "share_pos": 0.76
+ },
+ "bvol_above_90d_median": 0.0713,
+ "bvol_below_90d_median": 0.0368
+}
