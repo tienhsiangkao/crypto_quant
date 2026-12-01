@@ -268,3 +268,9 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H074 | 52-week-high nearness (PH) → next-month abnormal return, top-200, discovery 2020–22 (36 months ≥ 20 coins) | slope > 0 & t ≥ 2.0 | +1.26%/mo (t 0.59); joint with past return/IVOL/age +5.35% (t 2.03) | REJECTED at discovery |
 | D-H075 | Relative downside beta (β− − β, 180d) → next-month abnormal return, discovery 2019-06..2022-12 | slope > 0 & t ≥ 2.0 | −1.05%/mo (t −0.40); joint t 0.00 | REJECTED at discovery |
 | V43 | H074b (post-hoc) PH conditional on past 12m return, IVOL, log age, validation 2023–24 (24 months) | slope > 0 & t ≥ 1.65 | +0.33%/mo (t 0.13); PH alone −0.98% (t −0.40); residual-PH book +1.4%/mo (t 0.60) | **NOT REPLICATED** |
+| D-H076 | Weekly cross-sectional reversal (top-100), discovery 2019–22 (207 weeks) | slope < 0 & t ≤ −2.0 | −9.2 bp (t −0.16); reversal book −1.40%/wk simple (t −2.25) | REJECTED at discovery |
+| D-H077 | Past return × abnormal volume interaction, discovery 2019–22 | interaction > 0 & t ≥ 2.0 | −249 bp (t −1.49): high-volume moves reverse more | REJECTED at discovery (wrong sign) |
+| D-H078 | Hourly pump events (r > 15%, volume > 10× median) → CAR h+2..h+73 vs BTC, discovery 2018–22 (1,871 events) | mean < 0 & t ≤ −2.0 | −8.02% (t −5.16); no perp −8.08%, with perp −7.76% | **PASS** |
+| V44 | H078 pump reversal, validation 2023–24 (1,000 events) | mean < 0 & t ≤ −1.65 | −8.23% (t −9.90); both years ≈ −8.2% | **PASS** |
+| V45 | H078-S BTC-hedged perp short after pumps (perp prices + funding), validation 2023–24 (338 trades) | mean > 0 & monthly NW t ≥ 2.0 | +2.38%/trade, monthly t 1.89; funding −1.05%/trade; worst −146% | **FAIL** (design gate) → no holdout; prospective P013 |
+| HO16 | H078 pump reversal, holdout 2025-01..2026-10 (1,263 events) | mean < 0 & t ≤ −1.65 | **−11.39% (t −10.93)**; 2025 −10.1%, 2026 −12.5% | **PASS → REPLICATED** |

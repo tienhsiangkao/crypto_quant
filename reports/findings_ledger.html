@@ -62,7 +62,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 89 tested hypotheses say about crypto market inefficiency</h1>
+  <h1>What 93 tested hypotheses say about crypto market inefficiency</h1>
   <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest, order-book depth and listings across 588 coins, plus stablecoin supply. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
@@ -92,6 +92,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td>Unlock-window dip, days −5 to +5 (H024)</td><td class="num">−3.0%</td><td class="num">−1.8%</td><td class="num">−2.1%</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>BTC implied minus later realized volatility (H054)</td><td class="num">—</td><td class="num">+8.4 pts (t 3.4)</td><td class="num">+5.5 pts (t 1.5)</td><td><span class="chip mid">fragile premium</span></td></tr>
 <tr><td>ETH implied minus later realized volatility (H063)</td><td class="num">—</td><td class="num">+6.0 pts (t 2.2)</td><td class="num">not read</td><td><span class="chip mid">premium, paper test</span></td></tr>
+<tr><td>72-hour fall vs BTC after an hourly pump (H078)</td><td class="num">−8.0% (t −5.2)</td><td class="num">−8.2% (t −9.9)</td><td class="num">−11.4% (t −10.9)</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Same-hour periodicity, top-50, bp/hour (H057)</td><td class="num">+1.8</td><td class="num">+0.4</td><td class="num">—</td><td><span class="chip no">faded</span></td></tr>
 <tr><td>Leverage-regime days (share of days)</td><td class="num">34%</td><td class="num">17%</td><td class="num">0%</td><td><span class="chip na">regime</span></td></tr>
 </tbody></table></div>
@@ -117,6 +118,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <p>Shorting each event against the market nets +0.7 to +1.5% on average, with a median of +2.2 to +2.9% and 61–63% winners. Rare squeezes lose 60–100% on one event, and the top five events supply most of the profit.</p>
     <p>Unlock coins have deeper books than new listings (median $698k of bids within 1%): a $100k short costs about 0.25% round trip in market impact, $250k about 0.57%, so roughly $100k per event is the sensible size.</p>
     <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">paper test running (P006)</span></p></div>
+  <div class="card wide"><h3>Hourly pumps in small coins give most of it back</h3>
+    <p>When a coin rises more than 15% in one hour on more than ten times its usual volume (typically +21% on 70–110× volume), it falls against BTC over the next 72 hours, counted from one hour after the pump: −8.0% in 2018–22 (1,871 events, t −5.2), −8.2% in 2023–24 (1,000, t −9.9) and −11.4% in the 2025–26 holdout (1,263, t −10.9). About four in five pumps fall, in every year.</p>
+    <p>Shorting is harder than the drop suggests. Shorting the perp one hour after the pump, hedged with BTC and paying 0.5% round trip, made +2.4% per trade in 2023–24, just short of the significance bar (monthly t 1.89). Shorts paid about 1% in funding over the three days because everyone wants to short a pump, and the perp had already fallen further than spot by the time a short could open. Single trades lost 100–150% of the position.</p>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">short barely pays</span> <span class="chip mid">forward test from 2026-11 (P013)</span></p></div>
   <div class="card"><h3>Overpricing where shorting is impossible</h3>
     <p>Recently pumped mid/small coins with no futures contract underperform by about 2% a week; shortable ones do not (−201 vs −12 bp). When a coin first becomes shortable anywhere, it falls; coins already shortable on another venue do not, despite the same pre-listing pump (placebo: +1.9% vs −5.7% over 30 days).</p>
     <p><span class="chip ok">mechanism confirmed</span> <span class="chip no">not harvestable</span></p></div>
@@ -169,6 +174,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">H073</td><td>"CME gaps get filled": the BTC weekend move reverses once CME futures reopen</td><td>No reversal (slope +0.13, t 0.6). Gaps fill 74% of the time, but no more often than a random walk would. Fading them wins 68% of trades and still loses 0.75% on average</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H074, H074b</td><td>Coins near their 52-week high keep rising (anchoring)</td><td>Alone t 0.6 over 2020–22. A version controlling for past return and volatility reached t 2.0 there, then t 0.1 in 2023–24</td><td><span class="chip no">not replicated</span></td></tr>
 <tr><td class="id">H075</td><td>Coins that fall hardest when BTC falls (downside beta) pay a premium</td><td>−1.1% a month (t −0.4), nothing beyond ordinary beta</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H076–H077</td><td>Liquid coins reverse last week's move, and less so when the move came on heavy volume</td><td>No weekly reversal (t −0.2). Heavy-volume moves reversed <em>more</em>, the opposite of the stock-market result (t −1.5)</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H022</td><td>Avoid non-shortable recent winners (long-only)</td><td>Real but ≈ +1.2%/yr; too few coins excluded</td><td><span class="chip mid">trivial</span></td></tr>
 </tbody></table></div>
 
@@ -181,7 +187,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li><strong>Effects behind mechanical barriers</strong> persist because the barrier (no shorting instrument) is what keeps arbitrageurs out, and the squeeze risk that protects them is the same risk an arbitrageur would carry.</li>
 </ul>
 <p>Trading costs decided several verdicts: hourly trend, the funding book and cross-sectional momentum all had real gross edges that taker fees removed. A break-even analysis shows the ungated books would need about 3 bp per side all-in, which is unrealistic outside top fee tiers. The gated books survive any realistic fee. Fees are not the binding constraint for the best-evidenced strategies; the leverage regime is.</p>
-<p>Effects tied to a known clock (funding settlements, derivatives expiries, weekends) are either too small to beat costs or too rare to prove, and slow-moving characteristics (beta, price level, illiquidity, vesting rate, crowd positioning) carry no premium. What moves prices is events that bring new supply and attention: listings and unlocks. Their drifts are large, but they come with explosive right tails, and that tail risk is what keeps short-sellers from arbitraging them away.</p>
+<p>Effects tied to a known clock (funding settlements, derivatives expiries, weekends) are either too small to beat costs or too rare to prove, and slow-moving characteristics (beta, price level, illiquidity, vesting rate, crowd positioning) carry no premium. What moves prices is events that bring new supply and attention: listings, unlocks and hourly pumps. Their drifts are large, but they come with explosive right tails, and that tail risk is what keeps short-sellers from arbitraging them away.</p>
 </div>
 
 <h2>Practical conclusions</h2>
@@ -211,6 +217,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">P007</td><td>Short each new listing's perp against the market, days +2 to +62, net positive</td><td>≥ 100 closed events</td></tr>
 <tr><td class="id">P006</td><td>Short each large unlock against the market, days −5 to +5, net positive</td><td>≥ 100 closed events (~mid-2027)</td></tr>
 <tr><td class="id">P011–P012</td><td>Monthly short 30-day BTC and ETH variance, net of option costs, stays positive</td><td>after 24 months</td></tr>
+<tr><td class="id">P013</td><td>BTC-hedged perp short one hour after each pump, 72 hours, net of funding and costs</td><td class="num">after 2027-11</td></tr>
 </tbody></table></div>
 
 <h2>How the evidence was handled</h2>
@@ -224,5 +231,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F042). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F043). Historical results only; no live trading was performed.</p>
 </div>

@@ -588,3 +588,16 @@ tested next on the long tail (H008).
 * Downside beta to BTC carries no premium (t −0.40), alone or beyond ordinary beta. Alts do fall harder with BTC than they rise
   (median β− 1.42 vs β 1.12), but the market does not pay for it at a one-month horizon.
 * IVOL keeps appearing as the dominant control (t −3.2 to −3.8 in both partitions), consistent with F033.
+
+## F043 — Hourly pumps in small coins reverse: replicated in all three partitions, but the shortable version barely pays (H076–H078), 2026-12-02
+* An hour in which a coin rises > 15% on > 10× its usual volume (median +21% on ~70–110× volume) is followed by a 72-hour fall
+  relative to BTC of 8.0% (2018–22, t −5.2), 8.2% (2023–24, t −9.9) and 11.4% (2025–26 holdout, t −10.9); about 75–80% of
+  events fall. Most of the giveback starts in the very next hour (−2.5% to −3.7%), and entry here is one hour after the pump bar.
+* The money is harder: shorting the perp (one hour after the pump, BTC-hedged, 50 bp round trip) made +2.4% per trade in 2023–24
+  with a monthly t of 1.89 — below the bar. Two frictions explain most of the gap from the spot-based estimate (+5.4%):
+  shorts *pay* about 1% funding over the 72 hours (everyone wants to short a pump), and the perp has already given back more of
+  the pump than spot by the time you can enter. Single trades lose 100–150% of notional. Forward-scored as P013.
+* Liquid coins show no weekly reversal (t −0.16), and high-volume moves reverse *more* than low-volume ones (t −1.49, opposite
+  to the equity result) — consistent with attention-driven, not information-driven, volume in crypto.
+* Mechanism fit (M1'): in 2018–22 the reversal was cleanest where no perp existed (t −12.8 vs −1.7); by 2025–26 most pumped coins
+  already had a perp and the reversal persists there too, so cost and tail risk, not the inability to short, now keep it alive.

@@ -99,3 +99,17 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   H062 applied to ETH; ETH option spreads were not measured).
 * Score after 24 monthly observations: mean net payoff > 0 with t ≥ 1.65; report worst month and payoff in vol points.
   Historical (validation, month starts): gross mean 0.054, Sharpe 1.03, worst −0.451.
+
+## P013 — BTC-hedged perp short after hourly pump events (registered 2026-12-02, from H078/H078-S; H078 holdout spent)
+* From H078 (pump reversal replicated in discovery, validation and holdout: CAR −8.0%, −8.2%, −11.4%) and H078-S (real perp short
+  +2.38%/trade in validation, monthly t 1.89 — below its gate, so the money question is open).
+* Rules: exactly E095 (event definition, 72-hour spacing, ≥ 30 days of history, perp listed before the event hour) and E096
+  (short the perp at the perp close of bar h+1, cover at the close of bar h+73, long BTC spot hedge, funding received/paid,
+  50 bp round trip). Events with event hour from 2026-11-01 00:00 UTC to 2027-10-31 inclusive (12 months), built from the
+  public archive (spot 1h, USD-M 1h, funding) into `data/prospective/`; the E095/E096 code at commit of this registration is
+  reused with only the data roots and window extended. No trades are placed.
+* Score once, after 2027-11-04 (last window closed): success if the per-trade mean > 0 and the NW t (2 lags) of the 12 monthly
+  mean P&Ls ≥ 1.65. Report: trades, median, hit, worst, losses > 50%, top-5 share, funding per trade, mean with losses capped
+  at −100%. Historical: validation +2.38%/trade (monthly t 1.89), worst −145.8%.
+* Sizing note (design, not scored): one-off losses beyond −100% of notional occur (≈ 3% of trades lost > 50% in 2023–24);
+  any live use would need a per-name cap and a hard stop, which this score does not model.

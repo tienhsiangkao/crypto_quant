@@ -1,0 +1,89 @@
+{
+ "partition": "holdout",
+ "events": 1263,
+ "symbols": 374,
+ "event_hour_ret_median_pct": 21.5,
+ "vol_mult_median": 110.6,
+ "h1_bar": {
+  "events": 1263,
+  "days": 531,
+  "mean_pct": -2.53,
+  "median_pct": -2.8,
+  "share_neg": 0.635,
+  "t_daily": -7.07
+ },
+ "primary_car72": {
+  "events": 1263,
+  "days": 531,
+  "mean_pct": -11.39,
+  "median_pct": -13.14,
+  "share_neg": 0.793,
+  "t_daily": -10.93
+ },
+ "car24": {
+  "events": 1263,
+  "days": 531,
+  "mean_pct": -7.59,
+  "median_pct": -9.74,
+  "share_neg": 0.775,
+  "t_daily": -10.35
+ },
+ "no_perp": {
+  "events": 254,
+  "days": 194,
+  "mean_pct": -12.08,
+  "median_pct": -12.29,
+  "share_neg": 0.807,
+  "t_daily": -7.41
+ },
+ "with_perp": {
+  "events": 1009,
+  "days": 490,
+  "mean_pct": -11.21,
+  "median_pct": -13.39,
+  "share_neg": 0.79,
+  "t_daily": -8.97
+ },
+ "descriptive_simple_ab72_all": {
+  "events": 1261,
+  "days": 530,
+  "mean_pct": -7.2,
+  "median_pct": -12.35,
+  "share_neg": 0.793,
+  "t_daily": -4.2
+ },
+ "descriptive_simple_ab72_no_perp": {
+  "events": 253,
+  "days": 194,
+  "mean_pct": -8.47,
+  "median_pct": -11.12,
+  "share_neg": 0.803,
+  "t_daily": -4.98
+ },
+ "by_year_car72": {
+  "2025": {
+   "events": 598,
+   "days": 270,
+   "mean_pct": -10.14,
+   "median_pct": -12.45,
+   "share_neg": 0.776,
+   "t_daily": -8.01
+  },
+  "2026": {
+   "events": 665,
+   "days": 261,
+   "mean_pct": -12.51,
+   "median_pct": -14.48,
+   "share_neg": 0.809,
+   "t_daily": -7.51
+  }
+ },
+ "perp_short_btc_hedged_simple": {
+  "n": 1008,
+  "mean_pct": 6.38,
+  "median_pct": 12.02,
+  "worst_pct": -642.9,
+  "hit": 0.784,
+  "t": 5.47
+ }
+}

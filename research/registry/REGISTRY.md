@@ -1759,3 +1759,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −1.05%/trade (funding turns negative after pumps), and the perp fell −2.86% over the window vs a much larger spot decline
   (perps re-price faster, so less is left at entry). 2023 +4.66%, 2024 +0.80%. **No holdout run for H078-S.** The H078
   statistical holdout (registered single run) proceeds.
+
+## H078 holdout (E095, single run, 2026-12-02; access logged): **REPLICATED**
+
+* 1,263 events in 374 coins (2025-01..2026-10; event hour median +21.5% on 111× median volume). CAR h+2..h+73 mean **−11.39%**,
+  median −13.14%, 79.3% negative, daily-mean NW t **−10.93** (gate t ≤ −1.65: PASS). 2025 −10.14% (t −8.01), 2026 −12.51%
+  (t −7.51). h+1 bar −2.53% (t −7.07); h+2..h+25 −7.59% (t −10.35). Most events now have a perp (1,009 with, 254 without; both
+  ≈ −11 to −12%). Simple abnormal (descriptive) −7.20% (t −4.20). The registered spot-proxy perp short shows +6.38%/trade
+  (t 5.47), worst −643%; in validation the same proxy overstated the real perp short by ~3 points (funding and perp pricing,
+  H078-S), so it is not an economic verdict. H078-S (perp prices + funding) failed its validation gate and was not run on the
+  holdout. Economics go to prospective P013.
