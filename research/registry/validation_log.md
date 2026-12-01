@@ -211,3 +211,4 @@ vs basket +218 / +115 bp.
 | HO9 | H024 pooled CAR[−5,+5], holdout 2025-01..2026-09 | — | **−2.07% (t −1.82, n 202)**, median −3.2%, 64% < 0; 2025 −2.6%, 2026 −1.2%; SELLER −1.3% (n 169), OTHER −6.0% (n 35) | **REPLICATED (holdout)** |
 (The holdout_access.log line reads "H023 final holdout test" because H023/H024 share E038; it is this single run.)
 Holdout status: spent for the unlock family.
+| V28 | H030 CAR(d0+2,d0+62) new spot listings, validation 2023-01..2024-10 | ≤ −1% & t ≤ −1.65 | **−15.4% (t −3.47, n 100)**, median −23.5%; simple excess −8.5% (t −1.28), median −24.0%, 79% below market; no perp −21.2% simple (t −5.66, n 39); with perp −0.4% simple (median −24.7%, n 61; right-tail winners) | **PASS** → holdout |

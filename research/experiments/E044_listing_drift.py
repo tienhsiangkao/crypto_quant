@@ -49,8 +49,10 @@ def run(partition="discovery"):
         with LOG.open("a") as fh:
             fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_1h_all_universe, um first dates/funding\tH030 final holdout test (registry)\n")
     X = build(top_n=200, rank_min=1, symbols="all", include_holdout=ho)
-    R, U = X["R"], X["U"]
+    R, U, P = X["R"], X["U"], X["P"]
     mkt = R.where(U).mean(axis=1)
+    ms = np.expm1(R).where(U).mean(axis=1)                     # amendment A1: simple EW market, compounded daily
+    btc = P["BTCUSDT"]
     AB = R.sub(mkt, axis=0)
     try:
         from research.experiments.E041_inflation_factor import supply
@@ -78,12 +80,16 @@ def run(partition="discovery"):
             if tot.index[0] <= a and tot.asof(a) > 0:
                 em = float(tot.asof(a + pd.Timedelta(days=180)) - tot.asof(a)) / float(tot.asof(a))
         car = float(seg.sum())
+        pa, pb = P[s].loc[:a].dropna(), P[s].loc[:b].dropna()
+        rc = float(pb.iloc[-1] / pa.iloc[-1] - 1)
+        rm = float(np.prod(1 + ms.loc[(ms.index > a) & (ms.index <= b)].fillna(0)) - 1)
+        rb = float(btc.loc[:b].dropna().iloc[-1] / btc.loc[:a].dropna().iloc[-1] - 1)
         rows.append(dict(ticker=s, d0=d0, month=d0.strftime("%Y-%m"), car=car,
                          car_2_32=float(seg.loc[seg.index <= a + pd.Timedelta(days=30)].sum()),
                          car_32_92=float(AB.loc[(AB.index > a + pd.Timedelta(days=30)) & (AB.index <= a + pd.Timedelta(days=90)), s].sum())
                          if a + pd.Timedelta(days=90) <= AB.index[-1] else np.nan,
-                         perp=perp, emis180=em,
-                         short_net=(-car - 2 * COST + funding_sum(p, a, b, ho)) if perp else np.nan))
+                         perp=perp, emis180=em, simple_ex=rc - rm, simple_ex_btc=rc - rb,
+                         short_net=(rm - rc - 2 * COST + funding_sum(p, a, b, ho)) if perp else np.nan))
     D = pd.DataFrame(rows)
     D.to_csv(ROOT / f"research/experiments/E044_{partition}_events.csv", index=False)
 
@@ -96,7 +102,10 @@ def run(partition="discovery"):
 
     res = {"partition": partition, "primary": blk(D),
            "car_2_32": blk(D, "car_2_32"), "car_32_92": blk(D, "car_32_92"),
+           "simple_excess_vs_market": blk(D, "simple_ex"), "simple_excess_vs_btc": blk(D, "simple_ex_btc"),
+           "share_below_market": round(float((D.simple_ex < 0).mean()), 3),
            "no_perp": blk(D[~D.perp]), "with_perp": blk(D[D.perp]),
+           "no_perp_simple": blk(D[~D.perp], "simple_ex"), "with_perp_simple": blk(D[D.perp], "simple_ex"),
            "by_year_mean_pct": {int(y): round(float(g.car.mean() * 100), 2) for y, g in D.groupby(D.d0.dt.year)}}
     E = D[D.emis180.notna()]
     if len(E) >= 15:

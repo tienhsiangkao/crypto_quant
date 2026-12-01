@@ -1,0 +1,90 @@
+{
+ "partition": "validation",
+ "primary": {
+  "n": 100,
+  "mean_pct": -15.38,
+  "t": -3.47,
+  "median_pct": -23.45
+ },
+ "car_2_32": {
+  "n": 100,
+  "mean_pct": -12.03,
+  "t": -3.08,
+  "median_pct": -16.4
+ },
+ "car_32_92": {
+  "n": 97,
+  "mean_pct": -9.17,
+  "t": -2.66,
+  "median_pct": -13.73
+ },
+ "simple_excess_vs_market": {
+  "n": 100,
+  "mean_pct": -8.52,
+  "t": -1.28,
+  "median_pct": -24.0
+ },
+ "simple_excess_vs_btc": {
+  "n": 100,
+  "mean_pct": -14.71,
+  "t": -1.77,
+  "median_pct": -33.55
+ },
+ "share_below_market": 0.79,
+ "no_perp": {
+  "n": 39,
+  "mean_pct": -19.66,
+  "t": -4.72,
+  "median_pct": -22.83
+ },
+ "with_perp": {
+  "n": 61,
+  "mean_pct": -12.64,
+  "t": -1.78,
+  "median_pct": -25.87
+ },
+ "no_perp_simple": {
+  "n": 39,
+  "mean_pct": -21.18,
+  "t": -5.66,
+  "median_pct": -21.11
+ },
+ "with_perp_simple": {
+  "n": 61,
+  "mean_pct": -0.43,
+  "t": -0.04,
+  "median_pct": -24.72
+ },
+ "by_year_mean_pct": {
+  "2023": -15.33,
+  "2024": -15.44
+ },
+ "emission_terciles": {
+  "low": {
+   "n": 13,
+   "mean_pct": -18.09,
+   "t": -1.85,
+   "median_pct": -22.83
+  },
+  "mid": {
+   "n": 12,
+   "mean_pct": 4.05,
+   "t": 0.33,
+   "median_pct": -8.01
+  },
+  "high": {
+   "n": 13,
+   "mean_pct": -23.0,
+   "t": -3.43,
+   "median_pct": -30.6
+  }
+ },
+ "perp_short_economics": {
+  "n": 61,
+  "mean_pct": 2.66,
+  "median_pct": 27.37,
+  "hit": 0.754,
+  "worst_pct": -396.2,
+  "top5_share": 2.2
+ }
+}
