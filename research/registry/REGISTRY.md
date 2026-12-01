@@ -1160,3 +1160,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t 0.88, SR 0.35, median +2.98%); validation (descriptive) +1.92% (t 0.92, SR 0.64). Inverse-vol long-short +2.18% (t 0.96,
   SR 0.41) / +1.84% (t 0.50). Bottom quintile − universe −1.00% / −0.53%. Top-50: tilt +1.54% / +0.82%; inverse-vol −1.72% /
   +1.15%. Neither design turns the log-return regularity into a statistically reliable simple-return edge in 2019–24.
+
+## H053 — The lottery/age books pay in money only outside retail-leverage regimes (registered 2026-12-01, before computation)
+
+* **Mechanism:** the short leg (young, volatile coins) explodes when leveraged retail demand is hot; those explosions erase
+  the books' mean in simple returns (F034). In calm-leverage regimes the typical-coin underperformance should be collectable.
+  Consistent with, but not tested on, the 2025–26 holdout (0% leverage-regime days, strongest log-return slopes).
+* **Design (E071):** E069 rows and books (top-200, simple returns, equal-weight quintiles, 15 bp per side; composite = mean
+  rank of log age and −IVOL). Regime at formation date d: H020 indicator LEV_d (E034 `regime`, median annualised 7-day
+  funding of the original perps); ON if LEV_d ≥ 15%/yr, else OFF. **Primary:** composite book net return in OFF months,
+  mean > 0 with NW t ≥ 2.0 in discovery (2020-02..2022-12) → t ≥ 1.65 in validation 2023–24.
+  **Secondary:** ON-month mean (predicted lower than OFF), age and IVOL books by regime, the gated book (OFF months only,
+  cash otherwise) Sharpe. Holdouts are spent → prospective tracking through P008–P010 plus the regime log (P005).
