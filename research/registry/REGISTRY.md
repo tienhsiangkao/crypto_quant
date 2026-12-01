@@ -1837,3 +1837,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   close of bar h+1, cover at bar h+73, long BTC spot hedge, funding received/paid, 50 bp round trip. Gate (validation design
   check): mean > 0 and monthly NW t (2) ≥ 2.0; holdout single run: mean > 0 and monthly t ≥ 1.65 → prospective registration.
   Tail statistics reported, not gated.
+* **H079b-S validation (E096 on E097 events, 158 trades in 108 coins 2023–24; 6 dropped for missing perp bars): PASSES the design
+  gate.** Mean +3.55%/trade (iid t 3.16), median +2.91%, hit 63.9%; 22 months with trades, monthly mean +6.84%, **monthly NW t
+  4.45** (gate ≥ 2.0); 81.8% of months positive; worst −80.2%; 1 trade lost > 50%; top-5 trades 33% of P&L. Funding cost
+  −0.55%/trade; perp return −4.47%. 2023 +3.23%, 2024 +3.91%. (E096 was generalised to take the event source; the H078-S
+  validation result reproduces exactly: +2.38%, monthly t 1.89.) Holdout single runs of H079b and H079b-S follow.
