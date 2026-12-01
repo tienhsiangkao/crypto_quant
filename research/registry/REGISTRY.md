@@ -1443,3 +1443,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t 1.61). Drift of the log spread: top-50 alts −81%/yr against BTC (log; daily-rebalanced EW basket, mostly volatility drag).
   Implementation note: discovery Mondays end 2022-11-28 (registered 12-05) and the holdout window 2026-09-28 so 28-day targets
   stay inside their partitions. Validation and holdout not run.
+
+## H065 — Leverage share of trading: coins whose perp volume dwarfs their spot volume underperform (registered 2026-12-01, before computation)
+
+* **Mechanism:** the ratio of perpetual-futures to spot trading volume measures how much of a coin's activity is leveraged
+  speculation rather than ownership. High ratios mark crowded leveraged bets whose unwinds (liquidations, funding drain) push
+  the price down over the following month. Competing view (Miller, F012/F013): an active perp makes shorting easy, which
+  should *reduce* overpricing; within coins that all have perps, the leverage reading predicts a negative slope.
+* **Design (E083):** monthly, top-200 universe (xs_panel), coins whose USDⓈ-M perp (spot→perp map) has traded ≥ 30 days before the
+  month start. LR = log(30-day perp quote volume / 30-day spot quote volume), both ending at the month start (perp volume from
+  um 1h klines, spot from the panel). Target: next-month log return in excess of the EW universe (E067 conventions).
+  **Primary:** Fama–MacBeth slope of the target on the demeaned rank of LR (E048 `fm`), Newey–West t (3 lags), ≥ 20 coins.
+  **Gates:** discovery 2020-07..2022-12 slope < 0 and t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout 2025-01..2026-10
+  single run (new characteristic; its holdout is unspent).
+* **Economics (A2):** quintile book long the lowest-LR fifth / short the highest, simple returns, 15 bp per side on turnover.
+* **Secondary:** joint slope with IVOL and log age; rank correlation of LR with 30-day funding and with IVOL; by year.
