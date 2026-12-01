@@ -1,0 +1,21 @@
+{
+ "partition": "holdout",
+ "days": 617,
+ "mean_iv": 0.2255,
+ "mean_rv_fwd": 0.1893,
+ "primary_mean_vrp": 0.0362,
+ "primary_t_nw30": 1.47,
+ "median_vrp": 0.0759,
+ "share_positive": 0.716,
+ "mean_volpts": 5.5,
+ "median_volpts": 9.65,
+ "monthly": {
+  "n": 20,
+  "mean": 0.03,
+  "sharpe_ann": 0.74,
+  "worst": -0.4189,
+  "share_pos": 0.65
+ },
+ "bvol_above_90d_median": 0.0901,
+ "bvol_below_90d_median": 0.0088
+}

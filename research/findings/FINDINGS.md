@@ -497,3 +497,12 @@ tested next on the long tail (H008).
   equal-weight universe by +1.1%/month (t 0.9) in 2019–22 and +1.9% (t 0.9) in 2023–24; inverse-volatility weighting of
   the long-short book gives +2.2% (t 1.0) / +1.8% (t 0.5). Point estimates are positive everywhere, but nothing reaches
   conventional significance in money terms over 2019–24.
+
+## F035 — BTC options are usually priced above the volatility that follows, but the premium is fragile (H054, E072), 2026-12-01
+* Binance's 30-day BTC volatility index exceeded the subsequently realized 30-day volatility by +8.4 volatility points on
+  average in 2023-07..2024-11 (variance premium 0.080, t 3.42, 76% of days) and by +5.5 points in the 2025–26 holdout
+  (0.036, t 1.47, 72% of days): positive in both, significant only in validation.
+* A month-start short-variance payoff had Sharpe 1.9 then 0.7, with a worst month of −0.42 variance units in the holdout.
+  The premium sits almost entirely in high-implied-volatility periods.
+* Reading: a classic variance risk premium with crash exposure, as in equity markets; not established as a reliable
+  inefficiency. Option bid-ask costs are not in the public data, so net economics are unknown.

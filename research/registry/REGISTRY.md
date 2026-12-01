@@ -1197,3 +1197,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   0.320 vs forward realized 0.240; median 0.106; 75.7% of days positive; +8.4 volatility points on average (median +11.1).
   Month-start sample (17): mean 0.069, short-variance Sharpe 1.92, worst −0.216, 76% positive. Premium larger when BVOL is
   above its 90-day median (0.120 vs 0.033).
+* **H054 holdout (E072, 617 days 2025-01..2026-09, single run): NOT REPLICATED at the registered threshold.** Mean VRP_fwd
+  +0.036 (NW t **1.47** < 1.65); implied 0.226 vs realized 0.189; median +0.076; 71.6% of days positive; +5.5 volatility
+  points (median +9.7). Month-start sample (20): mean +0.030, Sharpe 0.74, **worst −0.419**, 65% positive. Premium almost
+  entirely in high-BVOL periods (0.090 vs 0.009). Reading: implied volatility is usually above what follows, but the
+  short-variance payoff's crash months make the mean statistically fragile — a risk premium, not a reliable inefficiency.
+  Holdout spent for the BVOL family.

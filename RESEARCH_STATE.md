@@ -87,6 +87,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | A2 | Factor books in simple returns (E069) | age SR 0.15, IVOL −0.25, composite 0.35 | age 0.26, IVOL 0.80, composite 0.46 | not re-read | **Economic downgrade of H041/H048** (F034) |
 | H052 | Tail-robust composite (long-only tilt; inverse-vol L/S) | tilt +1.1%/mo (t 0.9); inv-vol +2.2% (t 1.0) | tilt +1.9% (t 0.9) descr. | — | Rejected at discovery |
 | H053 | Factor books outside leverage regimes | composite OFF −0.1%/mo (t −0.05); IVOL ON −9.0% (t −3.3) | — | — | Rejected at discovery |
+| H054 | BTC short-variance premium (BVOL² − forward RV) | — | 0.080 (t 3.42), +8.4 vol pts | 0.036 (t 1.47), +5.5 vol pts, worst month −0.42 | Not replicated at threshold; premium positive but fragile |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

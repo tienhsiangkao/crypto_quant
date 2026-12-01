@@ -241,3 +241,5 @@ No holdout file was read for any of these.
 (A2 rerun after the redenomination fix: books unchanged; see REGISTRY A2.)
 | D-H053 | Composite simple-return book in OFF-regime months, discovery 2020-02..2022-12 | mean > 0 & t ≥ 2.0 | −0.14%/month (t −0.05, 22 months) | REJECTED at discovery |
 | V35 | H054 BTC short-variance premium, validation (d 2023-07..2024-11) | mean > 0 & NW t ≥ 1.65 | **VRP 0.080 (t 3.42)**, +8.4 vol points, 76% of days positive; monthly SR 1.92, worst −0.216 | **PASS** → holdout |
+| HO15 | H054 BTC short-variance premium, holdout (d 2025-01..2026-09) | mean > 0 & NW t ≥ 1.65 | VRP +0.036 (**t 1.47**), +5.5 vol points, 72% of days positive; monthly SR 0.74, worst −0.419 | **NOT REPLICATED** (positive, below threshold) |
+Holdout status: spent for the BVOL family (H046 never reached it; H054 is the single run).
