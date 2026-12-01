@@ -869,3 +869,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   H031): gate t ≤ −2.0. **Validation** (2023-01..2024-10): success t ≤ −1.65; falsified if ≥ 0. The listing holdout is
   spent: a pass is tracked prospectively in the P007 ledger (pump recorded at entry), not tested on 2025–26.
 * **Secondary:** top vs bottom pump tercile CAR; simple-return version; with-perp subset.
+* **H038 discovery (E051, 328 listings 2019-01..2022-10): GATE FAILED → not supported; no validation spent.** Slope of
+  CAR on pump rank −7.0% (t −0.49); terciles low / mid / high pump −23.0% / −23.6% / −29.5%; median first-two-day
+  pump +6.6%. The post-listing drift is broad-based, not concentrated in the listings that pumped most.

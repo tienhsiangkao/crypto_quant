@@ -1,0 +1,19 @@
+{
+ "partition": "discovery",
+ "n": 328,
+ "median_pump_pct": 6.6,
+ "slope_car": {
+  "slope_pct": -6.97,
+  "t": -0.49
+ },
+ "tercile_car_pct": {
+  "low_pump": -22.95,
+  "mid": -23.64,
+  "high_pump": -29.48
+ },
+ "with_perp": {
+  "n": 24,
+  "slope_pct": -7.61,
+  "t": -0.19
+ }
+}
