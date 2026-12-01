@@ -565,3 +565,32 @@ Power note recorded now: 24 validation months give low power; criteria below are
   computed in the same E038 run outputs (events CSV) and reported with the validation result.
 * **H023: INCONCLUSIVE** (validation t −1.49; insider unlocks not worse than others in holdout). **H024: REPLICATED in
   validation (marginal, t −1.652) and holdout (t −1.82).**
+
+## H025 — Funding-settlement flow: prices drift against the paying side into each settlement (registered 2026-12-01, before any computation)
+
+* **Mechanism (M1' barrier = the settlement clock):** at each funding settlement the side that pays (longs when
+  funding > 0) has a reason to close just before and reopen just after; funding receivers have a reason to open
+  just before. Both push the perp price against the paying side in the hour ending at settlement, with a
+  partial reversal after. Arbitrage is limited because the edge is per-settlement, small and timing-specific.
+* **Data:** Binance USDⓈ-M perps, 1h klines (perp last price) and actual funding settlement timestamps and
+  rates (`data/processed`, `um_*_1h`, `um_*_funding`). Partitions: discovery 2020-01..2022-12, validation
+  2023-01..2024-12, holdout 2025-01..2026-10 (single run, only if validation succeeds).
+* **Universe at hour h:** perps with ≥ 30 days of klines, top-100 by trailing-30-day mean daily perp quote volume
+  (through the previous UTC day), a known previous funding rate.
+* **Signal:** f = most recent settled funding rate strictly before hour h, rescaled to per-8h
+  (× 8 / interval). Primary regressor: cross-sectional rank of f (pct − 0.5) within the subset; secondary: raw f.
+* **Hour types per perp (from its own settlement timestamps):** PRE = hour ending at a settlement; POST = hour
+  starting at a settlement; OTHER = neither.
+* **Statistic:** r = hourly log return, demeaned across the hour's universe. For each hour and type, the
+  cross-sectional slope b = Σ x̃ r̃ / Σ x̃² (x̃ = demeaned rank within that subset; subsets with < 20 perps
+  dropped). Daily D_pre(d) = mean b over PRE subsets of day d − mean b over OTHER subsets of day d; D_post likewise.
+  **Primary:** mean D_pre < 0, Newey–West t (5 lags) on the daily series. This differences out the all-hours
+  funding effect (H004 crowding reversal) and hour-of-day effects common to the cross-section.
+* **Secondary:** D_post > 0 (reversal); raw-f version; 4h-interval perps in hours where 8h perps do not settle
+  (natural experiment: within-hour PRE vs OTHER comparison); extreme deciles (top − bottom decile return,
+  PRE minus OTHER, bp); BTC/ETH 1-minute profile around settlement (descriptive).
+* **Discovery gate:** primary t ≤ −2.0 → validation. **Validation success:** mean D_pre < 0 with t ≤ −1.96;
+  **falsified if** ≥ 0. **Holdout:** same rule, single run.
+* **Economics (reported separately):** short top-decile / long bottom-decile f over the PRE hour (excess over
+  the same spread in OTHER hours), gross bp per settlement, and break-even cost per side; funding received if
+  held through settlement reported separately.
