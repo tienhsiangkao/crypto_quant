@@ -259,3 +259,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H066 | Round-number crossings continue (Osler stop-loss cascades), BTC/ETH 1h, discovery 2018–22 | coef > 0 & t ≥ 2.0 | **−5.64 bp (t −3.44)**, every year negative | REJECTED (opposite sign) |
 | V41 | H066b (post-hoc) round-number crossings reverse, validation 2023–24 | coef < 0 & t ≤ −1.65 | −1.67 bp (t −1.37); 2023 t −3.3, 2024 +0.9; fade net −7 bp | **NOT REPLICATED** |
 | V42 | H067 leverage (7-day funding) → forward variance premium, BTC & ETH, validation 2023-07..2024-11 | both slopes < 0 & mean t ≤ −1.65 | BTC +0.099 (t 0.60), ETH +0.010 (t 0.06); premium highest after high funding | **FALSIFIED** |
+| D-H068 | Same-calendar-month seasonality (top-200), discovery 2019-07..2022-12 | slope > 0 & t ≥ 2.0 | −0.78% (t −0.47); lag-12 −1.72% (t −1.07) | REJECTED at discovery |

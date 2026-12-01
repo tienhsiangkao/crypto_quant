@@ -1533,3 +1533,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Economics (A2):** quintile book long high-S / short low-S, simple returns, 15 bp per side on turnover.
 * **Secondary:** non-seasonal control (mean excess return over lags 1–11 excluding the same month: should not predict);
   lag-12 only; by year.
+* **H068 discovery (E086, 42 months, 86 coins/month, 1.6 seasonal lags on average): REJECTED at discovery.** FM slope
+  −0.78%/month (NW t −0.47); lag-12 only −1.72% (t −1.07); non-seasonal control −3.31% (t −1.47); by year 2020 −3.5, 2021
+  −0.2, 2022 +0.9 (2019 months have < 20 coins with a year of history). Simple-return book −3.7%/month (t −1.48). No
+  calendar seasonality; crypto histories are short (≤ 3 lags). Validation and holdout not run.

@@ -1,0 +1,40 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 85.8,
+ "mean_lags_available": 1.58,
+ "primary": {
+  "mean_pct": -0.78,
+  "t": -0.47
+ },
+ "by_year_pct": {
+  "2020": -3.45,
+  "2021": -0.22,
+  "2022": 0.89
+ },
+ "S12": {
+  "mean_pct": -1.72,
+  "t": -1.07
+ },
+ "NS": {
+  "mean_pct": -3.31,
+  "t": -1.47
+ },
+ "joint_S_NS": {
+  "S": {
+   "mean_pct": -0.78,
+   "t": -0.49
+  },
+  "NS": {
+   "mean_pct": -3.08,
+   "t": -1.41
+  }
+ },
+ "book_simple": {
+  "months": 34,
+  "net_pct": -3.73,
+  "t": -1.48,
+  "sharpe": -0.58,
+  "worst_pct": -78.2
+ }
+}
