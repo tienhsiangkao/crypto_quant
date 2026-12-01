@@ -974,3 +974,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H043 discovery (E058, 42 months, ~131 coins/month): GATE FAILED → not supported; no validation spent.** Abnormal-
   volume slope −1.2%/month (t −0.68); with age and 1-month return controls −2.1% (t −1.16) while age stays +6.2%
   (t 3.77). Volume spikes carry no reliable information beyond age.
+
+## H044 — Listing waves predict weak altcoin returns (registered 2026-12-01, before computation)
+
+* **Mechanism:** new tokens absorb speculative capital and attention and add supply; heavy listing activity marks
+  periods when token issuers time hot demand (equity analogue: issuance waves precede low returns).
+* **Signal at month start d:** L(d) = log(1 + number of new Binance spot listings — first-ever spot klines in the
+  588-symbol universe — in the 90 days before d) minus its mean over the 12 previous month-starts (detrended for
+  Binance's growth). Listings before 2019 are not counted (2017–18 USDT-pair artefacts), so d starts 2020-04.
+* **Target:** next-month log return of the equal-weight top-200 market minus BTC (alt-vs-BTC). Secondary: EW market
+  raw return.
+* **Primary:** OLS slope of target on L, Newey–West t (3 lags); prediction < 0. **Discovery** 2020-04..2022-12 gate
+  t ≤ −2.0 → validation 2023–24 t ≤ −1.65 (falsified if ≥ 0) → holdout single run. Small samples (33 / 24 / 21
+  months): low power acknowledged.
