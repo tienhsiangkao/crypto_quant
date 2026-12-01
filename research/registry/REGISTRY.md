@@ -653,3 +653,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** total emission (linear + cliff) without the exclusion; top − bottom tercile excess return
   (bp/month); seller-category linear emissions only; economics: long bottom / short top tercile, equal weight,
   15 bp per side on turnover, net Sharpe; share of months with coins having LIN = 0.
+
+## H028 — Betting against beta, strongest where leverage is unavailable (registered 2026-12-01, before any computation)
+
+* **Mechanism (Frazzini–Pedersen leverage constraint; M1' barrier):** investors who cannot lever buy high-beta
+  coins to get market exposure, overpricing them and flattening the security market line. A perp offers cheap
+  leverage on that coin's market, so the tilt (and the anomaly) should be weaker among coins with a perp.
+* **Data / universe:** xs_panel (588 symbols), monthly rebalance at 00:00 UTC on the first day of month d, top-200
+  universe at d. Market = equal-weight top-200 daily log return.
+* **Beta:** OLS slope of the coin's daily log return on the market over the previous 180 days (≥ 120
+  observations), shrunk β = 0.6 β̂ + 0.4. **Return:** next-month log return (sum of daily log returns over
+  (d, next month start], ≥ 80% coverage).
+* **Primary:** BAB return = r_low/β_low − r_high/β_high, where low/high = bottom/top beta tercile (equal-weight mean
+  return and mean β of each tercile); risk-free rate ignored (≤ 5%/yr, small next to the effect sizes expected).
+  Mean monthly BAB > 0, Newey–West t (3 lags). **Discovery** (months 2018-07..2022-12): gate t ≥ 2.0.
+  **Validation** (2023-01..2024-12): success t ≥ 1.65; falsified if mean ≤ 0. **Holdout** (2025-01..2026-09):
+  single run if validation succeeds.
+* **Secondary:** BAB within coins without a Binance perp at d vs coins with one (prediction: larger without);
+  Fama–MacBeth slope of next-month return on β; unscaled low − high tercile return; economics: low-beta
+  leg levered to β = 1 and high-beta leg shorted via perps only (shortable subset), 15 bp/side on turnover.
