@@ -1769,3 +1769,38 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t 5.47), worst −643%; in validation the same proxy overstated the real perp short by ~3 points (funding and perp pricing,
   H078-S), so it is not an economic verdict. H078-S (perp prices + funding) failed its validation gate and was not run on the
   holdout. Economics go to prospective P013.
+
+## H079 — Hourly crash events in small coins rebound over the next three days (registered 2026-12-02, before computation)
+
+* **Mechanism:** the mirror of H078. A one-hour collapse on a volume burst in a thin coin is often forced selling (stop cascades,
+  liquidations on other venues, a single holder exiting); liquidity providers who absorb it are paid by a partial rebound.
+  H005 (liquidation overshoot in BTC/ETH and 22 perps) was rejected, so the prior is weak; small coins are the untested part.
+* **Design (E097, E095 code with the sign flipped):** event hour h: log return < −0.15 and quote volume > 10 × the median hourly
+  volume of the previous 168 hours; ≥ 30 days of history; BTC/ETH and stables excluded; one event per symbol per 72 hours.
+  Events with log return < −1.0 (a fall of more than 63% in one hour) are excluded as likely redenominations or data events and
+  counted. CAR = Σ (coin − BTC) hourly log returns over bars h+2..h+73. **Primary:** mean CAR > 0, t from daily means of event
+  CARs (NW 3 lags). **Gates:** discovery 2018–22 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run (new family).
+* **Secondary:** h+1 bar; h+2..h+25; events with and without a perp; events where BTC itself fell > 3% in hour h (market-wide)
+  vs not; simple-return abnormal 72h return (A2, descriptive).
+
+## H080 — Perp prices lead spot prices in altcoins, beyond bid-ask bounce (registered 2026-12-02, before computation)
+
+* **Mechanism:** price discovery happens on the leveraged perp market (H078-S found the perp re-prices faster after pumps);
+  spot follows with a lag. If so, an unusually high perp-over-spot basis predicts a spot rise.
+* **Design (E098):** coins with a USD-M perp (spot→perp map), BTC/ETH excluded; hourly closes of both. Basis b = log(perp close /
+  spot close) at the end of hour h; deviation dev = b − mean of b over the previous 24 hours (≥ 20 present). Target: spot log
+  return of bar h+2 (one bar skipped, so the bid-ask bounce of the closes that define dev cannot drive the result).
+  **Primary:** hourly cross-sectional slope of the target on the demeaned rank of dev (hours with ≥ 20 coins), NW t (24 lags);
+  predicted > 0. **Gates:** discovery 2020-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
+* **Secondary:** unskipped target (bar h+1); perp target at h+2 (does the perp also move, or only spot?); by year.
+* **Economics:** top-minus-bottom decile of dev, spot bar h+2 return spread in bp per hour, against a 20 bp round-trip cost.
+
+## H081 — Pumped coins keep underperforming for a month after the first three days (registered 2026-12-02, before computation)
+
+* **Mechanism:** a pump marks a coin as a lottery ticket that attracted late buyers; the H048 IVOL/MAX lottery effect predicts
+  slow underperformance beyond the immediate H078 giveback.
+* **Design (E099):** H078 events from E095's event files; primary sample = events with no earlier event of the same coin in the
+  previous 30 days. CAR30 = Σ (coin − BTC) hourly log returns over bars h+74..h+721 (days 4 to 30 after the pump). Events whose
+  window crosses the partition end are dropped. **Primary:** mean CAR30 < 0; t from daily means of event CARs grouped by event day,
+  NW (30 lags, windows overlap). **Gates:** discovery 2018–22 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run.
+* **Secondary:** all events; with/without perp; simple-return abnormal return (A2, descriptive); by year.
