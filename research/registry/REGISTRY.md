@@ -1501,3 +1501,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   BTC −2.8 (t −2.06), ETH −0.1 (t −0.06); 4-hour −1.5 (t −1.0); 2023 −7.1 (t −3.34), 2024 +0.9 (t 0.62). REJECT hours +2.2
   (t 1.47). Fade-for-4-hours trade: +2.9 bp gross, −7.1 bp net (t −3.86). Like other hourly regularities, real in 2018–23 and
   gone in 2024; never larger than a taker round trip. Holdout not run.
+
+## H067 — High leverage erodes the variance premium (registered 2026-12-01, before computation)
+
+* **Mechanism:** when perp funding is high, longs are crowded and leveraged; forced unwinds produce realized-volatility bursts
+  that implied volatility under-prices, so the forward variance premium (implied minus subsequently realized) is smaller —
+  possibly negative — after high-funding periods. Practical use: a filter for when not to sell variance (P011/P012).
+* **Design (E085):** BTC and ETH separately (E072 / E081 definitions of VRP_fwd(d), d in 2023-07-01..2024-11-30). Leverage
+  F(d) = own USDⓈ-M perp funding summed over the 7 days to 00:00 UTC d, annualized (×365/7). OLS of VRP_fwd on F,
+  Newey–West t (30 lags). **Validation pass:** both slopes < 0 and mean t ≤ −1.65; falsified if both ≥ 0. No discovery
+  period (BVOL starts 2023-06); holdout spent for the BVOL family → a pass becomes a prospective conditioning rule (P013).
+* **Secondary:** market leverage regime (E034 `regime()`, median funding of the original perps) instead of own funding;
+  mean VRP_fwd by funding tercile; month-start rule "sell only when F is below its trailing 90-day median" vs always selling
+  (mean, Sharpe, worst month).
