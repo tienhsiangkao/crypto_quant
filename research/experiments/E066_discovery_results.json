@@ -1,0 +1,55 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 146.6,
+ "corr_skew_ivol": 0.578,
+ "corr_skew_age": -0.208,
+ "primary_rskew": {
+  "rskew": {
+   "mean_pct": -3.26,
+   "t": -1.49
+  }
+ },
+ "by_year_pct": {
+  "2019": -12.08,
+  "2020": -3.62,
+  "2021": 1.6,
+  "2022": -3.34
+ },
+ "joint_skew_ivol": {
+  "rskew": {
+   "mean_pct": 1.25,
+   "t": 0.47
+  },
+  "ivol": {
+   "mean_pct": -7.18,
+   "t": -2.85
+  }
+ },
+ "joint_skew_ivol_age": {
+  "rskew": {
+   "mean_pct": 1.76,
+   "t": 0.7
+  },
+  "ivol": {
+   "mean_pct": -6.37,
+   "t": -2.57
+  },
+  "logage": {
+   "mean_pct": 4.54,
+   "t": 2.79
+  }
+ },
+ "rkurt": {
+  "rkurt": {
+   "mean_pct": 2.33,
+   "t": 1.18
+  }
+ },
+ "quintile_lowskew_minus_highskew": {
+  "mean_pct": 1.41,
+  "t": 0.7,
+  "net_mean_pct": 0.97,
+  "net_sharpe": 0.25
+ }
+}

@@ -1079,3 +1079,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary (reported in every partition):** joint FM with IVOL (H048 definition) and log age; realized kurtosis
   of hourly returns; top-minus-bottom quintile spread net of 15 bp per side on turnover.
 * Note: the IVOL/MAX holdout is spent; the H049 holdout, if reached, tests the skewness statistic only.
+* **H049 discovery (E066, 42 months): REJECTED at discovery** (gate t ≤ −2.0 not met; validation not spent). RSKEW slope
+  −3.26%/month (t −1.49); by year 2019 −12.1, 2020 −3.6, 2021 +1.6, 2022 −3.3. Joint with IVOL: RSKEW +1.25% (t 0.47),
+  IVOL −7.18% (t −2.85); with IVOL and age: RSKEW +1.76% (t 0.70). Realized kurtosis +2.33% (t 1.18). Low-minus-high skew
+  quintile +1.41%/month (t 0.70), net Sharpe 0.25. The lottery effect lives in the size of swings (IVOL/MAX), not their asymmetry.
