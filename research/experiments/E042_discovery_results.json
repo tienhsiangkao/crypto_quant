@@ -1,0 +1,44 @@
+{
+ "partition": "discovery",
+ "months": 54,
+ "coins_per_month": 106.6,
+ "primary_BAB": {
+  "mean_pct": 2.03,
+  "t": 1.29,
+  "months": 49,
+  "ann_sharpe": 0.75
+ },
+ "raw_low_minus_high": {
+  "mean_pct": 2.03,
+  "t": 1.33
+ },
+ "fm_slope_on_beta": {
+  "mean_pct": -7.38,
+  "t": -1.18,
+  "market_mean_pct": -2.62
+ },
+ "BAB_no_perp": {
+  "mean_pct": 1.1,
+  "t": 0.82,
+  "months": 49,
+  "coins_per_month": 51.1
+ },
+ "BAB_with_perp": {
+  "mean_pct": 2.82,
+  "t": 1.37,
+  "months": 34,
+  "coins_per_month": 83.2
+ },
+ "perp_BAB_net": {
+  "mean_pct": 2.68,
+  "ann_sharpe": 0.81,
+  "worst_month_pct": -31.5
+ },
+ "BAB_by_year_pct": {
+  "2018": 1.99,
+  "2019": 0.18,
+  "2020": 1.09,
+  "2021": 6.63,
+  "2022": 0.2
+ }
+}

@@ -672,3 +672,25 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** BAB within coins without a Binance perp at d vs coins with one (prediction: larger without);
   Fama–MacBeth slope of next-month return on β; unscaled low − high tercile return; economics: low-beta
   leg levered to β = 1 and high-beta leg shorted via perps only (shortable subset), 15 bp/side on turnover.
+* **H028 discovery (E042, 49 months 2018-07..2022-12, ~107 coins/month): GATE FAILED → not supported; no
+  validation spent.** BAB +2.03%/month (NW t 1.29, SR 0.75); unscaled low−high +2.03% (t 1.33; a coincidence, the
+  two series correlate 0.78); Fama–MacBeth slope on β −7.4%/month (t −1.18) vs market −2.6%/month. The
+  leverage-constraint split goes the wrong way: without perp +1.10% (t 0.82), with perp +2.82% (t 1.37). Shrunk
+  betas cluster near 1 (cross-sectional range ≈ 0.7–1.4), limiting dispersion. Perp-only levered version net
+  +2.7%/month, SR 0.81, worst month −31.5% (descriptive; 2021 contributes most).
+
+## H029 — Volatility-managed crypto exposure (Moreira–Muir) (registered 2026-12-01, before any computation)
+
+* **Mechanism:** volatility clusters strongly while expected returns do not rise proportionally, so scaling
+  exposure by inverse recent variance raises the Sharpe ratio. Many holders cannot or do not rebalance on
+  volatility (mandates, buy-and-hold retail).
+* **Data:** Binance spot BTCUSDT (primary), ETHUSDT and the equal-weight xs_panel top-20 market (secondary);
+  daily log returns from 00:00 UTC prices.
+* **Construction:** weekly, at 00:00 UTC Monday: weight w = c / RV, RV = sum of squared daily log returns over the
+  previous 30 days. Managed weekly return = w × next-week return. c is irrelevant for the test statistic.
+* **Primary:** α from OLS of managed weekly return on unmanaged weekly return; α > 0 with HAC t (4 lags).
+  **Discovery** (weeks 2018-01..2022-12): gate t ≥ 2.0. **Validation** (2023-01..2024-12): success t ≥ 1.65;
+  falsified if α ≤ 0. **Holdout** (2025-01..2026-10): single run if validation succeeds.
+* **Secondary:** ETH and top-20; Sharpe managed vs unmanaged; appraisal ratio; economics with a feasible c (set so
+  the expanding-window mean weight is 1, using only past RV), weight cap 3, costs 5 bp per side on |Δw|, and
+  BTC-perp funding paid on the part of the weight above 1.

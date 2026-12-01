@@ -127,3 +127,56 @@ def fetch_snapshot(dest: Path, workers: int = 8) -> dict:
                status={k: st.count(k) for k in set(st)})
     (dest / "manifest.json").write_text(json.dumps(man, indent=1), encoding="utf-8")
     return man
+
+
+def build_supply(raw=RAW) -> dict:
+    """Per ticker (same mapping and ambiguity rule as build_events): daily documented cumulative unlocked supply
+    (summed over allocation series), the seller-category part (series whose name appears as "from <name>" in
+    insiders/privateSale event descriptions), and the set of cliff days (event day and the day after, because
+    the cumulative series records a cliff on the following daily point)."""
+    import re
+    raw = Path(raw)
+    sym = _symbol_map(raw)
+    claims, datasets = defaultdict(set), {}
+    for f in sorted((raw / "emissions").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        syms = {sym.get(str(i).split("#")[-1]) or sym.get(str(i)) for i in d.get("defillamaIds") or []}
+        syms = {x for x in syms if x and x not in ("-", "")}
+        if len(syms) != 1:
+            continue
+        t = syms.pop()
+        claims[t].add(f.stem)
+        datasets[f.stem] = (t, d)
+    out = {}
+    for stem, (t, d) in datasets.items():
+        if len(claims[t]) > 1:
+            continue
+        series = (d.get("documentedData") or {}).get("data") or []
+        if not series:
+            continue
+        events = (d.get("metadata") or {}).get("events") or []
+        seller_labels = set()
+        for e in events:
+            if e.get("category") in SELLER:
+                m = re.search(r"from (.+?) on \{timestamp\}", e.get("description") or "")
+                if m:
+                    seller_labels.add(m.group(1).strip())
+        cols, sell = [], []
+        for ser in series:
+            x = pd.Series({_ts(q["timestamp"]): float(q.get("unlocked") or 0) for q in ser["data"]})
+            x = x[~x.index.duplicated(keep="last")]
+            cols.append(x)
+            if ser.get("label") in seller_labels:
+                sell.append(x)
+        tot = pd.concat(cols, axis=1).sort_index().ffill().fillna(0.0).sum(axis=1)
+        idx = pd.date_range(tot.index[0], tot.index[-1], freq="1D")
+        tot = tot.reindex(idx).ffill()
+        sl = (pd.concat(sell, axis=1).sort_index().ffill().fillna(0.0).sum(axis=1).reindex(idx).ffill().fillna(0.0)
+              if sell else pd.Series(0.0, index=idx))
+        cliff = set()
+        for e in events:
+            if e.get("unlockType") == "cliff":
+                day = _ts(e["timestamp"])
+                cliff |= {day, day + pd.Timedelta(days=1)}
+        out[f"{t}USDT"] = dict(protocol=stem, total=tot, seller=sl, cliff_days=cliff)
+    return out
