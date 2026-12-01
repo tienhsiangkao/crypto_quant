@@ -872,3 +872,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H038 discovery (E051, 328 listings 2019-01..2022-10): GATE FAILED → not supported; no validation spent.** Slope of
   CAR on pump rank −7.0% (t −0.49); terciles low / mid / high pump −23.0% / −23.6% / −29.5%; median first-two-day
   pump +6.6%. The post-listing drift is broad-based, not concentrated in the listings that pumped most.
+
+## H039 — Post-unlock rebound (registered 2026-12-01, before any computation of this window)
+
+* **Mechanism:** the unlock-window dip (H024) is temporary price pressure from recipients selling and pre-hedging;
+  once the supply is absorbed, prices recover.
+* **Events:** H024 events (E038 `select`, SELLER ∪ OTHER), same partitions. **Primary:** mean CAR(d0+6, d0+35)
+  > 0 (log excess vs equal-weight top-200, ≥ 80% coverage), month-clustered t. **Discovery** (d0 < 2022-12-01):
+  gate t ≥ 2.0 → **validation** (2023-01..2024-11): success t ≥ 1.65, falsified if ≤ 0. The unlock-family holdout is
+  spent: a pass becomes a prospective addition to P006, not a holdout test.
+* **Secondary:** shortable vs not; SELLER vs OTHER; CAR(d0+6, d0+20).
