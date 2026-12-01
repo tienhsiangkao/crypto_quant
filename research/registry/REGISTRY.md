@@ -698,3 +698,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
   0.30, ETH 0.11, top-20 −0.41. Sharpe managed vs unmanaged: BTC 0.15 vs 0.06, ETH 0.11 vs 0.10, top-20 −0.46 vs
   −0.45. Feasible capped version net of costs and funding loses (BTC SR −0.25; drawdowns deeper than buy-and-hold
   in log terms). Crypto returns after calm periods are not higher per unit of variance than after turbulent ones.
+
+## H030 — New spot listings underperform over their first 60 days (registered 2026-12-01, before any computation)
+
+* **Mechanism:** a Binance spot listing concentrates attention and optimistic demand on a low-float token whose
+  early holders (launchpool/airdrop recipients, investors) sell over the following weeks; where no perp exists the
+  optimists set the price (Miller). Analogue of long-run IPO underperformance.
+* **Events:** first-ever 1h kline of each non-stablecoin symbol in the 588-symbol spot universe (relaunches of an
+  existing symbol excluded). Discovery: listings 2017-09..2022-10; validation 2023-01..2024-10; holdout
+  2025-01..2026-08 (single run if validation succeeds).
+* **Return:** daily log excess return vs the equal-weight top-200 market (E038 convention), from the 00:00 UTC
+  price two days after the first kline day (d0+2, skipping listing-day turbulence) to d0+62. Events need ≥ 80%
+  price coverage; events with any daily |log return| > 1.5 in the window are dropped as probable redenominations
+  or data errors.
+* **Primary:** mean CAR(d0+2, d0+62) < 0, month-clustered t (listing month). **Discovery gate:** t ≤ −2.0.
+  **Validation success:** mean < 0 with t ≤ −1.65; falsified if ≥ 0.
+* **Secondary:** no Binance perp at d0+2 vs perp available; terciles of scheduled emissions over the next 180
+  days (DeFiLlama-mapped coins only); CAR(d0+2, d0+32) and (d0+32, d0+92); listing year; economics: short the
+  perp vs market where one exists at entry, 15 bp per side plus actual funding.
