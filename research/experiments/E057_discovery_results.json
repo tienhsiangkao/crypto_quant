@@ -1,0 +1,29 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 126.5,
+ "age_alone": {
+  "logage": {
+   "mean_pct": 6.14,
+   "t": 3.69
+  }
+ },
+ "full": {
+  "logage": {
+   "mean_pct": 7.25,
+   "t": 3.62
+  },
+  "size": {
+   "mean_pct": -6.48,
+   "t": -2.15
+  },
+  "r1": {
+   "mean_pct": 0.78,
+   "t": 0.42
+  },
+  "r6": {
+   "mean_pct": 1.68,
+   "t": 0.93
+  }
+ }
+}

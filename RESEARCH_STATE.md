@@ -69,6 +69,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H040 | Listing-anniversary (12-month cliff) dip | −0.9% (t −0.62), gate failed | not run | — | Not supported; 6-month window = continuing drift |
 | **H041** | **Coin-age factor (young underperform)** | +6.2%/mo (t 3.8) | +3.9%/mo (t 1.8) | **+7.7%/mo (t 3.7)** | **REPLICATED (holdout)**; quintile net Sharpe 1.0–3.1 → P008 |
 | H041b | Age effect controlling for beta | +6.7%/mo (t 4.4) | +4.6%/mo (t 2.2) | — | Passed: not beta |
+| H041c | Age vs size and past returns | +7.3%/mo (t 3.6) | +4.3%/mo (t 2.0) | — | Passed: not size or momentum |
 | H042 | Supply overhang (locked share) | −2.3%/mo (t −0.69), gate failed | not run | — | Not supported; does not absorb age |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |

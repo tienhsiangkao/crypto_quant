@@ -957,3 +957,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * Monthly FM of next-month excess return on demeaned ranks of: log age, 30-day mean quote volume (size proxy), past
   1-month return, past 6-month return (skipping the last month). **Criterion:** age coefficient > 0 with NW t ≥ 2.0
   (discovery 2019-07..2022-12) and ≥ 1.65 (validation 2023–24); otherwise H041 is reported as subsumed. Holdout spent.
+* **H041c result (E057): PASSED.** With size (30-day volume), 1-month and 6-month (skip-1) past excess returns as
+  controls, the age coefficient is +7.25%/month (t 3.62) in discovery and +4.32% (t 2.04) in validation (alone: +6.14%
+  t 3.69 / +3.47% t 1.61 on this sample). Controls: size −6.5% (t −2.15) / −0.5% (t −0.4); r1 +0.8% / −3.1% (t −1.86);
+  r6 +1.7% / −1.2%. Age is not a proxy for size, momentum or short-term reversal.

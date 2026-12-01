@@ -439,3 +439,6 @@ tested next on the long tail (H008).
   painful but bounded by diversification, unlike single-listing shorts.
 * Funding (2023–24, by age quintile, monthly sum): young +0.71%, old +0.75% → the long-old / short-young perp book
   nets −0.04%/month in funding: negligible.
+* Controls (H041c): with size and 1- and 6-month past returns in the same regression the age effect is +7.3% (t 3.6)
+  in 2019–22 and +4.3% (t 2.0) in 2023–24. Not size, momentum or reversal. Supply overhang does not absorb it
+  either (H042).
