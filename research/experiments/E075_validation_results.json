@@ -1,0 +1,22 @@
+{
+ "partition": "validation",
+ "hours": 17542,
+ "coins_per_hour": 49.0,
+ "primary_k1_20": {
+  "mean_bp": 0.42,
+  "t": 0.89
+ },
+ "k2_20": {
+  "mean_bp": 0.922,
+  "t": 1.94
+ },
+ "decile_spread_bp_per_hour": {
+  "mean": 0.24,
+  "t": 0.36
+ },
+ "by_year_bp": {
+  "2023": 0.667,
+  "2024": 0.179,
+  "2025": -43.871
+ }
+}

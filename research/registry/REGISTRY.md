@@ -1265,3 +1265,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   +3.40 bp (t 8.03) — the one-day lag works against it, as in H001; top-minus-bottom decile +1.77 bp/hour (t 2.83). By year
   2019 +3.5, 2020 +1.0, 2021 +2.4, 2022 +1.0 bp (the "2023" key is the single 2023-01-01 00:00 bar at the window edge).
   Economically tiny: a taker round trip costs ≈ 10–20 bp.
+* **H057 validation (E075, 17,542 hours): NOT REPLICATED** (t < 1.65). Mean slope +0.42 bp (t 0.89); k = 2..20 +0.92 bp
+  (t 1.94, secondary); decile spread +0.24 bp/hour (t 0.36); 2023 +0.67, 2024 +0.18 bp. (The "2025" key is the last 2024 hour,
+  whose close is stamped 2025-01-01 00:00; processed data only.) Like most hourly regularities, real in 2019–22 and faded since.
+  Holdout not run.

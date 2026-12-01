@@ -90,6 +90,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H054 | BTC short-variance premium (BVOL² − forward RV) | — | 0.080 (t 3.42), +8.4 vol pts | 0.036 (t 1.47), +5.5 vol pts, worst month −0.42 | Not replicated at threshold; premium positive but fragile |
 | H055/H055b | Pre-FOMC drift (BTC; top-50 post-hoc) | BTC +106 bp (t 1.76); top-50 +135 bp (t 2.13) | top-50 −40 bp (t −0.54) | not run | Rejected / falsified in validation |
 | H056 | BTC open-interest build-up → weak returns | slope −0.17 (t −1.2); ETH opposite sign | — | — | Rejected at discovery |
+| H057 | Intraday same-hour periodicity (cross-section) | +1.8 bp/h (t 4.2) | +0.4 bp/h (t 0.9) | not run | Not replicated; decayed like other hourly effects |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
