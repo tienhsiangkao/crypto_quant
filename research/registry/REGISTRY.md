@@ -857,3 +857,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
   alts −0.055 (t −1.79). No hour-scale BTC→alt diffusion; the negative partial coefficient reflects the near-
   collinearity of BTC and alt baskets plus short-horizon reversal (cf. H003). Timing trade: 2.2 bp gross per trade,
   break-even 1.1 bp per side.
+
+## H038 — Listings that pump most in their first two days fall most afterwards (registered 2026-12-01, before any computation)
+
+* **Mechanism:** attention overshoot: the more listing-day enthusiasm pushes the price above the first trade, the
+  more there is to unwind as early holders sell.
+* **Events:** E044 H030 events (spot listings). P0 = open of the first 1h spot kline; pump = log P(d0+2) − log P0.
+  Target: CAR(d0+2, d0+62) from E044 (log excess vs equal-weight top-200).
+* **Primary:** OLS slope of CAR on the event's rank of pump (pct − 0.5) within the partition, standard errors
+  clustered by listing month; prediction < 0. **Discovery** (listings 2019-01..2022-10; 2017–18 excluded as in
+  H031): gate t ≤ −2.0. **Validation** (2023-01..2024-10): success t ≤ −1.65; falsified if ≥ 0. The listing holdout is
+  spent: a pass is tracked prospectively in the P007 ledger (pump recorded at entry), not tested on 2025–26.
+* **Secondary:** top vs bottom pump tercile CAR; simple-return version; with-perp subset.
