@@ -1261,3 +1261,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Gates:** discovery 2019-07..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout 2025-01..2026-10 single run.
 * **Secondary:** k = 2..20 only (drops the H001 lag); top-minus-bottom decile spread in bp per hour vs a taker round trip;
   by year. Prior: likely statistically real and too small to trade at taker cost.
+* **H057 discovery (E075, 30,661 hours, 48 coins/hour): GATE PASSED.** Mean hourly slope +1.77 bp (NW t 4.22); k = 2..20
+  +3.40 bp (t 8.03) — the one-day lag works against it, as in H001; top-minus-bottom decile +1.77 bp/hour (t 2.83). By year
+  2019 +3.5, 2020 +1.0, 2021 +2.4, 2022 +1.0 bp (the "2023" key is the single 2023-01-01 00:00 bar at the window edge).
+  Economically tiny: a taker round trip costs ≈ 10–20 bp.
