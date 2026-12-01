@@ -1063,3 +1063,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * (1) H048 restricted to the top-50 by 30-day volume: IVOL slope < 0 with t ≤ −2.0 (discovery) and ≤ −1.65 (validation).
   (2) Composite score = mean of the demeaned ranks of log age and −IVOL; report its quintile spread (net of 15 bp per
   side on turnover) next to the single-factor spreads, top-200 universe. Descriptive for (2). Holdout spent.
+* **H048b result (E065): PASSED.** Top-50 IVOL slope −9.56%/month (t −3.25) discovery, −7.91% (t −3.46) validation.
+  Quintile spreads net of costs (discovery / validation): age +3.84% (SR 1.03) / +2.96% (SR 1.03); low IVOL +4.57%
+  (SR 1.25) / +4.90% (SR 1.82); age + low-IVOL composite +6.39% (SR 1.63, worst −24%) / +4.46% (SR 1.55, worst −14%).

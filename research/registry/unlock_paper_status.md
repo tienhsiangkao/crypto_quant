@@ -1,8 +1,8 @@
 # P006 unlock-window paper test — as of 2026-11-30 (UTC)
 
-Schedule snapshot: DeFiLlama 2026-11-30. Market basket: 200 coins (equal-weight top-200).
+Schedule snapshot: DeFiLlama 2026-12-01. Market basket: 200 coins (equal-weight top-200).
 
-Scored events: **0 / 100** needed. Scheduled 370, open 0, closed 0, skipped 0, cancelled 0.
+Scored events: **0 / 100** needed. Scheduled 345, open 0, closed 0, skipped 0, cancelled 27.
 
 Open paper shorts (vs market, P&L to date excludes costs):
 

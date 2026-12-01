@@ -471,3 +471,6 @@ tested next on the long tail (H008).
   there is an additional age component.
 * Prospective P010 (IVOL book). With F031 this is the lab's strongest and most consistent evidence of an exploitable
   inefficiency; both sit on the short side of retail speculative demand.
+* Liquid coins and combination (H048b): within the top-50 the IVOL slope is −9.6% (t −3.3) and −7.9% (t −3.5). An equal
+  rank composite of age and low IVOL nets +6.4%/month (Sharpe 1.6) in 2019–22 and +4.5% (Sharpe 1.6) in 2023–24, steadier
+  than either factor alone in 2019–22. Candidate core book; prospective evidence accrues through P008–P010.

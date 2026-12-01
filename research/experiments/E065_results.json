@@ -1,0 +1,58 @@
+{
+ "discovery": {
+  "top50_ivol": {
+   "slope_pct": -9.56,
+   "t": -3.25,
+   "coins": 49.1
+  },
+  "spread_age": {
+   "gross_pct": 3.96,
+   "t": 2.75,
+   "net_pct": 3.84,
+   "net_sharpe": 1.03,
+   "worst_pct": -25.9
+  },
+  "spread_low_ivol": {
+   "gross_pct": 4.97,
+   "t": 2.68,
+   "net_pct": 4.57,
+   "net_sharpe": 1.25,
+   "worst_pct": -31.9
+  },
+  "spread_composite": {
+   "gross_pct": 6.67,
+   "t": 3.92,
+   "net_pct": 6.39,
+   "net_sharpe": 1.63,
+   "worst_pct": -24.2
+  }
+ },
+ "validation": {
+  "top50_ivol": {
+   "slope_pct": -7.91,
+   "t": -3.46,
+   "coins": 49.9
+  },
+  "spread_age": {
+   "gross_pct": 3.07,
+   "t": 1.98,
+   "net_pct": 2.96,
+   "net_sharpe": 1.03,
+   "worst_pct": -17.3
+  },
+  "spread_low_ivol": {
+   "gross_pct": 5.29,
+   "t": 3.04,
+   "net_pct": 4.9,
+   "net_sharpe": 1.82,
+   "worst_pct": -11.4
+  },
+  "spread_composite": {
+   "gross_pct": 4.74,
+   "t": 2.55,
+   "net_pct": 4.46,
+   "net_sharpe": 1.55,
+   "worst_pct": -14.4
+  }
+ }
+}
