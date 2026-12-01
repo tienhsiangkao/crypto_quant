@@ -1034,3 +1034,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   +22.4%/yr with 13% of days invested.
 * **H047 validation (E062): FALSIFIED** — the sign reversed (BTC TOM −31 bp/day vs +32 bp, t −2.54). A discovery-period
   calendar pattern with t 2.1 did not survive; consistent with noise in a single-asset calendar test.
+
+## H041d — The age effect within the top-50 liquid coins (registered 2026-12-01, robustness of H041, before computation)
+
+* Same as H041 (E054) with the universe restricted to the xs_panel top-50 by 30-day volume. **Criterion:** age FM slope
+  > 0 with t ≥ 2.0 (discovery) and ≥ 1.65 (validation); otherwise the effect is reported as confined to smaller coins.
+  Quintile spread reported. Holdout spent.
