@@ -770,3 +770,19 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2023-01..2024-10 (validation): success mean < 0 with month-clustered t ≤ −1.65; falsified if ≥ 0. Listings ≤
   2022-10 reported descriptively. Holdout (listings 2025-01..2026-08): single run if validation succeeds.
 * **Economics:** short perp vs long basket, simple returns, 2 × 15 bp, actual funding received; worst, hit, top-5.
+
+## H033 — Retail crowd positioning is contrarian (registered 2026-12-01, before any computation)
+
+* **Mechanism:** Binance's all-account long/short ratio (`ls_count`) measures how many accounts are net long:
+  a retail-crowd sentiment gauge. When the crowd is unusually long relative to its own recent history, marginal
+  buyers are exhausted and crowded longs are vulnerable, so the perp underperforms; top traders' position ratio
+  (`top_ls_pos`) is the informed counterpart.
+* **Data:** 5-min metrics of 22 large USDⓈ-M perps (`um_*_metrics`), perp 1h klines. Discovery 2022-01..2022-12,
+  validation 2023-01..2024-12, holdout 2025-01..2026-10 (single run if validation succeeds).
+* **Signal at 00:00 UTC day d:** z = (ls_count_d − mean of the previous 30 daily 00:00 values) / their std.
+  **Target:** perp log return 00:00 d → 00:00 d+3, cross-sectionally demeaned (≥ 10 perps).
+* **Primary:** daily cross-sectional slope of the target on the demeaned rank of z (pct − 0.5); mean < 0 with
+  Newey–West t (5 lags). **Discovery gate:** t ≤ −2.0. **Validation:** t ≤ −1.65; falsified if mean ≥ 0.
+* **Secondary:** top_ls_pos z (prediction > 0); smart-minus-crowd z(top_ls_pos) − z(ls_count) (> 0);
+  taker_ls_vol z; 1-day target; economics: daily top-minus-bottom tercile book (short crowd-long tercile),
+  3-day staggered, 5 bp per side.
