@@ -791,3 +791,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
   at the 00:00 snapshot in 2022 (archive gaps), so the smart-minus-crowd secondary (t 2.19 on 8 days) is
   uninformative. taker_ls_vol z: −66 bp (t −2.39, 215 days) — one of several secondaries, exploratory only.
   Tercile crowd-contrarian book +14.8%/yr, Sharpe 0.49, max drawdown −32% (descriptive).
+
+## H034 — Nominal-price (unit-bias) effect: very low-priced coins underperform (registered 2026-12-01, before any computation)
+## H035 — Illiquidity premium (Amihud): illiquid coins outperform (registered 2026-12-01, before any computation)
+
+* **Mechanisms:** H034 — retail "unit bias" (a coin at $0.0001 feels cheap and has "room to grow") attracts lottery
+  demand that overprices low-priced coins. H035 — investors demand compensation for holding hard-to-trade coins.
+* **Common design:** xs_panel (588 symbols), monthly rebalance at 00:00 UTC on the first day of month d, top-200
+  universe at d; target = next-month log excess return vs the equal-weight top-200 market (sum of daily log excess
+  returns over (d, next month start], ≥ 80% coverage). Primary statistic: mean monthly Fama–MacBeth slope of the
+  target on the demeaned cross-sectional rank (pct − 0.5) of the characteristic; Newey–West t (3 lags).
+* **H034 characteristic:** log of the USDT price at d. Prediction slope > 0.
+* **H035 characteristic:** Amihud = mean over the previous 30 days of |daily return| / daily quote volume (USDT),
+  days with volume > 0. Prediction slope > 0.
+* **Gates:** discovery (months 2018-07..2022-12) t ≥ 2.0 → validation (2023-01..2024-12) success t ≥ 1.65,
+  falsified if slope ≤ 0 → holdout (2025-01..2026-09) single run. Each hypothesis judged separately.
+* **Secondary:** quintile spreads (top − bottom); H034 controlling for 30-day volume rank (two-regressor FM); H035
+  controlling for log price; economics of quintile spread with 15 bp per side on turnover.
