@@ -62,7 +62,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 34 tested hypotheses say about crypto market inefficiency</h1>
+  <h1>What 46 tested hypotheses say about crypto market inefficiency</h1>
   <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest and listings across 588 coins. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
@@ -70,7 +70,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <p><strong>Bottom line.</strong> No standalone, high-Sharpe trading edge in public Binance price, funding and trade data has been confirmed out of sample through 2025–26.</p>
   <p>Many effects were real for years, then faded around 2022. A large part of that "decay" turns out to be a <strong>regime that switched off</strong>: two strategies work only when retail traders pay heavy funding to stay long, and that regime never occurred in 2025–26.</p>
   <p>What reliably survives sits behind <strong>mechanical barriers to arbitrage</strong>, mainly coins that cannot be shorted, and the same barrier makes it hard to harvest.</p>
-  <p>One new effect replicated through the sealed holdout: <strong>prices dip about 2–3% around large scheduled token unlocks</strong>. As a trade it is modest and exposed to rare squeezes, so it is now being paper-traded rather than trusted.</p>
+  <p>Two event effects replicated through the sealed holdout. <strong>New Binance listings lag the market by 20–30% over their first two months</strong>, and <strong>prices dip about 2–3% around large token unlocks</strong>. Both are tradable in principle, but rare explosive winners make shorting them risky, so both are being paper-traded.</p>
 </section>
 
 <h2>Effect strength by period</h2>
@@ -84,12 +84,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td>BTC/ETH cash-and-carry, excess over T-bills (C001-S)</td><td class="num">≈ 15%/yr</td><td class="num">≈ 5%/yr</td><td class="num">≈ 0</td><td><span class="chip mid">compressed</span></td></tr>
 <tr><td>Cross-sectional momentum, top-50 (H007)</td><td class="num">212 bp/wk</td><td class="num">24 bp/wk</td><td class="num">—</td><td><span class="chip mid">dormant</span></td></tr>
 <tr><td>3–12-month cross-sectional reversal (H018)</td><td class="num">−5.7%/mo</td><td class="num">−5.5%/mo</td><td class="num">+0.5%/mo</td><td><span class="chip no">gone</span></td></tr>
+<tr><td>New spot listings, days +2 to +62 (H030)</td><td class="num">−25%</td><td class="num">−15%</td><td class="num">−33%</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Unlock-window dip, days −5 to +5 (H024)</td><td class="num">−3.0%</td><td class="num">−1.8%</td><td class="num">−2.1%</td><td><span class="chip ok">replicated</span></td></tr>
 <tr><td>Leverage-regime days (share of days)</td><td class="num">34%</td><td class="num">17%</td><td class="num">0%</td><td><span class="chip na">regime</span></td></tr>
 </tbody></table></div>
 
 <h2>What is real</h2>
 <div class="grid2">
+  <div class="card wide"><h3>New listings fade for two months</h3>
+    <p>From two days after a coin first trades on Binance spot to day 62, it lags the equal-weight top-200 market: −25% (2017–22, 346 listings), −15% (2023–24, 100) and −33% (2025–26 holdout, 117), t −6.0 / −3.5 / −7.2. Around 80% of listings end below the market in every period, and the fade is the same whether or not the coin pumped on listing. Perp-only listings show the same drift.</p>
+    <p>Shorting the perp against the market netted +11.6% per listing in 2025–26 (median +21.8%, 73% winners) but only +2.7% in 2023–24. A few listings that multiply several times (one perp-only coin rose 29× in two months) can wipe out many winners, and crowded shorts often pay funding. A 50% stop-loss did not fix this. Book-level, at 5% per listing: about +37% a year in 2025–26, about +4% in 2023–24.</p>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">paper test running (P007)</span></p></div>
   <div class="card wide"><h3>Prices dip around large token unlocks</h3>
     <p>When a scheduled cliff unlock releases at least 2% of a coin's circulating supply, the coin underperforms the market by 2–3% over days −5 to +5: t −2.4, −1.65 and −1.8 across 2017–22, 2023–24 and the 2025–26 holdout. Airdrop and community unlocks fall at least as much as insider ones.</p>
     <p>Shorting each event against the market nets +0.7 to +1.5% on average, with a median of +2.2 to +2.9% and 61–63% winners. Rare squeezes lose 60–100% on one event, and the top five events supply most of the profit.</p>
@@ -128,6 +133,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">H023</td><td>Insider and investor unlocks are worse than other unlocks</td><td>Not in 2025–26: community unlocks fell more than insider ones</td><td><span class="chip mid">inconclusive</span></td></tr>
 <tr><td class="id">H025</td><td>Prices drift against the funding payer into each settlement</td><td>Pre-settlement hour no different from other hours (t −1.3); the small rebound after settlement (≈ 2 bp) is below costs</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H026</td><td>Fade the 07–08 UTC move on monthly expiry Fridays</td><td>+31 bp per event before costs, but t 1.15 on 60 events: too few to separate from chance</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H027–H029</td><td>Vesting "inflation" factor, betting against beta, volatility-managed exposure</td><td>Discovery t −0.04, 1.29 and ≤ 0.3: no cross-sectional or timing premium</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H031</td><td>Listing short with a 50% stop</td><td>Stops fire on 45% of trades and lock in losses on coins that spike then fall</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H033–H035</td><td>Retail long/short ratio, nominal-price bias, illiquidity premium</td><td>Discovery t −0.8, −0.1 and 0.2</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H036</td><td>US-stock perps: weekend moves reverse on Monday</td><td>Slope −0.03 (t −0.3) over 32 weekends; index futures reopen Sunday evening</td><td><span class="chip no">not supported</span></td></tr>
+<tr><td class="id">H037–H038</td><td>BTC leads small alts by an hour; bigger listing pumps fade more</td><td>Wrong sign (t −2.7); fade uniform across pump sizes</td><td><span class="chip no">not supported</span></td></tr>
 <tr><td class="id">H022</td><td>Avoid non-shortable recent winners (long-only)</td><td>Real but ≈ +1.2%/yr; too few coins excluded</td><td><span class="chip mid">trivial</span></td></tr>
 </tbody></table></div>
 
@@ -140,7 +150,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li><strong>Effects behind mechanical barriers</strong> persist because the barrier (no shorting instrument) is what keeps arbitrageurs out, and the squeeze risk that protects them is the same risk an arbitrageur would carry.</li>
 </ul>
 <p>Trading costs decided several verdicts: hourly trend, the funding book and cross-sectional momentum all had real gross edges that taker fees removed. A break-even analysis shows the ungated books would need about 3 bp per side all-in, which is unrealistic outside top fee tiers. The gated books survive any realistic fee. Fees are not the binding constraint for the best-evidenced strategies; the leverage regime is.</p>
-<p>Effects tied to a known clock (funding settlements, derivatives expiries) are either too small to beat costs or too rare to prove. The one scheduled event that does move prices is a supply event, the token unlock.</p>
+<p>Effects tied to a known clock (funding settlements, derivatives expiries, weekends) are either too small to beat costs or too rare to prove, and slow-moving characteristics (beta, price level, illiquidity, vesting rate, crowd positioning) carry no premium. What moves prices is events that bring new supply and attention: listings and unlocks. Their drifts are large, but they come with explosive right tails, and that tail risk is what keeps short-sellers from arbitraging them away.</p>
 </div>
 
 <h2>Practical conclusions</h2>
@@ -149,6 +159,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   <li>Holding BTC/ETH with a trend filter and parking idle capital in carry or T-bills is the most defensible package found. It manages risk; it is not an edge.</li>
   <li>Watch the leverage indicator. If median funding stays above 15% a year, the gated momentum and small-perp funding strategies are the candidates with the best historical evidence.</li>
   <li>Avoid shorting newly shortable or pumped small coins without capped-loss instruments, however good the median trade looks.</li>
+  <li>Don't buy new listings in their first two months: about 80% of them lag the market. Shorting them only makes sense as a diversified basket of small positions, never concentrated.</li>
   <li>Large unlocks are a reason to delay buying, or to trim, a coin in the week before the unlock. As a short strategy, only small equal sizes across many events are defensible.</li>
   <li>Treat any backtest built on 2020–21 data with suspicion: that period was unusually inefficient.</li>
 </ul>
@@ -163,6 +174,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">P003</td><td>Risk-free-aware carry timing beats always-on carry</td><td>needs T-bill data</td></tr>
 <tr><td class="id">P004</td><td>First-shortability decline continues; placebo stays flat</td><td>≥ 20 new events</td></tr>
 <tr><td class="id">P005</td><td>Gated momentum and funding books profitable in the next leverage regime</td><td>≥ 60 regime days</td></tr>
+<tr><td class="id">P007</td><td>Short each new listing's perp against the market, days +2 to +62, net positive</td><td>≥ 100 closed events</td></tr>
 <tr><td class="id">P006</td><td>Short each large unlock against the market, days −5 to +5, net positive</td><td>≥ 100 closed events (~mid-2027)</td></tr>
 </tbody></table></div>
 
@@ -177,5 +189,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F027). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F030). Historical results only; no live trading was performed.</p>
 </div>
