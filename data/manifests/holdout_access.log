@@ -22,3 +22,4 @@
 2026-12-01T03:25:59.122745+00:00	um US-equity perps 1h (142)	H036 single final test (registry)
 2026-12-01T03:26:09.476375+00:00	um US-equity perps 1h (142)	H036 single final test (registry)
 2026-12-01T03:31:05.036169+00:00	spot_1h_all_universe	H041 final holdout test (registry)
+2026-12-01T04:00:05+00:00	um_*_funding (interval metadata)	paper_signals operational use (families already tested)
