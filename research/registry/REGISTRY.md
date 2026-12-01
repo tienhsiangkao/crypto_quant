@@ -621,3 +621,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   negative window return, as long-spot arbitrageurs sell); (c) |w|/σ on EXP vs CTRL (abnormal window activity);
   (d) CME window: same statistics for 15:00→16:00 London time with p over the next 2 hours (CME CF BRR settlement);
   (e) economics: fade trade in bp, gross and net of 2 × 5 bp per side (taker), break-even cost.
+* **H026 discovery (E040, 60 expiry Fridays vs 201 other Fridays, 2018–2022): GATE FAILED → not supported; no
+  validation spent.** Primary fade difference +0.23 σ (Welch t 1.15; gate t ≥ 2.0). Quarterly only +0.63 σ (t 1.71,
+  n 20). Window activity |w|/σ 0.74 vs 0.63 (t 1.31). Descriptive economics: fading the 07–08 UTC move on expiry
+  Fridays earned +31 bp gross over 2h (hit 70%) vs −1.6 bp on other Fridays — large but too noisy to separate
+  from chance. CME 15–16 London window: +0.19 σ (t 1.39), fade +16 bp. Basis secondary: mean quarterly basis
+  9.7%/yr 7d before expiry, corr(basis, window return) +0.18 (n 20) — opposite to the arbitrage-unwind sign.
+  Computation note: three control Fridays with outage gaps (2018-01-05, 02-09, 10-19) are omitted in t-tests
+  (`nan_policy="omit"`); means were already computed without them.

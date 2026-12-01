@@ -372,3 +372,12 @@ tested next on the long tail (H008).
   payers reopening, but the tradable decile spread is ~2 bp gross per settlement versus ≥ 4 bp/side costs.
 * Reading for M1': the settlement clock is a timing barrier too cheap to arbitrage around to leave a cost-
   covering edge; the funding effect lives in levels across all hours (H004), not in settlement timing.
+
+## F027 — Expiry-window reversal not established (H026, E040) — NOT SUPPORTED at discovery (2026-12-01)
+* Hypothesis: the BTC/ETH move in the 07:00–08:00 UTC settlement window on monthly expiry Fridays reverses.
+* Discovery 2018–22: expiry minus control fade +0.23 σ, Welch t 1.15 (gate t ≥ 2) → validation not spent.
+* Point estimates look economically large (fade +31 bp gross per event, 70% hit, 60 events; quarterly t 1.71) but
+  with ~12 events a year the test lacks power; the CME window shows the same sign, weaker.
+* The quarterly basis does not predict the window direction as the arbitrage-unwind story requires (corr +0.18).
+* Possible use: a prospective paper log of the expiry fade costs nothing, but it would be weak evidence and is
+  not registered.
