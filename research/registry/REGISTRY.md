@@ -1203,3 +1203,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   entirely in high-BVOL periods (0.090 vs 0.009). Reading: implied volatility is usually above what follows, but the
   short-variance payoff's crash months make the mean statistically fragile — a risk premium, not a reliable inefficiency.
   Holdout spent for the BVOL family.
+
+## H055 — Pre-FOMC drift in crypto (registered 2026-12-01, before any computation on these dates)
+
+* **Mechanism:** Lucca & Moench (2015) find that US equities rise in the 24 hours before scheduled FOMC statements, a
+  premium for resolving macro uncertainty. Crypto is now traded as a macro risk asset by the same institutions; if the
+  premium is about resolving risk-asset uncertainty it should appear in BTC too.
+* **Data:** scheduled FOMC statement days from federalreserve.gov (`data/manifests/fomc_statement_dates.json`, unscheduled
+  2020 statements excluded), statement time 14:00 America/New_York (18:00 or 19:00 UTC); BTCUSDT 1h spot bars.
+* **Event window:** BTC log return over (T−24h, T], T = statement time. **Control windows:** the same 24-hour window ending at
+  the same UTC hour on every other day of the partition, excluding days within ±2 days of any statement (scheduled or not).
+* **Primary:** mean(event) − mean(control) > 0, Welch t. **Gates:** discovery (statements 2017-09..2022-12, 41 events)
+  t ≥ 2.0 → validation (2023–24, 16) t ≥ 1.65 → holdout (2025-01..2026-10, 15) single run.
+* **Secondary:** post-statement window (T, T+24h]; ETHUSDT; equal-weight top-50 (xs_panel universe) pre-window; share of
+  positive events; sizing — a long-BTC-only-in-event-windows book, 5 bp per side.
