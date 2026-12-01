@@ -70,6 +70,8 @@ def run(partition="discovery"):
         res[f"cross_{s}"] = coef(D[D.asset == s], "z1", "cross")
     res["by_year"] = {str(y): coef(g, "z1", "cross") for y, g in D.groupby(D.index.year)}
     ev = D.loc[D.cross, "z1"] - 10.0
+    fade = -D.loc[D.cross, "z4"] - 10.0
+    res["fade_4h"] = dict(gross_bp=round(float(-D.loc[D.cross, "z4"].mean()), 2), net_bp=round(float(fade.mean()), 2), net_t=round(float(nw_tstat(fade.values, 5)), 2))
     res["economics"] = dict(events=int(len(ev)), mean_signed_next_bp=round(float(D.loc[D.cross, "z1"].mean()), 2),
                             net_bp=round(float(ev.mean()), 2), net_t=round(float(nw_tstat(ev.values, 5)), 2))
     print(json.dumps(res, indent=1))

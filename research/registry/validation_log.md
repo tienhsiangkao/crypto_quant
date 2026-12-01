@@ -256,3 +256,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V40 | H063 ETH variance premium (ETHBVOL² − forward RV), validation 2023-07..2024-11 (514 days) | mean > 0 & t ≥ 1.65 | 0.058 (t 2.19), +6.0 vol pts, 66.5% positive; month-start Sharpe 1.03, worst −0.451 | **PASS** → P012 (holdout spent for the family) |
 | D-H064 | Alt-season persistence (top-50 EW alts vs BTC, 28d → next 28d), discovery 2019-07..2022-11 | slope > 0 & t ≥ 2.0 | +0.033 (t 0.34); only 2019 positive (t 3.7) | REJECTED at discovery |
 | D-H065 | Perp/spot volume ratio → next-month excess return, discovery 2020-07..2022-12 | slope < 0 & t ≤ −2.0 | −2.05% (t −1.12); −1.02% (t −0.37) with IVOL and age | REJECTED at discovery |
+| D-H066 | Round-number crossings continue (Osler stop-loss cascades), BTC/ETH 1h, discovery 2018–22 | coef > 0 & t ≥ 2.0 | **−5.64 bp (t −3.44)**, every year negative | REJECTED (opposite sign) |
+| V41 | H066b (post-hoc) round-number crossings reverse, validation 2023–24 | coef < 0 & t ≤ −1.65 | −1.67 bp (t −1.37); 2023 t −3.3, 2024 +0.9; fade net −7 bp | **NOT REPLICATED** |

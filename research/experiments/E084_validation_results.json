@@ -1,0 +1,57 @@
+{
+ "partition": "validation",
+ "hours": 35059,
+ "primary": {
+  "coef_bp": -1.67,
+  "t": -1.37,
+  "n_events": 4685
+ },
+ "reject_z1": {
+  "coef_bp": 2.16,
+  "t": 1.47,
+  "n_events": 2397
+ },
+ "cross_z4": {
+  "coef_bp": -1.51,
+  "t": -1.0,
+  "n_events": 4685
+ },
+ "major_z1": {
+  "coef_bp": 1.41,
+  "t": 0.46,
+  "n_events": 433
+ },
+ "cross_BTCUSDT": {
+  "coef_bp": -2.83,
+  "t": -2.06,
+  "n_events": 2925
+ },
+ "cross_ETHUSDT": {
+  "coef_bp": -0.13,
+  "t": -0.06,
+  "n_events": 1760
+ },
+ "by_year": {
+  "2023": {
+   "coef_bp": -7.09,
+   "t": -3.34,
+   "n_events": 1233
+  },
+  "2024": {
+   "coef_bp": 0.91,
+   "t": 0.62,
+   "n_events": 3452
+  }
+ },
+ "fade_4h": {
+  "gross_bp": 2.87,
+  "net_bp": -7.13,
+  "net_t": -3.86
+ },
+ "economics": {
+  "events": 4685,
+  "mean_signed_next_bp": -3.15,
+  "net_bp": -13.15,
+  "net_t": -11.68
+ }
+}

@@ -1497,3 +1497,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Design:** identical to H066 (E084, same code, same fixed effects). **Validation 2023–24 single run: CROSS coefficient < 0
   with NW t ≤ −1.65**; falsified if ≥ 0. Pass → holdout single run with the same criterion (round-number family unspent).
 * **Economics (reported, must be > 0 to call it viable):** fade each crossing for 4 hours on the perp: mean of −z4 minus 10 bp.
+* **H066b validation (E084, 35,059 hours, 4,685 crossings): NOT REPLICATED** (t > −1.65). CROSS −1.67 bp (NW t −1.37);
+  BTC −2.8 (t −2.06), ETH −0.1 (t −0.06); 4-hour −1.5 (t −1.0); 2023 −7.1 (t −3.34), 2024 +0.9 (t 0.62). REJECT hours +2.2
+  (t 1.47). Fade-for-4-hours trade: +2.9 bp gross, −7.1 bp net (t −3.86). Like other hourly regularities, real in 2018–23 and
+  gone in 2024; never larger than a taker round trip. Holdout not run.
