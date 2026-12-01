@@ -1,0 +1,70 @@
+{
+ "BTC": {
+  "days": 514,
+  "mean_F_pct": 10.5,
+  "slope_F": {
+   "coef": 0.099,
+   "t": 0.6,
+   "r2": 0.006
+  },
+  "slope_market_lev": {
+   "coef": 0.026,
+   "t": 0.15
+  },
+  "vrp_by_F_tercile": {
+   "low": 0.0896,
+   "mid": 0.042,
+   "high": 0.1203
+  },
+  "month_rule": {
+   "n": 17,
+   "months_on": 7,
+   "always": {
+    "mean": 0.0688,
+    "sharpe": 1.92,
+    "worst": -0.216
+   },
+   "filtered": {
+    "mean": 0.0138,
+    "sharpe": 0.55,
+    "worst": -0.216
+   }
+  }
+ },
+ "ETH": {
+  "days": 514,
+  "mean_F_pct": 11.5,
+  "slope_F": {
+   "coef": 0.01,
+   "t": 0.06,
+   "r2": 0.0
+  },
+  "slope_market_lev": {
+   "coef": -0.041,
+   "t": -0.28
+  },
+  "vrp_by_F_tercile": {
+   "low": 0.0667,
+   "mid": 0.0155,
+   "high": 0.0986
+  },
+  "month_rule": {
+   "n": 17,
+   "months_on": 6,
+   "always": {
+    "mean": 0.0535,
+    "sharpe": 1.03,
+    "worst": -0.4509
+   },
+   "filtered": {
+    "mean": -0.0041,
+    "sharpe": -0.11,
+    "worst": -0.4509
+   }
+  }
+ },
+ "verdict_inputs": {
+  "both_negative": false,
+  "mean_t": 0.33
+ }
+}

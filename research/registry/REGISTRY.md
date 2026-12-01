@@ -1514,3 +1514,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** market leverage regime (E034 `regime()`, median funding of the original perps) instead of own funding;
   mean VRP_fwd by funding tercile; month-start rule "sell only when F is below its trailing 90-day median" vs always selling
   (mean, Sharpe, worst month).
+* **H067 validation (E085, 514 days each): FALSIFIED** (both slopes ≥ 0). BTC slope on own 7-day funding +0.099 (NW t 0.60),
+  ETH +0.010 (t 0.06); on market leverage +0.026 (t 0.15) / −0.041 (t −0.28). VRP_fwd by funding tercile, low / mid / high:
+  BTC 0.090 / 0.042 / 0.120, ETH 0.067 / 0.016 / 0.099 — highest, not lowest, after high funding. The month-start rule
+  "sell only when funding is below its 90-day median" lowers BTC's Sharpe from 1.92 to 0.55 and ETH's from 1.03 to −0.11
+  with the same worst month. No conditioning rule is added; P011/P012 stay unconditional.
