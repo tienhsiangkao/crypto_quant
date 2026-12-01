@@ -1269,3 +1269,38 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t 1.94, secondary); decile spread +0.24 bp/hour (t 0.36); 2023 +0.67, 2024 +0.18 bp. (The "2025" key is the last 2024 hour,
   whose close is stamped 2025-01-01 00:00; processed data only.) Like most hourly regularities, real in 2019–22 and faded since.
   Holdout not run.
+
+## H058 — Order-book depth imbalance predicts next-hour perp returns (registered 2026-12-01, before downloading any depth data beyond one sample day)
+
+* **Mechanism:** resting limit orders near the mid reveal latent demand; when bid depth within 1% exceeds ask depth, buyers'
+  patience and sellers' scarcity push the price up over the next hour (Cao, Hansch & Wang 2009; Cont, Kukanov & Stoikov 2014
+  for order-flow imbalance). Competing view: depth is cheap to post and cancel (spoofing), so it carries no information.
+* **Data (new type):** Binance USDⓈ-M `bookDepth` daily files (snapshots about every 30 s of cumulative notional within
+  ±1..5% of mid), BTCUSDT and ETHUSDT perps. Coverage starts 2023-01-01, so **no discovery period exists** (as H046/H054):
+  the first test is a registered validation run on 2023-01-01..2024-12-31. One sample file (BTCUSDT 2023-01-01) was opened to
+  read the format; nothing was computed.
+* **Design (E076):** hour h = [h, h+1h). I1_h = mean over snapshots with timestamp in [h+50 min, h+60 min) of
+  (B1 − A1)/(B1 + A1), B1/A1 = notional at −1% / +1%. z_h = (I1_h − mean)/std of I1 over the previous 720 hours (≥ 500).
+  Target: perp log return from the close of hour h to the close of hour h+1 (um 1h klines). **Primary:** per symbol OLS slope of
+  the return on z, Newey–West t (24 lags). **Validation pass:** both slopes > 0 and mean of the two t ≥ 2.0; falsified if both
+  slopes ≤ 0. Pass → **holdout** (2025-01..2026-10) single run with the same criterion.
+* **Economics (A2, simple returns):** per symbol, position sign(z_h) when |z_h| > 1, else flat; held over hour h+1; 5 bp per side
+  on |Δposition|. ECONOMICALLY VIABLE only if mean net per hour > 0 with t ≥ 2.0 (validation) — reported separately.
+* **Secondary:** 4-hour and 24-hour horizons; ±5% imbalance; raw (unstandardized) I1; slope controlling for the hour-h return;
+  by year.
+
+## H059 — Capacity of the new-listing perp short (P007) from real order-book depth (registered 2026-12-01, design study, before downloading depth data)
+
+* **Question:** P007's historical per-event edge (validation mean +2.7%, median +27%; holdout mean +11.6%) assumes 15 bp per
+  side. How large can a position be before market impact eats it? Implementation study on **validation data only** (no holdout
+  depth is read); it sets a sizing cap, not a pass/fail on the edge.
+* **Events:** E044 validation events with a perp (n 61): entry 00:00 UTC on d0+2 (sell the perp → bid depth), exit 00:00 UTC on
+  d0+62 (buy → ask depth). Depth = median over snapshots in the first hour of the entry / exit day of the cumulative notional at
+  ±1..5% (`bookDepth` of the perp symbol from the spot→perp map).
+* **Impact model (E077):** cumulative depth curve D(x), x = 0..5%, D(0) = 0, linear between published points; a market order of
+  notional Q sweeps to x* with D(x*) = Q; average slippage = x* − (1/Q)∫₀^{x*} D(x)dx. Q > D(5%) = infeasible. Static book, single
+  sweep (conservative: ignores refill and order splitting).
+* **Outputs:** for Q ∈ {$10k, 25k, 50k, 100k, 250k, 500k, 1M}: share of events feasible on both sides, mean / median round-trip
+  slippage, mean / median net per event after slippage (E044 `short_net` minus slippage), mean dollar P&L per event.
+* **Frozen definition:** practical per-event capacity = the largest Q in the grid with ≥ 90% of events feasible and mean
+  round-trip slippage ≤ 100 bp. Reported in PROSPECTIVE P007 as a sizing note; P007's scoring rule is unchanged.
