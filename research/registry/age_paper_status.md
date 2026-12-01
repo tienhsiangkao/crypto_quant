@@ -2,6 +2,6 @@
 
 Months scored: **0 / 18**. 
 
-* 2026-12: open; long 40 oldest, short 40 youngest
+* 2026-12: open; long 40, short 40
 
-Ledger: `research/registry/age_paper_ledger.csv`. Rules: PROSPECTIVE.md P008.
+Ledger: `research/registry/age_paper_ledger.csv`. Rules: PROSPECTIVE.md P008 / P009.

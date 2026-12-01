@@ -171,6 +171,8 @@ stablecoin and counterparty risks not modeled.
   long-oldest / short-youngest quintile book on the first of each month, marks it at the next month start;
   ledger `research/registry/age_paper_ledger.csv`, status `research/registry/age_paper_status.md`. Not beta-hedged
   (young coins have higher beta, so single months swing ±10–15%).
+* **P010 IVOL book (2026-12-01):** same script (`char="ivol"`): long lowest / short highest 30-day IVOL quintile;
+  ledger `research/registry/ivol_paper_ledger.csv`, status `ivol_paper_status.md`.
 * **P009 liquid coin-age book (2026-12-01):** same script, top-50 universe (≈ 10 per leg); ledger
   `research/registry/age_paper_top50_ledger.csv`, status `age_paper_top50_status.md`.
 * **P007 new-listing ledger (2026-12-01):** the daily task also runs `scripts/listing_paper.py` (live runs only):
