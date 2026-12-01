@@ -1483,3 +1483,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   10 bp round trip (5 bp per side), reported with t; must be > 0.
 * **Secondary:** REJECT hours (the hour's high/low touched a round level but the close stayed on the starting side): z_h
   coefficient (Osler predicts reversal, < 0); 4-hour horizon; $10,000 (BTC) / $1,000 (ETH) "major" levels; by year.
+* **H066 discovery (E084, 86,985 hours, 8,155 crossings): REJECTED at discovery — opposite sign.** CROSS coefficient
+  **−5.64 bp (NW t −3.44)**: moves that cross a round level *reverse* more than equal-size moves that do not. BTC −5.4 (t −2.95),
+  ETH −6.0 (t −2.29); 4-hour −8.1 bp (t −3.79); major levels −5.6 (t −1.49); every year negative (2018 −9.5, 2019 −2.4,
+  2020 −14.5, 2021 −5.8, 2022 −2.1). REJECT hours (touched but not crossed) +4.1 bp (t 1.97) — continuation, also opposite to
+  Osler. Continuation trade: −3.5 bp gross, −13.5 net per event. Crossing hours are large moves (|r| 138 bp vs 58 bp average).
+
+## H066b — Round-number crossings reverse (registered 2026-12-01, POST-HOC from H066 discovery)
+
+* **Disclosure:** sign chosen after H066's discovery result (−5.64 bp, t −3.44). Candidate mechanism: resting limit orders
+  (take-profit sells above / bargain bids below) cluster at round levels; a crossing move consumes them and overshoots, and the
+  liquidity just beyond the level is thinner, so the move retraces; equivalently, crossings attract late momentum traders.
+* **Design:** identical to H066 (E084, same code, same fixed effects). **Validation 2023–24 single run: CROSS coefficient < 0
+  with NW t ≤ −1.65**; falsified if ≥ 0. Pass → holdout single run with the same criterion (round-number family unspent).
+* **Economics (reported, must be > 0 to call it viable):** fade each crossing for 4 hours on the perp: mean of −z4 minus 10 bp.

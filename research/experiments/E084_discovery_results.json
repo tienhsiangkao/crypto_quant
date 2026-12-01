@@ -1,0 +1,67 @@
+{
+ "partition": "discovery",
+ "hours": 86985,
+ "primary": {
+  "coef_bp": -5.64,
+  "t": -3.44,
+  "n_events": 8155
+ },
+ "reject_z1": {
+  "coef_bp": 4.09,
+  "t": 1.97,
+  "n_events": 4306
+ },
+ "cross_z4": {
+  "coef_bp": -8.09,
+  "t": -3.79,
+  "n_events": 8155
+ },
+ "major_z1": {
+  "coef_bp": -5.62,
+  "t": -1.49,
+  "n_events": 867
+ },
+ "cross_BTCUSDT": {
+  "coef_bp": -5.36,
+  "t": -2.95,
+  "n_events": 4651
+ },
+ "cross_ETHUSDT": {
+  "coef_bp": -5.97,
+  "t": -2.29,
+  "n_events": 3504
+ },
+ "by_year": {
+  "2018": {
+   "coef_bp": -9.54,
+   "t": -1.4,
+   "n_events": 833
+  },
+  "2019": {
+   "coef_bp": -2.4,
+   "t": -0.44,
+   "n_events": 373
+  },
+  "2020": {
+   "coef_bp": -14.45,
+   "t": -2.07,
+   "n_events": 475
+  },
+  "2021": {
+   "coef_bp": -5.77,
+   "t": -2.51,
+   "n_events": 4314
+  },
+  "2022": {
+   "coef_bp": -2.05,
+   "t": -0.87,
+   "n_events": 2160
+  }
+ },
+ "economics": {
+  "events": 8155,
+  "mean_signed_next_bp": -3.49,
+  "net_bp": -13.49,
+  "net_t": -9.05
+ }
+}
