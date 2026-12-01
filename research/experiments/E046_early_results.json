@@ -1,0 +1,12 @@
+{
+ "partition": "early",
+ "primary": {
+  "n": 2
+ },
+ "simple_excess": {
+  "n": 2
+ },
+ "short_net": {
+  "n": 2
+ }
+}
