@@ -1570,3 +1570,27 @@ Power note recorded now: 24 validation months give low power; criteria below are
   event.** Log-return edge after 30 bp fees and slippage: mean +2.16% / median +2.71% at $100k (before: +2.70% / +3.11%;
   descriptive — P006's simple-return history is +0.7–1.5% mean). Unlock coins are deeper than new listings; at the edge's
   smaller size the binding level is ≈ $100–250k per event.
+
+## H071 — USDT premium over USDC signals offshore buying pressure (registered 2026-12-01, before downloading stablecoin-pair data)
+
+* **Mechanism:** offshore traders fund crypto purchases with USDT; when their demand for USDT rises, USDT trades at a premium
+  to USDC on Binance (USDCUSDT below 1), and the buying that follows lifts BTC over the next days (analogous to OTC USDT premia
+  as a capital-inflow gauge).
+* **Data (new):** Binance spot USDCUSDT 1h klines (from 2018-12), stored with provenance. Prices below 1 = USDT premium.
+* **Design (E089):** P(d) = mean of hourly closes of USDCUSDT over UTC day d−1 (strictly before 00:00 UTC d). Premium
+  m(d) = −log P(d). z(d) = (m(d) − mean)/std of m over the previous 30 days (≥ 20), clipped at ±4. Target: BTCUSDT log return
+  00:00 UTC d → d+7. **Primary:** daily OLS of the target on z, Newey–West t (7 lags). **Gates:** discovery 2019-01..2022-12
+  slope > 0 and t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout 2025-01..2026-10 single run (family new).
+* **Secondary:** raw m instead of z; 1-day target; the top-50 EW basket; excluding 2023-03-10..2023-03-20 (USDC depeg); by year.
+
+## H072 — Session drift: BTC earns its return outside US trading hours (registered 2026-12-01, before computation)
+
+* **Mechanism:** as the equity "overnight" anomaly (Lou, Polk & Skouras 2019): institutions and US arbitrageurs trade during US
+  hours and lean against retail-driven moves made in other sessions, so returns accrue outside US hours and US hours carry
+  negative drift relative to them.
+* **Design (E090):** BTCUSDT spot 1h log returns; US session = bars opening 14:00–20:00 UTC (7 hours) on weekdays; OTHER = all
+  other hours (weekends entirely OTHER). Daily D(d) = mean hourly return in OTHER − mean hourly return in US (weekdays only).
+  **Primary:** mean D > 0, Newey–West t (5 lags). **Gates:** discovery 2018-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 →
+  holdout single run. Secondary: ETH; post-ETF (2024-01-11 onward) split within validation; by year.
+* **Economics:** long BTC only outside US hours on weekdays (flat 14:00–21:00 UTC), 5 bp per side, two trades per weekday,
+  vs buy-and-hold: annual return and Sharpe.
