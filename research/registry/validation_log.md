@@ -274,3 +274,6 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V44 | H078 pump reversal, validation 2023–24 (1,000 events) | mean < 0 & t ≤ −1.65 | −8.23% (t −9.90); both years ≈ −8.2% | **PASS** |
 | V45 | H078-S BTC-hedged perp short after pumps (perp prices + funding), validation 2023–24 (338 trades) | mean > 0 & monthly NW t ≥ 2.0 | +2.38%/trade, monthly t 1.89; funding −1.05%/trade; worst −146% | **FAIL** (design gate) → no holdout; prospective P013 |
 | HO16 | H078 pump reversal, holdout 2025-01..2026-10 (1,263 events) | mean < 0 & t ≤ −1.65 | **−11.39% (t −10.93)**; 2025 −10.1%, 2026 −12.5% | **PASS → REPLICATED** |
+| D-H079 | Hourly crash (r < −15%, volume > 10×) → rebound h+2..h+73, discovery 2018–22 (435 events) | mean > 0 & t ≥ 2.0 | −10.07% (t −2.42): continuation | REJECTED (wrong sign) |
+| D-H080 | Perp-over-spot basis deviation → spot bar h+2 (skip one), discovery 2020–22 | slope > 0 & t ≥ 2.0 | −0.35 bp (t −1.10); unskipped +9.8 bp (t 25.8) | REJECTED |
+| D-H081 | Pump events → CAR days 4–30, discovery 2018–22 (1,194 first-in-30d) | mean < 0 & t ≤ −2.0 | −0.27% (t −0.25); median −3.9% | REJECTED |

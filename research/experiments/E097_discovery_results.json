@@ -1,0 +1,114 @@
+{
+ "partition": "discovery",
+ "events": 435,
+ "excluded_below_minus63pct": 0,
+ "symbols": 214,
+ "event_hour_ret_median_pct": -16.8,
+ "vol_mult_median": 73.2,
+ "h1_bar": {
+  "events": 435,
+  "days": 235,
+  "mean_pct": -0.68,
+  "median_pct": -0.18,
+  "share_neg": 0.513,
+  "t_daily": -1.32
+ },
+ "primary_car72": {
+  "events": 435,
+  "days": 235,
+  "mean_pct": -10.07,
+  "median_pct": -6.5,
+  "share_neg": 0.674,
+  "t_daily": -2.42
+ },
+ "car24": {
+  "events": 435,
+  "days": 235,
+  "mean_pct": -3.55,
+  "median_pct": -3.3,
+  "share_neg": 0.628,
+  "t_daily": -2.66
+ },
+ "no_perp": {
+  "events": 327,
+  "days": 200,
+  "mean_pct": -7.28,
+  "median_pct": -7.59,
+  "share_neg": 0.679,
+  "t_daily": -5.4
+ },
+ "with_perp": {
+  "events": 108,
+  "days": 65,
+  "mean_pct": -18.53,
+  "median_pct": -4.63,
+  "share_neg": 0.657,
+  "t_daily": -1.57
+ },
+ "btc_fell_3pct": {
+  "events": 102,
+  "days": 24,
+  "mean_pct": -14.79,
+  "median_pct": -1.01,
+  "share_neg": 0.559,
+  "t_daily": -1.15
+ },
+ "idiosyncratic": {
+  "events": 333,
+  "days": 218,
+  "mean_pct": -8.63,
+  "median_pct": -8.83,
+  "share_neg": 0.709,
+  "t_daily": -5.87
+ },
+ "descriptive_simple_ab72": {
+  "events": 435,
+  "days": 235,
+  "mean_pct": -4.53,
+  "median_pct": -6.1,
+  "share_neg": 0.669,
+  "t_daily": -3.72
+ },
+ "by_year_car72": {
+  "2018": {
+   "events": 2,
+   "days": 2,
+   "mean_pct": -4.59,
+   "median_pct": -4.59,
+   "share_neg": 1.0,
+   "t_daily": NaN
+  },
+  "2019": {
+   "events": 19,
+   "days": 12,
+   "mean_pct": -4.72,
+   "median_pct": -4.88,
+   "share_neg": 0.737,
+   "t_daily": -2.36
+  },
+  "2020": {
+   "events": 58,
+   "days": 26,
+   "mean_pct": -2.0,
+   "median_pct": 1.14,
+   "share_neg": 0.431,
+   "t_daily": -1.82
+  },
+  "2021": {
+   "events": 169,
+   "days": 91,
+   "mean_pct": -5.2,
+   "median_pct": -6.38,
+   "share_neg": 0.692,
+   "t_daily": -2.81
+  },
+  "2022": {
+   "events": 187,
+   "days": 104,
+   "mean_pct": -17.59,
+   "median_pct": -9.68,
+   "share_neg": 0.722,
+   "t_daily": -1.79
+  }
+ }
+}

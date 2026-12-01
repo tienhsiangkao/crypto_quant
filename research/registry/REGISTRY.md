@@ -1804,3 +1804,25 @@ Power note recorded now: 24 validation months give low power; criteria below are
   window crosses the partition end are dropped. **Primary:** mean CAR30 < 0; t from daily means of event CARs grouped by event day,
   NW (30 lags, windows overlap). **Gates:** discovery 2018–22 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single run.
 * **Secondary:** all events; with/without perp; simple-return abnormal return (A2, descriptive); by year.
+
+## H079–H081 discovery results (2026-12-02)
+
+* **H079 discovery (E097, 435 events in 214 coins 2018–22; event hour median −16.8% on 73× volume; none below −63%): REJECTED
+  (wrong sign).** CAR h+2..h+73 mean −10.07%, median −6.50%, 67.4% negative, t −2.42: crashes *continue*. h+1 bar −0.68% (t −1.32);
+  h+2..h+25 −3.55% (t −2.66). No perp −7.28% (t −5.40); with perp −18.53% (median −4.63%, t −1.57). BTC also fell > 3% in the
+  hour: −14.8% (t −1.15, 24 days); idiosyncratic crashes −8.63% (t −5.87). Simple abnormal (descriptive) −4.53% (t −3.72). By year
+  all negative.
+* **H080 discovery (E098, 157 perp-listed coins, 25,070 hours 2020–22, median 112 coins/hour; basis deviation s.d. 72.5 bp):
+  REJECTED.** Skip-one-bar spot slope −0.35 bp (NW t −1.10); by year −2.48 (t −3.53), +0.24, +0.90 (t 2.55). Unskipped next-bar
+  spot +9.76 bp (t 25.8) and decile spread +12.0 bp/hour (below a 20 bp round trip): spot closes the gap within the hour (part of
+  it bid-ask bounce). Perp at h+2 −2.05 bp (t −6.54). Decile spread at h+2 −0.12 bp (t −0.27).
+* **H081 discovery (E099, 1,194 first-in-30-day pump events 2018–22): REJECTED.** CAR days 4–30 mean −0.27%, median −3.93%, 55.9%
+  negative, NW(30) t −0.25; all events −0.28% (t −0.64); with perp +5.37% (t 1.65); without −1.73% (t −0.56); simple abnormal
+  +8.8% (right tail). The pump giveback is a three-day effect.
+
+## H079b — Hourly crash events in small coins continue over the next three days (registered 2026-12-02, post-hoc from H079 discovery; validation untouched)
+
+* **Motivation:** H079's discovery sign was the opposite of its prediction (−10.07%, t −2.42; idiosyncratic −8.63%, t −5.87).
+  A plausible mechanism: one-hour crashes on volume are often news (exchange delisting notices, hacks, unlock dumps) that is
+  priced in steps. Post-hoc, so one validation test, then a single holdout run if it passes.
+* **Test:** E097 unchanged, validation 2023–24. **Pass:** primary mean CAR h+2..h+73 < 0 with daily-mean NW t ≤ −1.65.

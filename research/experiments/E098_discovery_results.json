@@ -1,0 +1,49 @@
+{
+ "partition": "discovery",
+ "coins": 157,
+ "median_coins_per_hour": 112,
+ "basis_dev_sd_bp": 72.5,
+ "primary_skip1_spot": {
+  "hours": 25070,
+  "mean_bp": -0.352,
+  "t": -1.1
+ },
+ "unskipped_spot_h1": {
+  "hours": 25083,
+  "mean_bp": 9.761,
+  "t": 25.82
+ },
+ "perp_h2": {
+  "hours": 25096,
+  "mean_bp": -2.045,
+  "t": -6.54
+ },
+ "by_year_primary": {
+  "2020": {
+   "hours": 7578,
+   "mean_bp": -2.48,
+   "t": -3.53
+  },
+  "2021": {
+   "hours": 8735,
+   "mean_bp": 0.24,
+   "t": 0.41
+  },
+  "2022": {
+   "hours": 8757,
+   "mean_bp": 0.898,
+   "t": 2.55
+  }
+ },
+ "decile_spread_spot_h2": {
+  "hours": 25070,
+  "mean_bp": -0.119,
+  "t": -0.27,
+  "break_even_vs_20bp_round_trip": false
+ },
+ "decile_spread_spot_h1": {
+  "hours": 25083,
+  "mean_bp": 12.017,
+  "t": 24.49
+ }
+}
