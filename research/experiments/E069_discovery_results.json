@@ -19,8 +19,8 @@
     "median_pct": 5.1
    },
    "fm_simple": {
-    "mean_pct": 64.77,
-    "t": 1.14
+    "mean_pct": 4.66,
+    "t": 1.68
    },
    "short_leg_mean_simple_pct": 5.5,
    "long_leg_mean_simple_pct": 6.39
@@ -41,8 +41,8 @@
     "median_pct": 4.62
    },
    "fm_simple": {
-    "mean_pct": 2.0,
-    "t": 0.82
+    "mean_pct": 1.04,
+    "t": 0.39
    },
    "short_leg_mean_simple_pct": 7.29,
    "long_leg_mean_simple_pct": 6.3
@@ -63,8 +63,8 @@
     "median_pct": 6.61
    },
    "fm_simple": {
-    "mean_pct": 48.52,
-    "t": 1.15
+    "mean_pct": 3.67,
+    "t": 1.43
    },
    "short_leg_mean_simple_pct": 5.98,
    "long_leg_mean_simple_pct": 8.16

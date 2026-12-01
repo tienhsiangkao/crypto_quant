@@ -1148,3 +1148,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t ≥ 2.0 → validation 2023–24 t ≥ 1.65. Holdouts of both factor families are spent → prospective only.
 * **Secondary:** inverse-vol long-short (weights ∝ 1 / 30-day daily-return std within each leg, each leg sums to 1, net
   of turnover); bottom-quintile minus universe (where the effect sits); same for the top-50 universe.
+* **A2 data fix (2026-12-01, found by E070's universe mean of +32%/month):** the raw ratio P[month end]/P[month start]
+  spans token redenominations — COCOS 2021-01 (×1,710) and SUN 2021-06 (−99.9%) — which the daily return panel already
+  skips. E069's simple return is changed to compound the panel's daily returns (expm1 of the summed log returns over the
+  month); only these 2 of 6,158 discovery coin-months change by more than 1%. E069 and E070 are rerun with the fix; the
+  first E069 numbers stay in git history (commit 198c331) and the F034 figures are replaced by the corrected run.
+* **A2 rerun with the fix:** quintile books unchanged (neither coin-month sat in a traded quintile); simple-return FM slopes
+  (top-200, disc. / val.): age +4.66% (t 1.68) / +1.70% (t 0.48); low IVOL +1.04% (t 0.39) / +5.46% (t 1.75); composite
+  +3.67% (t 1.43) / +4.18% (t 1.14).
+* **H052 discovery (E070, 42 months): REJECTED at discovery.** Long-only composite tilt vs the EW universe +1.07%/month net
+  (t 0.88, SR 0.35, median +2.98%); validation (descriptive) +1.92% (t 0.92, SR 0.64). Inverse-vol long-short +2.18% (t 0.96,
+  SR 0.41) / +1.84% (t 0.50). Bottom quintile − universe −1.00% / −0.53%. Top-50: tilt +1.54% / +0.82%; inverse-vol −1.72% /
+  +1.15%. Neither design turns the log-return regularity into a statistically reliable simple-return edge in 2019–24.

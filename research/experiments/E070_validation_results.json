@@ -1,0 +1,57 @@
+{
+ "partition": "validation",
+ "top200": {
+  "long_only_tilt_net": {
+   "mean_pct": 1.92,
+   "t": 0.92,
+   "sharpe": 0.64,
+   "worst_pct": -12.6,
+   "median_pct": 1.05,
+   "months": 24
+  },
+  "short_leg_minus_universe": {
+   "mean_pct": -0.53,
+   "t": -0.36,
+   "sharpe": -0.22,
+   "worst_pct": -20.1,
+   "median_pct": -0.73,
+   "months": 24
+  },
+  "invvol_long_short_net": {
+   "mean_pct": 1.84,
+   "t": 0.5,
+   "sharpe": 0.34,
+   "worst_pct": -38.5,
+   "median_pct": 2.45,
+   "months": 24
+  },
+  "universe_ew_mean_pct": 5.44
+ },
+ "top50": {
+  "long_only_tilt_net": {
+   "mean_pct": 0.82,
+   "t": 0.32,
+   "sharpe": 0.22,
+   "worst_pct": -40.2,
+   "median_pct": 3.3,
+   "months": 24
+  },
+  "short_leg_minus_universe": {
+   "mean_pct": -2.25,
+   "t": -0.91,
+   "sharpe": -0.65,
+   "worst_pct": -21.8,
+   "median_pct": -3.58,
+   "months": 24
+  },
+  "invvol_long_short_net": {
+   "mean_pct": 1.15,
+   "t": 0.22,
+   "sharpe": 0.15,
+   "worst_pct": -107.8,
+   "median_pct": 8.71,
+   "months": 24
+  },
+  "universe_ew_mean_pct": 5.44
+ }
+}

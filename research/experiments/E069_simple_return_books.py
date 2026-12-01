@@ -41,7 +41,9 @@ def rows_for(X, lo, hi):
             if ok.sum() < 20 or first[t] is None or seg[t].notna().mean() < 0.8 or not np.isfinite(P.at[d, t]):
                 continue
             b = np.polyfit(m[ok], y[ok], 1)
-            simple = float(P[t].loc[:nxt].dropna().iloc[-1] / P.at[d, t] - 1)
+            # compound the panel's daily returns (skips listing gaps and token redenominations, e.g. COCOS 2021-01, SUN 2021-06,
+            # which a raw P[end]/P[start] ratio turns into x1,710 / -99.9%); fix logged in REGISTRY A2 before any rerun
+            simple = float(np.expm1(R[t].loc[(R.index > d) & (R.index <= nxt)].sum()))
             rows.append(dict(month=d, ticker=t, ret=float(seg[t].sum()), simple=simple,
                              ivol=float((y[ok] - np.polyval(b, m[ok])).std()), logage=float(np.log(max((d - first[t]).days, 1)))))
     D = pd.DataFrame(rows)

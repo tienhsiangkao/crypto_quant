@@ -237,3 +237,5 @@ Holdout status: spent for the IVOL/MAX family.
 | V34 | H051 IVOL slope non-shortable − shortable, validation 2023–24 | diff < 0 & t ≤ −1.65 | +1.02% (t 0.27); shortable IVOL −4.44% (t −3.99) | NOT CONFIRMED |
 | A2 | Age / IVOL / composite quintile books in simple returns, top-200 (disc. / val.) | descriptive | age +0.77% (SR 0.15) / +1.13% (SR 0.26); IVOL −1.39% (SR −0.25) / +3.50% (SR 0.80); composite +1.90% (SR 0.35) / +2.28% (SR 0.46) | Economic claims of F031–F033 withdrawn (F034) |
 No holdout file was read for any of these.
+| D-H052 | Long-only composite tilt vs EW universe, simple, net, discovery | mean > 0 & t ≥ 2.0 | +1.07%/month (t 0.88); inverse-vol L/S +2.18% (t 0.96) | REJECTED at discovery |
+(A2 rerun after the redenomination fix: books unchanged; see REGISTRY A2.)

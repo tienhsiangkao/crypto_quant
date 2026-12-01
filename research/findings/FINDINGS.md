@@ -493,3 +493,7 @@ tested next on the long tail (H008).
   to the others'. **Downgrade:** F031/F033 stay REPLICATED as statistical regularities in log returns; they are **not**
   established as economically viable long-short books. The holdout simple-return economics were not re-read; the paper
   books P008–P010 (simple returns) are the honest forward test.
+* Tail-robust variants do not rescue it (H052, E070): a long-only tilt into the composite's top quintile beats the
+  equal-weight universe by +1.1%/month (t 0.9) in 2019–22 and +1.9% (t 0.9) in 2023–24; inverse-volatility weighting of
+  the long-short book gives +2.2% (t 1.0) / +1.8% (t 0.5). Point estimates are positive everywhere, but nothing reaches
+  conventional significance in money terms over 2019–24.
