@@ -1,0 +1,80 @@
+{
+ "partition": "discovery",
+ "BTCUSDT": {
+  "weekdays": 1303,
+  "diff_bp_per_hour": 0.72,
+  "t": 0.64,
+  "us_bp_per_hour": -0.515,
+  "other_weekday_bp_per_hour": 0.215,
+  "weekend_bp_per_hour": 0.113,
+  "by_year": {
+   "2018": {
+    "diff": 0.791,
+    "t": 0.28
+   },
+   "2019": {
+    "diff": -0.702,
+    "t": -0.32
+   },
+   "2020": {
+    "diff": -1.981,
+    "t": -1.11
+   },
+   "2021": {
+    "diff": 4.782,
+    "t": 1.82
+   },
+   "2022": {
+    "diff": 0.719,
+    "t": 0.26
+   }
+  },
+  "strategy": {
+   "ann_pct": 8.0,
+   "sharpe": 0.12,
+   "buyhold_ann_pct": 31.4,
+   "buyhold_sharpe": 0.42
+  }
+ },
+ "ETHUSDT": {
+  "weekdays": 1303,
+  "diff_bp_per_hour": 0.994,
+  "t": 0.74,
+  "us_bp_per_hour": -0.986,
+  "other_weekday_bp_per_hour": -0.052,
+  "weekend_bp_per_hour": 1.166,
+  "by_year": {
+   "2018": {
+    "diff": 4.208,
+    "t": 1.21
+   },
+   "2019": {
+    "diff": 2.156,
+    "t": 0.84
+   },
+   "2020": {
+    "diff": -3.258,
+    "t": -1.43
+   },
+   "2021": {
+    "diff": 2.979,
+    "t": 0.96
+   },
+   "2022": {
+    "diff": -1.082,
+    "t": -0.33
+   }
+  },
+  "strategy": {
+   "ann_pct": 38.6,
+   "sharpe": 0.45,
+   "buyhold_ann_pct": 57.2,
+   "buyhold_sharpe": 0.59
+  }
+ },
+ "primary": {
+  "weekdays": 1303,
+  "diff_bp_per_hour": 0.72,
+  "t": 0.64
+ }
+}

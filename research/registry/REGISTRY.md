@@ -1582,6 +1582,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   00:00 UTC d → d+7. **Primary:** daily OLS of the target on z, Newey–West t (7 lags). **Gates:** discovery 2019-01..2022-12
   slope > 0 and t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout 2025-01..2026-10 single run (family new).
 * **Secondary:** raw m instead of z; 1-day target; the top-50 EW basket; excluding 2023-03-10..2023-03-20 (USDC depeg); by year.
+* **H071 discovery (E089, 1,362 days 2019–22; USDT premium mean −1.1 bp, s.d. 30 bp): REJECTED at discovery.** Slope +37.6 bp
+  of 7-day BTC return per 1-s.d. of z (NW t 0.97); 1-day t 0.98; top-50 basket t 1.11; raw premium level t −2.05 (opposite
+  sign); by year 2019 +0.82, 2020 −0.83, 2021 +1.03, 2022 +1.39 (t). Data: Binance USDCUSDT archive has no files for 5 months
+  (USDC pairs were suspended in 2022-09..2023-01). Validation not run.
 
 ## H072 — Session drift: BTC earns its return outside US trading hours (registered 2026-12-01, before computation)
 
@@ -1594,3 +1598,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   holdout single run. Secondary: ETH; post-ETF (2024-01-11 onward) split within validation; by year.
 * **Economics:** long BTC only outside US hours on weekdays (flat 14:00–21:00 UTC), 5 bp per side, two trades per weekday,
   vs buy-and-hold: annual return and Sharpe.
+* **H072 discovery (E090, 1,303 weekdays 2018–22): REJECTED at discovery.** OTHER minus US hours +0.72 bp/hour (NW t 0.64);
+  US hours −0.52, other weekday hours +0.22, weekends +0.11 bp/hour; by year t +0.28, −0.32, −1.11, +1.82, +0.26. ETH +0.99
+  (t 0.74). Strategy flat during US hours: BTC +8.0%/yr (Sharpe 0.12) vs buy-and-hold +31.4% (0.42). Validation not run.

@@ -262,3 +262,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H068 | Same-calendar-month seasonality (top-200), discovery 2019-07..2022-12 | slope > 0 & t ≥ 2.0 | −0.78% (t −0.47); lag-12 −1.72% (t −1.07) | REJECTED at discovery |
 | D-H069 | Entry funding → listing-short outcome (P007 design), 82 events 2020–24 pooled | slope > 0, ρ > 0, t ≥ 2.0 | +0.037 (t 0.60), ρ 0.14; worst event had positive funding | NOT SUPPORTED |
 | D-H070 | Unlock-short capacity from bookDepth (160 validation events) | design: largest Q with ≥ 90% feasible and slippage ≤ 50 bp | bid depth 1% median $698k; $100k → 25 bp; $250k → 57 bp | capacity **$100k/event** |
+| D-H071 | USDT premium over USDC (USDCUSDT z-score) → next-7-day BTC, discovery 2019–22 | slope > 0 & t ≥ 2.0 | +37.6 bp/s.d. (t 0.97); raw level t −2.05 | REJECTED at discovery |
+| D-H072 | BTC return outside minus inside US hours, discovery 2018–22 | diff > 0 & t ≥ 2.0 | +0.72 bp/hour (t 0.64); ETH t 0.74 | REJECTED at discovery |

@@ -571,3 +571,9 @@ tested next on the long tail (H008).
 * **Addendum — unlock-short capacity (H070, 2026-12-01):** coins with large unlocks have deeper perp books than new listings
   (median $698k of bids within 1%); a $100k short costs ≈ 25 bp round trip in impact, $250k ≈ 57 bp. With a 2–3% edge before
   costs, ≈ $100k per event is the practical size (P006 sizing note).
+
+## F041 — Stablecoin-pair premia and trading sessions carry no BTC signal (H071, H072), 2026-12-01
+* The USDT premium over USDC on Binance (a gauge of offshore demand for USDT) does not predict BTC over the next week
+  (t 0.97, 2019–22); the raw level points the other way (t −2.05).
+* BTC does not earn its return outside US hours: the gap is +0.7 bp/hour (t 0.64) with no consistent sign by year; staying flat
+  during US hours cut the annual return from 31% to 8%.
