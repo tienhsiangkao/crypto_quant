@@ -432,3 +432,8 @@ tested next on the long tail (H008).
   perp book (short leg needs perps; young coins usually have them since 2023). Prospective P008.
 * Robustness (H041b): controlling for market beta strengthens the age effect (+6.7% t 4.4 in 2019–22; +4.6% t 2.2 in
   2023–24). In 2023–24 it paid only in down-market months (+9.0% vs −2.9%); in 2019–22 in both.
+* Shape (descriptive, monthly excess return by age; 2019–22 / 2023–24): 60–180 d −3.0% / −3.7%; 180–365 d −1.7% / −2.0%;
+  1–2 y +1.2% / −2.3%; 2–4 y +0.5% / −1.1%; > 4 y +4.3% / +0.5%. A gradient, not a post-listing cliff.
+* Tradability: perp coverage of the youngest quintile rose from 0% (2019) to 94% (2024). Tail: 4% of young-leg
+  coin-months more than doubled (max +1,009%, 2021); at 2.5% per name one such month costs ≈ 25% of the short leg —
+  painful but bounded by diversification, unlike single-listing shorts.
