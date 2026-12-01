@@ -1,0 +1,29 @@
+{
+ "partition": "discovery",
+ "months": 26,
+ "coins_per_month": 40.5,
+ "mean_overhang": 0.391,
+ "corr_overhang_age": -0.485,
+ "primary_overhang": {
+  "overhang": {
+   "mean_pct": -2.32,
+   "t": -0.69
+  }
+ },
+ "age_mapped": {
+  "logage": {
+   "mean_pct": 5.28,
+   "t": 1.5
+  }
+ },
+ "joint": {
+  "overhang": {
+   "mean_pct": 0.68,
+   "t": 0.28
+  },
+  "logage": {
+   "mean_pct": 5.67,
+   "t": 1.98
+  }
+ }
+}

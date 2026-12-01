@@ -947,3 +947,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Primary:** FM slope of the target on the demeaned rank of overhang < 0, NW t (3 lags). **Discovery**
   (2020-07..2022-12): gate t ≤ −2.0 → validation (2023–24) t ≤ −1.65; holdout single run if validation passes.
 * **Secondary:** joint FM with age (does overhang absorb age within mapped coins?); age slope within mapped coins.
+* **H042 discovery (E056, 26 months, ~41 mapped coins/month): GATE FAILED → not supported; no validation spent.**
+  Overhang slope −2.3%/month (t −0.69); mean overhang 39%; corr(overhang, log age) −0.49. Joint FM: overhang +0.7%
+  (t 0.28), age +5.7% (t 1.98); age alone within mapped coins +5.3% (t 1.50). Documented supply overhang does not
+  explain the age effect; the age mechanism is more likely attention/holder-composition than scheduled supply.
