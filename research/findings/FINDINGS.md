@@ -568,3 +568,6 @@ tested next on the long tail (H008).
 * **Crowded-short listings (H069):** negative funding when the listing short is entered does not mark worse outcomes
   (t 0.6 over 82 events); the largest squeeze came with positive funding. The listing short's tail is not forecastable from
   funding.
+* **Addendum — unlock-short capacity (H070, 2026-12-01):** coins with large unlocks have deeper perp books than new listings
+  (median $698k of bids within 1%); a $100k short costs ≈ 25 bp round trip in impact, $250k ≈ 57 bp. With a 2–3% edge before
+  costs, ≈ $100k per event is the practical size (P006 sizing note).

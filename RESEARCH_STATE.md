@@ -104,6 +104,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H067 | Leverage (funding) erodes the variance premium | — | BTC +0.099 (t 0.6), ETH +0.010 (t 0.06); premium highest after high funding | — | Falsified |
 | H068 | Calendar-month return seasonality (cross-section) | −0.78%/mo (t −0.47) | — | — | Rejected at discovery |
 | H069 | Entry funding predicts the listing short (P007 design) | pooled 2020–24: t 0.60, ρ 0.14 | — | spent | Not supported; no P007 variant |
+| H070 | Unlock-short capacity from bookDepth (design) | — | bid depth 1% median $698k; $100k → 25 bp, $250k → 57 bp | not read | Capacity $100k/event |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

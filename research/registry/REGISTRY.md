@@ -1564,3 +1564,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Frozen definition:** practical per-event capacity = largest Q in {$10k, 25k, 50k, 100k, 250k, 500k, 1M} with ≥ 90% of
   events feasible and mean round-trip slippage ≤ 50 bp (about a quarter of the mean edge). Edge after slippage reported as
   −CAR[−5,+5] − 30 bp fees − slippage (log-return edge, descriptive). Sizing note for P006; scoring unchanged.
+* **H070 result (E088, 160 of 165 validation events with depth):** median notional within 1% at entry **$698k** on the bid
+  (10th percentile $182k), $667k on the ask at exit. Round-trip slippage mean / median: $50k 12 / 8 bp; **$100k 25 / 15 bp**;
+  $250k 57 / 34 bp (96% feasible); $500k 78 / 52 bp (79%); $1M 110 / 89 bp (62%). **Practical capacity (frozen) = $100k per
+  event.** Log-return edge after 30 bp fees and slippage: mean +2.16% / median +2.71% at $100k (before: +2.70% / +3.11%;
+  descriptive — P006's simple-return history is +0.7–1.5% mean). Unlock coins are deeper than new listings; at the edge's
+  smaller size the binding level is ≈ $100–250k per event.

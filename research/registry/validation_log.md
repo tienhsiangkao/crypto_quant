@@ -261,3 +261,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V42 | H067 leverage (7-day funding) → forward variance premium, BTC & ETH, validation 2023-07..2024-11 | both slopes < 0 & mean t ≤ −1.65 | BTC +0.099 (t 0.60), ETH +0.010 (t 0.06); premium highest after high funding | **FALSIFIED** |
 | D-H068 | Same-calendar-month seasonality (top-200), discovery 2019-07..2022-12 | slope > 0 & t ≥ 2.0 | −0.78% (t −0.47); lag-12 −1.72% (t −1.07) | REJECTED at discovery |
 | D-H069 | Entry funding → listing-short outcome (P007 design), 82 events 2020–24 pooled | slope > 0, ρ > 0, t ≥ 2.0 | +0.037 (t 0.60), ρ 0.14; worst event had positive funding | NOT SUPPORTED |
+| D-H070 | Unlock-short capacity from bookDepth (160 validation events) | design: largest Q with ≥ 90% feasible and slippage ≤ 50 bp | bid depth 1% median $698k; $100k → 25 bp; $250k → 57 bp | capacity **$100k/event** |

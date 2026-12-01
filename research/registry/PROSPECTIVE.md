@@ -49,6 +49,8 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   "Close of d" is read in the xs_panel convention (00:00 UTC price at d), so the trade earns 10 daily returns —
   the tested CAR[−5,+5] included one more day before entry. Funding: summed actual rates on the same-coin perp if
   listed at entry, else 0 (spot short).
+* Sizing note (H070, 2026-12-01, validation depth; scoring unchanged): median perp bid depth within 1% at entry $698k; impact
+  ≈ 25 bp round trip at $100k per event, 57 bp at $250k (frozen capacity definition: $100k per event).
 
 ## P007 — New-listing perp short (registered 2026-12-01; new-listing family holdout spent)
 * Events: every new Binance spot USDT listing (symbol first trading on/after 2026-12-01, detected daily from the
