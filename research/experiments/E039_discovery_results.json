@@ -1,0 +1,58 @@
+{
+ "partition": "discovery",
+ "rank": {
+  "D_pre": {
+   "mean": -1.646,
+   "t": -1.27,
+   "days": 1023
+  },
+  "level_pre": -4.562,
+  "D_post": {
+   "mean": 4.164,
+   "t": 2.94,
+   "days": 1023
+  },
+  "level_post": 1.248,
+  "level_other": -2.916
+ },
+ "raw": {
+  "D_pre": {
+   "mean": 526.344,
+   "t": 0.23,
+   "days": 1023
+  },
+  "level_pre": -1583.057,
+  "D_post": {
+   "mean": 2262.875,
+   "t": 1.22,
+   "days": 1023
+  },
+  "level_post": 153.474,
+  "level_other": -2109.4
+ },
+ "decile_bp": {
+  "pre_raw": -7.23,
+  "post_raw": 2.08,
+  "other_raw": -5.43,
+  "pre_excess": -2.41,
+  "pre_excess_t": -0.74,
+  "pre_raw_t": -2.94,
+  "breakeven_cost_per_side_bp_short_top_long_bottom": 1.81
+ },
+ "natural_4h": {
+  "4h_pre": {
+   "n": 14,
+   "slope_bp": null
+  },
+  "8h_other_same_hours": {
+   "n": 1474535,
+   "slope_bp": -2.692
+  }
+ },
+ "rank_D_pre_by_year_bp": {
+  "2020": -8.41,
+  "2021": 2.62,
+  "2022": -0.483
+ },
+ "universe_mean": 74.8
+}

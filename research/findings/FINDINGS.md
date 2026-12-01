@@ -363,3 +363,12 @@ tested next on the long tail (H008).
   but worst events −62% to −102% and the top 5 events carry 62–98% of profit → roughly Sharpe 0.5–0.9 annualized
   with tiny equal sizing, before funding. Real but modest and tail-heavy; prospective paper test P006.
 * Caveat: unlock schedules are documented as of 2026-11-30 (possible later revisions).
+
+## F026 — No tradable funding-settlement flow (H025, E039) — NOT SUPPORTED at discovery (2026-12-01)
+* Hypothesis: perps drift against the paying side into each funding settlement and recover after.
+* Discovery 2020–22 (top-100 perps, hourly, settlement-hour slope minus other-hour slope): pre-settlement
+  −1.6 bp per rank unit, t −1.27 → registered gate (t ≤ −2) failed; validation not spent.
+* A small post-settlement relief exists (+4.2 bp, t 2.94; BTC/ETH +1 to +4 bp in the hour after), consistent with
+  payers reopening, but the tradable decile spread is ~2 bp gross per settlement versus ≥ 4 bp/side costs.
+* Reading for M1': the settlement clock is a timing barrier too cheap to arbitrage around to leave a cost-
+  covering edge; the funding effect lives in levels across all hours (H004), not in settlement timing.

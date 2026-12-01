@@ -48,6 +48,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H022 | Avoid non-shortable tail winners (long-only) | +2.5 bp/wk (t 0.3) | +2.3 bp/wk (t 0.8) | — | Inconclusive; trivial size |
 | H023 | Insider unlocks depress prices | −0.4% | −3.1% (t −1.49) | — | Inconclusive |
 | **H024** | **Unlock-window dip (CAR −5..+5)** | −3.0% (t −2.4) | −1.8% (t −1.65) | **−2.1% (t −1.82)** | **REPLICATED (holdout)**; economics modest, tail-heavy → P006 |
+| H025 | Funding-settlement flow (pre-settlement drift) | −1.6 bp (t −1.27), gate failed | not run | — | Not supported; post-hour relief +4 bp (t 2.9) below costs |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

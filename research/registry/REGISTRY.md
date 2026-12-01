@@ -594,3 +594,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Economics (reported separately):** short top-decile / long bottom-decile f over the PRE hour (excess over
   the same spread in OTHER hours), gross bp per settlement, and break-even cost per side; funding received if
   held through settlement reported separately.
+* **H025 discovery (E039, 2020-01..2022-12, 1,023 days, ~75 perps/hour): GATE FAILED → not supported; no
+  validation spent.** Primary D_pre −1.6 bp per rank unit (NW t −1.27; raw-f t 0.23). The pre-settlement hour is
+  not different from other hours once the all-hours funding effect (level −2.9 bp/h, H004) is removed. Secondary
+  D_post +4.2 bp (t 2.94): high-funding perps do relatively better in the hour after settlement (relief), but the
+  raw top−bottom decile spread in that hour is only +2.1 bp gross (pre hour −7.2 bp, break-even ≈ 1.8 bp/side).
+  BTC/ETH 1-min profile (signed by previous funding): pre-60 min −1.9 / +0.1 bp, post-60 min +1.1 / +4.0 bp.
+  4h-interval natural experiment: no data in discovery (n = 14). Effects are 1–4 bp: below trading costs.
