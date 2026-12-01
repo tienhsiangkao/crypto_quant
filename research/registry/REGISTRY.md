@@ -836,3 +836,19 @@ Power note recorded now: 24 validation months give low power; criteria below are
   return on the weekend move −0.025 (t −0.31); cross-sectional −0.026 (t −0.36); market component −0.35 (t −1.21,
   32 weekends). Weekend perp moves average 177 bp and persist into Monday. Plausible reason: US index futures reopen
   Sunday 18:00 New York, giving market makers a hedge for most of the weekend, so the barrier is narrower than assumed.
+
+## H037 — BTC leads small alts by an hour (slow information diffusion) (registered 2026-12-01, before any computation)
+
+* **Mechanism:** market-wide news is priced first in BTC (deepest market); thinly followed alts adjust with a lag
+  because their market makers and traders update slowly (Lo–MacKinlay lead-lag; Hou 2007 diffusion). Limits to
+  arbitrage: trading many small perps hourly is costly.
+* **Data:** USDⓈ-M perp 1h klines (`um_*_1h`), BTCUSDT perp. Small-alt basket at hour h: perps ranked 51–200 by
+  trailing-30-day perp quote volume (as of the previous UTC day, ≥ 30 days of history), equal weight; large-alt
+  basket: ranks 2–50 (control).
+* **Primary:** time-series OLS of small-alt basket log return in hour h+1 on BTC log return in hour h, controlling
+  for the basket's own hour-h return: coefficient on BTC(h) > 0, Newey–West t (24 lags). **Discovery**
+  2020-03..2022-12 gate t ≥ 2.0 → **validation** 2023-01..2024-12 success t ≥ 1.65 (falsified if ≤ 0) → holdout
+  single run.
+* **Secondary:** same for the large-alt basket (prediction: smaller); cross-sectional version (individual alt
+  h+1 return on BTC(h) × its 60-day beta); economics: hold the small-alt basket in hour h+1 with sign of BTC(h)
+  when |BTC(h)| > 1%, 5 bp per side, break-even cost.
