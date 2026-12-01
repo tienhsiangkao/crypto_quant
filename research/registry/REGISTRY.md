@@ -971,3 +971,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   history. **Primary:** FM slope on its demeaned rank < 0, NW t (3 lags). Controls in a secondary FM: log age and the
   past 1-month return (an attention spike usually comes with a price spike).
 * **Gates:** discovery (2019-07..2022-12) t ≤ −2.0 → validation (2023–24) t ≤ −1.65 (falsified if ≥ 0) → holdout single run.
+* **H043 discovery (E058, 42 months, ~131 coins/month): GATE FAILED → not supported; no validation spent.** Abnormal-
+  volume slope −1.2%/month (t −0.68); with age and 1-month return controls −2.1% (t −1.16) while age stays +6.2%
+  (t 3.77). Volume spikes carry no reliable information beyond age.

@@ -1,0 +1,25 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 131.2,
+ "primary": {
+  "abvol": {
+   "mean_pct": -1.2,
+   "t": -0.68
+  }
+ },
+ "controlled": {
+  "abvol": {
+   "mean_pct": -2.05,
+   "t": -1.16
+  },
+  "logage": {
+   "mean_pct": 6.19,
+   "t": 3.77
+  },
+  "r1": {
+   "mean_pct": 1.54,
+   "t": 0.99
+  }
+ }
+}

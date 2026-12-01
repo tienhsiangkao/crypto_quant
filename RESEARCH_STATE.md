@@ -71,6 +71,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H041b | Age effect controlling for beta | +6.7%/mo (t 4.4) | +4.6%/mo (t 2.2) | — | Passed: not beta |
 | H041c | Age vs size and past returns | +7.3%/mo (t 3.6) | +4.3%/mo (t 2.0) | — | Passed: not size or momentum |
 | H042 | Supply overhang (locked share) | −2.3%/mo (t −0.69), gate failed | not run | — | Not supported; does not absorb age |
+| H043 | Abnormal-volume attention spikes | −1.2%/mo (t −0.68), gate failed | not run | — | Not supported |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
