@@ -903,3 +903,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H040 discovery (E053, ~280 listings with anniversaries 2020–2022): GATE FAILED → not supported; no validation
   spent.** CAR(d0+350, d0+380) −0.91% (t −0.62); placebos (290–320) −1.8%, (410–440) +2.2%. Secondary 6-month window
   CAR(d0+170, d0+200) −5.3% (t −3.63, n 288) — exploratory; may be the continuing young-coin drift (see H040b).
+  Exploration (discovery only, 316 listings): (140–170) −2.9% (t −1.5), (170–200) −5.0% (t −3.5), (200–230) −2.3%
+  (t −1.8); 6-month excess over neighbours −2.5% (t −1.35) → no distinct 6-month cliff; young coins keep drifting
+  down for months. Motivates H041.
+
+## H041 — Coin-age factor: young coins underperform (registered 2026-12-01, from H030/H040 discovery evidence, before any age-factor computation)
+
+* **Mechanism:** the post-listing drift (H030) continues for months (H040 exploration): young coins carry
+  attention premia and continuous early-holder supply that decay with age.
+* **Design:** xs_panel top-200 universe, monthly at 00:00 UTC on the first of month d; characteristic = log of
+  days since the coin's first-ever Binance spot kline (listings before 2019 carry their 2017–18 USDT-pair date —
+  a known understatement of age for old coins). Target: next-month log excess return vs the equal-weight top-200
+  market (≥ 80% coverage). Primary: mean monthly FM slope on the demeaned rank of log age; prediction > 0 (older
+  coins outperform); Newey–West t (3 lags).
+* **Gates:** discovery (months 2019-07..2022-12) t ≥ 2.0 → validation (2023-01..2024-12) t ≥ 1.65, falsified if ≤ 0 →
+  holdout (2025-01..2026-09) single run. Caveat: H030's holdout run read 2025–26 returns of new listings over
+  d0+2..d0+92, so the age-factor holdout is partly contaminated; a holdout pass is reported with that caveat.
+* **Secondary:** youngest vs oldest quintile spread; restricted to coins older than 120 days (does the effect
+  outlast the H030 window?); economics of the quintile spread, 15 bp per side on turnover.
