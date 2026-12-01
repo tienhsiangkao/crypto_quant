@@ -60,7 +60,7 @@ def run(partition="holdout"):
 
     def ols(y, x, groups):
         m = sm.OLS(y, sm.add_constant(x)).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(groups)[0]})
-        return round(float(m.params.iloc[1]), 4), round(float(m.tvalues.iloc[1]), 2)
+        return round(float(m.params[1]), 4), round(float(m.tvalues[1]), 2)
 
     res["primary_pooled_slope"], res["primary_t"] = ols(D.M.values, D.W.values, D.weekend.values)
     Wd, Md = D.W - g.W.transform("mean"), D.M - g.M.transform("mean")
