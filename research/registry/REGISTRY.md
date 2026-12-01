@@ -1304,3 +1304,29 @@ Power note recorded now: 24 validation months give low power; criteria below are
   slippage, mean / median net per event after slippage (E044 `short_net` minus slippage), mean dollar P&L per event.
 * **Frozen definition:** practical per-event capacity = the largest Q in the grid with ≥ 90% of events feasible and mean
   round-trip slippage ≤ 100 bp. Reported in PROSPECTIVE P007 as a sizing note; P007's scoring rule is unchanged.
+* **H059 result (E077, validation events, 58 of 61 with depth on both days):** median notional within 1% of mid at entry
+  **$321k on the bid** (10th percentile $138k; within 5% $1.50M); $400k on the ask at exit. Round-trip market-impact slippage
+  (static book, single sweep), mean / median: $10k 3 / 3 bp; $25k 9 / 7 bp; $50k 17 / 13 bp; **$100k 34 / 26 bp**;
+  $250k 84 / 63 bp (98% feasible); $500k 137 / 125 bp (81% feasible); $1M 213 / 193 bp (50% feasible).
+  **Practical capacity (frozen definition) = $250k per event.** Edge after slippage (same 58 events, no-impact mean +0.96%,
+  median +26.2%): mean +0.62% at $100k, −0.77% at $250k; medians stay ≈ +24–26%. (Means at $500k+ use feasible events only.)
+  Reading: liquidity is not the binding constraint up to ≈ $100k per event; the thin, squeeze-dominated mean is. Sizing note
+  for P007: ≤ $100k per event keeps impact ≤ ≈ 35 bp round trip.
+
+## H060 — Funding gap between Binance coin-margined and USDT-margined perps (segmented margin pools) (registered 2026-12-01, before downloading coin-margined data)
+
+* **Mechanism:** the same coin trades as a USDT-margined linear perp (speculators posting stablecoins) and a coin-margined
+  inverse perp (coin holders, miners and hedgers posting the coin). The two margin pools are segmented, so leveraged long
+  demand can push USDT-perp funding above coin-perp funding for long stretches. A delta-neutral pair (short the USDT perp,
+  long the coin perp when the trailing gap is positive, the reverse when negative) collects the gap.
+* **Data (new type):** Binance COIN-M `fundingRate` monthly files (archive starts 2022-07) and 1h klines of every `XXXUSD_PERP`
+  with a matching USDⓈ-M `XXXUSDT` perp; USDⓈ-M funding already processed. Discovery is short: **2022-07..2022-12**.
+* **Design (E078):** per coin, daily funding sums F_um(d), F_cm(d) (UTC days); gap g(d) = F_um − F_cm. Weekly decisions on
+  Mondays 00:00 UTC: position = sign of the mean gap over the previous 7 days (+1 = short USDT perp / long coin perp); held 7
+  days. Pair P&L per unit notional per leg = side × [Σ g over the week + (r_cm − r_um)], r = simple close-to-close returns of the
+  two perps over the week (captures basis changes); costs 5 bp per side per leg on entries, exits and flips (a flip = 4 legs).
+  Collateral effects of the inverse contract are ignored (stated limitation). Equal-weight book across coins each week (≥ 5).
+* **Primary (economic):** mean weekly net book P&L > 0 with Newey–West t (4 lags) ≥ 2.0 in discovery → validation 2023–24 with
+  t ≥ 1.65. The carry family's holdout is spent (HO5), so success leads to a prospective paper book, not a holdout run.
+* **Secondary:** BTC and ETH alone; gross vs net; mean absolute gap (annualized); share of weeks where the sign persists;
+  always-short-USDT-perp static version; by year.

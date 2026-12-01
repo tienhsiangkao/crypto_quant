@@ -247,3 +247,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V36 | H055b (post-hoc) pre-FOMC top-50 EW drift, validation (16) | diff > 0 & t ≥ 1.65 | **−40 bp (t −0.54)**, 25% positive; BTC −10 bp | **FALSIFIED** (holdout not run) |
 | D-H056 | BTC 30-day OI growth → next 30-day return, discovery 2020-10..2022-12 | slope < 0 & t ≤ −2.0 | −0.167 (t −1.21); ETH +0.466 (t 1.82) | REJECTED at discovery |
 | V37 | H057 intraday periodicity (top-50, k = 1..20), validation 2023–24 | slope > 0 & t ≥ 1.65 | +0.42 bp/hour (t 0.89); k = 2..20 t 1.94; decile +0.24 bp | **NOT REPLICATED** (discovery t 4.22) |
+| D-H059 | Listing-short capacity from bookDepth (58 validation events) | design study: capacity = largest Q with ≥ 90% feasible and slippage ≤ 100 bp | bid depth 1% median $321k; $100k → 34 bp; $250k → 84 bp | capacity **$250k/event**; edge, not liquidity, binds |
