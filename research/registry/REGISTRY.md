@@ -721,3 +721,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t −0.17); seller-linear +16 bp (t 0.03); top − bottom tercile −58 bp/month (t 0.23). Year means swing from
   +1,549 bp (2020, few coins) to −747 bp (2022). Scheduled vesting does not show up as a cross-sectional return
   factor in discovery; the supply effect found so far is confined to discrete cliff windows (H024).
+* **H030 discovery (E044, 346 listings 2017-09..2022-10): GATE PASSED.** Primary CAR(d0+2, d0+62) −25.0% (month-
+  clustered t −6.01, median −25.1%). Days +2..+32 −17.9% (t −4.6); +32..+92 −9.8% (t −4.8). No perp at entry
+  −24.2% (t −6.0, n 322) vs perp −35.8% (t −3.0, n 24) — the Miller split does not hold. Scheduled-emission
+  terciles (64 mapped coins): low +24.9%, mid −26.7%, high −47.0% (t −3.7). Perp-short economics (n 24, log basis):
+  mean +35%, hit 83%, worst −89%, top-5 share 66%. Every listing year 2017–2022 negative.
+* **Amendment A1 (2026-12-01, after discovery, BEFORE any validation read; primary and thresholds unchanged):**
+  (1) Log CARs embed volatility drag (≈ σ²/2 per day, large for new coins), so validation and holdout also report
+  the simple-return excess: coin simple return P(d0+62)/P(d0+2) − 1 minus the equal-weight top-200 market
+  compounded daily (simple); and versus BTC. Discovery: −20.7% (t −2.56, median −25.5%, 78% of events below the
+  market; 2019+ only −22.4%, t −2.67). (2) Known operationalisation caveat: for 2017–18 the first USDT kline can be
+  a new USDT pair of a coin already trading on Binance against BTC (e.g. BNB, NEO, LTC); from 2019 Binance listings
+  launch with USDT pairs. Reported as is; no events are removed. (3) Economics in validation use simple returns:
+  short perp vs long market, net = market simple − coin simple − 2 × 15 bp + funding received.
