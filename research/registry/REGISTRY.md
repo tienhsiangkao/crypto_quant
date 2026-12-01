@@ -882,3 +882,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   gate t ≥ 2.0 → **validation** (2023-01..2024-11): success t ≥ 1.65, falsified if ≤ 0. The unlock-family holdout is
   spent: a pass becomes a prospective addition to P006, not a holdout test.
 * **Secondary:** shortable vs not; SELLER vs OTHER; CAR(d0+6, d0+20).
+* **H039 discovery (E052, 179 events d0 < 2022-12): GATE FAILED → not supported; no validation spent.** CAR(d0+6,
+  d0+35) −0.26% (t −0.15, median −3.3%); (d0+6, d0+20) +0.03%; shortable +1.6% (t 0.58), not shortable −1.7%. The
+  unlock dip does not revert within a month: it is a lasting repricing, not temporary price pressure.

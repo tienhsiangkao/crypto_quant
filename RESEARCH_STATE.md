@@ -62,6 +62,7 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H036 | US-stock perp weekend reversal (single test) | — | — | slope −0.025 (t −0.31) | Not supported |
 | H037 | BTC leads small alts by 1h | −0.071 (t −2.7), wrong sign | not run | — | Not supported |
 | H038 | Listing-day pump predicts the drift | −7.0% (t −0.49), gate failed | not run | — | Not supported; drift uniform across pump terciles |
+| H039 | Post-unlock rebound (d0+6..+35) | −0.3% (t −0.15), gate failed | not run | — | Not supported; the unlock dip is permanent |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

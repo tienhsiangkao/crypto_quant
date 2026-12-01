@@ -1,0 +1,39 @@
+{
+ "partition": "discovery",
+ "primary": {
+  "n": 179,
+  "mean_pct": -0.26,
+  "t": -0.15,
+  "median_pct": -3.3
+ },
+ "car_6_20": {
+  "n": 179,
+  "mean_pct": 0.03,
+  "t": 0.02,
+  "median_pct": -2.15
+ },
+ "shortable": {
+  "n": 76,
+  "mean_pct": 1.63,
+  "t": 0.58,
+  "median_pct": -1.41
+ },
+ "not_shortable": {
+  "n": 103,
+  "mean_pct": -1.66,
+  "t": -0.78,
+  "median_pct": -4.41
+ },
+ "SELLER": {
+  "n": 109,
+  "mean_pct": 1.75,
+  "t": 0.86,
+  "median_pct": -2.23
+ },
+ "OTHER": {
+  "n": 70,
+  "mean_pct": -3.39,
+  "t": -1.32,
+  "median_pct": -4.76
+ }
+}
