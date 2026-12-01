@@ -458,3 +458,16 @@ tested next on the long tail (H008).
   even at the 10th percentile; perp volumes are usually larger. A multi-million-dollar book looks feasible.
 * Liquid coins (H041d): within the top-50 by volume the age effect is larger — slope +7.9% (t 2.5) in 2019–22 and +8.1%
   (t 3.0) in 2023–24; oldest − youngest quintile ≈ +7% per month in both. The factor is not a small-coin artefact.
+
+## F033 — The lottery effect: high idiosyncratic-volatility coins underperform (H048, E064) — REPLICATED (holdout)
+* Next-month excess return falls with a coin's 30-day idiosyncratic volatility: FM slope −6.7%/month (2019–22, t −3.4),
+  −6.6% (2023–24, t −3.4), −11.1% (2025–26 holdout, t −6.1). MAX (largest daily return in 30 days) likewise: −7.0 / −4.0 /
+  −10.2% (t −3.2 / −2.4 / −7.1).
+* Low − high IVOL quintile: +4.7%/month (2019–22, t 2.6), +5.3% (2023–24, t 2.9); net of turnover costs Sharpe 1.18 and 1.80,
+  worst month −31.7% / −12.6% (descriptive, holdout not re-read).
+* Relation to age (F031): distinct but overlapping (corr −0.13 to −0.26). Jointly, IVOL stays strong in every period; age
+  stays significant in 2019–22 (t 2.8) and with MAX in the holdout (t 2.5), weaker next to IVOL in 2023–24 (t 1.0).
+  Reading: retail lottery demand overprices volatile, recently spiking coins (young coins are often such coins), and
+  there is an additional age component.
+* Prospective P010 (IVOL book). With F031 this is the lab's strongest and most consistent evidence of an exploitable
+  inefficiency; both sit on the short side of retail speculative demand.

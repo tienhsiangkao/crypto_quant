@@ -73,3 +73,10 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * As P008 but the universe is the top-50 by 30-day volume within the top-200 basket universe (≈ 10 coins per leg).
 * Score after 18 months: mean monthly net spread > 0 with t ≥ 1.65. Historical (H041d quintile, descriptive):
   +7.2%/month 2019–22, +6.8%/month 2023–24.
+
+## P010 — Low-minus-high IVOL book (registered 2026-12-01; IVOL holdout spent)
+* Monthly at 00:00 UTC on the first day of each month from 2026-12: top-200 basket universe; IVOL = std of residuals of
+  daily log returns on the equal-weight market over the previous 30 days (≥ 20 days). Paper book: long the lowest
+  IVOL quintile, short the highest, equal weight; next-month simple returns; 15 bp per side on turnover.
+* Score after 18 months: mean monthly net spread > 0 with t ≥ 1.65. Historical (descriptive): +4.3% and +4.9%/month net
+  in 2019–22 and 2023–24.
