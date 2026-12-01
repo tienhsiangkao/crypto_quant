@@ -1468,3 +1468,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H062 ETH addendum result (E080 ETHUSDT, 101 days):** half-spread 0.61 vol points (IQR 0.39–1.29), fee 0.27, hedging 0.80,
   **total 1.77** (IQR 1.45–2.44). Against ETH's validation premium (+6.0 points, H063) the net is ≈ +4.2 points (the
   `net_premium_vol_pts` field in `E080_results_ETHUSDT.json` uses BTC's gross premium and should be ignored for ETH).
+
+## H066 — Round-number crossings trigger stop-loss cascades (Osler) (registered 2026-12-01, before computation)
+
+* **Mechanism:** stop-loss orders cluster just beyond round prices and take-profit orders just before them (Osler 2000, 2005,
+  FX). When the price crosses a round level, triggered stops add flow in the direction of the move, so moves that cross a round
+  number continue more than equal-size moves that do not.
+* **Design (E084):** BTCUSDT and ETHUSDT spot 1h bars; round levels = multiples of $1,000 (BTC) and $100 (ETH). Hour h is a
+  CROSS if [min(c_{h−1}, c_h), max(c_{h−1}, c_h)] contains a round level (close-to-close). Signed next return z_h =
+  sign(r_h) × r_{h+1} (log, bp). **Primary:** pooled OLS of z_h on a CROSS dummy plus fixed effects for asset × year × decile of
+  |r_h| (equal-size moves as controls), Newey–West t (24 lags) on the dummy. **Gates:** discovery 2018-01..2022-12 coefficient
+  > 0 and t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout 2025-01..2026-10 single run (round-number family is new).
+* **Economics:** a perp taker trade in the move's direction for one hour after each crossing: mean signed next return minus
+  10 bp round trip (5 bp per side), reported with t; must be > 0.
+* **Secondary:** REJECT hours (the hour's high/low touched a round level but the close stayed on the starting side): z_h
+  coefficient (Osler predicts reversal, < 0); 4-hour horizon; $10,000 (BTC) / $1,000 (ETH) "major" levels; by year.
