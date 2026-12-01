@@ -442,6 +442,7 @@ tested next on the long tail (H008).
 * Controls (H041c): with size and 1- and 6-month past returns in the same regression the age effect is +7.3% (t 3.6)
   in 2019–22 and +4.3% (t 2.0) in 2023–24. Not size, momentum or reversal. Supply overhang does not absorb it
   either (H042).
+* **Correction 2026-12-01 (amendment A2, E069):** the quintile spreads and Sharpe ratios above were computed from summed daily *log* excess returns and overstate what a long-short book earns. In simple returns, see F034.
 
 ## F032 — Strategy synthesis of the replicated effects (descriptive, 2023–24 validation data), 2026-12-01
 * Monthly books from registered runs' outputs: age book (oldest − youngest quintile, turnover cost ≈ 0.8 × 15 bp)
@@ -458,6 +459,7 @@ tested next on the long tail (H008).
   even at the 10th percentile; perp volumes are usually larger. A multi-million-dollar book looks feasible.
 * Liquid coins (H041d): within the top-50 by volume the age effect is larger — slope +7.9% (t 2.5) in 2019–22 and +8.1%
   (t 3.0) in 2023–24; oldest − youngest quintile ≈ +7% per month in both. The factor is not a small-coin artefact.
+* **Correction 2026-12-01 (amendment A2, E069):** the quintile spreads and Sharpe ratios above were computed from summed daily *log* excess returns and overstate what a long-short book earns. In simple returns, see F034.
 
 ## F033 — The lottery effect: high idiosyncratic-volatility coins underperform (H048, E064) — REPLICATED (holdout)
 * Next-month excess return falls with a coin's 30-day idiosyncratic volatility: FM slope −6.7%/month (2019–22, t −3.4),
@@ -474,3 +476,20 @@ tested next on the long tail (H008).
 * Liquid coins and combination (H048b): within the top-50 the IVOL slope is −9.6% (t −3.3) and −7.9% (t −3.5). An equal
   rank composite of age and low IVOL nets +6.4%/month (Sharpe 1.6) in 2019–22 and +4.5% (Sharpe 1.6) in 2023–24, steadier
   than either factor alone in 2019–22. Candidate core book; prospective evidence accrues through P008–P010.
+* **Correction 2026-12-01 (amendment A2, E069):** the quintile spreads and Sharpe ratios above were computed from summed daily *log* excess returns and overstate what a long-short book earns. In simple returns, see F034.
+
+## F034 — Correction: in simple (tradable) returns the age and IVOL books are weak (amendment A2, E069), 2026-12-01
+* The age and IVOL *statistics* (FM slopes on log excess returns) replicate through the holdout, but log returns subtract
+  roughly half the variance; the young / high-IVOL short leg is the most volatile, so log returns flatter the short side.
+* Equal-weight quintile books, net of 15 bp per side, **simple returns** (2019–22 / 2023–24), top-200:
+  age +0.8%/month (t 0.35, SR 0.15) / +1.1% (t 0.40, SR 0.26); low-minus-high IVOL −1.4% (SR −0.25) / +3.5% (t 1.28, SR 0.80);
+  composite +1.9% (SR 0.35) / +2.3% (SR 0.46). Top-50: age +0.3% / +3.0% (SR 0.49); low IVOL +3.8% (SR 0.68) / +3.5%
+  (t 1.72, SR 0.94); composite −1.1% / +2.9%. The same rows in log returns give the earlier +3–8%/month and SR 1.0–1.9.
+* Medians stay clearly positive (+2.5% to +8.7% per month): the books win most months and lose big in a few, when
+  young or volatile coins explode (worst months −35% to −167%). The short leg is short lottery tickets.
+* Shortable-only perp books (E068, H051) agree: low IVOL −4.9%/month (2019–22) / +1.9% (2023–24, SR 0.43).
+* Reading: much of the "lottery / youth" underperformance is volatility drag on the typical coin, not a reliably
+  collectable mean return. High-IVOL and young coins have lower medians but a fat right tail that keeps their mean close
+  to the others'. **Downgrade:** F031/F033 stay REPLICATED as statistical regularities in log returns; they are **not**
+  established as economically viable long-short books. The holdout simple-return economics were not re-read; the paper
+  books P008–P010 (simple returns) are the honest forward test.

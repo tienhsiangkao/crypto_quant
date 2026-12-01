@@ -228,3 +228,12 @@ Survivorship check (validation data only): coin-months dropped for < 80% coverag
 | V33 | H048 IVOL factor, validation 2023-01..2024-12 | slope < 0 & t ≤ −1.65 | **−6.59%/month (t −3.40)**; MAX −3.97% (t −2.35); joint with age: IVOL −6.08% (t −2.99), age +2.32% (t 0.97) | **PASS** → holdout |
 | HO14 | H048 IVOL factor, holdout 2025-01..2026-09 | slope < 0 & t ≤ −1.65 | **−11.12%/month (t −6.12, 21 months)**; MAX −10.16% (t −7.08); joint with age: IVOL −10.22% (t −4.67), age +4.52% (t 1.66); MAX-joint age +5.85% (t 2.48) | **REPLICATED (holdout)** |
 Holdout status: spent for the IVOL/MAX family.
+
+## Lottery/funding follow-ups and amendment A2 (run 2026-12-01)
+| # | Test | Criterion | Result | Verdict |
+|---|------|-----------|--------|---------|
+| D-H049 | Hourly realized skewness, discovery 2019-07..2022-12 | t ≤ −2.0 | −3.26%/month (t −1.49); joint with IVOL +1.25% (t 0.47) | REJECTED at discovery |
+| D-H050 | 30-day funding level, discovery 2020-03..2022-12 | t ≤ −2.0 | −1.33%/month (t −0.80); carry book net +0.92% (SR 0.15) | REJECTED at discovery |
+| V34 | H051 IVOL slope non-shortable − shortable, validation 2023–24 | diff < 0 & t ≤ −1.65 | +1.02% (t 0.27); shortable IVOL −4.44% (t −3.99) | NOT CONFIRMED |
+| A2 | Age / IVOL / composite quintile books in simple returns, top-200 (disc. / val.) | descriptive | age +0.77% (SR 0.15) / +1.13% (SR 0.26); IVOL −1.39% (SR −0.25) / +3.50% (SR 0.80); composite +1.90% (SR 0.35) / +2.28% (SR 0.46) | Economic claims of F031–F033 withdrawn (F034) |
+No holdout file was read for any of these.

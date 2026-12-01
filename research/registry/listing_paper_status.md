@@ -1,6 +1,6 @@
-# P007 new-listing short paper test — as of 2026-12-01 (UTC)
+# P007 new-listing short paper test — as of 2026-11-30 (UTC)
 
-Spot USDT symbols listed today: 732 (732 not seen before). Market basket: 200 coins.
+Spot USDT symbols listed today: 732 (0 not seen before). Market basket: 200 coins.
 
 Scored events: **0 / 100** needed. Scheduled 0, open 0, closed 0, skipped 0.
 

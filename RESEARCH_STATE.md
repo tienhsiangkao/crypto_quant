@@ -4,11 +4,13 @@ Last updated: 2026-12-01 (session 3). Earlier conclusions are preserved in `rese
 the registry; this file is the current snapshot.
 
 ## 1. Current research questions
-1. **What survives is tied to coin age and new supply.** Replicated through the holdout: coin-age factor (F031,
-   long-old / short-young, net Sharpe ≈ 1.0 / 1.0 / 3.1, not beta), new-listing fade (F028; perp-only listings
-   F029), unlock-window dip (F025). Slow characteristics (beta, price level, illiquidity, vesting rate, crowd
-   positioning) and clock-timed flows (funding settlement, expiries, weekends, BTC→alt lead) show nothing (F026,
-   F027, F030, H036–H040).
+1. **What survives statistically is tied to coin age, volatility and new supply — but mostly in log returns.**
+   Replicated through the holdout: coin-age factor (F031), IVOL lottery effect (F033), new-listing fade (F028; perp-only
+   F029), unlock-window dip (F025). **Correction (A2, F034):** in simple returns the equal-weight age / IVOL / composite
+   books earn only +1–3.5%/month with t < 1.8 and Sharpe 0.15–0.9 (2019–24); medians are positive but rare explosive
+   short-leg months erase most of the mean. Much of the effect is volatility drag on the typical coin. Slow
+   characteristics (beta, price level, illiquidity, vesting, funding level, skewness, crowd positioning) and clock-timed
+   flows show nothing (F026, F027, F030, H036–H040, H049, H050).
 2. **The barrier is the short side's tail.** Listing and unlock shorts win 60–80% of the time, but rare explosive
    winners (MYX ×29) and crowded-short funding make concentrated shorts ruinous; a 50% stop does not fix it (H031).
    Open: capped-loss designs (options are not in public Binance data), diversification rules, and whether the age
@@ -67,7 +69,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H038 | Listing-day pump predicts the drift | −7.0% (t −0.49), gate failed | not run | — | Not supported; drift uniform across pump terciles |
 | H039 | Post-unlock rebound (d0+6..+35) | −0.3% (t −0.15), gate failed | not run | — | Not supported; the unlock dip is permanent |
 | H040 | Listing-anniversary (12-month cliff) dip | −0.9% (t −0.62), gate failed | not run | — | Not supported; 6-month window = continuing drift |
-| **H041** | **Coin-age factor (young underperform)** | +6.2%/mo (t 3.8) | +3.9%/mo (t 1.8) | **+7.7%/mo (t 3.7)** | **REPLICATED (holdout)**; quintile net Sharpe 1.0–3.1 → P008 |
+| **H041** | **Coin-age factor (young underperform)** | +6.2%/mo (t 3.8) | +3.9%/mo (t 1.8) | **+7.7%/mo (t 3.7)** | **REPLICATED (holdout)** in log returns; simple-return book SR 0.15 / 0.26 (A2, F034) → P008 |
 | H041b | Age effect controlling for beta | +6.7%/mo (t 4.4) | +4.6%/mo (t 2.2) | — | Passed: not beta |
 | H041c | Age vs size and past returns | +7.3%/mo (t 3.6) | +4.3%/mo (t 2.0) | — | Passed: not size or momentum |
 | H041d | Age within top-50 liquid coins | +7.9%/mo (t 2.5) | +8.1%/mo (t 3.0) | — | Passed: stronger among liquid coins |
@@ -77,8 +79,12 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H045 | Taker-buy imbalance factor | +2.45%/mo (t 1.87), gate failed | not run | — | Not supported (narrow); absorbed by age |
 | H046 | BTC variance risk premium times BTC | — (index starts 2023-06) | slope t 0.71 | not run | Not supported |
 | H047 | BTC turn-of-month | +50 vs −0.5 bp/day (t 2.1) | −31 vs +32 bp (t −2.5) | not run | **Falsified** (reversed) |
-| **H048** | **IVOL lottery effect** | −6.7%/mo (t −3.4) | −6.6%/mo (t −3.4) | **−11.1%/mo (t −6.1)** | **REPLICATED (holdout)**; distinct from age → P010 |
-| H048b | IVOL in top-50; age+IVOL composite | −9.6%/mo (t −3.3); composite SR 1.6 | −7.9%/mo (t −3.5); composite SR 1.6 | — | Passed |
+| **H048** | **IVOL lottery effect** | −6.7%/mo (t −3.4) | −6.6%/mo (t −3.4) | **−11.1%/mo (t −6.1)** | **REPLICATED (holdout)** in log returns; simple-return book SR −0.25 / 0.80 (A2, F034) → P010 |
+| H048b | IVOL in top-50; age+IVOL composite | −9.6%/mo (t −3.3); composite SR 1.6 (log) | −7.9%/mo (t −3.5); composite SR 1.6 (log) | — | Passed (stat.); composite simple SR 0.35 / 0.46 (A2) |
+| H049 | Hourly realized skewness (lottery) | −3.3%/mo (t −1.5); nothing beyond IVOL | — | — | Rejected at discovery |
+| H050 | Monthly funding level | −1.3%/mo (t −0.8); carry book SR 0.15 | — | — | Rejected at discovery (no holdout: funding spent) |
+| H051 | IVOL/age concentrated in non-shortable coins | diff −1.0% (t −0.3) | diff +1.0% (t 0.3) | — | Not confirmed; shortable perp books SR −0.6 / 0.4 |
+| A2 | Factor books in simple returns (E069) | age SR 0.15, IVOL −0.25, composite 0.35 | age 0.26, IVOL 0.80, composite 0.46 | not re-read | **Economic downgrade of H041/H048** (F034) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
