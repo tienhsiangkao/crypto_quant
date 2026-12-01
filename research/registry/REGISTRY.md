@@ -921,3 +921,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   d0+2..d0+92, so the age-factor holdout is partly contaminated; a holdout pass is reported with that caveat.
 * **Secondary:** youngest vs oldest quintile spread; restricted to coins older than 120 days (does the effect
   outlast the H030 window?); economics of the quintile spread, 15 bp per side on turnover.
+* **H041 discovery (E054, 42 months 2019-07..2022-12, ~147 coins/month): GATE PASSED.** Age-rank slope +6.19%/month
+  (NW t 3.83); coins older than 120 days +5.83% (t 3.51); oldest − youngest quintile +3.96%/month (t 2.75), net of
+  turnover costs +3.84%, Sharpe 1.03; yearly slopes 2019 +6.6, 2020 +5.1, 2021 +5.7, 2022 +7.5%.

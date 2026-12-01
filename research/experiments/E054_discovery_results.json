@@ -1,0 +1,26 @@
+{
+ "partition": "discovery",
+ "months": 42,
+ "coins_per_month": 146.6,
+ "primary": {
+  "mean_pct": 6.19,
+  "t": 3.83,
+  "months": 42
+ },
+ "older_than_120d": {
+  "mean_pct": 5.83,
+  "t": 3.51
+ },
+ "quintile_old_minus_young": {
+  "mean_pct": 3.96,
+  "t": 2.75,
+  "net_mean_pct": 3.84,
+  "net_sharpe": 1.03
+ },
+ "by_year_pct": {
+  "2019": 6.64,
+  "2020": 5.12,
+  "2021": 5.72,
+  "2022": 7.5
+ }
+}
