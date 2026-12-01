@@ -506,3 +506,13 @@ tested next on the long tail (H008).
   The premium sits almost entirely in high-implied-volatility periods.
 * Reading: a classic variance risk premium with crash exposure, as in equity markets; not established as a reliable
   inefficiency. Option bid-ask costs are not in the public data, so net economics are unknown.
+
+## F036 — Session-4 sweep: six more ideas fail, one premium is fragile (H049–H057), 2026-12-01
+* Rejected at discovery: hourly realized skewness (t −1.5; nothing beyond IVOL), 30-day funding level (t −0.8), tail-robust
+  age + IVOL books (long-only tilt t 0.9), factor books outside leverage regimes (t −0.05), BTC open-interest build-up
+  (t −1.2, ETH opposite sign), pre-FOMC drift in BTC (t 1.76; the post-hoc top-50 version then failed validation, −40 bp).
+* Not replicated in validation: intraday same-hour periodicity (+1.8 bp/hour, t 4.2 in 2019–22 → +0.4, t 0.9 in 2023–24) —
+  one more hourly regularity that faded after 2022.
+* The IVOL and age factors are not confined to unshortable coins (H051): in 2023–24 IVOL was strong inside the shortable
+  group (t −4.0). The barrier to harvesting them is the short leg's right tail, not the short-sale constraint.
+* BTC's variance premium (F035) is positive in both periods but significant only in validation.

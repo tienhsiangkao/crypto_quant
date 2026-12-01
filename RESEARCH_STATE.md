@@ -118,6 +118,8 @@ first attempt crashed before any output — logged). **Unspent: cross-sectional 
 long-tail statistics)**, microstructure, other event types.
 
 ## 7. Open methodological issues
+* **A2 rule (2026-12-01):** every economic statistic (book return, Sharpe, per-trade P&L) is computed in simple returns from
+  the panel's daily returns (redenominations skipped). Log-return statistics are tests of predictability only.
 * **Numerical safety:** numexpr 2.14 + numpy 2.4 miscomputes large pandas ops intermittently.
   Disabled in `src/__init__.py`; test guard; audit clean. Rule: registry results must reproduce in two
   fresh processes.
@@ -136,28 +138,21 @@ Single venue (Binance). OHLCV only; taker costs are schedule-based assumptions; 
 uncertain (30 bp/side base is a guess). No borrow availability data beyond perp listing. Exchange,
 stablecoin and counterparty risks not modeled.
 
-## 9. Ranked priorities
-0. (session 2 end) Tail-controlled short was tested (E025) and rejected: the mispricing is real but its
-   path risk makes it unharvestable with stops (limits to arbitrage). The pumped-basket squeeze hedge
-   (E026/H012-S) also failed in validation. The mechanism is established knowledge (F011–F015); no
-   harvesting rule survives with OHLCV + taker execution. Prospective P004 monitors the effect.
-   Recommended pivot: new data types (order book / aggTrades for microstructure, on-chain or unlock
-   calendars for supply events) or new venues, rather than more rules on the same events.
-
-1. **Short-constraint events beyond Binance perps:** perp listings on other venues (Bybit/OKX/Hyperliquid
-   archives), Binance margin-borrow additions, spot listings that precede derivatives — larger event
-   population for the H010 mechanism; prospective paper-tracking of new Binance perp listings.
-2. **Prospective paper-tracking of H010-S** on every new qualifying listing from 2026-11 (small sample,
-   so log each event with pre-committed rule, stop and size).
-3. Long-tail extension of other effects (funding crowding in tail perps, H003 in tail coins).
-4. Token unlock / supply events (needs external unlock calendar data).
-5. Microstructure (aggTrades) for H003 mechanism.
+## 9. Ranked priorities (updated 2026-12-01, after amendment A2)
+1. **Forward evidence decides the factor question.** P008–P010 book simple returns; F031/F033 are statistical regularities
+   whose money value is unproven (F034). Score at 18 months; do not re-read the holdout for simple-return economics.
+2. **Listing short (P007) is the best money result** (holdout +11.6% per trade, simple returns) but regime-dependent
+   (+2.7% in 2023–24) and tail-exposed. Design work (sizing caps, number of concurrent names, exit timing) may use
+   discovery/validation only.
+3. **New data types** rather than more signals on the same OHLCV: other venues' public archives (cross-venue replication,
+   short-constraint events beyond Binance), option quotes (net economics of the variance premium, F035), on-chain flows.
+4. Closed this session (no further work): lottery variants (skewness), monthly funding level, OI build-up, pre-FOMC drift,
+   intraday periodicity, tail-robust factor implementations.
 
 ## 10. Exact next actions
-1. Write a prospective tracker for H010-S: daily check of the archive for new USD-M perps on coins with
-   ≥ 60 days of spot history; record run-up, entry price at 01:00 UTC day+1, and 30-day outcome.
-2. Survey other venues' public archives (Bybit, OKX) for perp-listing dates to enlarge the H010 sample.
-3. Score P001–P003 when 2026-11.. data arrive (interim descriptive look at 2027-05).
+1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.
+2. Survey Bybit/OKX public data archives for perp listing dates and klines (size check before download).
+3. Look for public Binance option quote/trade archives to cost the variance premium.
 
 ## Session-end note (2026-11-30)
 * **In flight:** background chain re-downloading BTC aggTrades 2023-09, 2023-11, 2024-03..06, stream-building
