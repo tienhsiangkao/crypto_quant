@@ -812,3 +812,23 @@ Power note recorded now: 24 validation months give low power; criteria below are
   supported; no validation spent.** H034 price-rank slope −0.44%/month (t −0.12; volume-controlled t −0.03;
   quintile spread t −0.04). H035 Amihud slope +0.53%/month (t 0.20; price-controlled t −0.22; quintile t 0.64).
   Year signs flip for both. Neither unit bias nor an illiquidity premium is visible in the Binance cross-section.
+
+## H036 — Weekend moves of US-stock perps reverse when the stock market reopens (registered 2026-12-01, before any price data of these perps)
+
+* **Mechanism (M1' barrier = market hours):** Binance perps on US stocks/ETFs trade 24/7, but the underlying and its
+  arbitrage (stock, options, ETF creation) are closed from Friday 16:00 to Monday 09:30 New York time. Weekend perp
+  prices are set by crypto-side flow without arbitrage, so weekend moves overshoot and partly reverse once the
+  underlying reopens.
+* **Population:** `us_equity_etf_perps` in `data/manifests/um_perps_2026-12-01.json` (US-listed stocks and ETFs by
+  name; non-US, commodities, FX, indices, pre-IPO and ambiguous names excluded), 1h perp klines.
+* **Per stock-weekend:** W = log P(Mon 09:00 NY) − log P(Fri 16:00 NY); M = log P(Mon 16:00 NY) − log P(Mon
+  09:00 NY) (P = close of the 1h bar ending at that time; New York time incl. DST). Weekends whose Friday or Monday
+  is an NYSE holiday are excluded (2026: Jan 19, Feb 16, Apr 3, May 25, Jul 3, Sep 7). Perps need ≥ 14 days of
+  history at the Friday.
+* **Partition:** all data are in the sealed holdout (stock perps start 2026-01) → this is a **single final test** on
+  weekends 2026-01..2026-10 with no discovery phase; later weekends are prospective.
+* **Primary:** pooled OLS slope of M on W, standard errors clustered by weekend. Success: slope < 0 with t ≤ −1.65;
+  falsified if ≥ 0.
+* **Secondary:** cross-sectional version (W and M demeaned within weekend); market component (weekend means);
+  economics: at Monday 09:00 NY short the perps with W in the top third, long the bottom third, exit 16:00 NY,
+  5 bp per side; hit rate and mean per weekend.
