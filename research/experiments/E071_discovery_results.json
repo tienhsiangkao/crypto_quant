@@ -1,0 +1,93 @@
+{
+ "partition": "discovery",
+ "composite": {
+  "off": {
+   "months": 22,
+   "mean_pct": -0.14,
+   "t": -0.05,
+   "median_pct": 1.22,
+   "worst_pct": -41.6
+  },
+  "on": {
+   "months": 13,
+   "mean_pct": -0.48,
+   "t": -0.1,
+   "median_pct": 5.95,
+   "worst_pct": -53.1
+  },
+  "all": {
+   "months": 35,
+   "mean_pct": -0.27,
+   "t": -0.11,
+   "median_pct": 2.34,
+   "worst_pct": -53.1
+  },
+  "gated_sharpe": -0.03,
+  "gated_mean_pct": -0.09
+ },
+ "on_months": [
+  "2020-02",
+  "2020-03",
+  "2020-05",
+  "2020-08",
+  "2020-09",
+  "2020-12",
+  "2021-01",
+  "2021-02",
+  "2021-04",
+  "2021-05",
+  "2021-09",
+  "2021-11",
+  "2021-12"
+ ],
+ "age": {
+  "off": {
+   "months": 22,
+   "mean_pct": 1.86,
+   "t": 0.66,
+   "median_pct": 3.99,
+   "worst_pct": -35.7
+  },
+  "on": {
+   "months": 13,
+   "mean_pct": -4.22,
+   "t": -0.63,
+   "median_pct": -7.76,
+   "worst_pct": -68.3
+  },
+  "all": {
+   "months": 35,
+   "mean_pct": -0.4,
+   "t": -0.16,
+   "median_pct": 3.59,
+   "worst_pct": -68.3
+  },
+  "gated_sharpe": 0.42,
+  "gated_mean_pct": 1.17
+ },
+ "low_ivol": {
+  "off": {
+   "months": 22,
+   "mean_pct": -1.54,
+   "t": -0.44,
+   "median_pct": 3.25,
+   "worst_pct": -60.6
+  },
+  "on": {
+   "months": 13,
+   "mean_pct": -9.0,
+   "t": -3.28,
+   "median_pct": -2.13,
+   "worst_pct": -52.0
+  },
+  "all": {
+   "months": 35,
+   "mean_pct": -4.31,
+   "t": -1.44,
+   "median_pct": 0.69,
+   "worst_pct": -60.6
+  },
+  "gated_sharpe": -0.24,
+  "gated_mean_pct": -0.97
+ }
+}

@@ -1172,3 +1172,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   mean > 0 with NW t ≥ 2.0 in discovery (2020-02..2022-12) → t ≥ 1.65 in validation 2023–24.
   **Secondary:** ON-month mean (predicted lower than OFF), age and IVOL books by regime, the gated book (OFF months only,
   cash otherwise) Sharpe. Holdouts are spent → prospective tracking through P008–P010 plus the regime log (P005).
+* **H053 discovery (E071, 35 months, 13 ON): REJECTED at discovery.** Composite book in OFF months −0.14%/month (t −0.05,
+  median +1.2%); ON −0.48%; gated Sharpe −0.03. Age: OFF +1.86% (t 0.66), ON −4.22%; gated SR 0.42. Low IVOL: OFF −1.54%,
+  **ON −9.00% (t −3.28)** — the volatile short leg does explode in leverage regimes, but calm months do not pay reliably
+  either. Line closed: no tested implementation turns the age/IVOL regularities into a significant simple-return edge in
+  2019–24; P008–P010 remain the forward check.
