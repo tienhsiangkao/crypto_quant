@@ -442,3 +442,14 @@ tested next on the long tail (H008).
 * Controls (H041c): with size and 1- and 6-month past returns in the same regression the age effect is +7.3% (t 3.6)
   in 2019–22 and +4.3% (t 2.0) in 2023–24. Not size, momentum or reversal. Supply overhang does not absorb it
   either (H042).
+
+## F032 — Strategy synthesis of the replicated effects (descriptive, 2023–24 validation data), 2026-12-01
+* Monthly books from registered runs' outputs: age book (oldest − youngest quintile, turnover cost ≈ 0.8 × 15 bp)
+  +35.4%/yr, Sharpe 1.03, worst month −17.1%; listing short (5% per listing, perp vs basket) +4.1%/yr, Sharpe 0.15,
+  worst −30.7%; unlock short (2% per event, days −5..+5) +2.9%/yr, Sharpe 0.86, worst −1.4%.
+* Monthly correlations 0.04–0.29. Equal-weight mix +14.1%/yr, Sharpe 0.85, worst −13.7% — below the age book alone,
+  because the listing short contributed noise in 2023–24 (it was strong in 2025–26: F028).
+* Implication: the age book is the core candidate; unlock shorts are a small, steady diversifier; listing shorts are
+  regime-dependent and tail-exposed. All three are in prospective paper tests (P006–P008); none is live.
+* Not yet modelled: market impact for the youngest quintile (thin perps), borrow/short availability outside perps,
+  and position limits on new perps.
