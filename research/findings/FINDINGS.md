@@ -396,3 +396,14 @@ tested next on the long tail (H008).
   Its weakness is the tail; a capped-loss version (stops or options) is the natural next design. Prospective P007.
 * Caveats: 2017–18 events include new USDT pairs of coins already on Binance; log returns embed volatility drag
   (simple-return statistics reported alongside); the 2025–26 result used a loader fix (attempt 1 crashed).
+
+## F029 — Perp-only listings drift down too, but their right tail makes shorting them ruinous (H032, E046)
+* New Binance USDⓈ-M perps for coins with no Binance spot market lag the market from day 2 to day 62: log
+  excess −26% (2023–24, n 20, t −2.8) and −18.5% (2025–26 holdout, n 196, t −2.1); median −23% to −34%; 70–80%
+  end below the market. The H030 drift generalises to listings without spot buyers.
+* In 2025–26 the simple-return mean is +7.4%: a few coins exploded (MYX ×29 in two months with shorts paying 139%
+  funding; M ×8.6). A perp short of every listing lost −10.7% per trade on average despite winning 68% of the time.
+  In 2023–24 it made +40% per trade (hit 80%).
+* Reading: the typical listing fades, but the distribution of outcomes is lottery-like; the short side is paid a
+  premium for carrying unbounded squeeze risk. Same barrier as F021/F028, more extreme. Not tradable without a hard
+  loss cap; no prospective test registered.

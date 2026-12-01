@@ -54,6 +54,8 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | H028 | Betting against beta (leverage split) | +2.0%/mo (t 1.29), gate failed | not run | — | Not supported; split reversed |
 | H029 | Volatility-managed BTC/ETH/top-20 | α t 0.3 / 0.1 / −0.4, gate failed | not run | — | Not supported |
 | **H030** | **New spot listings, days +2..+62** | −25.0% (t −6.0) | −15.4% (t −3.5) | **−32.7% (t −7.2)** | **REPLICATED (holdout)**; perp short +11.6%/trade net, tail-heavy → P007 |
+| H031 | Stop-loss (50%) listing short | +10.2%/trade (t 1.98), worst −69%: gate failed | not run | — | Not supported (narrow) |
+| H032 | Perp-only listings, days +2..+62 | (n 4 early) | −26.2% (t −2.8) | −18.5% (t −2.1) | Replicated (log); short loses in holdout (MYX ×29) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

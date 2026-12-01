@@ -1,0 +1,30 @@
+{
+ "partition": "holdout",
+ "primary": {
+  "n": 196,
+  "mean_pct": -18.47,
+  "t": -2.11,
+  "median_pct": -22.82
+ },
+ "simple_excess": {
+  "n": 196,
+  "mean_pct": 7.44,
+  "t": 0.52,
+  "median_pct": -26.26
+ },
+ "short_net": {
+  "n": 196,
+  "mean_pct": -10.7,
+  "t": -0.7,
+  "median_pct": 21.94
+ },
+ "share_below_market": 0.699,
+ "hit": 0.679,
+ "worst_pct": -2976.8,
+ "mean_funding_pct": -2.96,
+ "top5_share": null,
+ "by_year_mean_pct": {
+  "2025": -19.61,
+  "2026": -16.0
+ }
+}

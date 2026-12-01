@@ -216,3 +216,5 @@ Holdout status: spent for the unlock family.
 (Attempt 1 crashed before any statistic: `xs_panel` did not load symbols first listed in 2025–26; fixed with the opt-in `hold_only_symbols` flag and rerun once. Both attempts are in holdout_access.log.)
 Holdout status: spent for the new-listing family.
 | V29 | H032 perp-only listings CAR(d0+2,d0+62), validation 2023-01..2024-10 | mean < 0 & t ≤ −1.65 | **−26.2% (t −2.76, n 20)**, median −34.0%; simple −35.4% (t −2.84); 80% below market; perp short net +40.2% (t 3.02), hit 80%, worst −88%, funding received +5.1% | **PASS** → holdout |
+| HO11 | H032 perp-only listings CAR(d0+2,d0+62), holdout 2025-01..2026-08 | mean < 0 & t ≤ −1.65 | **−18.5% (t −2.11, n 196)**, median −22.8%, 70% below market; **simple excess +7.4% (t 0.52)**; perp short net −10.7% (median +21.9%, hit 68%), worst −2,977% (MYX ×29 + 139% funding), M −852%; ex-MYX mean +8.9%; shorts paid 3.0% funding on average | **REPLICATED (log, holdout)**; economics negative untrimmed |
+Holdout status: spent for the perp-only listing population.

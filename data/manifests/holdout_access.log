@@ -18,3 +18,4 @@
 2026-11-30T17:12:13+00:00	um_*_funding (interval metadata)	paper_signals operational use (families already tested)
 2026-12-01T03:00:24.794005+00:00	spot_1h_all_universe, um first dates/funding	H030 final holdout test (registry)
 2026-12-01T03:01:12.275100+00:00	spot_1h_all_universe, um first dates/funding	H030 final holdout test (registry)
+2026-12-01T03:17:09.272071+00:00	um perp-only 1h/funding, spot_1h_all_universe	H032 final holdout test (registry)
