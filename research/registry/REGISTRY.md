@@ -629,3 +629,27 @@ Power note recorded now: 24 validation months give low power; criteria below are
   9.7%/yr 7d before expiry, corr(basis, window return) +0.18 (n 20) — opposite to the arbitrage-unwind sign.
   Computation note: three control Fridays with outage gaps (2018-01-05, 02-09, 10-19) are omitted in t-tests
   (`nan_policy="omit"`); means were already computed without them.
+
+## H027 — Token-inflation factor: coins with high scheduled linear emissions underperform (registered 2026-12-01, before any computation)
+
+* **Mechanism:** vesting recipients (team, investors, farming/ecosystem programmes) receive tokens continuously
+  and sell a share; the schedule is public, but the flow is price-insensitive and persistent, and shorting
+  small vesting coins is costly (M1' barrier). Distinct from H024 (cliff events).
+* **Data:** DeFiLlama emission datasets (research snapshot 2026-11-30, `src/data/unlocks.py` ticker mapping),
+  Binance spot daily panel (`xs_panel`, 588 symbols). Caveat: schedules as documented in 2026 (look-ahead risk).
+* **Monthly rebalance** at 00:00 UTC on the first day of each month d. **Universe:** mapped coins in the
+  xs_panel top-300 universe at d (age ≥ 60 days, volume-ranked), ≥ 15 coins per month (else month dropped).
+* **Signal:** LIN(d) = scheduled linear (non-cliff) emissions over (d, d+30 days] / documented unlocked supply at d,
+  where total emission = increase of the summed documented cumulative series and cliff tokens = cliff events
+  dated in the window (LIN = total − cliff, floored at 0). Primary regressor: cross-sectional rank (pct − 0.5).
+* **Return:** sum of daily log excess returns over (d, next month start] vs the equal-weight top-200 market (E038
+  convention). **Exclusion (primary):** coin-months with an H024-sized cliff (≥ 2% of unlocked supply) dated in
+  [d − 5 days, next month start + 5 days], so cliff dips cannot drive the result.
+* **Primary statistic:** mean monthly cross-sectional slope of excess return on the demeaned LIN rank, Newey–West t
+  (3 lags). Prediction < 0. **Discovery** (months 2018-01..2022-12): gate t ≤ −2.0 → validation.
+  **Validation** (2023-01..2024-12): success mean < 0 with t ≤ −1.65; falsified if ≥ 0. **Holdout** (2025-01..
+  2026-09): single run if validation succeeds; the unlock family already read 2025–26 returns of these coins, so
+  the holdout is partly contaminated and a pass leads to a prospective test, not to REPLICATED alone.
+* **Secondary:** total emission (linear + cliff) without the exclusion; top − bottom tercile excess return
+  (bp/month); seller-category linear emissions only; economics: long bottom / short top tercile, equal weight,
+  15 bp per side on turnover, net Sharpe; share of months with coins having LIN = 0.
