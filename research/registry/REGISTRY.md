@@ -1019,3 +1019,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
   above its trailing 52-week median, else flat) vs buy-and-hold, 5 bp per side.
 * **H046 validation (E061): NOT SUPPORTED; holdout not run.** Weekly slope of BTC 7-day return on VRP 0.054 (t 0.71);
   mean VRP 0.10 (implied variance above realized on average: a premium exists, but its level does not time BTC).
+
+## H047 — Turn-of-month effect in BTC (registered 2026-12-01, before computation)
+
+* **Mechanism:** recurring purchases (salary-funded dollar-cost averaging, fund subscriptions) arrive around the
+  turn of the month (equity analogue: Ariel 1987, Lakonishok–Smidt 1988).
+* **Data:** BTCUSDT spot daily log returns (00:00 UTC). TOM day = the last calendar day of a month and the first three
+  days of the next (return of day t = 00:00 t → 00:00 t+1).
+* **Primary:** mean daily return on TOM days minus other days > 0; Welch t on daily returns. **Discovery** 2017-09..2022-12
+  gate t ≥ 2.0 → validation 2023–24 t ≥ 1.65 (falsified if ≤ 0) → holdout single run.
+* **Secondary:** ETH, equal-weight top-200; economics: long BTC on TOM days only (≈ 13% of days), 5 bp per side.
