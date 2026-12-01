@@ -755,3 +755,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   +22.1% (t 2.64), median +26%, hit 78%, worst −1,447%. S = 30%: +10.5% (t 2.26), stop rate 57%. S = 100%
   (descriptive only, not the registered choice): +16.6% (t 3.01), hit 71%, worst −118%, stop rate 21%,
   mean/sd 0.24 vs 0.20 without a stop. Tight stops mostly lock in losses on coins that spike and then fall anyway.
+
+## H032 — Perp-only new listings show the H030 drift (registered 2026-12-01, before any download of these perps)
+
+* **Prediction from H030 in a fresh population:** new Binance USDⓈ-M perps for coins without a Binance spot market
+  underperform the spot equal-weight top-200 market from d0+2 to d0+62 (d0 = first perp kline day). Same
+  mechanism (attention at listing, low-float selling) without spot buyers; shorting is available from day one.
+* **Population:** the 259 USDT perps in `data/manifests/um_perps_2026-12-01.json` → `crypto_perp_only` (S3 listing
+  2026-12-01; tokenized stocks, ETFs, commodities, FX, indices and ambiguous names excluded by name before any
+  data was fetched). Prices: perp 1h klines (00:00 UTC closes), funding files.
+* **Return:** log excess CAR(d0+2, d0+62) vs the xs_panel spot market (E044 conventions, ≥ 80% coverage, events
+  with any daily |log return| > 1.5 dropped); simple excess reported alongside (amendment A1 convention).
+* **Tests:** H030's discovery already established the effect, so this population is tested directly on listings
+  2023-01..2024-10 (validation): success mean < 0 with month-clustered t ≤ −1.65; falsified if ≥ 0. Listings ≤
+  2022-10 reported descriptively. Holdout (listings 2025-01..2026-08): single run if validation succeeds.
+* **Economics:** short perp vs long basket, simple returns, 2 × 15 bp, actual funding received; worst, hit, top-5.
