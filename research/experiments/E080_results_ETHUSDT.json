@@ -1,0 +1,38 @@
+{
+ "days": 101,
+ "first": "2023-05-19",
+ "last": "2023-10-23",
+ "options_per_day": 2.9,
+ "atm_iv_median_pct": 35.5,
+ "half_spread_vol_pts": {
+  "median": 0.61,
+  "p25": 0.39,
+  "p75": 1.29
+ },
+ "fee_vol_pts": {
+  "median": 0.27,
+  "p25": 0.25,
+  "p75": 0.3
+ },
+ "entry_cost_vol_pts": {
+  "median": 0.89,
+  "p25": 0.64,
+  "p75": 1.58
+ },
+ "hedge_cost_vol_pts": {
+  "median": 0.8,
+  "p25": 0.68,
+  "p75": 1.0
+ },
+ "total_cost_vol_pts": {
+  "median": 1.77,
+  "p25": 1.45,
+  "p75": 2.44
+ },
+ "spread_share_of_premium_median": 0.033,
+ "net_premium_vol_pts": {
+  "validation": 6.63,
+  "holdout": 3.73
+ },
+ "classification": "premium survives costs at retail taker rates"
+}

@@ -97,6 +97,9 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H060/H060b | Coin-margined vs USDT-margined funding gap | dynamic −0.6 bp/wk (t −0.4) | static (post-hoc) +17.8 bp/wk (t 1.12), funding part ≈ 1%/yr | — | Rejected / not replicated |
 | H061 | Stablecoin net issuance → next-week BTC | slope −0.019 (t −1.86), wrong sign | — | — | Rejected at discovery |
 | H062 | Option costs of the BTC variance premium (design) | — | 1.63 vol pts all-in (2023-05..10 quotes) | — | Premium survives costs → prospective P011 |
+| H063 | ETH variance premium (ETHBVOL² − forward RV) | — | 0.058 (t 2.19), +6.0 vol pts; ETH costs 1.77 vol pts | not run (family spent) | **REPLICATED in validation** → P012 |
+| H064 | Alt-season persistence (top-50 alts vs BTC, 28d) | +0.033 (t 0.34); only 2019 | — | — | Rejected at discovery |
+| H065 | Perp/spot volume ratio (leverage share) | −2.05%/mo (t −1.12); −1.0% with IVOL/age | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -157,8 +160,9 @@ stablecoin and counterparty risks not modeled.
    short-constraint events beyond Binance), option quotes (net economics of the variance premium, F035), on-chain flows.
 4. Closed this session (no further work): lottery variants (skewness), monthly funding level, OI build-up, pre-FOMC drift,
    intraday periodicity, tail-robust factor implementations.
-5. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
-   events (too rare). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
+5. The variance premium is the one positive premium found in both BTC and ETH (F035, F038): forward-scored as P011/P012.
+6. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
+   events (too rare), alt-season persistence, perp/spot volume ratio. P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.

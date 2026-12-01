@@ -47,11 +47,11 @@ def day_stats(f):
                 hedge_vp=hedge_usd / (2 * vega))
 
 
-def run():
-    files = sorted((RAW / "option/daily/EOHSummary/BTCUSDT").glob("*.zip"))
+def run(sym="BTCUSDT"):
+    files = sorted((RAW / f"option/daily/EOHSummary/{sym}").glob("*.zip"))
     rows = [r for f in files if (r := day_stats(f)) is not None]
     D = pd.DataFrame(rows)
-    D.to_csv(ROOT / "research/experiments/E080_daily.csv", index=False)
+    D.to_csv(ROOT / ("research/experiments/E080_daily" + ("" if sym == "BTCUSDT" else "_" + sym) + ".csv"), index=False)
     D["entry_vp"] = D.half_spread_vp + D.fee_vp
     D["total_vp"] = D.entry_vp + D.hedge_vp
 
@@ -66,8 +66,9 @@ def run():
     res["net_premium_vol_pts"] = dict(validation=round(8.4 - tot, 2), holdout=round(5.5 - tot, 2))
     res["classification"] = "costs absorb most of the premium" if tot >= 4.2 else "premium survives costs at retail taker rates"
     print(json.dumps(res, indent=1))
-    (ROOT / "research/experiments/E080_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    (ROOT / ("research/experiments/E080_results" + ("" if sym == "BTCUSDT" else "_" + sym) + ".json")).write_text(json.dumps(res, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+    run(sys.argv[1] if len(sys.argv) > 1 else "BTCUSDT")

@@ -540,3 +540,14 @@ tested next on the long tail (H008).
   selling a 30-day at-the-money BTC straddle and delta-hedging it at ≈ 1.6 volatility points (half-spread 0.5, taker fee 0.3,
   hedging 0.8). Against a gross premium of +8.4 (2023–24) / +5.5 (2025–26) points, costs are not what stands in the way;
   the crash months are. Forward paper scoring: P011.
+
+## F038 — The variance premium is a property of crypto options, not just BTC (H063); two more cross-sectional/rotation ideas fail (H064, H065), 2026-12-01
+* ETH's 30-day implied variance exceeded the variance that followed by 0.058 (t 2.19) in 2023-07..2024-11: +6.0 volatility
+  points on average, positive on two days in three, month-start Sharpe 1.0 and a worst month of −0.45 — the same shape as
+  BTC (F035), slightly smaller. ETH option costs (≈ 1.8 vol points all-in, 2023 quotes) leave ≈ +4 points. With BTC's
+  holdout premium positive but insignificant, the honest status is "a crash-exposed risk premium present in both coins";
+  forward paper scoring: P011 (BTC) and P012 (ETH).
+* Alt-season persistence (H064): the equal-weight top-50 altcoins' 28-day performance against BTC does not predict the next
+  28 days (t 0.34; only 2019 shows persistence). Rotation is not slow enough to time with a simple trend rule.
+* Leverage share of trading (H065): coins whose perp volume is large relative to spot drift −2%/month in 2020–22 (t −1.1),
+  but this is mostly their higher volatility and youth (−1.0%, t −0.4 with those controls).

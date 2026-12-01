@@ -1465,3 +1465,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   not run.
 * **H062 addendum (2026-12-01, before downloading ETH quotes):** the same E080 measurement on `EOHSummary/ETHUSDT`
   (2023-05..10), to replace the BTC cost borrowed by P012 in reporting only (P012's scoring cost stays as registered).
+* **H062 ETH addendum result (E080 ETHUSDT, 101 days):** half-spread 0.61 vol points (IQR 0.39–1.29), fee 0.27, hedging 0.80,
+  **total 1.77** (IQR 1.45–2.44). Against ETH's validation premium (+6.0 points, H063) the net is ≈ +4.2 points (the
+  `net_premium_vol_pts` field in `E080_results_ETHUSDT.json` uses BTC's gross premium and should be ignored for ETH).
