@@ -96,6 +96,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H059 | Listing-short capacity from bookDepth (design study) | — | bid depth 1% median $321k; $100k → 34 bp, $250k → 84 bp round trip | not read | Capacity $250k/event; edge, not liquidity, binds |
 | H060/H060b | Coin-margined vs USDT-margined funding gap | dynamic −0.6 bp/wk (t −0.4) | static (post-hoc) +17.8 bp/wk (t 1.12), funding part ≈ 1%/yr | — | Rejected / not replicated |
 | H061 | Stablecoin net issuance → next-week BTC | slope −0.019 (t −1.86), wrong sign | — | — | Rejected at discovery |
+| H062 | Option costs of the BTC variance premium (design) | — | 1.63 vol pts all-in (2023-05..10 quotes) | — | Premium survives costs → prospective P011 |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -163,7 +164,8 @@ stablecoin and counterparty risks not modeled.
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.
 2. Bybit/OKX are unreachable from the shell (connection resets); Bybit's public archive opens in the in-app browser only
    (trade files per day, too heavy to pull that way). ETF-flow tables sit behind a bot check — not used.
-3. Binance option `EOHSummary` covers only 2023-05-18..2023-10-23 (147 days) — too short to cost the variance premium.
+3. Binance option `EOHSummary` covers only 2023-05-18..2023-10-23: used for H062 (costs ≈ 1.6 vol points); P011 scores the
+   short-variance payoff net of that cost from 2026-12 (24 months).
 
 ## Session-end note (2026-11-30)
 * **In flight:** background chain re-downloading BTC aggTrades 2023-09, 2023-11, 2024-03..06, stream-building

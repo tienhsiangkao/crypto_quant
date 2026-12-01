@@ -536,3 +536,7 @@ tested next on the long tail (H008).
 * Reading: three new public data types replicate the lab's pattern — signals that are plausible in theory are either
   absent, already reflected in the last price move, or smaller than costs. Perp delistings (the mirror of F012/F013) are too
   rare to test (< 10 events with continuing spot trading by 2024).
+* **Option costs (H062, E080, added to F035 on 2026-12-01):** Binance's 2023-05..10 option quote archive puts the cost of
+  selling a 30-day at-the-money BTC straddle and delta-hedging it at ≈ 1.6 volatility points (half-spread 0.5, taker fee 0.3,
+  hedging 0.8). Against a gross premium of +8.4 (2023–24) / +5.5 (2025–26) points, costs are not what stands in the way;
+  the crash months are. Forward paper scoring: P011.
