@@ -1,0 +1,30 @@
+{
+ "partition": "validation",
+ "primary": {
+  "n": 20,
+  "mean_pct": -26.2,
+  "t": -2.76,
+  "median_pct": -33.97
+ },
+ "simple_excess": {
+  "n": 20,
+  "mean_pct": -35.39,
+  "t": -2.84,
+  "median_pct": -40.28
+ },
+ "short_net": {
+  "n": 20,
+  "mean_pct": 40.19,
+  "t": 3.02,
+  "median_pct": 46.06
+ },
+ "share_below_market": 0.8,
+ "hit": 0.8,
+ "worst_pct": -87.9,
+ "mean_funding_pct": 5.1,
+ "top5_share": 0.57,
+ "by_year_mean_pct": {
+  "2023": -40.46,
+  "2024": -16.69
+ }
+}

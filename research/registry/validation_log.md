@@ -215,3 +215,4 @@ Holdout status: spent for the unlock family.
 | HO10 | H030 CAR(d0+2,d0+62) new spot listings, holdout 2025-01..2026-08 | ≤ −1% & t ≤ −1.65 | **−32.7% (t −7.19, n 117)**, median −35.8%; simple excess −21.9% (t −6.81), 82% below market; with perp −20.6% simple (t −6.16, n 106); perp short vs market net +11.6%/trade (median +21.8%, hit 73%, worst −225%, top-5 share 26%; shorts paid 8.7% funding on average) | **REPLICATED (holdout)** |
 (Attempt 1 crashed before any statistic: `xs_panel` did not load symbols first listed in 2025–26; fixed with the opt-in `hold_only_symbols` flag and rerun once. Both attempts are in holdout_access.log.)
 Holdout status: spent for the new-listing family.
+| V29 | H032 perp-only listings CAR(d0+2,d0+62), validation 2023-01..2024-10 | mean < 0 & t ≤ −1.65 | **−26.2% (t −2.76, n 20)**, median −34.0%; simple −35.4% (t −2.84); 80% below market; perp short net +40.2% (t 3.02), hit 80%, worst −88%, funding received +5.1% | **PASS** → holdout |
