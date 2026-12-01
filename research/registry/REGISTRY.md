@@ -1671,3 +1671,45 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H074b validation (E092 `run_b`, 24 months 2023–24): NOT REPLICATED.** PH slope +0.33%/mo (NW t 0.13) in the joint model
   (2023 −0.01%, 2024 +0.66%); past return +0.07% (t 0.03), IVOL −6.22% (t −3.17), log age +2.12% (t 0.99); PH alone −0.98%
   (t −0.40). Residual-PH quintile book (simple) +1.44%/mo (t 0.60), Sharpe 0.47, worst −27.6%. Holdout not run.
+
+## H076 — Weekly reversal among liquid coins (registered 2026-12-02, before computation)
+
+* **Mechanism (Lehmann 1990; Lo & MacKinlay 1990):** liquidity providers absorb one-week order-flow imbalances and are paid by
+  a partial reversal the following week. Distinct from H001 (hourly time series), H009 (long-tail winners, 7 days) and H007/H018
+  (monthly and 3–12-month horizons).
+* **Design (E094):** daily panel `xs_panel.build(top_n=100, symbols="all")`. Weekly grid: Mondays 00:00 UTC. Signal: past-week
+  abnormal log return (coin minus EW universe mean) over (d−7, d]. Target: next-week abnormal log return over (d, d+7]; coins in
+  the universe at d with ≥ 6 of 7 target returns. **Primary:** weekly Fama–MacBeth slope on the demeaned rank of the signal,
+  NW t (4 lags); predicted < 0. **Gates:** discovery 2019-01..2022-12 t ≤ −2.0 → validation 2023–24 t ≤ −1.65 → holdout single
+  run (cross-sectional family; this hypothesis unspent).
+* **Secondary:** 1-day skip (target (d+1, d+8]); top-50 only; by year.
+* **Economics (A2):** long bottom quintile, short top quintile of past-week return, weekly, simple returns, 15 bp per unit of
+  turnover: mean, t, Sharpe, median, worst week.
+
+## H077 — Volume decides whether a weekly move reverses or continues (registered 2026-12-02, before computation)
+
+* **Mechanism (Campbell, Grossman & Wang 1993; Llorente, Michaely, Saar & Wang 2002):** moves on unusual volume without news are
+  liquidity-driven and reverse; moves on unusual volume with private information continue. In equities, high-volume moves
+  reverse less. **Prediction:** the reversal is weaker (interaction > 0) for coins whose past-week volume is high relative to
+  their own history.
+* **Design (E094, same rows as H076):** abnormal turnover v = log(quote volume over (d−7, d]) − log(mean weekly quote volume over
+  the previous 8 weeks (d−63, d−7]). Weekly cross-sectional OLS of the next-week abnormal return on demeaned ranks of past
+  return R, v, and the product of the two demeaned ranks. **Primary:** interaction coefficient > 0, NW t (4) ≥ 2.0 in discovery
+  2019–22 → validation t ≥ 1.65 → holdout single run.
+* **Economics:** the H076 reversal book restricted to coins with below-median v (low-volume moves) vs above-median v.
+
+## H078 — Hourly pump events in small coins reverse over the next three days (registered 2026-12-02, before computation)
+
+* **Mechanism (pump-and-dump literature: Kamps & Kleinberg 2018; Li, Shin & Wang 2021):** coordinated or attention pumps in thin
+  coins lift the price within an hour on a volume burst; once the buying stops, the price falls back. Mechanical short barriers
+  (M1') predict the reversal is larger where no perp exists.
+* **Design (E095):** all spot USDT symbols (588 universe, excluding BTC/ETH and stables), hourly. Event hour h: log return
+  > 0.15 and quote volume > 10 × the median hourly quote volume of the previous 168 hours (≥ 100 hours present); symbol has
+  ≥ 30 days of history; at most one event per symbol per 72 hours (first one kept). Entry at the close of h+1 (one bar after
+  the event bar closes). CAR = sum of (coin − BTC) hourly log returns over bars h+2..h+73 (72 hours). **Primary:** mean CAR < 0;
+  t from daily means of event CARs (events grouped by event day), NW (3 lags). **Gates:** discovery 2018-01..2022-12 t ≤ −2.0 →
+  validation 2023–24 t ≤ −1.65 → holdout single run (new family).
+* **Secondary:** CAR over h+2..h+25; the event-hour return itself and the h+1 bar; subsets with and without a USD-M perp listed
+  before h; median, share negative.
+* **Economics (perp subset, A2):** short the perp-listed coins from the close of h+1 to h+73, BTC-hedged, simple returns, 20 bp per
+  side plus 10 bp hedge costs (funding not modelled; noted): mean, median, worst, hit, t.
