@@ -1,0 +1,37 @@
+{
+ "partition": "validation",
+ "months": 24,
+ "corr_ivol_age": -0.131,
+ "primary_ivol": {
+  "ivol": {
+   "mean_pct": -6.59,
+   "t": -3.4
+  }
+ },
+ "joint_ivol_age": {
+  "ivol": {
+   "mean_pct": -6.08,
+   "t": -2.99
+  },
+  "logage": {
+   "mean_pct": 2.32,
+   "t": 0.97
+  }
+ },
+ "max": {
+  "mx": {
+   "mean_pct": -3.97,
+   "t": -2.35
+  }
+ },
+ "joint_max_age": {
+  "mx": {
+   "mean_pct": -3.59,
+   "t": -2.18
+  },
+  "logage": {
+   "mean_pct": 2.88,
+   "t": 1.31
+  }
+ }
+}
