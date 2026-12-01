@@ -1,0 +1,40 @@
+{
+ "partition": "discovery",
+ "n": 328,
+ "S30": {
+  "mean_pct": 10.46,
+  "t": 2.26,
+  "median_pct": -2.09,
+  "hit": 0.488,
+  "worst_pct": -59.3,
+  "mean_over_sd": 0.196,
+  "stop_rate": 0.567
+ },
+ "S50": {
+  "mean_pct": 10.15,
+  "t": 1.98,
+  "median_pct": 11.41,
+  "hit": 0.573,
+  "worst_pct": -69.2,
+  "mean_over_sd": 0.172,
+  "stop_rate": 0.448
+ },
+ "S100": {
+  "mean_pct": 16.61,
+  "t": 3.01,
+  "median_pct": 22.43,
+  "hit": 0.707,
+  "worst_pct": -118.2,
+  "mean_over_sd": 0.243,
+  "stop_rate": 0.207
+ },
+ "none": {
+  "mean_pct": 22.14,
+  "t": 2.64,
+  "median_pct": 25.99,
+  "hit": 0.78,
+  "worst_pct": -1447.0,
+  "mean_over_sd": 0.195,
+  "stop_rate": 0.0
+ }
+}

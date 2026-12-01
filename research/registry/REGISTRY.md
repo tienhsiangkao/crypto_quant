@@ -749,3 +749,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Primary:** mean net per event with S = 50%, month-clustered t. **Discovery gate:** mean > 0 with t ≥ 2.0 and
   worst event ≥ −60%. **Validation success:** mean > 0 with t ≥ 1.65; falsified if mean ≤ 0.
 * **Report:** stop-trigger rate, hit rate, median, worst, mean/sd per event, comparison with no stop.
+* **H031 discovery (E045, 328 listings 2019-01..2022-10, spot proxy): GATE FAILED (narrowly) → not supported; no
+  validation spent.** S = 50%: mean +10.2%/trade (t 1.98 vs 2.0 required), median +11.4%, hit 57%, worst −69%
+  (limit −60%: the basket fell while the stopped coin was covered), stops fire on 45% of trades. No stop: mean
+  +22.1% (t 2.64), median +26%, hit 78%, worst −1,447%. S = 30%: +10.5% (t 2.26), stop rate 57%. S = 100%
+  (descriptive only, not the registered choice): +16.6% (t 3.01), hit 71%, worst −118%, stop rate 21%,
+  mean/sd 0.24 vs 0.20 without a stop. Tight stops mostly lock in losses on coins that spike and then fall anyway.
