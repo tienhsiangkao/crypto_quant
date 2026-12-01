@@ -1,0 +1,42 @@
+{
+ "partition": "validation",
+ "months": 24,
+ "primary_ph": {
+  "mean_pct": 0.33,
+  "t": 0.13
+ },
+ "joint": {
+  "ph": {
+   "mean_pct": 0.33,
+   "t": 0.13
+  },
+  "mom12": {
+   "mean_pct": 0.07,
+   "t": 0.03
+  },
+  "ivol": {
+   "mean_pct": -6.22,
+   "t": -3.17
+  },
+  "logage": {
+   "mean_pct": 2.12,
+   "t": 0.99
+  }
+ },
+ "by_year_ph_pct": {
+  "2023": -0.01,
+  "2024": 0.66
+ },
+ "ph_alone": {
+  "mean_pct": -0.98,
+  "t": -0.4
+ },
+ "book_resid_ph_simple": {
+  "months": 24,
+  "net_pct": 1.44,
+  "t": 0.6,
+  "sharpe": 0.47,
+  "median_pct": 2.88,
+  "worst_pct": -27.6
+ }
+}

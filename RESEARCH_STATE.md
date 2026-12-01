@@ -107,6 +107,9 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H070 | Unlock-short capacity from bookDepth (design) | — | bid depth 1% median $698k; $100k → 25 bp, $250k → 57 bp | not read | Capacity $100k/event |
 | H071 | USDT premium over USDC → BTC | +38 bp/s.d. (t 0.97) | — | — | Rejected at discovery |
 | H072 | Session drift (outside vs inside US hours) | +0.7 bp/h (t 0.64) | — | — | Rejected at discovery |
+| H073 | CME weekend gap reversal (BTC) | +0.13 (t 0.61); fills = random-walk odds | — | — | Rejected at discovery |
+| H074/H074b | 52-week-high nearness (alone; post-hoc conditional) | +1.26%/mo (t 0.59); conditional +5.35% (t 2.03) | conditional +0.33% (t 0.13) | — | Rejected / not replicated |
+| H075 | Relative downside beta premium | −1.05%/mo (t −0.40) | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -169,7 +172,8 @@ stablecoin and counterparty risks not modeled.
    intraday periodicity, tail-robust factor implementations.
 5. The variance premium is the one positive premium found in both BTC and ETH (F035, F038): forward-scored as P011/P012.
 6. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
-   events (too rare), alt-season persistence, perp/spot volume ratio. P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
+   events (too rare), alt-season persistence, perp/spot volume ratio.
+   Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.

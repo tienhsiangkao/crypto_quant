@@ -577,3 +577,14 @@ tested next on the long tail (H008).
   (t 0.97, 2019–22); the raw level points the other way (t −2.05).
 * BTC does not earn its return outside US hours: the gap is +0.7 bp/hour (t 0.64) with no consistent sign by year; staying flat
   during US hours cut the annual return from 31% to 8%.
+
+## F042 — Three classic anomalies from equity and FX lore do not transfer: CME gaps, the 52-week high, downside beta (H073–H075), 2026-12-02
+* "CME gaps get filled" is true only in the sense that a random walk revisits nearby levels: weekend BTC moves fill 74% of the
+  time vs 60% for equal-length weekday windows, but both are at or below the random-walk fill odds for their size. The weekend
+  move does not reverse over the CME week (slope +0.13, t 0.61). Fading gaps > 1% wins 68% of trades yet loses on average
+  (−0.75%, worst −33%): a high hit rate is not an edge.
+* Nearness to the 52-week high (George & Hwang) predicts nothing alone (t 0.59, 2020–22). Controlling for past return, IVOL and
+  age it looked significant (t 2.03), but that post-hoc version failed in 2023–24 (t 0.13).
+* Downside beta to BTC carries no premium (t −0.40), alone or beyond ordinary beta. Alts do fall harder with BTC than they rise
+  (median β− 1.42 vs β 1.12), but the market does not pay for it at a one-month horizon.
+* IVOL keeps appearing as the dominant control (t −3.2 to −3.8 in both partitions), consistent with F033.

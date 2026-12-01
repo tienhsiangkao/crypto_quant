@@ -264,3 +264,7 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H070 | Unlock-short capacity from bookDepth (160 validation events) | design: largest Q with ≥ 90% feasible and slippage ≤ 50 bp | bid depth 1% median $698k; $100k → 25 bp; $250k → 57 bp | capacity **$100k/event** |
 | D-H071 | USDT premium over USDC (USDCUSDT z-score) → next-7-day BTC, discovery 2019–22 | slope > 0 & t ≥ 2.0 | +37.6 bp/s.d. (t 0.97); raw level t −2.05 | REJECTED at discovery |
 | D-H072 | BTC return outside minus inside US hours, discovery 2018–22 | diff > 0 & t ≥ 2.0 | +0.72 bp/hour (t 0.64); ETH t 0.74 | REJECTED at discovery |
+| D-H073 | CME weekend gap (Fri 22:00 → Sun 23:00 UTC) → CME-week BTC return, discovery 2018–22 (258 weeks) | slope < 0 & t ≤ −2.0 | +0.13 (t 0.61); fill rate 74% vs placebo 60%, both at/below random-walk fill odds; fade mean −0.75%, hit 68% | REJECTED at discovery |
+| D-H074 | 52-week-high nearness (PH) → next-month abnormal return, top-200, discovery 2020–22 (36 months ≥ 20 coins) | slope > 0 & t ≥ 2.0 | +1.26%/mo (t 0.59); joint with past return/IVOL/age +5.35% (t 2.03) | REJECTED at discovery |
+| D-H075 | Relative downside beta (β− − β, 180d) → next-month abnormal return, discovery 2019-06..2022-12 | slope > 0 & t ≥ 2.0 | −1.05%/mo (t −0.40); joint t 0.00 | REJECTED at discovery |
+| V43 | H074b (post-hoc) PH conditional on past 12m return, IVOL, log age, validation 2023–24 (24 months) | slope > 0 & t ≥ 1.65 | +0.33%/mo (t 0.13); PH alone −0.98% (t −0.40); residual-PH book +1.4%/mo (t 0.60) | **NOT REPLICATED** |

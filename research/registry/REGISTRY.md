@@ -1668,3 +1668,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   IVOL, log age], same rows as E092. **Pass:** PH slope > 0 and NW t (3) ≥ 1.65. If it passes, the holdout is a single run.
 * **Economics (reported either way, A2):** each month, the residual of rank(PH) after cross-sectional OLS on the ranks of the
   three controls; top-minus-bottom quintile of that residual, simple returns, 15 bp per unit turnover.
+* **H074b validation (E092 `run_b`, 24 months 2023–24): NOT REPLICATED.** PH slope +0.33%/mo (NW t 0.13) in the joint model
+  (2023 −0.01%, 2024 +0.66%); past return +0.07% (t 0.03), IVOL −6.22% (t −3.17), log age +2.12% (t 0.99); PH alone −0.98%
+  (t −0.40). Residual-PH quintile book (simple) +1.44%/mo (t 0.60), Sharpe 0.47, worst −27.6%. Holdout not run.

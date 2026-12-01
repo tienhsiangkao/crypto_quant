@@ -122,5 +122,27 @@ def run(partition="discovery"):
     (ROOT / f"research/experiments/E092_{partition}_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
 
 
+def run_b(partition="validation"):
+    """H074b: PH conditional on past 12-month return, IVOL and log age (post-hoc; one validation test)."""
+    cols = ["ph", "mom12", "ivol", "logage"]
+    W = panel_rows(partition, "H074b final holdout test (registry)").dropna(subset=cols).copy()
+    b, s = slope_stats(W, cols)
+    res = {"partition": partition, "months": len(b), "primary_ph": s["ph"], "joint": s,
+           "by_year_ph_pct": {int(y): round(float(x.mean() * 100), 2) for y, x in b.ph.groupby(b.index.year)},
+           "ph_alone": slope_stats(W, ["ph"])[1]["ph"]}
+    parts = []
+    for _, g in W.groupby("month"):
+        rk = {c: g[c].rank(pct=True) for c in cols}
+        X = np.column_stack([np.ones(len(g))] + [rk[c] for c in cols[1:]])
+        parts.append(rk["ph"] - X @ np.linalg.lstsq(X, rk["ph"].values, rcond=None)[0])
+    W["ph_resid"] = pd.concat(parts)
+    res["book_resid_ph_simple"] = book(W, "ph_resid")
+    print(json.dumps(res, indent=1))
+    (ROOT / f"research/experiments/E092b_{partition}_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "discovery")
+    if len(sys.argv) > 2 and sys.argv[2] == "b":
+        run_b(sys.argv[1])
+    else:
+        run(sys.argv[1] if len(sys.argv) > 1 else "discovery")
