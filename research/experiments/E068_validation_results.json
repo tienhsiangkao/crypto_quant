@@ -1,0 +1,69 @@
+{
+ "partition": "validation",
+ "months": 24,
+ "coins_per_month": {
+  "shortable": 162.5,
+  "non_shortable": 35.6
+ },
+ "ivol": {
+  "shortable": {
+   "mean_pct": -4.44,
+   "t": -3.99,
+   "months": 24
+  },
+  "non_shortable": {
+   "mean_pct": -3.83,
+   "t": -0.92,
+   "months": 20
+  },
+  "non_minus_short": {
+   "mean_pct": 1.02,
+   "t": 0.27,
+   "months": 20
+  }
+ },
+ "logage": {
+  "shortable": {
+   "mean_pct": 3.38,
+   "t": 1.27,
+   "months": 24
+  },
+  "non_shortable": {
+   "mean_pct": -1.21,
+   "t": -0.3,
+   "months": 20
+  },
+  "non_minus_short": {
+   "mean_pct": -1.57,
+   "t": -0.39,
+   "months": 20
+  }
+ },
+ "book_low_ivol": {
+  "months": 24,
+  "price_pct": 2.74,
+  "funding_pct": -0.44,
+  "net_pct": 1.93,
+  "net_t": 0.84,
+  "net_sharpe": 0.43,
+  "worst_pct": -21.7
+ },
+ "book_old_age": {
+  "months": 24,
+  "price_pct": 0.43,
+  "funding_pct": 0.08,
+  "net_pct": 0.4,
+  "net_t": 0.13,
+  "net_sharpe": 0.08,
+  "worst_pct": -51.8
+ },
+ "book_composite": {
+  "months": 24,
+  "price_pct": 2.11,
+  "funding_pct": -0.05,
+  "net_pct": 1.79,
+  "net_t": 0.63,
+  "net_sharpe": 0.34,
+  "worst_pct": -43.1
+ }
+}

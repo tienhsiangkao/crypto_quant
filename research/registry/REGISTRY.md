@@ -1115,3 +1115,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   confirmed if validation difference < 0 with t ≤ −1.65 for IVOL.
 * **Economics (reported in both partitions):** IVOL, age and composite quintile books formed **within shortable coins only**,
   perp price returns plus funding, net of 15 bp per side on turnover.
+* **H051 result (E068): NOT CONFIRMED.** IVOL slope non-shortable − shortable: discovery −1.01% (t −0.25), validation
+  **+1.02% (t 0.27)**; age +3.81% (t 0.89) / −1.57% (t −0.39). In validation the IVOL slope is strong *inside* the shortable
+  group (−4.44%, t −3.99; non-shortable −3.83%, t −0.92). Shortable-only perp books (simple price + funding, net):
+  low IVOL −4.89%/month (SR −0.63, worst −113%) / **+1.93% (SR 0.43)**; old age −4.62% / +0.40%; composite −2.45% / +1.79%
+  (SR 0.34). These are far below the log-return quintile spreads reported for H041/H048 → amendment A2.
+
+## A2 — Factor-book economics must use simple returns (registered 2026-12-01, before any recomputation)
+
+* **Problem found (E068):** every H041/H048 "net quintile spread / Sharpe" (E054, E057, E063, E065, F032 synthesis) was
+  computed from summed daily **log** excess returns. A long-short book earns simple returns; log returns subtract ≈ σ²/2,
+  so a high-volatility short leg looks worse in logs than in money. The FM slopes remain valid *statistical* tests of
+  log-return predictability, but the economic numbers are overstated by an unknown amount.
+* **Recomputation (frozen now, E069):** spot prices at 00:00 UTC, simple return P[next month start]/P[month start] − 1 per
+  coin (same 80%-coverage filter; a coin with no price at the month end keeps its last price), equal-weight quintiles,
+  15 bp per side on turnover; age (long old / short young), IVOL (long low / short high), composite (mean rank of log age
+  and −IVOL). Top-200 and top-50 universes, discovery and validation. Report mean, NW t, Sharpe, worst month, and the
+  same spreads in log returns from the same rows for comparison; also the market-relative simple FM slope.
+  **No holdout re-read**: holdout economics in simple returns are left to the P008–P010 paper books (which already
+  use simple returns). Claims in FINDINGS / RESEARCH_STATE / report are corrected to whatever E069 shows.
