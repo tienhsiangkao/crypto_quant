@@ -900,3 +900,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t ≤ −1.65, falsified if ≥ 0.
 * **Secondary:** 6-month window CAR(d0+170, d0+200); placebo windows CAR(d0+290, d0+320) and (d0+410, d0+440);
   with-perp subset; economics: short perp vs market d0+350..d0+380, 2 × 15 bp, funding.
+* **H040 discovery (E053, ~280 listings with anniversaries 2020–2022): GATE FAILED → not supported; no validation
+  spent.** CAR(d0+350, d0+380) −0.91% (t −0.62); placebos (290–320) −1.8%, (410–440) +2.2%. Secondary 6-month window
+  CAR(d0+170, d0+200) −5.3% (t −3.63, n 288) — exploratory; may be the continuing young-coin drift (see H040b).

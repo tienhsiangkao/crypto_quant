@@ -1,0 +1,39 @@
+{
+ "partition": "discovery",
+ "primary": {
+  "n": 282,
+  "mean_pct": -0.91,
+  "t": -0.62,
+  "median_pct": -2.63
+ },
+ "m6": {
+  "n": 288,
+  "mean_pct": -5.32,
+  "t": -3.63,
+  "median_pct": -5.83
+ },
+ "placebo_early": {
+  "n": 283,
+  "mean_pct": -1.78,
+  "t": -1.26,
+  "median_pct": -5.88
+ },
+ "placebo_late": {
+  "n": 277,
+  "mean_pct": 2.17,
+  "t": 1.41,
+  "median_pct": -1.95
+ },
+ "with_perp": {
+  "n": 90,
+  "mean_pct": -1.59,
+  "t": -0.86,
+  "median_pct": -3.42
+ },
+ "short_economics": {
+  "n": 90,
+  "mean_pct": 4.86,
+  "t": 2.58,
+  "median_pct": 8.53
+ }
+}
