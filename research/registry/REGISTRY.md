@@ -1217,3 +1217,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t ≥ 2.0 → validation (2023–24, 16) t ≥ 1.65 → holdout (2025-01..2026-10, 15) single run.
 * **Secondary:** post-statement window (T, T+24h]; ETHUSDT; equal-weight top-50 (xs_panel universe) pre-window; share of
   positive events; sizing — a long-BTC-only-in-event-windows book, 5 bp per side.
+* **H055 discovery (E073, 42 statements 2017-09..2022-12): gate NOT met → rejected at discovery** (validation not spent for
+  H055). BTC pre-window +108 bp vs control +3 bp: diff +106 bp, Welch t **1.76** (< 2.0), 62% positive. Post-window +41 bp
+  (t 0.55). ETH pre +130 bp (t 1.85, 71% positive); equal-weight top-50 pre +135 bp (t 2.13, 71% positive). Event-only long
+  BTC +7.7%/yr (log, net 5 bp per side).
+
+## H055b — Pre-FOMC drift in the equal-weight top-50 crypto basket (registered 2026-12-01, POST-HOC from H055 discovery secondaries)
+
+* **Disclosure:** selected after seeing H055's discovery output, where the top-50 basket was the one series to clear t 2.0
+  (BTC 1.76, ETH 1.85). Three series were looked at; this one was chosen because it passed. Validation and holdout data of
+  the FOMC windows are untouched. Evidence class is capped at REPLICATED-with-selection-caveat even if both pass.
+* **Statistic:** E073 `top50_ew_pre` unchanged (equal-weight mean of top-50 log returns over (T−24h, T] minus the same on
+  control days, Welch t). **Validation** 2023–24 (16 statements): diff > 0 and t ≥ 1.65; falsified if diff ≤ 0 →
+  **holdout** 2025-01..2026-10 (15) single run, same criterion. BTC and ETH reported alongside, no gate.
