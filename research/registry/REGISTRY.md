@@ -1233,3 +1233,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H055b validation (E073, 16 statements 2023–24): FALSIFIED** (diff ≤ 0). Top-50 pre-window −35 bp vs control +5 bp:
   diff −40 bp (t −0.54), 25% positive. BTC −10 bp (t −0.19); ETH +11 bp (t 0.18); BTC post −51 bp. The 2017–22 pre-FOMC
   drift did not persist; holdout not run (FOMC windows remain unread for 2025–26).
+
+## H056 — Leverage build-up: fast growth in BTC perp open interest predicts weak BTC returns (registered 2026-12-01, before computation)
+
+* **Mechanism:** open interest measured in coins (not dollars, so price moves do not drive it) grows when new leveraged
+  positions are opened. Rapid build-ups are mostly leveraged longs chasing; they create fragility (liquidation cascades) and
+  exhaust marginal buyers, so subsequent returns are low. Analogue of margin-debt growth predicting equity returns.
+* **Data:** `um_BTCUSDT_metrics` (5-min OI in BTC, from 2020-09), BTCUSDT spot 1h (E061 00:00 price convention).
+* **Signal at 00:00 UTC day d:** G = log OI_d − log OI_{d−30} (OI = last 5-min value at or before d).
+  **Target:** BTC log return d → d+30. **Primary:** OLS slope of target on G < 0, Newey–West t (30 lags), daily observations.
+  **Gates:** discovery (d 2020-10-01..2022-12-01) t ≤ −2.0 → validation (d 2023-01..2024-12-01) t ≤ −1.65 → holdout
+  (d 2025-01..2026-09-30) single run. The positioning-metrics holdout is unspent (H033 failed discovery).
+* **Secondary:** 7-day horizon; simple-return target; ETH (metrics from 2021-12); timing book — long BTC when G is below its
+  trailing 365-day median, else flat, weekly decisions, 5 bp per side, vs buy-and-hold.
