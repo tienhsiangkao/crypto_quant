@@ -1,0 +1,43 @@
+{
+ "partition": "discovery",
+ "months": 34,
+ "coins_per_month": 87.3,
+ "mean_fund_bp_per_8h": 1.35,
+ "corr_fund_ivol": -0.089,
+ "corr_fund_age": -0.02,
+ "primary_fund": {
+  "fund": {
+   "mean_pct": -1.33,
+   "t": -0.8
+  }
+ },
+ "by_year_pct": {
+  "2020": -3.62,
+  "2021": -1.18,
+  "2022": 0.23
+ },
+ "joint_fund_ivol_age": {
+  "fund": {
+   "mean_pct": -0.86,
+   "t": -0.55
+  },
+  "ivol": {
+   "mean_pct": -2.14,
+   "t": -0.86
+  },
+  "logage": {
+   "mean_pct": 4.41,
+   "t": 1.76
+  }
+ },
+ "carry_book_low_minus_high": {
+  "months": 33,
+  "price_pct": -0.49,
+  "price_t": -0.16,
+  "funding_pct": 1.77,
+  "net_pct": 0.92,
+  "net_t": 0.31,
+  "net_sharpe": 0.15,
+  "worst_pct": -85.1
+ }
+}

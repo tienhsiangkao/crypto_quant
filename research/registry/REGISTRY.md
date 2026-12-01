@@ -1096,3 +1096,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **No holdout:** the funding-family holdout was spent in HO5; if validation passes, H050 goes to a prospective paper book.
 * **Secondary:** joint FM with IVOL and log age; carry-inclusive perp book — long the lowest-FUND quintile, short the
   highest, monthly, simple price returns plus funding received/paid over the month, net of 15 bp per side on turnover.
+* **H050 discovery (E067, 34 months, 87 perp-listed coins/month): REJECTED at discovery** (validation not spent). FUND slope
+  −1.33%/month (t −0.80); 2020 −3.6, 2021 −1.2, 2022 +0.2. Joint with IVOL and age: FUND −0.86% (t −0.55). Carry book
+  (long low-, short high-funding quintile on perps): price −0.49%/month, funding +1.77%, net +0.92% (t 0.31, SR 0.15, worst −85%).
+  Observation (not a test): inside this perp-listed subset IVOL is weak (−2.14%, t −0.86) while age holds (+4.41%, t 1.76),
+  consistent with M1' — overpricing is smaller where shorting is possible.
