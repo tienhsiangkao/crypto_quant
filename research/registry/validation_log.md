@@ -252,3 +252,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H060 | Coin-margined vs USDT-margined funding gap, dynamic pair book, discovery 2022-07..12 (48 coins) | net > 0 & t ≥ 2.0 | −0.63 bp/week (t −0.37); gross +6.6, flips cost ≈ 6.4 | REJECTED at discovery |
 | V39 | H060b (post-hoc) static long-UM/short-CM pair, validation 2023–24 | mean > 0 & t ≥ 1.65 | +17.8 bp/week (t 1.12); funding part +2.0 bp, basis noise +16.0; worst −424 bp | **NOT REPLICATED** |
 | D-H061 | Stablecoin 7-day net issuance → next-week BTC return, discovery 2018–22 (260 weeks) | slope > 0 & t ≥ 2.0 | −0.019 (t −1.86); USDT-only t −1.22; no year positive & significant | REJECTED at discovery (wrong sign) |
+| D-H062 | Option-cost study for the BTC variance premium (EOHSummary 2023-05..10, 109 days) | design: costs ≥ 4.2 vol pts → 'absorbed' | half-spread 0.50 + fee 0.27 + hedging 0.80 = **1.63 vol pts** | premium survives costs; → P011 |

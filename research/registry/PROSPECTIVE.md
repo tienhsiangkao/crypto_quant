@@ -82,3 +82,12 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   IVOL quintile, short the highest, equal weight; next-month simple returns; 15 bp per side on turnover.
 * Score after 18 months: mean monthly net spread > 0 with t ≥ 1.65. Historical (descriptive): +4.3% and +4.9%/month net
   in 2019–22 and 2023–24.
+
+## P011 — Short 30-day BTC variance, net of option costs (registered 2026-12-01; BVOL-family holdout spent)
+* From H054 (premium positive in validation and holdout, significant only in validation) and H062 (costs ≈ 1.6 vol points).
+* Monthly on the first day of each month from 2026-12 at 00:00 UTC: payoff per unit vega-notional =
+  (BVOL_d/100)² − (365/30) Σ_{i=1..30} r²_{d+i} (E072 definitions, BTCUSDT daily log returns) minus a cost of
+  2 × (BVOL_d/100) × 0.0163 (1.63 vol points converted to variance units). Scored from public archive data only; no options are traded.
+* Score after 24 monthly observations (from 2028-12): success if the mean net payoff > 0 with t ≥ 1.65 (non-overlapping months);
+  report the worst month, share positive and the payoff in volatility points. Historical (month starts): validation mean
+  +0.069 gross (Sharpe 1.92), holdout +0.030 gross (Sharpe 0.74, worst −0.419).

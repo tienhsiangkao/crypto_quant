@@ -1402,3 +1402,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Frozen output:** net premium = gross premium (F035: +8.4 validation, +5.5 holdout vol points) − (entry cost + hedging cost).
   Classified "costs absorb most of the premium" if total cost ≥ 50% of the validation premium (≥ 4.2 vol points), else "premium
   survives costs at retail taker rates". Median IV-quote spread also reported as a share of the option premium.
+* **H062 result (E080, 109 of 147 days with qualifying 20–40-day ATM options; ≈ 3 options/day; ATM IV median 37.8%):**
+  half-spread **0.50** vol points (IQR 0.33–0.91; 2.7% of the option price), taker fee 0.27, entry cost 0.77 (IQR 0.61–1.19);
+  approximate daily delta-hedging 0.80 (IQR 0.67–0.99); **total 1.63 vol points** (IQR 1.37–2.09). Net premium ≈ +6.8 vol
+  points (validation) and +3.9 (holdout). **Classification (frozen): premium survives costs at retail taker rates.**
+  Caveats: five calm months of 2023 only; thin quote sample; constant-gamma hedging approximation; the crash exposure and the
+  holdout's statistical weakness (t 1.47) are unchanged — costs are not the obstacle, tail risk is. → prospective P011.
