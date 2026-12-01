@@ -1,0 +1,32 @@
+{
+ "partition": "validation",
+ "trades": 338,
+ "dropped_no_perp_price": 26,
+ "coins": 174,
+ "mean_pct": 2.38,
+ "median_pct": 5.41,
+ "hit": 0.654,
+ "worst_pct": -145.8,
+ "t_trade": 2.01,
+ "months": 24,
+ "monthly_mean_pct": 2.04,
+ "t_monthly_gate": 1.89,
+ "share_months_positive": 0.625,
+ "top5_share_of_pnl": 0.29,
+ "funding_mean_pct": -1.045,
+ "perp_ret_mean_pct": -2.86,
+ "capped_minus100_mean_pct": 2.58,
+ "losses_worse_than_minus50pct": 10,
+ "by_year": {
+  "2023": {
+   "n": 138,
+   "mean_pct": 4.66,
+   "median_pct": 7.16
+  },
+  "2024": {
+   "n": 200,
+   "mean_pct": 0.8,
+   "median_pct": 4.51
+  }
+ }
+}

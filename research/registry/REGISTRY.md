@@ -1753,3 +1753,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (single run, same code, events from E095 holdout run): mean > 0 and monthly t ≥ 1.65 → ECONOMICALLY VIABLE candidate →
   prospective registration. Tail risk is reported, not gated: worst trade, and P&L with each trade's loss capped at −100%
   (a short can lose more than its notional; a cap shows how much rests on the worst names).
+* **H078-S validation (E096, 338 trades in 174 coins 2023–24; 26 events dropped for missing perp bars): FAILS the design gate.**
+  Mean +2.38%/trade (iid t 2.01), median +5.41%, hit 65.4%; monthly mean +2.04%, **monthly NW t 1.89 < 2.0**; 62.5% of months
+  positive; worst −145.8%; 10 trades lost > 50%; top-5 trades 29% of P&L; capped at −100% +2.58%. Funding *cost* the short
+  −1.05%/trade (funding turns negative after pumps), and the perp fell −2.86% over the window vs a much larger spot decline
+  (perps re-price faster, so less is left at entry). 2023 +4.66%, 2024 +0.80%. **No holdout run for H078-S.** The H078
+  statistical holdout (registered single run) proceeds.
