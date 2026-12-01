@@ -1134,3 +1134,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   same spreads in log returns from the same rows for comparison; also the market-relative simple FM slope.
   **No holdout re-read**: holdout economics in simple returns are left to the P008–P010 paper books (which already
   use simple returns). Claims in FINDINGS / RESEARCH_STATE / report are corrected to whatever E069 shows.
+
+## H052 — Tail-robust use of the age + low-IVOL composite: long-only tilt and inverse-volatility long-short (registered 2026-12-01, before computation)
+
+* **Motivation (F034):** the composite's equal-weight long-short book is erased by rare explosions in its short leg. Two
+  implementations avoid or shrink that tail: (1) hold only the long leg against the market — a spot-only investor who
+  avoids young, volatile coins; (2) a long-short book with inverse-volatility weights inside each leg.
+* **Disclosure:** E069 printed the long-leg and short-leg mean simple returns (composite long 8.16% / 7.47% per month in
+  2019–22 / 2023–24); the equal-weight universe mean and everything below were not computed.
+* **Design (E070):** E069 rows (top-200, simple returns, composite = mean rank of log age and −IVOL). **Primary:** long-only
+  tilt alpha = mean simple return of the top composite quintile − mean simple return of all coins in the universe that
+  month, net of 15 bp per side on the long leg's turnover; NW t (3 lags). **Gates:** discovery 2019-07..2022-12 mean > 0 &
+  t ≥ 2.0 → validation 2023–24 t ≥ 1.65. Holdouts of both factor families are spent → prospective only.
+* **Secondary:** inverse-vol long-short (weights ∝ 1 / 30-day daily-return std within each leg, each leg sums to 1, net
+  of turnover); bottom-quintile minus universe (where the effect sits); same for the top-50 universe.
