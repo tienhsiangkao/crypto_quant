@@ -601,3 +601,23 @@ Power note recorded now: 24 validation months give low power; criteria below are
   raw top−bottom decile spread in that hour is only +2.1 bp gross (pre hour −7.2 bp, break-even ≈ 1.8 bp/side).
   BTC/ETH 1-min profile (signed by previous funding): pre-60 min −1.9 / +0.1 bp, post-60 min +1.1 / +4.0 bp.
   4h-interval natural experiment: no data in discovery (n = 14). Effects are 1–4 bp: below trading costs.
+
+## H026 — Expiry-window pressure reverses: fade the 07:00–08:00 UTC move on monthly expiry Fridays (registered 2026-12-01, before any computation)
+
+* **Mechanism (M1' barrier = settlement averaging window):** monthly crypto derivatives (Deribit options and
+  futures, Binance/OKX/Deribit quarterlies) settle at 08:00 UTC on the last Friday of the month against an index
+  averaged over the preceding window (e.g. 07:30–08:00). Hedgers and cash-and-carry arbitrageurs unwind at the
+  settlement price and must trade inside the window; participants with option exposure have incentives to push
+  the index. The flow is price-insensitive and temporary, so the window move should partially reverse after 08:00.
+* **Data:** Binance spot BTCUSDT and ETHUSDT 1-minute closes. Events: last Friday of each month (EXP).
+  Control: every other Friday (CTRL). Discovery 2018-01..2022-12 (60 events), validation 2023-01..2024-12 (24),
+  holdout 2025-01..2026-10 (22; single run, only if validation succeeds). Small samples: low power acknowledged.
+* **Per coin-day:** w = log return 07:00→08:00 UTC; p = log return 08:00→10:00 UTC; σ = std of hourly log returns
+  over the previous 30 days. Fade return s = −sign(w) · p / (σ√2). Event value = mean of BTC and ETH s.
+* **Primary:** mean s(EXP) − mean s(CTRL) > 0, Welch t. **Discovery gate:** t ≥ 2.0 → validation.
+  **Validation success:** difference > 0 with t ≥ 1.65 (one-sided); **falsified if** ≤ 0. Holdout same rule.
+* **Secondary:** (a) quarterly expiries only (Mar/Jun/Sep/Dec); (b) directional: w on quarterly expiries vs CTRL,
+  and its relation to the expiring Binance quarterly basis 7 days before expiry (prediction: positive basis →
+  negative window return, as long-spot arbitrageurs sell); (c) |w|/σ on EXP vs CTRL (abnormal window activity);
+  (d) CME window: same statistics for 15:00→16:00 London time with p over the next 2 hours (CME CF BRR settlement);
+  (e) economics: fade trade in bp, gross and net of 2 × 5 bp per side (taker), break-even cost.
