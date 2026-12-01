@@ -1408,3 +1408,28 @@ Power note recorded now: 24 validation months give low power; criteria below are
   points (validation) and +3.9 (holdout). **Classification (frozen): premium survives costs at retail taker rates.**
   Caveats: five calm months of 2023 only; thin quote sample; constant-gamma hedging approximation; the crash exposure and the
   holdout's statistical weakness (t 1.47) are unchanged — costs are not the obstacle, tail risk is. → prospective P011.
+
+## H063 — ETH implied variance exceeds the variance that follows (replication of H054 on ETH) (registered 2026-12-01, before downloading the ETH volatility index)
+
+* **Mechanism:** as H054 (option buyers' demand for convexity, sellers' crash risk). An independent second asset tests
+  whether F035 is a property of crypto options or a BTC-specific accident.
+* **Data:** Binance `ETHBVOLUSDT` BVOLIndex daily files, 2023-06-20..2024-12-31 only (00:00 UTC value, as
+  `scripts/acquire_bvol.py`). The BVOL family's holdout is spent (H054), so no 2025–26 ETH index file is downloaded.
+* **Design (E081 = E072 with ETH):** VRP_fwd(d) = (ETHBVOL_d/100)² − 365 × mean of r²_{d+1..d+30}, r = ETHUSDT daily log return.
+  **Validation** (d in 2023-07-01..2024-11-30): mean VRP_fwd > 0 with Newey–West t (30 lags) ≥ 1.65; falsified if ≤ 0.
+  Secondary as H054 (vol points, share positive, month-start Sharpe and worst month, high/low-IV split), plus the ETH−BTC
+  difference in premium. A pass extends prospective P011 to ETH (P012); no holdout run.
+
+## H064 — Alt-season persistence: the altcoin basket's trend against BTC continues (registered 2026-12-01, before computation)
+
+* **Mechanism:** retail capital rotates slowly between BTC and altcoins (narratives, exchange-listing waves, leverage on alts);
+  rotation is gradual, so the equal-weight altcoin basket's performance against BTC over the past month persists into the next.
+  Distinct from coin-level momentum (H007/H018): this is a single time series of alts-vs-BTC.
+* **Design (E082):** xs_panel top-50 (membership at d−1, BTC excluded), daily EW log return a(d) minus BTC log return b(d);
+  spread s(d) = a − b. Signal X(d) = Σ s over d−27..d (28 days to d, prices at 00:00 UTC). Target Y(d) = Σ s over d+1..d+28.
+  **Primary:** Mondays, OLS slope of Y on X, Newey–West t (8 lags). **Gates:** discovery 2019-07-01..2022-12-05 slope > 0 and
+  t ≥ 2.0 → validation 2023-01..2024-12-02 t ≥ 1.65 → holdout 2025-01..2026-10 single run (family unspent).
+* **Economics (A2):** weekly-rebalanced position ±1 (long the EW basket / short BTC if X > 0, the reverse if X < 0), held one week;
+  simple returns: basket = mean simple daily return compounded over the week, BTC simple; costs 15 bp per side on the basket and
+  5 bp on BTC per flip (charged 2 × (15 + 5) bp per sign change). Report net annual return, Sharpe, worst month.
+* **Secondary:** 7-day and 90-day lookbacks; top-50 vs top-200 basket; by year; the unconditional drift of s.
