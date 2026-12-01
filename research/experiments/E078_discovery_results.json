@@ -1,0 +1,41 @@
+{
+ "partition": "discovery",
+ "coins": 48,
+ "weeks": 25,
+ "coins_per_week": 42.8,
+ "primary": {
+  "mean_weekly_net_bp": -0.63,
+  "t": -0.37,
+  "ann_net_pct": -0.33
+ },
+ "gross_weekly_bp": 6.55,
+ "static_short_um_weekly_bp": -5.96,
+ "static_t": -3.2,
+ "mean_abs_gap_ann_pct": 7.2,
+ "mean_gap_ann_pct": -4.55,
+ "funding_part_weekly_bp": 7.21,
+ "basis_part_weekly_bp": -0.61,
+ "sign_persistence": 0.667,
+ "position_flip_rate": 0.322,
+ "by_coin": {
+  "BTC": {
+   "weeks": 25,
+   "net_bp": -0.38,
+   "t": -0.11,
+   "gap_ann_pct": 1.67
+  },
+  "ETH": {
+   "weeks": 25,
+   "net_bp": -2.64,
+   "t": -0.62,
+   "gap_ann_pct": 3.24
+  }
+ },
+ "by_year": {
+  "2022": {
+   "weeks": 25,
+   "net_bp": -0.63,
+   "t": -0.37
+  }
+ }
+}

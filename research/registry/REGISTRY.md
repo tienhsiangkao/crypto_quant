@@ -1330,3 +1330,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t ≥ 1.65. The carry family's holdout is spent (HO5), so success leads to a prospective paper book, not a holdout run.
 * **Secondary:** BTC and ETH alone; gross vs net; mean absolute gap (annualized); share of weeks where the sign persists;
   always-short-USDT-perp static version; by year.
+* **H060 discovery (E078, 2022-07..12, 48 coins, 25 weeks): REJECTED at discovery.** Book −0.63 bp/week (NW t −0.37). Gross
+  +6.55 bp/week (funding part +7.21, basis part −0.61) is eaten by flips (32% of coin-weeks flip; 20 bp per flip). Mean
+  |gap| 7.2%/yr; sign persists week to week 67% of the time. BTC −0.4 bp (gap +1.7%/yr), ETH −2.6 bp (+3.2%/yr).
+  Secondary: the static "short USDT perp / long coin perp" pair lost −5.96 bp/week (t −3.20): across coins, coin-margined
+  funding exceeded USDT-margined funding by 4.6%/yr in H2 2022. Data note: the coin-margined archive drops records at month
+  ends; the first print (daily sums, those weeks skipped, 19 weeks) gave −0.29 bp (t −0.14); the registered result above uses
+  per-payment rates × 24/interval averaged per day (fix made before any validation data was read). Validation not run.
+
+## H060b — Static "long USDT perp / short coin perp" funding pair (registered 2026-12-01, POST-HOC from H060 discovery secondary)
+
+* **Disclosure:** chosen after seeing the H060 discovery static result (−5.96 bp/week for the opposite side, t −3.20, H2 2022
+  only, a bear market). Mechanism offered after the fact: coin holders who cannot or will not sell (miners, long-term holders)
+  hedge by shorting coin-margined perps, so coin-perp shorts pay more than USDT-perp shorts.
+* **Design (E078, same code):** equal-weight across coins each week (≥ 5), long the USDT perp and short the coin-margined perp
+  of each coin, weekly P&L = −(gap + r_cm − r_um), entered once (20 bp round trip charged once per coin on entry/exit, i.e.
+  negligible per week); **validation 2023-01..2024-12 single run: mean weekly P&L > 0 with NW t ≥ 1.65**; falsified if ≤ 0.
+  Carry-family holdout is spent → a pass leads to a prospective paper book.
