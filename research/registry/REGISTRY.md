@@ -1731,3 +1731,25 @@ Power note recorded now: 24 validation months give low power; criteria below are
   worst −126%. Descriptive (added before validation, A2; not a gate): simple abnormal 72h return −4.72% (t −8.63) all events,
   −5.57% without a perp, ≈ −1% with a perp — the money-relevant reversal sits where shorting is impossible (M1').
   → Validation 2023–24 (t ≤ −1.65) to be run once, after this commit.
+
+## H078 validation (E095, 2026-12-02): PASS
+
+* 1,000 events in 306 coins (2023–24; event hour median +20.5% on 107× median volume). CAR h+2..h+73 mean −8.23%, median
+  −10.93%, 77.4% negative, daily-mean NW t **−9.90** (gate t ≤ −1.65: PASS). 2023 −8.15% (t −6.91), 2024 −8.32% (t −7.18).
+  Without a perp −8.31% (t −7.52); with a perp −8.11% (t −7.24). h+1 bar −2.85% (t −8.07). Simple abnormal (descriptive)
+  −5.79% (t −5.59). Spot-proxy perp short (BTC-hedged, 50 bp round trip, no funding): +5.39%/trade (t 4.79), median +9.27%,
+  hit 72.8%, worst −118.6%, n 364. The holdout is a single run, together with H078-S below.
+
+## H078-S — BTC-hedged perp short after pump events (registered 2026-12-02, after H078 validation, before any holdout read)
+
+* **Design (E096):** H078 events (from E095's event file for the partition) whose coin had a USD-M perp listed before the event
+  hour. Short the perp (spot→perp map; 1000x contracts use their own price, returns are unaffected) at the **perp** close of
+  bar h+1 and cover at the perp close of bar h+73; long BTCUSDT spot over the same 72 hours as the hedge. Per-trade simple P&L =
+  −(perp exit/entry − 1) + BTC simple return + Σ funding rates settled in (entry, exit] (shorts receive positive funding) −
+  50 bp (20 bp per side on the perp, 10 bp for the hedge). Events without perp prices at both times are dropped and counted.
+* **Statistics:** per-trade mean, median, hit, worst, share of total P&L from the top 5 trades; t of the per-trade mean
+  (iid) and t of monthly mean P&L (NW 2 lags) — **the monthly t is the gate**.
+* **Gates:** validation 2023–24 (design check, perp prices and funding): mean > 0 and monthly t ≥ 2.0. Holdout 2025-01..2026-10
+  (single run, same code, events from E095 holdout run): mean > 0 and monthly t ≥ 1.65 → ECONOMICALLY VIABLE candidate →
+  prospective registration. Tail risk is reported, not gated: worst trade, and P&L with each trade's loss capped at −100%
+  (a short can lose more than its notional; a cap shows how much rests on the worst names).

@@ -1,0 +1,89 @@
+{
+ "partition": "validation",
+ "events": 1000,
+ "symbols": 306,
+ "event_hour_ret_median_pct": 20.5,
+ "vol_mult_median": 106.6,
+ "h1_bar": {
+  "events": 1000,
+  "days": 482,
+  "mean_pct": -2.85,
+  "median_pct": -3.47,
+  "share_neg": 0.697,
+  "t_daily": -8.07
+ },
+ "primary_car72": {
+  "events": 1000,
+  "days": 482,
+  "mean_pct": -8.23,
+  "median_pct": -10.93,
+  "share_neg": 0.774,
+  "t_daily": -9.9
+ },
+ "car24": {
+  "events": 1000,
+  "days": 482,
+  "mean_pct": -5.43,
+  "median_pct": -7.69,
+  "share_neg": 0.761,
+  "t_daily": -8.43
+ },
+ "no_perp": {
+  "events": 636,
+  "days": 384,
+  "mean_pct": -8.31,
+  "median_pct": -11.3,
+  "share_neg": 0.797,
+  "t_daily": -7.52
+ },
+ "with_perp": {
+  "events": 364,
+  "days": 252,
+  "mean_pct": -8.11,
+  "median_pct": -10.3,
+  "share_neg": 0.734,
+  "t_daily": -7.24
+ },
+ "descriptive_simple_ab72_all": {
+  "events": 1000,
+  "days": 482,
+  "mean_pct": -5.79,
+  "median_pct": -10.39,
+  "share_neg": 0.774,
+  "t_daily": -5.59
+ },
+ "descriptive_simple_ab72_no_perp": {
+  "events": 636,
+  "days": 384,
+  "mean_pct": -5.73,
+  "median_pct": -10.91,
+  "share_neg": 0.797,
+  "t_daily": -3.68
+ },
+ "by_year_car72": {
+  "2023": {
+   "events": 496,
+   "days": 246,
+   "mean_pct": -8.15,
+   "median_pct": -10.82,
+   "share_neg": 0.79,
+   "t_daily": -6.91
+  },
+  "2024": {
+   "events": 504,
+   "days": 236,
+   "mean_pct": -8.32,
+   "median_pct": -11.15,
+   "share_neg": 0.758,
+   "t_daily": -7.18
+  }
+ },
+ "perp_short_btc_hedged_simple": {
+  "n": 364,
+  "mean_pct": 5.39,
+  "median_pct": 9.27,
+  "worst_pct": -118.6,
+  "hit": 0.728,
+  "t": 4.79
+ }
+}
