@@ -1,0 +1,27 @@
+{
+ "partition": "validation",
+ "primary_BTC": {
+  "tom_bp": -31.2,
+  "other_bp": 32.0,
+  "t": -2.54,
+  "n_tom": 96,
+  "n_other": 635,
+  "tom_only_ann_pct": -16.2,
+  "tom_only_sharpe": -1.04,
+  "buyhold_ann_pct": 86.5
+ },
+ "ETH": {
+  "tom_bp": -39.8,
+  "other_bp": 22.2,
+  "t": -2.17,
+  "n_tom": 96,
+  "n_other": 635
+ },
+ "TOP200": {
+  "tom_bp": -40.0,
+  "other_bp": 12.5,
+  "t": -1.38,
+  "n_tom": 96,
+  "n_other": 635
+ }
+}

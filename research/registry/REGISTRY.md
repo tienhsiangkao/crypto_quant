@@ -1032,3 +1032,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H047 discovery (E062, 2017-09..2022-12): GATE PASSED.** BTC TOM +50.2 bp/day vs −0.5 bp (Welch t 2.10, 256 TOM days);
   ETH +81.1 vs −6.0 (t 2.75); top-200 +59.3 vs −16.3 (t 2.66). TOM-only BTC +22.9%/yr (Sharpe 0.94) vs buy-and-hold
   +22.4%/yr with 13% of days invested.
+* **H047 validation (E062): FALSIFIED** — the sign reversed (BTC TOM −31 bp/day vs +32 bp, t −2.54). A discovery-period
+  calendar pattern with t 2.1 did not survive; consistent with noise in a single-asset calendar test.

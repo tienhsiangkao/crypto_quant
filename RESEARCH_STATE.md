@@ -75,6 +75,7 @@ Not yet: options, cross-exchange prices, on-chain flows.
 | H044 | Listing waves predict alt-vs-BTC | −5.8% (t −1.04), gate failed | not run | — | Not supported |
 | H045 | Taker-buy imbalance factor | +2.45%/mo (t 1.87), gate failed | not run | — | Not supported (narrow); absorbed by age |
 | H046 | BTC variance risk premium times BTC | — (index starts 2023-06) | slope t 0.71 | not run | Not supported |
+| H047 | BTC turn-of-month | +50 vs −0.5 bp/day (t 2.1) | −31 vs +32 bp (t −2.5) | not run | **Falsified** (reversed) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
