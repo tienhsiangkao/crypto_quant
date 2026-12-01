@@ -381,3 +381,18 @@ tested next on the long tail (H008).
 * The quarterly basis does not predict the window direction as the arbitrage-unwind story requires (corr +0.18).
 * Possible use: a prospective paper log of the expiry fade costs nothing, but it would be weak evidence and is
   not registered.
+
+## F028 — New Binance spot listings underperform by 20–30% over their first two months (H030, E044) — REPLICATED (holdout)
+* From two days after the first trade to day 62, new listings lag the equal-weight top-200 market: log CAR −25%
+  (2017–22, n 346), −15% (2023–24, n 100), −33% (2025–26 holdout, n 117), t −6.0 / −3.5 / −7.2. In simple returns
+  −21% / −9% / −22%; 78–82% of listings end below the market in every period; every listing year is negative.
+* Mechanism reading: attention-driven optimistic demand at listing, then steady selling by low-cost early holders
+  (launchpool, airdrop, investors). Unlike H010/H024 the effect is not confined to unshortable coins: in 2025–26
+  listings with a perp fell as much (−20.6% simple, t −6.2).
+* The barrier that keeps it alive is the short side's cost: right-tail winners (worst short −225% to −396%) and
+  crowded-short funding (shorts paid 8.7% on average in 2025–26). Perp short vs market net +11.6% per trade
+  (median +21.8%, hit 73%) in the holdout, but only +2.7% (median +27%) in 2023–24, where tails dominated.
+* The most exploitable effect found so far: a large, frequent (≈ 60 events a year with perps), replicated drift.
+  Its weakness is the tail; a capped-loss version (stops or options) is the natural next design. Prospective P007.
+* Caveats: 2017–18 events include new USDT pairs of coins already on Binance; log returns embed volatility drag
+  (simple-return statistics reported alongside); the 2025–26 result used a loader fix (attempt 1 crashed).

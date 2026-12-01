@@ -212,3 +212,6 @@ vs basket +218 / +115 bp.
 (The holdout_access.log line reads "H023 final holdout test" because H023/H024 share E038; it is this single run.)
 Holdout status: spent for the unlock family.
 | V28 | H030 CAR(d0+2,d0+62) new spot listings, validation 2023-01..2024-10 | ≤ −1% & t ≤ −1.65 | **−15.4% (t −3.47, n 100)**, median −23.5%; simple excess −8.5% (t −1.28), median −24.0%, 79% below market; no perp −21.2% simple (t −5.66, n 39); with perp −0.4% simple (median −24.7%, n 61; right-tail winners) | **PASS** → holdout |
+| HO10 | H030 CAR(d0+2,d0+62) new spot listings, holdout 2025-01..2026-08 | ≤ −1% & t ≤ −1.65 | **−32.7% (t −7.19, n 117)**, median −35.8%; simple excess −21.9% (t −6.81), 82% below market; with perp −20.6% simple (t −6.16, n 106); perp short vs market net +11.6%/trade (median +21.8%, hit 73%, worst −225%, top-5 share 26%; shorts paid 8.7% funding on average) | **REPLICATED (holdout)** |
+(Attempt 1 crashed before any statistic: `xs_panel` did not load symbols first listed in 2025–26; fixed with the opt-in `hold_only_symbols` flag and rerun once. Both attempts are in holdout_access.log.)
+Holdout status: spent for the new-listing family.

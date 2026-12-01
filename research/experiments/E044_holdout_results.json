@@ -1,0 +1,90 @@
+{
+ "partition": "holdout",
+ "primary": {
+  "n": 117,
+  "mean_pct": -32.71,
+  "t": -7.19,
+  "median_pct": -35.82
+ },
+ "car_2_32": {
+  "n": 117,
+  "mean_pct": -27.67,
+  "t": -8.0,
+  "median_pct": -25.93
+ },
+ "car_32_92": {
+  "n": 117,
+  "mean_pct": -8.8,
+  "t": -2.62,
+  "median_pct": -12.28
+ },
+ "simple_excess_vs_market": {
+  "n": 117,
+  "mean_pct": -21.86,
+  "t": -6.81,
+  "median_pct": -30.22
+ },
+ "simple_excess_vs_btc": {
+  "n": 117,
+  "mean_pct": -32.76,
+  "t": -8.74,
+  "median_pct": -42.03
+ },
+ "share_below_market": 0.821,
+ "no_perp": {
+  "n": 11,
+  "mean_pct": -41.82,
+  "t": -4.66,
+  "median_pct": -35.93
+ },
+ "with_perp": {
+  "n": 106,
+  "mean_pct": -31.77,
+  "t": -6.63,
+  "median_pct": -35.75
+ },
+ "no_perp_simple": {
+  "n": 11,
+  "mean_pct": -33.88,
+  "t": -6.01,
+  "median_pct": -27.87
+ },
+ "with_perp_simple": {
+  "n": 106,
+  "mean_pct": -20.61,
+  "t": -6.16,
+  "median_pct": -30.49
+ },
+ "by_year_mean_pct": {
+  "2025": -32.89,
+  "2026": -31.92
+ },
+ "emission_terciles": {
+  "low": {
+   "n": 13,
+   "mean_pct": -11.51,
+   "t": -0.6,
+   "median_pct": -12.73
+  },
+  "mid": {
+   "n": 12,
+   "mean_pct": -42.1,
+   "t": -4.06,
+   "median_pct": -37.24
+  },
+  "high": {
+   "n": 13,
+   "mean_pct": -7.41,
+   "t": -0.6,
+   "median_pct": -8.14
+  }
+ },
+ "perp_short_economics": {
+  "n": 106,
+  "mean_pct": 11.64,
+  "median_pct": 21.84,
+  "hit": 0.726,
+  "worst_pct": -225.4,
+  "top5_share": 0.26
+ }
+}

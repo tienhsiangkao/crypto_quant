@@ -49,3 +49,13 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   "Close of d" is read in the xs_panel convention (00:00 UTC price at d), so the trade earns 10 daily returns —
   the tested CAR[−5,+5] included one more day before entry. Funding: summed actual rates on the same-coin perp if
   listed at entry, else 0 (spot short).
+
+## P007 — New-listing perp short (registered 2026-12-01; new-listing family holdout spent)
+* Events: every new Binance spot USDT listing (symbol first trading on/after 2026-12-01, detected daily from the
+  public market-data mirror's exchange info) that has a Binance USDⓈ-M perp (same ticker or 1000-prefixed) with a
+  published kline on the day before entry. Entry 00:00 UTC on d0+2 (d0 = first spot trading day), exit 00:00 UTC
+  on d0+62. Paper trade: short the perp, long the equal-weight top-200 basket (daily rebalanced), equal small size
+  per event; net = market simple return − coin simple return − 2 × 15 bp + actual funding received.
+* Score after ≥ 100 closed events: success if mean net > 0, median net > 0 and hit rate ≥ 55%; report worst event,
+  top-5 share and total funding paid. Historical (holdout, n 106): mean +11.6%, median +21.8%, hit 73%, worst −225%;
+  validation (n 61): mean +2.7%, median +27.4%, hit 75%, worst −396% (descriptive).

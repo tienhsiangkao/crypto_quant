@@ -50,6 +50,10 @@ Not yet: microstructure (aggTrades), cross-exchange, event studies (listings/unl
 | **H024** | **Unlock-window dip (CAR −5..+5)** | −3.0% (t −2.4) | −1.8% (t −1.65) | **−2.1% (t −1.82)** | **REPLICATED (holdout)**; economics modest, tail-heavy → P006 |
 | H025 | Funding-settlement flow (pre-settlement drift) | −1.6 bp (t −1.27), gate failed | not run | — | Not supported; post-hour relief +4 bp (t 2.9) below costs |
 | H026 | Expiry-window (07–08 UTC, last Friday) reversal | +0.23 σ (t 1.15), gate failed | not run | — | Not supported; fade +31 bp descriptive, underpowered |
+| H027 | Token-inflation factor (linear vesting) | −12 bp/mo (t −0.04), gate failed | not run | — | Not supported |
+| H028 | Betting against beta (leverage split) | +2.0%/mo (t 1.29), gate failed | not run | — | Not supported; split reversed |
+| H029 | Volatility-managed BTC/ETH/top-20 | α t 0.3 / 0.1 / −0.4, gate failed | not run | — | Not supported |
+| **H030** | **New spot listings, days +2..+62** | −25.0% (t −6.0) | −15.4% (t −3.5) | **−32.7% (t −7.2)** | **REPLICATED (holdout)**; perp short +11.6%/trade net, tail-heavy → P007 |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
