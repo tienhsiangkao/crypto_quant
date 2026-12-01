@@ -1246,3 +1246,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (d 2025-01..2026-09-30) single run. The positioning-metrics holdout is unspent (H033 failed discovery).
 * **Secondary:** 7-day horizon; simple-return target; ETH (metrics from 2021-12); timing book — long BTC when G is below its
   trailing 365-day median, else flat, weekly decisions, 5 bp per side, vs buy-and-hold.
+* **H056 discovery (E074, 793 days): REJECTED at discovery.** BTC 30-day slope −0.167 (NW t −1.21, R² 0.02); 7-day −0.031
+  (t −0.90); simple −0.210 (t −1.36). ETH (337 days from 2022-01) **+0.466 (t 1.82)** — opposite sign. Timing book (long BTC
+  when OI growth below its 1-year median) −9.6%/yr vs buy-and-hold +21.7%. Holdout not read.

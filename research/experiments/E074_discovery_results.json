@@ -1,0 +1,63 @@
+{
+ "partition": "discovery",
+ "BTCUSDT": {
+  "mean_G": 0.048,
+  "sd_G": 0.19,
+  "slope_30d": {
+   "n": 793,
+   "slope": -0.1666,
+   "t": -1.21,
+   "r2": 0.019
+  },
+  "slope_7d": {
+   "n": 793,
+   "slope": -0.0311,
+   "t": -0.9,
+   "r2": 0.003
+  },
+  "slope_30d_simple": {
+   "n": 793,
+   "slope": -0.2097,
+   "t": -1.36,
+   "r2": 0.025
+  },
+  "timing_book": {
+   "weeks": 113,
+   "share_on": 0.35,
+   "ann_pct": -9.6,
+   "sharpe": -0.25,
+   "buyhold_ann_pct": 21.7,
+   "buyhold_sharpe": 0.3
+  }
+ },
+ "ETHUSDT": {
+  "mean_G": 0.107,
+  "sd_G": 0.186,
+  "slope_30d": {
+   "n": 337,
+   "slope": 0.4655,
+   "t": 1.82,
+   "r2": 0.118
+  },
+  "slope_7d": {
+   "n": 337,
+   "slope": 0.0174,
+   "t": 0.27,
+   "r2": 0.001
+  },
+  "slope_30d_simple": {
+   "n": 337,
+   "slope": 0.4744,
+   "t": 1.79,
+   "r2": 0.129
+  },
+  "timing_book": {
+   "weeks": 113,
+   "share_on": 0.09,
+   "ann_pct": -19.6,
+   "sharpe": -0.66,
+   "buyhold_ann_pct": 59.3,
+   "buyhold_sharpe": 0.61
+  }
+ }
+}

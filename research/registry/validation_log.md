@@ -245,3 +245,4 @@ No holdout file was read for any of these.
 Holdout status: spent for the BVOL family (H046 never reached it; H054 is the single run).
 | D-H055 | Pre-FOMC 24h BTC drift vs control, discovery (42 statements) | diff > 0 & t ≥ 2.0 | +106 bp (t 1.76); ETH t 1.85; top-50 t 2.13 | REJECTED at discovery |
 | V36 | H055b (post-hoc) pre-FOMC top-50 EW drift, validation (16) | diff > 0 & t ≥ 1.65 | **−40 bp (t −0.54)**, 25% positive; BTC −10 bp | **FALSIFIED** (holdout not run) |
+| D-H056 | BTC 30-day OI growth → next 30-day return, discovery 2020-10..2022-12 | slope < 0 & t ≤ −2.0 | −0.167 (t −1.21); ETH +0.466 (t 1.82) | REJECTED at discovery |
