@@ -161,6 +161,7 @@ def market(P, QV):
     elig = (age >= 60) & P.notna() & qv30.notna()
     U = elig & (qv30.where(elig).rank(axis=1, ascending=False) <= TOP_N)
     mkt = R.where(U).mean(axis=1)
+    market.U = U  # exposed for scripts/listing_paper.py (simple-return basket)
     return R, mkt, age, int(U.iloc[-1].sum())
 
 

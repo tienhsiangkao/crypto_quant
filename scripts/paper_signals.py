@@ -13,7 +13,8 @@ Data window: the last 130 days of daily files (spot 1h for the original universe
 Output: data/paper/YYYY-MM-DD.json, research/registry/paper_status.md, data/manifests/paper_signals.jsonl.
 Default as-of day: the latest UTC day D whose D-1 daily files (BTCUSDT spot 1h, perp 1h, premium index) are
 published (the 2026-11-30 run used local today before the perp file was out, which emptied the H021a universe).
-Also runs the P006 unlock-window paper ledger (scripts/unlock_paper.py) for the same as-of day.
+Also runs the P006 unlock-window ledger (scripts/unlock_paper.py) and the P007 new-listing short ledger
+(scripts/listing_paper.py) for the same as-of day.
 Usage: python scripts/paper_signals.py [YYYY-MM-DD]
 """
 import datetime as dt
@@ -181,5 +182,10 @@ if __name__ == "__main__":
             sys.path.insert(0, str(ROOT / "scripts"))
             import unlock_paper
             unlock_paper.run(asof)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
+        try:
+            import listing_paper
+            listing_paper.run(asof)
         except Exception:  # noqa: BLE001
             traceback.print_exc()

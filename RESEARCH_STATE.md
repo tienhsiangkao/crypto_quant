@@ -143,6 +143,11 @@ stablecoin and counterparty risks not modeled.
   `scripts/paper_signals.py` daily 12:00 local → `logs/paper_signals.log`, `research/registry/paper_status.md`,
   `data/paper/YYYY-MM-DD.json`. Remove: `schtasks /Delete /TN CryptoQuantLab_PaperSignals /F`.
   P005 should be scored from these logged books once the regime has ≥ 60 ON days.
+* **P007 new-listing ledger (2026-12-01):** the daily task also runs `scripts/listing_paper.py` (live runs only):
+  detects new spot USDT symbols via data-api.binance.vision (public mirror, no keys; seen-set
+  `data/manifests/spot_symbols_seen.json`), paper-shorts the perp vs the basket from d0+2 to d0+62; ledger
+  `research/registry/listing_paper_ledger.csv`, status `research/registry/listing_paper_status.md`. Matches E044 to
+  ≈ 1 bp per event on 2024 listings (lifecycle test).
 * **P006 unlock ledger (2026-12-01):** the same daily task runs `scripts/unlock_paper.py` (live runs only):
   monthly DeFiLlama snapshot → `data/raw/defillama/snapshots/YYYY-MM-DD/`; ledger
   `research/registry/unlock_paper_ledger.csv` (scheduled → open → closed / skipped / cancelled); status
