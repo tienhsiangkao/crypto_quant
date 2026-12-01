@@ -1826,3 +1826,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
   A plausible mechanism: one-hour crashes on volume are often news (exchange delisting notices, hacks, unlock dumps) that is
   priced in steps. Post-hoc, so one validation test, then a single holdout run if it passes.
 * **Test:** E097 unchanged, validation 2023–24. **Pass:** primary mean CAR h+2..h+73 < 0 with daily-mean NW t ≤ −1.65.
+* **H079b validation (E097, 305 events in 185 coins 2023–24): PASS.** CAR h+2..h+73 −9.15%, median −7.49%, 72.5% negative,
+  daily-mean NW t **−9.14** (gate ≤ −1.65). 2023 −9.30% (t −6.90), 2024 −8.98% (t −6.07). No perp −11.92% (t −5.84); with perp
+  −6.76% (t −8.68). Idiosyncratic −10.04% (t −9.41); BTC-down hours +4.35% (19 events). h+1 −1.08% (t −3.30). Simple abnormal
+  (descriptive) −6.89% (t −8.23). Holdout single run follows, together with H079b-S.
+
+## H079b-S — BTC-hedged perp short after crash events (registered 2026-12-02, after H079b validation, before any holdout read)
+
+* Identical rules to H078-S (E096) applied to E097 events with a perp listed before the event hour: short the perp at the perp
+  close of bar h+1, cover at bar h+73, long BTC spot hedge, funding received/paid, 50 bp round trip. Gate (validation design
+  check): mean > 0 and monthly NW t (2) ≥ 2.0; holdout single run: mean > 0 and monthly t ≥ 1.65 → prospective registration.
+  Tail statistics reported, not gated.

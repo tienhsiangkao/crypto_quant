@@ -1,0 +1,90 @@
+{
+ "partition": "validation",
+ "events": 305,
+ "excluded_below_minus63pct": 0,
+ "symbols": 185,
+ "event_hour_ret_median_pct": -16.3,
+ "vol_mult_median": 44.4,
+ "h1_bar": {
+  "events": 305,
+  "days": 154,
+  "mean_pct": -1.08,
+  "median_pct": 0.05,
+  "share_neg": 0.495,
+  "t_daily": -3.3
+ },
+ "primary_car72": {
+  "events": 305,
+  "days": 154,
+  "mean_pct": -9.15,
+  "median_pct": -7.49,
+  "share_neg": 0.725,
+  "t_daily": -9.14
+ },
+ "car24": {
+  "events": 305,
+  "days": 154,
+  "mean_pct": -4.76,
+  "median_pct": -3.76,
+  "share_neg": 0.607,
+  "t_daily": -6.29
+ },
+ "no_perp": {
+  "events": 141,
+  "days": 101,
+  "mean_pct": -11.92,
+  "median_pct": -10.37,
+  "share_neg": 0.773,
+  "t_daily": -5.84
+ },
+ "with_perp": {
+  "events": 164,
+  "days": 78,
+  "mean_pct": -6.76,
+  "median_pct": -4.33,
+  "share_neg": 0.683,
+  "t_daily": -8.68
+ },
+ "btc_fell_3pct": {
+  "events": 19,
+  "days": 5,
+  "mean_pct": 4.35,
+  "median_pct": 6.6,
+  "share_neg": 0.368,
+  "t_daily": 1.9
+ },
+ "idiosyncratic": {
+  "events": 286,
+  "days": 151,
+  "mean_pct": -10.04,
+  "median_pct": -8.1,
+  "share_neg": 0.748,
+  "t_daily": -9.41
+ },
+ "descriptive_simple_ab72": {
+  "events": 304,
+  "days": 154,
+  "mean_pct": -6.89,
+  "median_pct": -7.31,
+  "share_neg": 0.721,
+  "t_daily": -8.23
+ },
+ "by_year_car72": {
+  "2023": {
+   "events": 157,
+   "days": 90,
+   "mean_pct": -9.3,
+   "median_pct": -6.79,
+   "share_neg": 0.669,
+   "t_daily": -6.9
+  },
+  "2024": {
+   "events": 148,
+   "days": 64,
+   "mean_pct": -8.98,
+   "median_pct": -8.0,
+   "share_neg": 0.784,
+   "t_daily": -6.07
+  }
+ }
+}
