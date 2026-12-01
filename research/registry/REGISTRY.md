@@ -1230,3 +1230,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Statistic:** E073 `top50_ew_pre` unchanged (equal-weight mean of top-50 log returns over (T−24h, T] minus the same on
   control days, Welch t). **Validation** 2023–24 (16 statements): diff > 0 and t ≥ 1.65; falsified if diff ≤ 0 →
   **holdout** 2025-01..2026-10 (15) single run, same criterion. BTC and ETH reported alongside, no gate.
+* **H055b validation (E073, 16 statements 2023–24): FALSIFIED** (diff ≤ 0). Top-50 pre-window −35 bp vs control +5 bp:
+  diff −40 bp (t −0.54), 25% positive. BTC −10 bp (t −0.19); ETH +11 bp (t 0.18); BTC post −51 bp. The 2017–22 pre-FOMC
+  drift did not persist; holdout not run (FOMC windows remain unread for 2025–26).

@@ -243,3 +243,5 @@ No holdout file was read for any of these.
 | V35 | H054 BTC short-variance premium, validation (d 2023-07..2024-11) | mean > 0 & NW t ≥ 1.65 | **VRP 0.080 (t 3.42)**, +8.4 vol points, 76% of days positive; monthly SR 1.92, worst −0.216 | **PASS** → holdout |
 | HO15 | H054 BTC short-variance premium, holdout (d 2025-01..2026-09) | mean > 0 & NW t ≥ 1.65 | VRP +0.036 (**t 1.47**), +5.5 vol points, 72% of days positive; monthly SR 0.74, worst −0.419 | **NOT REPLICATED** (positive, below threshold) |
 Holdout status: spent for the BVOL family (H046 never reached it; H054 is the single run).
+| D-H055 | Pre-FOMC 24h BTC drift vs control, discovery (42 statements) | diff > 0 & t ≥ 2.0 | +106 bp (t 1.76); ETH t 1.85; top-50 t 2.13 | REJECTED at discovery |
+| V36 | H055b (post-hoc) pre-FOMC top-50 EW drift, validation (16) | diff > 0 & t ≥ 1.65 | **−40 bp (t −0.54)**, 25% positive; BTC −10 bp | **FALSIFIED** (holdout not run) |
