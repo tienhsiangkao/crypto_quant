@@ -1017,3 +1017,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t ≥ 1.65, falsified if ≤ 0 → **holdout** (2025-01..2026-10) single run.
 * **Secondary:** BVOL² alone; RV alone; 30-day horizon (daily observations, NW 30 lags); timing book (long BTC when VRP
   above its trailing 52-week median, else flat) vs buy-and-hold, 5 bp per side.
+* **H046 validation (E061): NOT SUPPORTED; holdout not run.** Weekly slope of BTC 7-day return on VRP 0.054 (t 0.71);
+  mean VRP 0.10 (implied variance above realized on average: a premium exists, but its level does not time BTC).

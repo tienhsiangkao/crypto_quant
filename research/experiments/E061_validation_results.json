@@ -1,0 +1,31 @@
+{
+ "partition": "validation",
+ "weeks": 77,
+ "mean_vrp": 0.1027,
+ "slope_vrp": {
+  "coef": 0.054,
+  "t": 0.71,
+  "r2": 0.007
+ },
+ "slope_bv2": {
+  "coef": -0.0066,
+  "t": -0.11,
+  "r2": 0.0
+ },
+ "slope_rv": {
+  "coef": -0.0352,
+  "t": -0.67,
+  "r2": 0.005
+ },
+ "slope_vrp_30d_daily": {
+  "coef": 0.2515,
+  "t": 1.03
+ },
+ "timing_book": {
+  "weeks_on": 34,
+  "ann_pct": 35.5,
+  "buyhold_ann_pct": 71.2,
+  "sharpe": 1.11,
+  "buyhold_sharpe": 1.55
+ }
+}
