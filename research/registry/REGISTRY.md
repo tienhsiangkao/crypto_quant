@@ -786,3 +786,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** top_ls_pos z (prediction > 0); smart-minus-crowd z(top_ls_pos) − z(ls_count) (> 0);
   taker_ls_vol z; 1-day target; economics: daily top-minus-bottom tercile book (short crowd-long tercile),
   3-day staggered, 5 bp per side.
+* **H033 discovery (E047, 22 perps, 326 days of 2022): GATE FAILED → not supported; no validation spent.**
+  ls_count z → 3-day return slope −29 bp (NW t −0.81); 1-day −13 bp (t −0.92). top_ls_pos has only 8 usable days
+  at the 00:00 snapshot in 2022 (archive gaps), so the smart-minus-crowd secondary (t 2.19 on 8 days) is
+  uninformative. taker_ls_vol z: −66 bp (t −2.39, 215 days) — one of several secondaries, exploratory only.
+  Tercile crowd-contrarian book +14.8%/yr, Sharpe 0.49, max drawdown −32% (descriptive).
