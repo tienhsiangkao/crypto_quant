@@ -1177,3 +1177,19 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **ON −9.00% (t −3.28)** — the volatile short leg does explode in leverage regimes, but calm months do not pay reliably
   either. Line closed: no tested implementation turns the age/IVOL regularities into a significant simple-return edge in
   2019–24; P008–P010 remain the forward check.
+
+## H054 — BTC implied variance exceeds the variance that follows (short-variance premium) (registered 2026-12-01, before computation)
+
+* **Mechanism:** option buyers (hedgers, leveraged speculators wanting convexity) outnumber option sellers, who face margin
+  and crash risk; implied variance therefore exceeds subsequently realized variance on average (Carr–Wu 2009 for equities).
+  Exploitable in principle by selling 30-day variance (option strips or delta-hedged straddles); a risk premium with
+  crash exposure, not a free lunch.
+* **Disclosure:** E061 printed the mean of BVOL² minus *trailing* 30-day realized variance in validation (0.10). The forward
+  (ex-post) premium below has not been computed.
+* **Design (E072):** daily dates d at 00:00 UTC. VRP_fwd(d) = (BVOL_d/100)² − (365/30) Σ_{i=1..30} r²_{d+i}, r = daily BTCUSDT
+  log return (E061 price convention). **Primary:** mean VRP_fwd > 0, Newey–West t (30 lags). **Validation** (d in
+  2023-07-01..2024-11-30, forward windows inside 2023–24; no discovery period exists): t ≥ 1.65, falsified if mean ≤ 0
+  → **holdout** (d in 2025-01-01..2026-09-30) single run with the same criterion.
+* **Secondary:** premium in volatility points (BVOL − 100·√RV_fwd); share of days with VRP_fwd > 0; non-overlapping monthly
+  sample (month starts): mean, Sharpe of the short-variance payoff, worst month; premium conditional on BVOL above/below its
+  trailing 90-day median. Trading costs of options are not in the data: the premium is compared with, not net of, costs.
