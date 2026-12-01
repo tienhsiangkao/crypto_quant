@@ -1519,3 +1519,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   BTC 0.090 / 0.042 / 0.120, ETH 0.067 / 0.016 / 0.099 — highest, not lowest, after high funding. The month-start rule
   "sell only when funding is below its 90-day median" lowers BTC's Sharpe from 1.92 to 0.55 and ETH's from 1.03 to −0.11
   with the same worst month. No conditioning rule is added; P011/P012 stay unconditional.
+
+## H068 — Same-calendar-month return seasonality in the cross-section (Heston–Sadka) (registered 2026-12-01, before computation)
+
+* **Mechanism:** recurring, calendar-tied flows (token-unlock anniversaries, annual staking/airdrop cycles, fiscal-year and
+  tax-related selling, recurring ecosystem events) make a coin's relative return in a given calendar month repeat in later
+  years (Heston & Sadka 2008, equities).
+* **Design (E086):** top-200 universe (xs_panel, membership at the month start), monthly log returns in excess of the EW
+  universe. S_i(m) = mean of coin i's excess return in the same calendar month 12, 24 and 36 months earlier (≥ 1 available).
+  **Primary:** Fama–MacBeth slope of the month-m excess return on the demeaned rank of S (E048 `fm`), Newey–West t (3 lags),
+  ≥ 20 coins. **Gates:** discovery 2019-07..2022-12 slope > 0 and t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout
+  2025-01..2026-10 single run (seasonality family new).
+* **Economics (A2):** quintile book long high-S / short low-S, simple returns, 15 bp per side on turnover.
+* **Secondary:** non-seasonal control (mean excess return over lags 1–11 excluding the same month: should not predict);
+  lag-12 only; by year.
