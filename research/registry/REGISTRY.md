@@ -1379,3 +1379,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   simple returns; vs buy-and-hold (Sharpe and annual return).
 * **Secondary:** control for the previous 7-day BTC return; USDT only, USDC only; the equal-weight top-50 basket as target;
   30-day growth G30 → next 30 days; by year.
+* **H061 discovery (E079, 260 Mondays 2018-01..2022-12): REJECTED at discovery (wrong sign).** Slope −0.019 (NW t −1.86;
+  −69 bp per 1-s.d. of G7). With the past-7-day BTC return as control −0.017 (t −1.58). USDT only −0.015 (t −1.22), USDC only
+  −0.000 (t −0.41); top-50 EW basket −0.046 (t −2.85); G30 → 30 days −0.017 (t −0.81). By year: 2018 t −1.94, 2019 −0.50,
+  2020 +0.86, 2021 +0.33, 2022 −0.57 — no year supports the positive prediction. Timing book +24.1%/yr (Sharpe 0.52) vs
+  buy-and-hold +44.1% (0.64). Data caveat: the aggregate DefiLlama series has coverage jumps in 2018 (weekly log changes from
+  −1.38 to +5.61 as stablecoins enter the tracker), so G7's 2018 values are partly artifacts; the USDT-only series and the
+  2019–22 years give the same answer. Implementation note: discovery Mondays end 2022-12-19 (not 12-26 as registered) so
+  that targets do not cross into 2023. Validation and holdout not run.

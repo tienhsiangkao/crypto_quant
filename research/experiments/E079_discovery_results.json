@@ -1,0 +1,76 @@
+{
+ "partition": "discovery",
+ "weeks": 260,
+ "g7_mean_pct": 5.405,
+ "g7_std_pct": 36.469,
+ "primary": {
+  "slope": -0.019,
+  "t": -1.86,
+  "r2": 0.0045,
+  "bp_per_1sd": -69.3
+ },
+ "control_past7": {
+  "slope": -0.017,
+  "t": -1.58,
+  "past7_coef": 0.073,
+  "past7_t": 1.29,
+  "corr_g7_past7": -0.113
+ },
+ "g7_usdt": {
+  "weeks": 260,
+  "slope": -0.015,
+  "t": -1.22
+ },
+ "g7_usdc": {
+  "weeks": 222,
+  "slope": -0.0,
+  "t": -0.41
+ },
+ "top50_ew": {
+  "weeks": 259,
+  "slope": -0.046,
+  "t": -2.85
+ },
+ "g30_daily": {
+  "days": 1808,
+  "slope": -0.017,
+  "t": -0.81
+ },
+ "by_year": {
+  "2018": {
+   "weeks": 53,
+   "slope": -0.017,
+   "t": -1.94
+  },
+  "2019": {
+   "weeks": 52,
+   "slope": -0.083,
+   "t": -0.5
+  },
+  "2020": {
+   "weeks": 52,
+   "slope": 0.147,
+   "t": 0.86
+  },
+  "2021": {
+   "weeks": 52,
+   "slope": 0.181,
+   "t": 0.33
+  },
+  "2022": {
+   "weeks": 51,
+   "slope": -0.158,
+   "t": -0.57
+  }
+ },
+ "timing_book": {
+  "weeks": 237,
+  "share_on": 0.418,
+  "ann_pct": 24.1,
+  "sharpe": 0.52,
+  "buyhold_ann_pct": 44.1,
+  "buyhold_sharpe": 0.64,
+  "on_mean_bp": 113.9,
+  "off_mean_bp": 64.0
+ }
+}
