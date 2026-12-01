@@ -1463,3 +1463,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −4.47% (t −2.04). LR correlates with IVOL (+0.21), youth (−0.23 with log age) and — unexpectedly — negatively with funding
   (−0.16). Median perp volume 3.4× spot. Simple-return quintile book +0.95%/month (t 0.25), worst −64%. Validation and holdout
   not run.
+* **H062 addendum (2026-12-01, before downloading ETH quotes):** the same E080 measurement on `EOHSummary/ETHUSDT`
+  (2023-05..10), to replace the BTC cost borrowed by P012 in reporting only (P012's scoring cost stays as registered).
