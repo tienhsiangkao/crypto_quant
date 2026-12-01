@@ -192,5 +192,6 @@ if __name__ == "__main__":
         try:
             import age_paper
             age_paper.run(asof)
+            age_paper.run(asof, top=50, ledger=age_paper.LEDGER50, label="P009 liquid coin-age book (top-50)")
         except Exception:  # noqa: BLE001
             traceback.print_exc()

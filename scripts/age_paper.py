@@ -25,6 +25,7 @@ from src.data.store import HOLD, PROC  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "research/registry/age_paper_ledger.csv"
+LEDGER50 = ROOT / "research/registry/age_paper_top50_ledger.csv"
 START = pd.Timestamp("2026-12-01", tz="UTC")
 COST = 0.0015
 
@@ -41,13 +42,17 @@ def first_listing(sym):
         return None
 
 
-def run(asof: dt.date):
+def run(asof: dt.date, top=200, ledger=None, label="P008 coin-age book"):
+    ledger = ledger or LEDGER
     D = pd.Timestamp(asof, tz="UTC")
-    L = pd.read_csv(LEDGER) if LEDGER.exists() else pd.DataFrame(columns=["month", "long", "short", "status", "long_ret", "short_ret", "spread", "turnover", "net"])
+    L = pd.read_csv(ledger) if ledger.exists() else pd.DataFrame(columns=["month", "long", "short", "status", "long_ret", "short_ret", "spread", "turnover", "net"])
     L["month"] = pd.to_datetime(L["month"], utc=True)
     P, QV = UP.panel(UP.UNIV, asof)
     UP.market(P, QV)
     U = UP.market.U
+    if top < 200:                                   # P009: top-N by 30-day volume within the basket universe
+        rk = QV.rolling(30, min_periods=20).mean().shift(0).where(U).rank(axis=1, ascending=False)
+        U = U & (rk <= top)
     months = [m for m in pd.date_range(START, D, freq="MS", tz="UTC")]
     for M in months:
         if (L.month == M).any() or M not in U.index:
@@ -77,20 +82,23 @@ def run(asof: dt.date):
         prev = w
     out = L.copy()
     out["month"] = out["month"].dt.strftime("%Y-%m-%d")
-    out.to_csv(LEDGER, index=False)
+    out.to_csv(ledger, index=False)
     cl = L[L.status == "closed"]
     net = cl.net.astype(float)
-    lines = [f"# P008 coin-age book — as of {asof} (UTC)", "",
+    lines = [f"# {label} — as of {asof} (UTC)", "",
              f"Months scored: **{len(cl)} / 18**. " + (f"Mean net spread {net.mean():+.2%}/month, t {net.mean() / net.std(ddof=1) * np.sqrt(len(net)):.2f}, worst {net.min():+.2%}."
                                                        if len(cl) > 1 else ""), ""]
     for r in L.tail(3).itertuples():
         lines.append(f"* {r.month:%Y-%m}: {r.status}; long {len(str(r.long).split())} oldest, short {len(str(r.short).split())} youngest"
                      + (f"; spread {float(r.spread):+.2%}, net {float(r.net):+.2%}" if r.status == "closed" else ""))
-    lines += ["", "Ledger: `research/registry/age_paper_ledger.csv`. Rules: PROSPECTIVE.md P008."]
-    (ROOT / "research/registry/age_paper_status.md").write_text("\n".join(lines), encoding="utf-8")
+    lines += ["", f"Ledger: `{ledger.relative_to(ROOT).as_posix()}`. Rules: PROSPECTIVE.md P008 / P009."]
+    status = ROOT / ("research/registry/age_paper_status.md" if top == 200 else "research/registry/age_paper_top50_status.md")
+    status.write_text("\n".join(lines), encoding="utf-8")
     print("\n".join(lines))
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    run(dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else latest_complete_day([("spot", "klines", "BTCUSDT", "1d")]))
+    a = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else latest_complete_day([("spot", "klines", "BTCUSDT", "1d")])
+    run(a)
+    run(a, top=50, ledger=LEDGER50, label="P009 liquid coin-age book (top-50)")

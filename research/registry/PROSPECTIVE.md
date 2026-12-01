@@ -68,3 +68,8 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after 18 months: success if the mean monthly net spread > 0 with t ≥ 1.65; report Sharpe, worst month,
   and the share of youngest-quintile coins that have a perp. Historical (FM slope / quintile, descriptive):
   2019–22 +6.2% / +4.0%, 2023–24 +3.9% / +3.1%, 2025–26 +7.7% / +6.9% per month.
+
+## P009 — Liquid coin-age book (top-50) (registered 2026-12-01)
+* As P008 but the universe is the top-50 by 30-day volume within the top-200 basket universe (≈ 10 coins per leg).
+* Score after 18 months: mean monthly net spread > 0 with t ≥ 1.65. Historical (H041d quintile, descriptive):
+  +7.2%/month 2019–22, +6.8%/month 2023–24.
