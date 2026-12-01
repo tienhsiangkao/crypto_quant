@@ -1101,3 +1101,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (long low-, short high-funding quintile on perps): price −0.49%/month, funding +1.77%, net +0.92% (t 0.31, SR 0.15, worst −85%).
   Observation (not a test): inside this perp-listed subset IVOL is weak (−2.14%, t −0.86) while age holds (+4.41%, t 1.76),
   consistent with M1' — overpricing is smaller where shorting is possible.
+
+## H051 — Are the IVOL and age factors concentrated in coins that cannot be shorted? (registered 2026-12-01, before computation)
+
+* **Motivation:** M1' (overpricing survives where arbitrage is mechanically blocked) and the E067 observation that IVOL was
+  weak inside the perp-listed subset. If the factors live in non-shortable coins, their short legs cannot be traded and
+  the exploitable version is the shortable-only book.
+* **Design:** H041/H048 universe and target, discovery 2019-07..2022-12 and validation 2023–24 (both factor holdouts are
+  spent, so this is descriptive-confirmatory on validation only). SHORTABLE at month start d = a USDⓈ-M perp
+  (`spot_perp_map`) whose first 1h bar is ≥ 30 days before d (data available through 2024 only in `data/processed`).
+  **Prediction:** IVOL slope (and the −age slope) is more negative in the non-shortable group. **Statistic:** monthly
+  FM slope on demeaned ranks computed within each group (≥ 20 coins); difference non-shortable − shortable, NW t (3 lags);
+  confirmed if validation difference < 0 with t ≤ −1.65 for IVOL.
+* **Economics (reported in both partitions):** IVOL, age and composite quintile books formed **within shortable coins only**,
+  perp price returns plus funding, net of 15 bp per side on turnover.
