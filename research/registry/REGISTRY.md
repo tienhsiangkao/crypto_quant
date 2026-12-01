@@ -1387,3 +1387,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −1.38 to +5.61 as stablecoins enter the tracker), so G7's 2018 values are partly artifacts; the USDT-only series and the
   2019–22 years give the same answer. Implementation note: discovery Mondays end 2022-12-19 (not 12-26 as registered) so
   that targets do not cross into 2023. Validation and holdout not run.
+
+## H062 — Cost of harvesting BTC's variance premium from Binance option quotes (registered 2026-12-01, design study, before downloading option quotes; one file, 2023-07-03, was opened to read the format)
+
+* **Question:** F035 found implied (BVOL) above forward realized volatility by +8.4 vol points in validation and +5.5 in the
+  holdout, but option costs were unknown. Binance's `EOHSummary` archive (hourly best bid/ask, IVs, greeks per BTC option)
+  exists only for 2023-05-18..2023-10-23 (147 days, validation period). Implementation study; no pass/fail on the premium.
+* **Design (E080):** each day at hour 00 UTC, options with 20–40 days to expiry, |delta| 0.40–0.60, bid > 0 and ask > 0, vega > 0.
+  Half-spread in vol points = (ask − bid) / 2 / vega (Binance vega is per 1 vol point). Taker fee 0.03% of the index notional per
+  option, capped at 10% of the option price, in vol points = fee / vega. **Entry cost of a short straddle held to expiry**
+  (vol points) = median half-spread + fee (one side; expiry settles at the index, exercise fee ignored). **Delta-hedging cost**
+  (approximation): daily rebalancing on the perp at 5 bp per side, |Δdelta| per day ≈ straddle gamma × S × σ_daily × 0.8,
+  summed over 30 days, divided by straddle vega. Daily medians, then the median and interquartile range over days.
+* **Frozen output:** net premium = gross premium (F035: +8.4 validation, +5.5 holdout vol points) − (entry cost + hedging cost).
+  Classified "costs absorb most of the premium" if total cost ≥ 50% of the validation premium (≥ 4.2 vol points), else "premium
+  survives costs at retail taker rates". Median IV-quote spread also reported as a share of the option premium.
