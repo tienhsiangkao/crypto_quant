@@ -551,3 +551,10 @@ tested next on the long tail (H008).
   28 days (t 0.34; only 2019 shows persistence). Rotation is not slow enough to time with a simple trend rule.
 * Leverage share of trading (H065): coins whose perp volume is large relative to spot drift −2%/month in 2020–22 (t −1.1),
   but this is mostly their higher volatility and youth (−1.0%, t −0.4 with those controls).
+
+## F039 — Round numbers: crossings reverse rather than cascade, and even that faded (H066, H066b), 2026-12-01
+* The FX stop-loss-cascade story (Osler) predicts that hourly moves through a round price ($1,000 BTC, $100 ETH) continue.
+  In 2018–22 they did the opposite: crossing moves reversed 5.6 bp more in the next hour than equal-size moves that did not
+  cross (t −3.4, every year negative), and near-misses continued.
+* The post-hoc reversal held in 2023 (t −3.3) but vanished in 2024 (+0.9 bp); validation t −1.37 overall. A 4-hour fade
+  earns ≈ 3 bp gross against a 10 bp round trip. Another hourly regularity that was real, small, and is gone.

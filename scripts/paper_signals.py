@@ -14,7 +14,8 @@ Output: data/paper/YYYY-MM-DD.json, research/registry/paper_status.md, data/mani
 Default as-of day: the latest UTC day D whose D-1 daily files (BTCUSDT spot 1h, perp 1h, premium index) are
 published (the 2026-11-30 run used local today before the perp file was out, which emptied the H021a universe).
 Also runs the P006 unlock-window ledger (scripts/unlock_paper.py) and the P007 new-listing short ledger
-(scripts/listing_paper.py) for the same as-of day.
+(scripts/listing_paper.py) for the same as-of day, the P008–P010 factor books (scripts/age_paper.py) and the
+P011/P012 short-variance ledger (scripts/vrp_paper.py).
 Usage: python scripts/paper_signals.py [YYYY-MM-DD]
 """
 import datetime as dt
@@ -194,5 +195,10 @@ if __name__ == "__main__":
             age_paper.run(asof)
             age_paper.run(asof, top=50, ledger=age_paper.LEDGER50, label="P009 liquid coin-age book (top-50)")
             age_paper.run(asof, ledger=age_paper.LEDGER_IVOL, label="P010 low-minus-high IVOL book", char="ivol")
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
+        try:
+            import vrp_paper
+            vrp_paper.run(asof)
         except Exception:  # noqa: BLE001
             traceback.print_exc()

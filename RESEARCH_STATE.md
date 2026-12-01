@@ -100,6 +100,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H063 | ETH variance premium (ETHBVOL² − forward RV) | — | 0.058 (t 2.19), +6.0 vol pts; ETH costs 1.77 vol pts | not run (family spent) | **REPLICATED in validation** → P012 |
 | H064 | Alt-season persistence (top-50 alts vs BTC, 28d) | +0.033 (t 0.34); only 2019 | — | — | Rejected at discovery |
 | H065 | Perp/spot volume ratio (leverage share) | −2.05%/mo (t −1.12); −1.0% with IVOL/age | — | — | Rejected at discovery |
+| H066/H066b | Round-number crossings (continuation; post-hoc reversal) | −5.6 bp (t −3.4), opposite sign | reversal −1.7 bp (t −1.37); 2024 gone | not run | Rejected / not replicated |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -211,3 +212,6 @@ stablecoin and counterparty risks not modeled.
   `research/registry/unlock_paper_status.md`. Price/market pipeline matches xs_panel (market corr 0.99999, event
   excess-return corr 0.99997 on Apr–Jun 2024). As-of day is now the latest UTC day whose prior-day files are
   published (the 2026-11-30 run had an empty H021a universe because the perp file was not yet out; regime OFF).
+* **P011/P012 short-variance ledger (2026-12-01):** the daily task also runs `scripts/vrp_paper.py` (live runs only): opens a
+  BTC and an ETH month at each month start from the BVOL index, marks it 30 days later (`research/registry/vrp_paper_ledger.csv`,
+  `vrp_paper_status.md`). Checked on 2024 months: identical to E072's values.
