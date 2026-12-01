@@ -961,3 +961,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
   controls, the age coefficient is +7.25%/month (t 3.62) in discovery and +4.32% (t 2.04) in validation (alone: +6.14%
   t 3.69 / +3.47% t 1.61 on this sample). Controls: size −6.5% (t −2.15) / −0.5% (t −0.4); r1 +0.8% / −3.1% (t −1.86);
   r6 +1.7% / −1.2%. Age is not a proxy for size, momentum or short-term reversal.
+
+## H043 — Attention spikes: coins whose trading volume jumped underperform next month (registered 2026-12-01, before computation)
+
+* **Mechanism:** attention-driven buying (retail) raises prices temporarily and pulls volume up; as attention fades
+  the premium decays (Barber–Odean attention; same family as the listing and age effects).
+* **Design:** H041 universe/target (top-200, next-month log excess return, ≥ 80% coverage). Characteristic: abnormal
+  volume = log(mean daily quote volume over the last 30 days / mean over days 31–180 before d); ≥ 120 days of
+  history. **Primary:** FM slope on its demeaned rank < 0, NW t (3 lags). Controls in a secondary FM: log age and the
+  past 1-month return (an attention spike usually comes with a price spike).
+* **Gates:** discovery (2019-07..2022-12) t ≤ −2.0 → validation (2023–24) t ≤ −1.65 (falsified if ≥ 0) → holdout single run.
