@@ -633,3 +633,10 @@ tested next on the long tail (H008).
 * Average trade size (USD volume per trade; median $248) is mostly a liquidity measure (rank correlation 0.83 with volume). Beyond
   volume it does not predict next-month returns (t 0.2), nor does a recent fall in ticket size (t −1.0, wrong sign).
 * Hack events were also considered: DefiLlama lists only 62 hacks for Binance-matched tokens, too few for a registered event study.
+
+## F048 — Binance quarterly futures price future funding without bias (H089), 2026-12-03
+* Over 16 BTC and ETH quarterly contracts (2021–22), the annualized basis averaged 9.8% and the perp funding actually paid until
+  expiry 10.3%: shorting the quarterly against a long perp earned −1.1% a year (t −0.7). No term premium; the dated contract is a
+  fair forecast of funding. The worst cycles (−6.5%) were the 2021 Q1 contracts, when funding outran the basis during the bull run.
+* Technical lesson: Binance quarterlies settle at 08:00 UTC on expiry day, and the archive's last daily candle closes at that
+  settlement price; matching it to a midnight perp price creates a fake 5–10% "premium".

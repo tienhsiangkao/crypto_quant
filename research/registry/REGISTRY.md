@@ -1980,3 +1980,12 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** per-contract entry at τ nearest 60 days (independent observations: mean, median, worst); BTC vs ETH; the share of
   π explained by basis vs funding; a conditional version (sign of basis_ann − trailing 30-day funding_ann).
 * **Economics:** 4 legs × 5 bp taker = 20 bp per round trip charged once per contract cycle in the per-contract statistic.
+* **H089 discovery (E103; 16 contracts, BTC and ETH quarterlies expiring 2021-03..2022-12; 1,137 contract-days, 569 days):
+  REJECTED.** Mean annualized basis +9.76% vs realized perp funding to expiry +10.34%; term premium −1.10%/yr (NW(90) t −0.74), 45%
+  of days positive; BTC +0.41% (t 0.37), ETH −2.53% (t −0.95). Per contract at τ ≈ 60 days (net of 20 bp): mean −0.91%, median
+  −0.20%, worst −6.58% (the 2021-03 contracts, when funding ran at 68–80%/yr against a 19–32% basis), hit 44%, t −1.49. Conditional
+  sign rule −0.47%/yr (t −0.55). The quarterly basis is an unbiased forecast of perp funding. Validation not run.
+  **Implementation note (bug fixed before any verdict):** the first run matched each contract's final daily close (the 08:00 UTC
+  settlement on expiry day) with the perp price at the next 00:00, a 16-hour mismatch that produced spurious numbers (term premium
+  −10.5%/yr, t −0.97); those numbers are void. The registered design ("P_T the perp close at the same time") is what the fixed code
+  implements: Q_T = settlement close, P_T = perp close at expiry 08:00 UTC.

@@ -289,3 +289,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V49 | H086v fees-to-price vs own history, validation-only 2023–24 (19 months) | slope > 0 & t ≥ 2.0, ≥ 12 months | +0.36%/mo (t 0.08) | NOT SUPPORTED |
 | D-H087 | Average trade size (retail clientele), joint with volume → next month, discovery 2019–22 | slope > 0 & t ≥ 2.0 | +0.77%/mo (t 0.19) | REJECTED at discovery |
 | D-H088 | Change in average trade size (retail surge) → next month, discovery 2019–22 | slope > 0 & t ≥ 2.0 | −1.88%/mo (t −1.01) | REJECTED (wrong sign) |
+| D-H089 | Quarterly basis minus realized perp funding to expiry (term premium), BTC+ETH USD-M, expiries 2021–22 | mean > 0 & NW(90) t ≥ 2.0 | −1.10%/yr (t −0.74); basis 9.8% vs funding 10.3% | REJECTED at discovery |
