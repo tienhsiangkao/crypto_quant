@@ -664,3 +664,12 @@ tested next on the long tail (H008).
   (2018–22) to 6 bp (2025–26), as cross-venue arbitrage tightened. A classic case of an edge that decays once well known.
 * Altcoins beat BTC by about 0.2% a day more on weekends than on weekdays (2019–22, positive every year, t 1.4), not enough to pass,
   and a weekend-only long-alts/short-BTC trade lost money in simple returns because alts lag BTC on average.
+
+## F052 — The "Coinbase effect" fades afterwards, but not reliably enough to trade (H096), 2026-12-03
+* Coins already trading on Binance rise into their first Coinbase trading day (+24% over the prior ten days in 2019–22, +22% in
+  2023–24) and lag BTC over the next 30 days: −10.6% (t −2.6), −25.3% (t −6.3), −13.9% (t −1.2) in the three periods, with about
+  70–87% of coins falling. The fall is fastest in the first five days (−3.5%, −8.4%, −7.6%).
+* It fails the holdout bar because a few listings ran hard the other way, and that is also why the money is thin: a BTC-hedged perp
+  short made −0.8%, +14.7% and +1.0% per trade in the three periods, with single trades losing up to 327%. In 2025–26 the run-up
+  before listings disappeared (+2.5%), suggesting the anticipation trade itself has been competed away.
+* Forward-scored as P015 (statistical only).

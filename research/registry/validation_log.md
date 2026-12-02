@@ -299,3 +299,6 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H095 | Weekend minus weekday alt−BTC spread (top-50), discovery 2019–22 | diff > 0 & t ≥ 2.0 | +22 bp/day (t 1.36); weekend trade −24 bp | REJECTED at discovery |
 | V51 | H094b (post-hoc) Coinbase premium → next-day BTC, validation 2023–24 | slope > 0 & t ≥ 1.65 | +20.0 bp/s.d. (t 2.22); trade +32%/yr, Sharpe 1.02 | **PASS** |
 | HO19 | H094b Coinbase premium → next-day BTC, holdout 2025-01..2026-10 | slope > 0 & t ≥ 1.65 | +4.9 bp/s.d. (t 0.62); trade +6.7%/yr, Sharpe 0.22 | **FAIL → closed** |
+| D-H096 | Coinbase first trading day → Binance CAR +1..+30 vs BTC, discovery 2019–22 (90 events) | mean < 0 & t ≤ −2.0 | −10.60% (t −2.56); run-up +23.7%; perp short −0.8%/trade, worst −327% | **PASS** |
+| V52 | H096 Coinbase-listing fade, validation 2023-01..2024-11 (15 events) | mean < 0 & t ≤ −1.65 | −25.33% (t −6.31); perp short +14.7%/trade (n 9) | **PASS** |
+| HO20 | H096 Coinbase-listing fade, holdout 2025-01..2026-09 (28 events) | mean < 0 & t ≤ −1.65 | −13.85% (t −1.19), 79% negative; days +1..+5 −7.6% (t −5.9); perp short +1.0%, worst −189% | **FAIL → NOT REPLICATED** |

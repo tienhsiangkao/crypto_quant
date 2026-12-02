@@ -2144,3 +2144,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   86.7% negative, NW t **−6.31**; days +1..+5 −8.37% (t −5.29); run-up +21.68% (t 2.91); 2023 −28.8% (9), 2024 −20.1% (6). Simple
   abnormal −20.88% (t −8.63). Perp short (9): +14.65%/trade, median +13.91%, worst −11.3%, hit 77.8%, t 2.42. Small sample. The
   holdout (listing days 2025-01-01..2026-09-30) runs once after this commit; pass = mean < 0 and t ≤ −1.65.
+* **H096 holdout (E109, single run 2026-12-03, access logged; 28 events on 23 listing days 2025-01..2026-09; 50 skipped): FAIL →
+  NOT REPLICATED.** CAR +1..+30 −13.85%, median −16.98%, 78.6% negative, but NW t **−1.19** (gate −1.65): a few listing days carried
+  large positive moves. Days +1..+5 −7.63% (t −5.91, secondary); run-up +2.49% (t 0.10: the pre-listing run-up vanished).
+  Simple abnormal −4.80% (t −0.25). Perp short (28): +1.03%/trade, median +11.1%, hit 78.6%, worst −189.1%. Same sign in all three
+  partitions (−10.6%, −25.3%, −13.9%), so the fade is forward-scored as P015 (statistical), not claimed.

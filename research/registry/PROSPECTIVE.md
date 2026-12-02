@@ -123,3 +123,10 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score once after 2027-11-04: **statistical** — event-mean CAR h+2..h+73 < 0 **and** daily-mean NW t ≤ −1.65;
   **economic** — the E096 perp short on the same events: per-trade mean > 0 and monthly NW t ≥ 1.65. Report both weightings,
   worst trade, funding, losses > 50%. Historical (not a test): validation −9.15% / +3.55% per trade; holdout ex-cluster −7.5%.
+
+## P015 — Coins fade after their first Coinbase trading day (registered 2026-12-03, from H096; holdout spent)
+* H096 had the same sign in discovery, validation and holdout (CAR +1..+30 −10.6%, −25.3%, −13.9%) but failed the holdout t bar.
+* Rules: E109 unchanged (Coinbase Exchange first daily candle for USD products; Binance USDT spot history ≥ 60 days before; CAR vs
+  BTC over days +1..+30). Listing days from 2026-11-01; dates and prices from public data (Coinbase via the browser).
+* Score after ≥ 30 events: success if event-mean CAR < 0 and NW t (5) of event-day means ≤ −1.65; report the perp-short economics
+  (BTC-hedged, funding, 30 bp) and the +1..+5 window descriptively. No trades are placed.

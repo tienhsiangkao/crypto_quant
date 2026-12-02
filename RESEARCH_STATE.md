@@ -131,12 +131,13 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H093 | Volume collapse → underperformance / delisting | +0.36% (t 0.25), n 31 | — | — | Rejected at discovery |
 | H094/H094b | Coinbase premium → BTC (7-day; post-hoc next-day) | 7d t 1.94; 1d t 2.43 | 1d +20 bp/s.d. (t 2.22), trade Sharpe 1.02 | **1d t 0.62**, Sharpe 0.22 | Rejected / failed holdout (decayed) |
 | H095 | Weekend alt outperformance vs BTC | +22 bp/day (t 1.36) | — | — | Rejected at discovery |
+| H096 | Coinbase-listing fade (CAR +1..+30 vs BTC) | −10.6% (t −2.56) | −25.3% (t −6.31), n 15 | −13.9% (**t −1.19**), n 28 | Not replicated (same sign) → P015 |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
-Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), both from 2026-11.
+Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
 
 ## 4. Active experiments
 * None running. Prospective: P001–P003 (from 2026-11 data).
@@ -152,6 +153,7 @@ Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware
 | USD-M bookDepth (±1..5% depth, ~30 s) | BTC/ETH 2023–24; 61 listing-event perps (entry/exit days) | validation only; no holdout depth downloaded |
 | COIN-M perps funding + 1d klines | 49 coins, 2022-07..2024-12 | archive drops records at month ends (per-payment rates averaged per day) |
 | DefiLlama stablecoin supply (all, USDT, USDC) | 2017-11.. (split by partition) | `scripts/fetch_stablecoins.py`; 2018 aggregate has coverage jumps |
+| Coinbase first trading day, 284 USD products also on Binance | dates 2016..2026 | `data/raw/coinbase/coinbase_usd_first_day.txt` (browser) |
 | Coinbase BTC-USD daily closes (whole USD) | 2017-12..2024-12 (raw); 2024-11..2026-10 (holdout, H094b only) | fetched via in-app browser; checksums in `other.jsonl` |
 | DefiLlama TVL + daily fees, 303 Binance tokens | TVL 2019..; fees thin before 2023 (split by partition) | `scripts/fetch_defillama_fundamentals.py`; current-vintage (revised) histories; ticker-matched |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
