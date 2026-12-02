@@ -628,3 +628,8 @@ tested next on the long tail (H008).
 * In every specification the controls behaved as before: high-IVOL tokens did worse (t −1.0 to −2.2), echoing F033.
 * Caveats: DefiLlama histories are revised after the fact (not point-in-time), symbol matching is by ticker, and without market-cap
   history (CoinGecko unreachable) no cross-sectional valuation ratio could be built. Even with those biases favouring a finding, none appeared.
+
+## F047 — Retail clientele measured by trade size carries no premium (H087, H088), 2026-12-03
+* Average trade size (USD volume per trade; median $248) is mostly a liquidity measure (rank correlation 0.83 with volume). Beyond
+  volume it does not predict next-month returns (t 0.2), nor does a recent fall in ticket size (t −1.0, wrong sign).
+* Hack events were also considered: DefiLlama lists only 62 hacks for Binance-matched tokens, too few for a registered event study.

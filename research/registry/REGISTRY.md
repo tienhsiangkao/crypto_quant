@@ -1954,3 +1954,12 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Design (E102):** ΔATS = log ATS over (d−30, d] − log ATS over (d−120, d−30]. **Primary:** FM slope on the demeaned rank of
   ΔATS alone, NW t (3); predicted > 0 (falling ticket size → lower returns). Same gates, months and economics (quintiles of ΔATS).
 * **Secondary:** joint with log volume change over the same windows, IVOL, age, past return.
+
+## H087–H088 discovery results (2026-12-03; E102, 48 months 2019–22, 131 coins/month; median average trade $248)
+
+* **H087: REJECTED.** ATS slope joint with log volume +0.77%/mo (NW t 0.19); by year +13.4, −2.2, −8.0, +3.0%. ATS and volume
+  rank-correlate 0.83. ATS alone −1.01% (t −0.36); full joint (volume, IVOL, age, past return) +1.14% (t 0.33). Residual-ATS
+  quintile book −3.28%/mo (t −0.78), worst −154%. Validation not run.
+* **H088: REJECTED (wrong sign).** ΔATS slope −1.88%/mo (t −1.01); joint −1.22% (t −0.52). Quintile book −0.85%/mo (t −0.47).
+* Controls (not hypotheses): IVOL −6.2% (t −3.5), log age +5.2% (t 2.5), past 30-day return +4.9% (t 2.4) in the full joint model.
+  The past-return coefficient is not tested further (H007 monthly momentum failed validation; this would be post-hoc).

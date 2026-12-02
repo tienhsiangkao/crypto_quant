@@ -122,6 +122,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H084 | DefiLlama TVL growth (30d) → next month | +1.45%/mo (t 0.34) | (incidental +0.05%, t 0.03) | — | Rejected at discovery |
 | H085/H085v | Fee growth → next month | not testable (coverage) | +3.80%/mo (t 0.89) | — | Not supported |
 | H086/H086v | Fees-to-price vs own history | not testable (coverage) | +0.36%/mo (t 0.08) | — | Not supported |
+| H087 | Average trade size (retail clientele), beyond volume | +0.77%/mo (t 0.19) | — | — | Rejected at discovery |
+| H088 | Falling average trade size (retail surge) | −1.88%/mo (t −1.01), wrong sign | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
