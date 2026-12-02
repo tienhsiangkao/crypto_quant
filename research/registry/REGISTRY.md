@@ -1963,3 +1963,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H088: REJECTED (wrong sign).** ΔATS slope −1.88%/mo (t −1.01); joint −1.22% (t −0.52). Quintile book −0.85%/mo (t −0.47).
 * Controls (not hypotheses): IVOL −6.2% (t −3.5), log age +5.2% (t 2.5), past 30-day return +4.9% (t 2.4) in the full joint model.
   The past-return coefficient is not tested further (H007 monthly momentum failed validation; this would be post-hoc).
+
+## H089 — Futures term premium: Binance quarterly basis exceeds the perp funding later realized (registered 2026-12-03, before downloading full contract histories)
+
+* **Mechanism:** leveraged longs who want to avoid funding uncertainty pay up for dated futures; arbitrage capital is limited, so
+  the quarterly contract trades above the perp by more than the funding the perp then pays (a term premium, as in the variance
+  premium — a premium for bearing basis risk, not alpha). Distinct from C001 (perp funding carry vs spot).
+* **Data:** USD-M quarterly contracts BTCUSDT_YYMMDD and ETHUSDT_YYMMDD (all quarterly expiries available up to 2024-12-27),
+  daily klines for every month of each contract's life; perp 1h closes and funding (already held).
+* **Design (E103):** for each day d (00:00 UTC) and each live contract with τ = days to expiry in [14, 90]: carry P&L of short
+  quarterly / long perp held to expiry, per unit notional, π = ln(Q_d/P_d) − ln(Q_T/P_T) − Σ perp funding over (d, T], where Q_T
+  is the contract's last close and P_T the perp close at the same time; annualized π·365/τ. **Primary:** mean of the daily
+  annualized π across days (BTC and ETH pooled; per day, the average over live contracts and coins) > 0, NW t with 90 lags
+  (overlapping holding periods). **Gates:** discovery (expiry ≤ 2022-12-30) t ≥ 2.0 → validation (expiry 2023-03..2024-12)
+  t ≥ 1.65. The carry family's holdout is spent (HO5): a pass goes to prospective scoring, not the holdout.
+* **Secondary:** per-contract entry at τ nearest 60 days (independent observations: mean, median, worst); BTC vs ETH; the share of
+  π explained by basis vs funding; a conditional version (sign of basis_ann − trailing 30-day funding_ann).
+* **Economics:** 4 legs × 5 bp taker = 20 bp per round trip charged once per contract cycle in the per-contract statistic.
