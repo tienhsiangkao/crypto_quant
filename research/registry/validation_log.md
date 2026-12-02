@@ -281,3 +281,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V47 | H079b-S BTC-hedged perp short after crashes, validation 2023–24 (158 trades) | mean > 0 & monthly t ≥ 2.0 | +3.55%/trade, monthly t 4.45; worst −80% | **PASS** (design gate) |
 | HO17 | H079b crash continuation, holdout 2025-01..2026-10 (829 events) | mean < 0 & t ≤ −1.65 | event mean **+2.62%**, daily-mean t −4.29; 290 events on 2025-10-10 rebounded +19.3% | **FAIL → NOT REPLICATED** |
 | HO18 | H079b-S perp short after crashes, holdout (697 trades) | mean > 0 & monthly t ≥ 1.65 | **−11.19%/trade**, monthly t −1.80; worst −674%; funding −1.65%/trade | **FAIL** |
+| D-H082 | Stealth volume (volume > 10×, |r| < 2%) → CAR h+2..h+73, discovery 2018–22 (8,262 events) | mean > 0 & t ≥ 2.0 | −0.94% (t −2.99); simple −0.47% (t −0.59) | REJECTED (wrong sign) |
+| D-H083 | Quiet jumps (r > 15%, volume < 3×) reverse less than pumps, discovery 2018–22 (30 events) | diff > 0 & Welch t ≥ 2.0 | +4.28 pts (t 1.15) | NOT SUPPORTED (underpowered) |

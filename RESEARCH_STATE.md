@@ -117,6 +117,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H079b/-S | Crash continuation (post-hoc); perp short after crashes | — | −9.2% (t −9.1); short +3.6%/trade (monthly t 4.45) | **mean +2.6%** (2025-10-10 cascade, 290 events, +19%); short **−11.2%/trade** | **Not replicated / failed** → P014 (ex market-wide hours) |
 | H080 | Perp-over-spot basis leads spot (skip one bar) | −0.35 bp (t −1.1); unskipped +9.8 bp (t 25.8) | — | — | Rejected |
 | H081 | Post-pump drift, days 4–30 | −0.27% (t −0.25) | — | — | Rejected |
+| H082 | Stealth volume (burst, no price move) → rise | −0.94% (t −2.99), wrong sign; simple t −0.59 | — | — | Rejected |
+| H083 | Quiet jumps reverse less than pumps (mechanism) | diff +4.3 pts (t 1.15), n 30 | — | — | Not supported (underpowered) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -184,7 +186,9 @@ stablecoin and counterparty risks not modeled.
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
    funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
 8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify
-   cluster handling (F044). Idiosyncratic version forward-scored as P014. P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
+   cluster handling (F044). Idiosyncratic version forward-scored as P014.
+9. Diminishing returns on Binance OHLCV: of the last 27 hypotheses (H058–H083) only H078 (pumps) replicated. Next value comes
+   from forward scoring (P006–P014) and genuinely new data (other venues, on-chain, order books in the holdout window). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.

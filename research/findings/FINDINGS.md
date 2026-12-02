@@ -613,3 +613,10 @@ tested next on the long tail (H008).
 * Perps do not lead spot by more than an hour: spot closes the basis gap within the next hour (t 26), then nothing (t −1.1); the
   one-hour gap (12 bp) is below round-trip costs.
 * The pump giveback (H078) is a three-day effect: from day 4 to day 30 pumped coins are flat on average (t −0.25).
+
+## F045 — Volume without price, and price without volume, say little (H082, H083), 2026-12-02
+* An hour of > 10× normal volume with no price change is followed by a small decline (−0.9% over three days vs BTC, t −3.0), not
+  the rise that "stealth accumulation" predicts; in simple returns it is nothing (t −0.6). Volume bursts in small coins look more
+  like distribution or wash activity than informed buying.
+* Hourly jumps > 15% without a volume burst are rare (30 in five years); they also fall back in the next hour, and too few exist
+  to tell whether the H078 pump reversal needs the burst.

@@ -1877,3 +1877,15 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Primary:** quiet-jump event-mean CAR minus H078 event-mean CAR (same partition, E095 events) > 0, Welch t on event CARs
   ≥ 2.0 in discovery 2018–22 → validation 2023–24 t ≥ 1.65. No holdout (the H078 holdout is spent; this is a mechanism question).
 * **Secondary:** quiet-jump CAR alone (mean, t); h+1 bar; with/without perp.
+
+## H082–H083 discovery results (2026-12-02)
+
+* **H082 discovery (E100 stealth, 8,262 events in 341 coins 2018–22; 2,487 cluster-hour events excluded; median volume 13.8×):
+  REJECTED (wrong sign).** CAR h+2..h+73 −0.94%, median −1.27%, 59.6% negative, daily-mean t −2.99; h+2..h+25 −0.36% (t −2.48);
+  with perp −1.38% (t −4.17), without −0.85% (t −1.80); by year t +0.69, −2.73, −1.50, −0.06, −3.38. Simple abnormal (descriptive)
+  −0.47% (t −0.59): no money either way. 7 events had a zero 168-hour median volume (included per rule; excluding them leaves the
+  mean at −0.94%). Validation not run.
+* **H083 discovery (E100 quiet jumps): NOT SUPPORTED (underpowered).** Only 30 hourly jumps > 15% on < 3× normal volume in
+  2018–22 (34 more in cluster hours excluded): CAR −3.74% (median −0.97%, t −0.81) vs H078 pumps −8.02%; difference +4.28 points,
+  Welch t 1.15 (gate 2.0). The h+1 bar falls −2.84% (t −4.61), like pumps. Big jumps almost never happen without a volume burst, so
+  the mechanism question cannot be settled with this design. Validation not run.
