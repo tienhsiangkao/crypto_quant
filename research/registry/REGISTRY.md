@@ -2117,3 +2117,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   FAIL → closed.** Next-day slope +4.94 bp per s.d. (HAC t 0.62; gate 1.65). Trade +6.7%/yr, Sharpe 0.22, in market 41.8%.
   Descriptive: 7-day slope +49.7 bp (t 1.55); by year (7-day) 2025 t 0.20, 2026 t 1.95. Coinbase 2025–26 data: 729 candles fetched
   for this run only (count and checksums verified). The premium has shrunk (s.d. 57 bp in 2018–22, 8 bp in 2023–24, 6 bp in 2025–26).
+
+## H096 — "Coinbase effect": coins already on Binance fade after they start trading on Coinbase (registered 2026-12-03, before fetching listing dates)
+
+* **Mechanism:** a Coinbase listing is anticipated (roadmap posts, announcements days ahead), so buyers front-run it; once US
+  retail access arrives the anticipated demand is in the price and early buyers sell ("buy the rumour, sell the news"). The listing
+  date is public in advance, so a fade after it would be tradable.
+* **Data (new):** Coinbase Exchange product list and, for each USD product, the date of its first daily candle (first trading day),
+  found through the in-app browser. Events: coins whose Binance USDT spot series starts ≥ 60 days before the Coinbase first day.
+* **Design (E109):** day 0 = Coinbase first trading day (UTC). CAR = Σ (coin − BTC) daily log returns on Binance over days +1..+30
+  (close of day 0 → close of day 30). **Primary:** event-mean CAR < 0 **and** NW t (lags 5) of event-day means ≤ −2.0 in discovery
+  (day 0 ≤ 2022-11-30) → validation 2023-01..2024-11 (t ≤ −1.65) → holdout single run. Cluster rule: days with ≥ 5 listings are
+  kept (batch listings are the norm) but the t uses event-day means.
+* **Secondary:** run-up days −10..0; days +1..+5; perp-listed subset; simple abnormal return (A2, descriptive).
+* **Economics (perp subset):** short the Binance perp at the close of day 0, cover at day 30, BTC-hedged, 30 bp round trip plus
+  funding: mean, median, worst, hit.
