@@ -2050,3 +2050,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   CAR < 0 and daily-mean NW t (30 lags) ≤ −2.0 in discovery 2018–22 → validation 2023–24 (t ≤ −1.65) → holdout single run.
 * **Secondary:** share of events whose series ends within 90 days (delisting proxy) vs a matched placebo of random coin-days with
   normal volume; perp-listed subset; simple abnormal return (A2, descriptive); by year.
+* **H092 discovery grid (E105, 322 perp pump trades 2020–22, 31 months):** per-trade mean / monthly t — delay 1 h: hold 24 h
+  −1.85% / −0.74 (worst −448%), hold 72 h −0.15% / +0.58; delay 6 h: −0.35% / +0.28, −0.06% / +0.24; delay 24 h: +0.02% / +0.50
+  (worst −49.5%), −0.60% / −0.54. Medians +0.7% to +4.3%, hit 54–62%. Funding −0.01% to −0.28% per trade. The perp short had no
+  edge in discovery in any cell. **Selected by the rule: delay 24 h, hold 24 h** (only cell with a positive mean). Validation next.

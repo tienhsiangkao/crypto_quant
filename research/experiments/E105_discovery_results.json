@@ -1,0 +1,72 @@
+{
+ "partition": "discovery",
+ "grid": {
+  "delay1_hold24": {
+   "trades": 322,
+   "mean_pct": -1.85,
+   "median_pct": 2.87,
+   "hit": 0.596,
+   "worst_pct": -447.8,
+   "funding_pct": -0.211,
+   "months": 31,
+   "monthly_mean_pct": -0.89,
+   "t_monthly": -0.74
+  },
+  "delay1_hold72": {
+   "trades": 322,
+   "mean_pct": -0.15,
+   "median_pct": 4.28,
+   "hit": 0.624,
+   "worst_pct": -126.7,
+   "funding_pct": -0.283,
+   "months": 31,
+   "monthly_mean_pct": 0.61,
+   "t_monthly": 0.58
+  },
+  "delay6_hold24": {
+   "trades": 322,
+   "mean_pct": -0.35,
+   "median_pct": 3.15,
+   "hit": 0.621,
+   "worst_pct": -252.2,
+   "funding_pct": -0.138,
+   "months": 31,
+   "monthly_mean_pct": 0.27,
+   "t_monthly": 0.28
+  },
+  "delay6_hold72": {
+   "trades": 322,
+   "mean_pct": -0.06,
+   "median_pct": 3.01,
+   "hit": 0.615,
+   "worst_pct": -127.8,
+   "funding_pct": -0.184,
+   "months": 31,
+   "monthly_mean_pct": 0.29,
+   "t_monthly": 0.24
+  },
+  "delay24_hold24": {
+   "trades": 322,
+   "mean_pct": 0.02,
+   "median_pct": 0.73,
+   "hit": 0.537,
+   "worst_pct": -49.5,
+   "funding_pct": -0.083,
+   "months": 31,
+   "monthly_mean_pct": 0.27,
+   "t_monthly": 0.5
+  },
+  "delay24_hold72": {
+   "trades": 321,
+   "mean_pct": -0.6,
+   "median_pct": 2.99,
+   "hit": 0.601,
+   "worst_pct": -147.9,
+   "funding_pct": -0.013,
+   "months": 31,
+   "monthly_mean_pct": -0.74,
+   "t_monthly": -0.54
+  }
+ },
+ "selected": "delay24_hold24"
+}
