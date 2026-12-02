@@ -2062,3 +2062,27 @@ Power note recorded now: 24 validation months give low power; criteria below are
   REJECTED.** CAR (d, d+30] +0.36%, median +0.37%, t 0.25; with perp +1.31% (n 11), without −0.16% (n 20). Series ending within
   90 days: 3.2% of events vs 3.4% of 771 placebo coin-days with normal volume — volume collapse does not flag delisting in this
   universe (which under-represents delisted coins). Simple abnormal +3.8% (t 1.04). Low power; validation not run.
+
+## H094 — Coinbase premium (US demand) predicts BTC returns (registered 2026-12-03, before downloading Coinbase data)
+
+* **Mechanism:** Coinbase is the main venue of US institutions and US retail; when its BTC-USD price sits above Binance's
+  BTCUSDT, US buyers are paying up, and that demand persists for days ("Coinbase premium" in market commentary).
+* **Data (new):** Coinbase Exchange public daily candles, BTC-USD (2017-01..2024-12), fetched through the in-app browser (the
+  shell cannot reach api.exchange.coinbase.com); stored with provenance. No USDT/USD series is available for the whole period, so
+  the premium is z-scored against its own 30-day history, which removes slow USDT/USD drift.
+* **Design (E107):** m(d) = log(Coinbase close / Binance BTCUSDT close), both at 00:00 UTC d. z(d) = (m − mean)/std over the previous
+  30 days (≥ 20), clipped ±4. Target: BTCUSDT log return d → d+7. **Primary:** daily OLS of the target on z, HAC t (7 lags);
+  predicted > 0. **Gates:** discovery 2018-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run (would need
+  Coinbase 2025–26 data, fetched only then).
+* **Secondary:** 1-day target; raw m; ETF era (2024-01-11 on) within validation; by year.
+
+## H095 — Altcoins outperform BTC on weekends (retail attention) (registered 2026-12-03, before computation)
+
+* **Mechanism:** retail participation rises on weekends while institutional BTC flow pauses; retail favours altcoins, so the
+  equal-weight alt basket beats BTC on Saturdays and Sundays and gives some back on weekdays.
+* **Design (E108):** daily panel `xs_panel.build(top_n=50, symbols="all")`; EW basket of the 50 alts (point-in-time universe) minus
+  BTC, daily log return of day d (00:00 → 00:00 UTC). Weekend days = Saturday and Sunday. **Primary:** mean(alt − BTC | weekend) −
+  mean(alt − BTC | weekday) > 0; t from a regression of the daily spread on a weekend dummy, HAC (5 lags). **Gates:** discovery
+  2019–22 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
+* **Secondary:** Monday separately; top-51..200 alts; by year. **Economics:** long alts / short BTC Friday 00:00 → Monday 00:00
+  only, 15 bp round trip per weekend.
