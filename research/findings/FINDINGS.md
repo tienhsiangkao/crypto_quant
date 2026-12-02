@@ -648,3 +648,11 @@ tested next on the long tail (H008).
   (ORDI, late 2023) lost about four times its stake, and in a month with few listings that single name was the whole sleeve.
   The pump short was the steadiest sleeve (Sharpe 1.4, worst month −8%). Any combination needs fixed small sizes per name and
   hard loss caps, not equal monthly budgets.
+
+## F050 — The pump short has no robust timing, and volume collapses predict nothing (H092, H093), 2026-12-03
+* Shorting the perp after pumps made roughly nothing in 2020–22 at every entry delay (1, 6, 24 hours) and holding period
+  (24, 72 hours): per-trade means −1.9% to +0.02%, despite medians of +1% to +4% and hit rates near 60%. The rare squeeze
+  (worst trade −448%) eats the typical win. The best 2020–22 cell earned +0.4% per trade in 2023–24 (t 1.2). The one positive
+  result for the perp short (H078-S, 2023–24, +2.4%) is not backed by the earlier period: P013 should be expected to struggle.
+* Coins whose volume collapses to under 15% of normal are rare in this universe (31 in five years) and did not underperform
+  (+0.4%, t 0.3), nor were they delisted more often than normal-volume coins.

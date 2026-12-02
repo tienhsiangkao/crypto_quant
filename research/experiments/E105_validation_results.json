@@ -1,0 +1,14 @@
+{
+ "partition": "validation",
+ "selected": "delay24_hold24",
+ "trades": 338,
+ "mean_pct": 0.37,
+ "median_pct": 0.87,
+ "hit": 0.568,
+ "worst_pct": -47.7,
+ "funding_pct": -0.207,
+ "months": 24,
+ "monthly_mean_pct": 0.66,
+ "t_monthly": 1.24,
+ "pass": false
+}

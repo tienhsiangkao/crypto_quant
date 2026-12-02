@@ -2054,3 +2054,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −1.85% / −0.74 (worst −448%), hold 72 h −0.15% / +0.58; delay 6 h: −0.35% / +0.28, −0.06% / +0.24; delay 24 h: +0.02% / +0.50
   (worst −49.5%), −0.60% / −0.54. Medians +0.7% to +4.3%, hit 54–62%. Funding −0.01% to −0.28% per trade. The perp short had no
   edge in discovery in any cell. **Selected by the rule: delay 24 h, hold 24 h** (only cell with a positive mean). Validation next.
+* **H092 validation (selected delay 24 h / hold 24 h, 338 trades 2023–24): FAIL.** Mean +0.37%/trade, median +0.87%, hit 56.8%,
+  worst −47.7%, funding −0.21%; monthly mean +0.66%, NW t 1.24 (gate 2.0). No P015. Side observation from the discovery grid: the
+  H078-S configuration itself (delay 1 h, hold 72 h) was flat in 2020–22 (−0.15%/trade, monthly t 0.58); its positive validation
+  result (+2.38%) stands alone, which lowers the prior for P013.
+* **H093 discovery (E106; only 31 events in 30 coins 2018–22; 7 cluster-day events excluded; 1 window truncated by a series end):
+  REJECTED.** CAR (d, d+30] +0.36%, median +0.37%, t 0.25; with perp +1.31% (n 11), without −0.16% (n 20). Series ending within
+  90 days: 3.2% of events vs 3.4% of 771 placebo coin-days with normal volume — volume collapse does not flag delisting in this
+  universe (which under-represents delisted coins). Simple abnormal +3.8% (t 1.04). Low power; validation not run.

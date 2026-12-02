@@ -1,0 +1,70 @@
+{
+ "partition": "discovery",
+ "events": 31,
+ "excluded_cluster_days": 7,
+ "symbols": 30,
+ "truncated_by_series_end": 1,
+ "primary_car30": {
+  "events": 31,
+  "mean_pct": 0.36,
+  "median_pct": 0.37,
+  "share_neg": 0.484,
+  "t_daily": 0.25
+ },
+ "with_perp": {
+  "events": 11,
+  "mean_pct": 1.31,
+  "median_pct": 7.25,
+  "share_neg": 0.455,
+  "t_daily": 0.52
+ },
+ "no_perp": {
+  "events": 20,
+  "mean_pct": -0.16,
+  "median_pct": -0.36,
+  "share_neg": 0.5,
+  "t_daily": 0.01
+ },
+ "descriptive_simple_ab30": {
+  "events": 31,
+  "mean_pct": 3.8,
+  "median_pct": 0.37,
+  "share_neg": 0.484,
+  "t_daily": 1.04
+ },
+ "series_ends_within_90d": {
+  "events": 0.032,
+  "placebo": 0.034,
+  "placebo_n": 771
+ },
+ "by_year": {
+  "2019": {
+   "events": 2,
+   "mean_pct": 11.23,
+   "median_pct": 11.23,
+   "share_neg": 0.0,
+   "t_daily": null
+  },
+  "2020": {
+   "events": 1,
+   "mean_pct": -18.91,
+   "median_pct": -18.91,
+   "share_neg": 1.0,
+   "t_daily": null
+  },
+  "2021": {
+   "events": 5,
+   "mean_pct": 17.41,
+   "median_pct": 13.18,
+   "share_neg": 0.2,
+   "t_daily": null
+  },
+  "2022": {
+   "events": 23,
+   "mean_pct": -3.45,
+   "median_pct": -3.04,
+   "share_neg": 0.565,
+   "t_daily": -0.99
+  }
+ }
+}
