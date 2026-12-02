@@ -1855,3 +1855,25 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2025 −15.61%, 2026 −2.78% (median +3.68%). Shorting after crashes is ruinous on market-wide crash days.
 * Lesson (methodological): event studies on thin coins must pre-specify how market-wide clusters are handled; an event-weighted
   and a day-weighted statistic can disagree in sign when one day contributes a third of all events.
+
+## H082 — Stealth volume: a volume burst with no price move precedes a rise (registered 2026-12-02, before computation)
+
+* **Mechanism:** an hour of very high volume with an unchanged price means someone large traded against resting liquidity
+  without moving it — accumulation ahead of news (an exchange listing elsewhere, a partnership) or a block that the market reads
+  as informed. Prediction: positive abnormal return over the next three days.
+* **Design (E100, E095 conventions):** event hour h: quote volume > 10 × median hourly volume of the previous 168 hours (≥ 100
+  present), |log return of h| < 0.02, and |log return over the 24 hours before h| < 0.05; ≥ 30 days of history; BTC/ETH and
+  stables excluded; one event per symbol per 72 hours. CAR = Σ (coin − BTC) hourly log returns over h+2..h+73. **Primary:**
+  event-mean CAR > 0 **and** daily-mean NW t (3) ≥ 2.0 in discovery 2018–22 → validation 2023–24 (mean > 0, t ≥ 1.65) → holdout
+  single run. **Cluster rule (F044 lesson):** hours in which ≥ 5 symbols meet the event condition are excluded and counted.
+* **Secondary:** h+2..h+25; with/without perp; simple abnormal return (A2, descriptive); by year.
+
+## H083 — Mechanism test: the pump reversal needs the volume burst (registered 2026-12-02, before computation)
+
+* **Question:** is H078's reversal an attention/coordinated-buying effect (needs the burst) or a mechanical thin-book bounce
+  (any big jump reverses)? Price jumps on ordinary volume test this.
+* **Design (E100):** "quiet jumps": event hour h with log return > 0.15 and quote volume < 3 × the 168-hour median; otherwise as
+  H078 (≥ 30 days, 72-hour spacing, BTC/ETH/stables excluded, cluster rule as H082). CAR h+2..h+73 vs BTC.
+  **Primary:** quiet-jump event-mean CAR minus H078 event-mean CAR (same partition, E095 events) > 0, Welch t on event CARs
+  ≥ 2.0 in discovery 2018–22 → validation 2023–24 t ≥ 1.65. No holdout (the H078 holdout is spent; this is a mechanism question).
+* **Secondary:** quiet-jump CAR alone (mean, t); h+1 bar; with/without perp.
