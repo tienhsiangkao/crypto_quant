@@ -2140,3 +2140,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −3.49% (t −0.95). Run-up −10..0 **+23.73%** (t 5.49). By year 2019 −10.2% (n 5), 2020 −24.0% (9), 2021 −4.6% (41), 2022 −14.3%
   (35). **Money:** simple abnormal −4.73% (t −0.48, right tail); perp-subset short (47, BTC-hedged, funding, 30 bp) −0.79%/trade
   (median +9.14%, hit 72.3%, worst −326.7%). Validation 2023–24 (t ≤ −1.65) runs once after this commit.
+* **H096 validation (E109, 15 events on 12 listing days 2023-01..2024-11; 23 skipped): PASS.** CAR +1..+30 −25.33%, median −25.35%,
+  86.7% negative, NW t **−6.31**; days +1..+5 −8.37% (t −5.29); run-up +21.68% (t 2.91); 2023 −28.8% (9), 2024 −20.1% (6). Simple
+  abnormal −20.88% (t −8.63). Perp short (9): +14.65%/trade, median +13.91%, worst −11.3%, hit 77.8%, t 2.42. Small sample. The
+  holdout (listing days 2025-01-01..2026-09-30) runs once after this commit; pass = mean < 0 and t ≤ −1.65.

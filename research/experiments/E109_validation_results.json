@@ -1,0 +1,55 @@
+{
+ "partition": "validation",
+ "events": 15,
+ "skipped": 23,
+ "primary_car30": {
+  "events": 15,
+  "days": 12,
+  "mean_pct": -25.33,
+  "median_pct": -25.35,
+  "share_neg": 0.867,
+  "t": -6.31
+ },
+ "car_1_5": {
+  "events": 15,
+  "days": 12,
+  "mean_pct": -8.37,
+  "median_pct": -9.63,
+  "share_neg": 0.8,
+  "t": -5.29
+ },
+ "runup_m10_0": {
+  "events": 15,
+  "days": 12,
+  "mean_pct": 21.68,
+  "median_pct": 16.8,
+  "share_neg": 0.267,
+  "t": 2.91
+ },
+ "descriptive_simple_ab30": {
+  "events": 15,
+  "days": 12,
+  "mean_pct": -20.88,
+  "median_pct": -26.18,
+  "share_neg": 0.867,
+  "t": -8.63
+ },
+ "perp_short": {
+  "n": 9,
+  "mean_pct": 14.65,
+  "median_pct": 13.91,
+  "worst_pct": -11.3,
+  "hit": 0.778,
+  "t": 2.42
+ },
+ "by_year": {
+  "2023": {
+   "n": 9,
+   "mean_pct": -28.78
+  },
+  "2024": {
+   "n": 6,
+   "mean_pct": -20.14
+  }
+ }
+}
