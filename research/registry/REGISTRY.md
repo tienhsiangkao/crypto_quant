@@ -2027,3 +2027,26 @@ Power note recorded now: 24 validation months give low power; criteria below are
   failure is sizing: a month with one or two listings puts the whole sleeve on a coin that can rise 5×. Design conclusion
   (not a test): any listing-short sleeve needs a fixed small notional per name (H059: ≤ $100k) and many names before it can sit
   beside other sleeves; P006/P007/P013 continue to be scored separately.
+
+## H092 — Pump-short timing chosen on discovery, tested once on validation (registered 2026-12-03, before computing any discovery perp trade)
+
+* **Motivation:** H078-S lost about 3 points per trade to funding and to the perp re-pricing before entry. Waiting longer may cost
+  less funding but leave less reversal. The choice must be made without the validation data already seen for H078-S.
+* **Design (E105, E096 rules otherwise):** grid of entry delay e ∈ {1, 6, 24} hours (short at the perp close of bar h+e) × holding
+  period L ∈ {24, 72} hours; BTC-spot hedge, funding, 50 bp round trip. **Selection:** on discovery (2020–22 perp events, E095),
+  the configuration with the highest monthly NW t (2 lags) among those with positive mean; ties → shorter delay. **Test:** that
+  single configuration on validation 2023–24: mean > 0 and monthly NW t ≥ 2.0. A pass → prospective P015 (family holdout spent);
+  P013 continues unchanged either way. All six discovery cells are reported.
+
+## H093 — Volume collapse precedes underperformance (delisting risk) (registered 2026-12-03, before computation)
+
+* **Mechanism:** Binance reviews and delists tokens whose trading activity withers; a collapse in volume raises delisting risk,
+  and holders who cannot sell on Binance later must sell first. Neglect may also mean no buyers. Prediction: negative abnormal
+  returns over the following 30 days.
+* **Design (E106):** daily spot quote volume (sum of hourly). Event day d: mean daily volume over (d−7, d] < 0.15 × median daily
+  volume over (d−187, d−7] (≥ 150 days present); coin age ≥ 365 days; BTC/ETH/stables excluded; first event per coin per 90 days;
+  **cluster rule:** days with ≥ 5 qualifying coins are excluded and counted. CAR = Σ (coin − BTC) daily log returns over (d, d+30];
+  if the coin's series ends inside the window, the window is truncated at the last price (counted). **Primary:** event-mean
+  CAR < 0 and daily-mean NW t (30 lags) ≤ −2.0 in discovery 2018–22 → validation 2023–24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** share of events whose series ends within 90 days (delisting proxy) vs a matched placebo of random coin-days with
+  normal volume; perp-listed subset; simple abnormal return (A2, descriptive); by year.
