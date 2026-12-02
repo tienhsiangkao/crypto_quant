@@ -290,3 +290,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H087 | Average trade size (retail clientele), joint with volume → next month, discovery 2019–22 | slope > 0 & t ≥ 2.0 | +0.77%/mo (t 0.19) | REJECTED at discovery |
 | D-H088 | Change in average trade size (retail surge) → next month, discovery 2019–22 | slope > 0 & t ≥ 2.0 | −1.88%/mo (t −1.01) | REJECTED (wrong sign) |
 | D-H089 | Quarterly basis minus realized perp funding to expiry (term premium), BTC+ETH USD-M, expiries 2021–22 | mean > 0 & NW(90) t ≥ 2.0 | −1.10%/yr (t −0.74); basis 9.8% vs funding 10.3% | REJECTED at discovery |
+| R-H090 | Pump reversal in coins > 365 days old (robustness of H078), discovery + validation | mean < 0; t ≤ −2.0 / ≤ −1.65 | −8.63% (t −3.92) / −8.30% (t −9.81) | **PASS** (not a listing artifact) |
+| D-H091 | Combined monthly book of listing, unlock and pump shorts, validation 2023–24 (design) | combined Sharpe > best single and milder worst month | combined Sharpe −0.27 (pump alone 1.41); listing sleeve worst month −300% (ORDI −396%) | NOT DIVERSIFYING |

@@ -125,6 +125,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H087 | Average trade size (retail clientele), beyond volume | +0.77%/mo (t 0.19) | — | — | Rejected at discovery |
 | H088 | Falling average trade size (retail surge) | −1.88%/mo (t −1.01), wrong sign | — | — | Rejected at discovery |
 | H089 | Quarterly futures term premium (basis − realized funding) | −1.1%/yr (t −0.74) | — | spent family | Rejected at discovery |
+| H090 | Pump reversal in coins > 1 year old (robustness) | −8.6% (t −3.92) | −8.3% (t −9.81) | not re-read | **Pass**: not a listing artifact |
+| H091 | Combined listing + unlock + pump short book (design) | — | combined Sharpe −0.27; pump alone 1.41 | — | Not diversifying (listing tail, sizing) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |

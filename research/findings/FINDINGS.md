@@ -640,3 +640,11 @@ tested next on the long tail (H008).
   fair forecast of funding. The worst cycles (−6.5%) were the 2021 Q1 contracts, when funding outran the basis during the bull run.
 * Technical lesson: Binance quarterlies settle at 08:00 UTC on expiry day, and the archive's last daily candle closes at that
   settlement price; matching it to a midnight perp price creates a fake 5–10% "premium".
+
+## F049 — The pump reversal is its own effect; the three event shorts do not stack safely (H090, H091), 2026-12-03
+* Pumps in coins listed more than a year earlier reverse as much as any (−8.6% in 2018–22, −8.3% in 2023–24; t −3.9 and −9.8),
+  so H078 is not the new-listing fade under another name.
+* Putting the listing, unlock and pump shorts in one monthly book (2023–24) made things worse, not better: one listing short
+  (ORDI, late 2023) lost about four times its stake, and in a month with few listings that single name was the whole sleeve.
+  The pump short was the steadiest sleeve (Sharpe 1.4, worst month −8%). Any combination needs fixed small sizes per name and
+  hard loss caps, not equal monthly budgets.

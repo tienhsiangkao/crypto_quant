@@ -2014,3 +2014,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   **Descriptive decision rule:** the combined book is "diversifying" if its Sharpe exceeds the best single strategy's and its
   worst month is milder than the worst single strategy's. No holdout or prospective claim is made here (each family's holdout
   is spent; P006/P007/P013 are scored separately).
+
+## H090–H091 results (2026-12-03; E104)
+
+* **H090: PASS (robustness).** Pump reversal in coins listed > 365 days before the event: discovery −8.63% (median −9.86%, t −3.92,
+  998 events, 53% of all), validation −8.30% (t −9.81, 883 events, 88% of all). 62–365 days: −7.21% (t −8.71) / −8.25% (t −3.77);
+  ≤ 62 days: −8.21% (t −5.23, 99) / −2.77% (t −0.42, 12). The reversal is not a by-product of the new-listing fade (H030).
+* **H091 (design, validation 2023–24): NOT DIVERSIFYING.** Monthly book, each strategy's month = mean P&L of trades entered:
+  listing short −8.98%/mo (Sharpe −0.39, worst month −300%: the 2023-10/11 entries include ORDI, a −396% trade), unlock short
+  +0.82%/mo (t 0.74, Sharpe 0.52, worst −12.2%), pump short +2.04%/mo (t 1.89, Sharpe 1.41, worst −8.3%); combined −2.04%/mo
+  (Sharpe −0.27, worst −99.6%). Correlations −0.27 to 0.19. Per trade the listing short averaged +2.66% (median +27.4%), so the
+  failure is sizing: a month with one or two listings puts the whole sleeve on a coin that can rise 5×. Design conclusion
+  (not a test): any listing-short sleeve needs a fixed small notional per name (H059: ≤ $100k) and many names before it can sit
+  beside other sleeves; P006/P007/P013 continue to be scored separately.
