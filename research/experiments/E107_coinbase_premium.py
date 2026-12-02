@@ -43,6 +43,14 @@ def run(partition="discovery"):
     etf = pd.Timestamp("2024-01-11", tz="UTC")
     if hi > etf:
         res["etf_era"] = ols(D[D.index >= etf], "y7", "z")
+    if partition == "validation":                                   # H094b economics (registered with H094b)
+        pos = np.sign(D.z.where(D.z.abs() > 1, 0.0)).fillna(0.0)
+        nxt = np.expm1(D.y1)
+        pnl = (pos * nxt - 0.0010 * pos.diff().abs().fillna(pos.abs())).dropna()
+        res["H094b_primary"] = res["y1"]
+        res["H094b_pass"] = bool(res["y1"]["slope_bp"] > 0 and res["y1"]["t"] >= 1.65)
+        res["H094b_trade"] = dict(days=len(pnl), share_in_market=round(float((pos != 0).mean()), 3), ann_pct=round(float(pnl.mean() * 365 * 100), 1),
+                                  sharpe=round(float(pnl.mean() / pnl.std() * np.sqrt(365)), 2))
     print(json.dumps(res, indent=1))
     (ROOT / f"research/experiments/E107_{partition}_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
 

@@ -1,0 +1,49 @@
+{
+ "partition": "validation",
+ "premium_bp_mean": 1.75,
+ "premium_bp_sd": 8.3,
+ "primary": {
+  "n": 724,
+  "slope_bp": 77.36,
+  "t": 1.82
+ },
+ "y1": {
+  "n": 724,
+  "slope_bp": 19.98,
+  "t": 2.22
+ },
+ "raw_m": {
+  "n": 724,
+  "slope_bp": 153962.65,
+  "t": 2.17
+ },
+ "by_year": {
+  "2023": {
+   "n": 365,
+   "slope_bp": 54.56,
+   "t": 0.76
+  },
+  "2024": {
+   "n": 359,
+   "slope_bp": 98.64,
+   "t": 2.08
+  }
+ },
+ "etf_era": {
+  "n": 349,
+  "slope_bp": 103.37,
+  "t": 2.14
+ },
+ "H094b_primary": {
+  "n": 724,
+  "slope_bp": 19.98,
+  "t": 2.22
+ },
+ "H094b_pass": true,
+ "H094b_trade": {
+  "days": 724,
+  "share_in_market": 0.338,
+  "ann_pct": 32.4,
+  "sharpe": 1.02
+ }
+}

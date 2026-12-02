@@ -2106,3 +2106,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   the strongest discovery statistic, t 2.43), so one validation test: **pass = slope > 0 and t ≥ 1.65** on 2023–24. A pass earns a
   single holdout run only after Coinbase 2025–26 data are fetched for that purpose.
 * Economics (reported either way): long BTC for the next day when z > 1, short when z < −1, flat otherwise; 10 bp per position change.
+* **H094b validation (E107, 724 days 2023–24; premium mean +1.8 bp, s.d. 8.3 bp): PASS.** Next-day slope +19.98 bp per s.d. (HAC t
+  **2.22**); 7-day +77.4 bp (t 1.82); raw premium (7-day) t 2.17; by year (7-day) 2023 t 0.76, 2024 t 2.08; ETF era (2024-01-11 on,
+  7-day) t 2.14. Trade (long next day if z > 1, short if z < −1, 10 bp per change): +32.4%/yr, Sharpe 1.02, in market 33.8% of days.
+* **H094b holdout plan (fixed before any 2025–26 Coinbase data are fetched):** fetch Coinbase BTC-USD daily candles 2024-11-01..
+  2026-10-31 through the in-app browser (Nov–Dec 2024 only to seed the 30-day z window), same encoding and checksum verification;
+  Binance BTCUSDT 1h from `data/holdout` (access logged). Single run of E107 `holdout`: days 2025-01-01..2026-10-24. **Pass = next-day
+  slope > 0 and HAC t (2) ≥ 1.65.** Trade economics reported either way. A pass → prospective registration; a fail → closed.
