@@ -1989,3 +1989,28 @@ Power note recorded now: 24 validation months give low power; criteria below are
   settlement on expiry day) with the perp price at the next 00:00, a 16-hour mismatch that produced spurious numbers (term premium
   −10.5%/yr, t −0.97); those numbers are void. The registered design ("P_T the perp close at the same time") is what the fixed code
   implements: Q_T = settlement close, P_T = perp close at expiry 08:00 UTC.
+
+## Note (2026-12-03): data probes, nothing registered
+* `liquidationSnapshot` files are not in the public archive (404 for um/cm daily and monthly); only 8 perp-first spot listings exist
+  in 2023–24. Neither supports a test.
+
+## H090 — Robustness: the pump reversal is not the new-listing drift in disguise (registered 2026-12-03, before computation)
+
+* **Question:** H078 events could cluster in recently listed coins, whose 60-day fade (H030) is already known. If the reversal is
+  a separate effect, it must appear in coins listed long ago.
+* **Design (E104):** E095 events (discovery, validation; the H078 holdout events are not re-read). Coin age at the event hour =
+  time since the symbol's first spot bar. **Primary:** events with age > 365 days: event-mean CAR h+2..h+73 < 0 and daily-mean NW t
+  (3) ≤ −2.0 in discovery and ≤ −1.65 in validation (both required). Secondary: age ≤ 62 days, 62–365 days; share of events by
+  age bucket. This is a robustness check of an already-replicated effect (the overall H078 numbers are known); the age split
+  itself has not been computed.
+
+## H091 — Design study: a combined book of the three event shorts (registered 2026-12-03, validation 2023–24 only, before computation)
+
+* **Strategies (validation trades already computed):** P007 listing short (E044 `short_net`, simple, net), P006 unlock short
+  (E038 shortable events, −(e^{CAR(−5,+5)} − 1) − 30 bp; an approximation because E038 stores log CARs), P013 pump short (E096
+  `pnl`, simple, net, with funding).
+* **Book (E104):** each strategy's monthly return = mean P&L of the trades entered that month (0 if none); combined = equal
+  weight of the three. Report each strategy's and the combined monthly mean, t, Sharpe, worst month, pairwise correlations.
+  **Descriptive decision rule:** the combined book is "diversifying" if its Sharpe exceeds the best single strategy's and its
+  worst month is milder than the worst single strategy's. No holdout or prospective claim is made here (each family's holdout
+  is spent; P006/P007/P013 are scored separately).
