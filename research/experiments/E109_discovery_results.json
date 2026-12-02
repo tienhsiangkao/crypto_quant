@@ -1,0 +1,63 @@
+{
+ "partition": "discovery",
+ "events": 90,
+ "skipped": 67,
+ "primary_car30": {
+  "events": 90,
+  "days": 60,
+  "mean_pct": -10.6,
+  "median_pct": -12.34,
+  "share_neg": 0.7,
+  "t": -2.56
+ },
+ "car_1_5": {
+  "events": 90,
+  "days": 60,
+  "mean_pct": -3.49,
+  "median_pct": -6.93,
+  "share_neg": 0.744,
+  "t": -0.95
+ },
+ "runup_m10_0": {
+  "events": 90,
+  "days": 60,
+  "mean_pct": 23.73,
+  "median_pct": 13.12,
+  "share_neg": 0.189,
+  "t": 5.49
+ },
+ "descriptive_simple_ab30": {
+  "events": 90,
+  "days": 60,
+  "mean_pct": -4.73,
+  "median_pct": -12.17,
+  "share_neg": 0.7,
+  "t": -0.48
+ },
+ "perp_short": {
+  "n": 47,
+  "mean_pct": -0.79,
+  "median_pct": 9.14,
+  "worst_pct": -326.7,
+  "hit": 0.723,
+  "t": -0.08
+ },
+ "by_year": {
+  "2019": {
+   "n": 5,
+   "mean_pct": -10.23
+  },
+  "2020": {
+   "n": 9,
+   "mean_pct": -24.03
+  },
+  "2021": {
+   "n": 41,
+   "mean_pct": -4.56
+  },
+  "2022": {
+   "n": 35,
+   "mean_pct": -14.28
+  }
+ }
+}

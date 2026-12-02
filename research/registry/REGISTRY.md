@@ -2132,3 +2132,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** run-up days −10..0; days +1..+5; perp-listed subset; simple abnormal return (A2, descriptive).
 * **Economics (perp subset):** short the Binance perp at the close of day 0, cover at day 30, BTC-hedged, 30 bp round trip plus
   funding: mean, median, worst, hit.
+* **H096 data:** first Coinbase Exchange trading day for 284 USD products whose base trades on Binance (in-app browser; earliest
+  daily candle; `data/raw/coinbase/coinbase_usd_first_day.txt`, hash verified). Caveat: Coinbase's retail app sometimes listed a
+  coin before the Exchange order book; the Exchange first day is used throughout.
+* **H096 discovery (E109, 90 events 2019–22 on 60 listing days; 67 skipped: Binance history < 60 days or missing prices): PASSES
+  the discovery gate.** CAR +1..+30 vs BTC −10.60%, median −12.34%, 70% negative, NW t **−2.56** (event-day means). Days +1..+5
+  −3.49% (t −0.95). Run-up −10..0 **+23.73%** (t 5.49). By year 2019 −10.2% (n 5), 2020 −24.0% (9), 2021 −4.6% (41), 2022 −14.3%
+  (35). **Money:** simple abnormal −4.73% (t −0.48, right tail); perp-subset short (47, BTC-hedged, funding, 30 bp) −0.79%/trade
+  (median +9.14%, hit 72.3%, worst −326.7%). Validation 2023–24 (t ≤ −1.65) runs once after this commit.
