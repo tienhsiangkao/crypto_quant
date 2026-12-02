@@ -1,0 +1,120 @@
+{
+ "partition": "validation",
+ "H084": {
+  "months_ge15": 24,
+  "coins_per_month_median": 43.5,
+  "primary": {
+   "mean_pct": 0.05,
+   "t": 0.03
+  },
+  "by_year_pct": {
+   "2023": 0.34,
+   "2024": -0.24
+  },
+  "joint_mom1_ivol_age": {
+   "tvlg": {
+    "mean_pct": 0.35,
+    "t": 0.17
+   },
+   "mom1": {
+    "mean_pct": 3.11,
+    "t": 0.91
+   },
+   "ivol": {
+    "mean_pct": -8.09,
+    "t": -3.09
+   },
+   "logage": {
+    "mean_pct": 1.81,
+    "t": 0.47
+   }
+  },
+  "book_tercile_simple": {
+   "months": 24,
+   "net_pct": 1.82,
+   "t": 0.91,
+   "sharpe": 0.58,
+   "median_pct": -1.32,
+   "worst_pct": -13.2
+  },
+  "corr_with_mom1": 0.334
+ },
+ "H085": {
+  "months_ge15": 23,
+  "coins_per_month_median": 19.0,
+  "primary": {
+   "mean_pct": 3.8,
+   "t": 0.89
+  },
+  "by_year_pct": {
+   "2023": 10.2,
+   "2024": -2.06
+  },
+  "joint_mom1_ivol_age": {
+   "feeg": {
+    "mean_pct": 7.33,
+    "t": 1.15
+   },
+   "mom1": {
+    "mean_pct": 0.62,
+    "t": 0.14
+   },
+   "ivol": {
+    "mean_pct": -7.17,
+    "t": -1.04
+   },
+   "logage": {
+    "mean_pct": 1.91,
+    "t": 0.31
+   }
+  },
+  "book_tercile_simple": {
+   "months": 23,
+   "net_pct": 3.51,
+   "t": 0.75,
+   "sharpe": 0.67,
+   "median_pct": 2.8,
+   "worst_pct": -27.0
+  },
+  "corr_with_mom1": 0.155
+ },
+ "H086": {
+  "months_ge15": 19,
+  "coins_per_month_median": 16.5,
+  "primary": {
+   "mean_pct": 0.36,
+   "t": 0.08
+  },
+  "by_year_pct": {
+   "2023": 14.87,
+   "2024": -8.11
+  },
+  "joint_mom1_ivol_age": {
+   "cheap": {
+    "mean_pct": -0.32,
+    "t": -0.05
+   },
+   "mom1": {
+    "mean_pct": -0.47,
+    "t": -0.06
+   },
+   "ivol": {
+    "mean_pct": -10.45,
+    "t": -1.99
+   },
+   "logage": {
+    "mean_pct": 2.93,
+    "t": 0.69
+   }
+  },
+  "book_tercile_simple": {
+   "months": 19,
+   "net_pct": 0.07,
+   "t": 0.02,
+   "sharpe": 0.02,
+   "median_pct": -2.25,
+   "worst_pct": -25.4
+  },
+  "corr_with_mom1": -0.073
+ }
+}

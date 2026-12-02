@@ -620,3 +620,11 @@ tested next on the long tail (H008).
   like distribution or wash activity than informed buying.
 * Hourly jumps > 15% without a volume burst are rare (30 in five years); they also fall back in the next hour, and too few exist
   to tell whether the H078 pump reversal needs the burst.
+
+## F046 — DeFi fundamentals (TVL, fees) do not predict token returns at a monthly horizon (H084–H086), 2026-12-02
+* First non-price data source for the cross-section: DefiLlama TVL for 303 Binance tokens (243 protocols, 60 chains) and daily fees.
+* TVL growth: +1.5% a month (t 0.3) in 2021–22, sign flipping between years. Fee growth: +3.8% (t 0.9) in 2023–24. Fees relative to
+  price versus the token's own history ("cheap"): +0.4% (t 0.1). Fee data covers too few tokens before 2023 to test earlier.
+* In every specification the controls behaved as before: high-IVOL tokens did worse (t −1.0 to −2.2), echoing F033.
+* Caveats: DefiLlama histories are revised after the fact (not point-in-time), symbol matching is by ticker, and without market-cap
+  history (CoinGecko unreachable) no cross-sectional valuation ratio could be built. Even with those biases favouring a finding, none appeared.

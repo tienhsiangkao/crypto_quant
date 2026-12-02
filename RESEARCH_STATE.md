@@ -119,6 +119,9 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H081 | Post-pump drift, days 4–30 | −0.27% (t −0.25) | — | — | Rejected |
 | H082 | Stealth volume (burst, no price move) → rise | −0.94% (t −2.99), wrong sign; simple t −0.59 | — | — | Rejected |
 | H083 | Quiet jumps reverse less than pumps (mechanism) | diff +4.3 pts (t 1.15), n 30 | — | — | Not supported (underpowered) |
+| H084 | DefiLlama TVL growth (30d) → next month | +1.45%/mo (t 0.34) | (incidental +0.05%, t 0.03) | — | Rejected at discovery |
+| H085/H085v | Fee growth → next month | not testable (coverage) | +3.80%/mo (t 0.89) | — | Not supported |
+| H086/H086v | Fees-to-price vs own history | not testable (coverage) | +0.36%/mo (t 0.08) | — | Not supported |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -140,6 +143,7 @@ Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware
 | USD-M bookDepth (±1..5% depth, ~30 s) | BTC/ETH 2023–24; 61 listing-event perps (entry/exit days) | validation only; no holdout depth downloaded |
 | COIN-M perps funding + 1d klines | 49 coins, 2022-07..2024-12 | archive drops records at month ends (per-payment rates averaged per day) |
 | DefiLlama stablecoin supply (all, USDT, USDC) | 2017-11.. (split by partition) | `scripts/fetch_stablecoins.py`; 2018 aggregate has coverage jumps |
+| DefiLlama TVL + daily fees, 303 Binance tokens | TVL 2019..; fees thin before 2023 (split by partition) | `scripts/fetch_defillama_fundamentals.py`; current-vintage (revised) histories; ticker-matched |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
 page via the built-in browser.
 

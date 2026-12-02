@@ -285,3 +285,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H083 | Quiet jumps (r > 15%, volume < 3×) reverse less than pumps, discovery 2018–22 (30 events) | diff > 0 & Welch t ≥ 2.0 | +4.28 pts (t 1.15) | NOT SUPPORTED (underpowered) |
 | D-H084 | DefiLlama TVL growth (30d) → next-month abnormal return, discovery 2021–22 (20 months) | slope > 0 & t ≥ 2.0 | +1.45%/mo (t 0.34) | REJECTED at discovery |
 | D-H085/H086 | Fee growth; fees-to-price vs own history, discovery 2021–22 | slope > 0 & t ≥ 2.0 | coverage 10 / 8.5 coins per month (< 15) | NOT TESTABLE → validation-only H085v/H086v |
+| V48 | H085v fee growth → next-month abnormal return, validation-only 2023–24 (23 months) | slope > 0 & t ≥ 2.0, ≥ 12 months | +3.80%/mo (t 0.89) | NOT SUPPORTED |
+| V49 | H086v fees-to-price vs own history, validation-only 2023–24 (19 months) | slope > 0 & t ≥ 2.0, ≥ 12 months | +0.36%/mo (t 0.08) | NOT SUPPORTED |

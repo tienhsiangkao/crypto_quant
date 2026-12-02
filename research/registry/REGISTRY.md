@@ -1925,3 +1925,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * Same signals, controls, target, FM design and economics as H085/H086 (E101), on validation 2023–24 only, because the discovery
   partition lacks fee coverage. Stricter bar in place of the missing discovery stage: **pass = slope > 0 and NW t ≥ 2.0 with ≥ 12
   months having ≥ 15 coins**; fewer eligible months → inconclusive. A pass earns a single holdout run with t ≥ 1.65.
+* **H085v validation (E101, 23 months 2023–24 with ≥ 15 coins, median 19): NOT SUPPORTED.** Fee-growth slope +3.80%/mo (NW t
+  0.89; gate 2.0); 2023 +10.2%, 2024 −2.1%; joint with controls +7.33% (t 1.15). Tercile book +3.51%/mo (t 0.75), worst −27%.
+* **H086v validation (19 months, median 16.5 coins): NOT SUPPORTED.** Cheapness slope +0.36%/mo (t 0.08); 2023 +14.9%, 2024 −8.1%;
+  joint −0.32% (t −0.05). Tercile book +0.07%/mo (t 0.02).
+* Disclosure: the validation run used E101's `all` mode, which also computed H084 on validation although H084 had already been
+  rejected at discovery: +0.05%/mo (t 0.03, 24 months). Not a test; recorded so that no computed number is hidden.
