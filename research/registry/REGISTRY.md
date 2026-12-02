@@ -1889,3 +1889,24 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2018–22 (34 more in cluster hours excluded): CAR −3.74% (median −0.97%, t −0.81) vs H078 pumps −8.02%; difference +4.28 points,
   Welch t 1.15 (gate 2.0). The h+1 bar falls −2.84% (t −4.61), like pumps. Big jumps almost never happen without a volume burst, so
   the mechanism question cannot be settled with this design. Validation not run.
+
+## H084–H086 — Protocol fundamentals from DefiLlama (registered 2026-12-02, while downloading; no fundamentals data inspected)
+
+* **New data:** DefiLlama daily TVL (protocols and chains) and daily fees (protocols), matched to Binance spot symbols by token
+  symbol (`scripts/fetch_defillama_fundamentals.py`; mapping in `data/manifests/defillama_symbol_map_2026-12-02.json`). Caveat:
+  DefiLlama histories are the current vintage (backfills and methodology revisions), so they are not strictly point-in-time.
+  CoinGecko market-cap history is unreachable from the shell, so cross-sectional valuation ratios cannot be built.
+* **Common design (E101):** monthly, as E092: at month start d, coins in `xs_panel.build(top_n=200, symbols="all")` with matched
+  fundamentals; target = next-month abnormal log return (vs the EW top-200 mean); controls = past 30-day log return, IVOL (30d),
+  log age. Fundamentals at d use data dated ≤ d − 2 days (publication lag). Monthly FM on demeaned ranks, NW t (3 lags); months
+  with ≥ 15 coins (smaller universe than the price panel; pre-registered threshold). **Gates for each:** discovery
+  2021-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run. Economics (A2): top-minus-bottom tercile, simple
+  returns, 15 bp per unit turnover.
+* **H084 — TVL growth predicts returns (fundamental momentum):** signal = log(TVL_{d−2} / TVL_{d−32}), protocols and chains;
+  TVL ≥ $1m at d−2. Predicted slope > 0. Mechanism: usage growth is under-reacted to by price. Secondary: joint with past
+  return (TVL in USD partly moves with token prices).
+* **H085 — Fee growth predicts returns:** signal = log(Σ fees over (d−32, d−2] / Σ fees over (d−62, d−32]), protocols with both sums
+  > $10k. Predicted > 0.
+* **H086 — Cheap versus own history:** signal = log(Σ fees over (d−32, d−2] / price_{d}) minus its mean over the previous 365 days
+  of the same daily-rolled quantity (≥ 300 days). High = fees high relative to price vs the token's own past ("value"). Predicted
+  > 0. Token supply changes bias this measure (dilution makes a token look cheap); noted, not corrected.
