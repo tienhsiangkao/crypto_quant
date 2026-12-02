@@ -1,0 +1,2489 @@
+{
+ "1INCH": {
+  "kind": "protocol",
+  "gecko_id": "1inch",
+  "slugs": [
+   "1inch-swap"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AAVE": {
+  "kind": "protocol",
+  "gecko_id": "aave",
+  "slugs": [
+   "aave-v2"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ACA": {
+  "kind": "protocol",
+  "gecko_id": "acala",
+  "slugs": [
+   "acala"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ACM": {
+  "kind": "protocol",
+  "gecko_id": "acumen",
+  "slugs": [
+   "acumen"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ACT": {
+  "kind": "protocol",
+  "gecko_id": "acet-token",
+  "slugs": [
+   "acet"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ACX": {
+  "kind": "protocol",
+  "gecko_id": "across-protocol",
+  "slugs": [
+   "across"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ADA": {
+  "kind": "protocol",
+  "gecko_id": "cardano",
+  "slugs": [
+   "cardano"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ADX": {
+  "kind": "protocol",
+  "gecko_id": "adrena",
+  "slugs": [
+   "adrena-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "AGIX": {
+  "kind": "protocol",
+  "gecko_id": "singularitynet",
+  "slugs": [
+   "singularitynet-agix-staking"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AKRO": {
+  "kind": "protocol",
+  "gecko_id": "akropolis",
+  "slugs": [
+   "akropolis"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ALICE": {
+  "kind": "protocol",
+  "gecko_id": "my-neighbor-alice",
+  "slugs": [
+   "my-neighbor-alice"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "ALPHA": {
+  "kind": "protocol",
+  "gecko_id": "alpha-finance",
+  "slugs": [
+   "stella"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ALT": {
+  "kind": "protocol",
+  "gecko_id": "alt",
+  "slugs": [
+   "alt-fun"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "AMP": {
+  "kind": "protocol",
+  "gecko_id": "amp-token",
+  "slugs": [
+   "flexa"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ANC": {
+  "kind": "protocol",
+  "gecko_id": "anchor-protocol",
+  "slugs": [
+   "anchor"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ANKR": {
+  "kind": "protocol",
+  "gecko_id": "ankr",
+  "slugs": [
+   "ankr"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ANT": {
+  "kind": "protocol",
+  "gecko_id": "aragon",
+  "slugs": [
+   "aragon"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "APE": {
+  "kind": "protocol",
+  "gecko_id": "apecoin",
+  "slugs": [
+   "apecoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "API3": {
+  "kind": "protocol",
+  "gecko_id": "api3",
+  "slugs": [
+   "api3"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "APT": {
+  "kind": "protocol",
+  "gecko_id": "apricot",
+  "slugs": [
+   "apricot-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ARKM": {
+  "kind": "protocol",
+  "gecko_id": "arkham",
+  "slugs": [
+   "arkham"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "ARPA": {
+  "kind": "protocol",
+  "gecko_id": "arpa",
+  "slugs": [
+   "arpa-staking"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AST": {
+  "kind": "protocol",
+  "gecko_id": "airswap",
+  "slugs": [
+   "airswap"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ASTR": {
+  "kind": "protocol",
+  "gecko_id": "astar",
+  "slugs": [
+   "astar-dapps-staking"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ATA": {
+  "kind": "protocol",
+  "gecko_id": "atlas-aggregator",
+  "slugs": [
+   "atlas-aggregator"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ATM": {
+  "kind": "protocol",
+  "gecko_id": "a-t-m-by-basevol",
+  "slugs": [
+   "basevol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AUCTION": {
+  "kind": "protocol",
+  "gecko_id": "auction",
+  "slugs": [
+   "bounce-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AUTO": {
+  "kind": "protocol",
+  "gecko_id": "auto",
+  "slugs": [
+   "autofarm"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AVAX": {
+  "kind": "protocol",
+  "gecko_id": "avalanche-2",
+  "slugs": [
+   "avalanche"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "AVNT": {
+  "kind": "protocol",
+  "gecko_id": "avantis",
+  "slugs": [
+   "veranta"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "AXL": {
+  "kind": "protocol",
+  "gecko_id": "axl-inu",
+  "slugs": [
+   "axl-inu"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "AXS": {
+  "kind": "protocol",
+  "gecko_id": "axie-infinity",
+  "slugs": [
+   "axie-infinity"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "BABY": {
+  "kind": "protocol",
+  "gecko_id": "babylon",
+  "slugs": [
+   "babylon-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BADGER": {
+  "kind": "protocol",
+  "gecko_id": "badger-dao",
+  "slugs": [
+   "badger-dao"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "BAKE": {
+  "kind": "protocol",
+  "gecko_id": "bakerytoken",
+  "slugs": [
+   "bakeryswap"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BANANA": {
+  "kind": "protocol",
+  "gecko_id": "banana-gun",
+  "slugs": [
+   "banana-gun"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "BANK": {
+  "kind": "protocol",
+  "gecko_id": "float-protocol",
+  "slugs": [
+   "float-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BAT": {
+  "kind": "protocol",
+  "gecko_id": "basic-attention-token",
+  "slugs": [
+   "basic-attention"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "BB": {
+  "kind": "protocol",
+  "gecko_id": "bouncebit",
+  "slugs": [
+   "bouncebit"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "BEAM": {
+  "kind": "protocol",
+  "gecko_id": "beam-2",
+  "slugs": [
+   "beam"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "BEL": {
+  "kind": "protocol",
+  "gecko_id": "bella-protocol",
+  "slugs": [
+   "bella-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BERA": {
+  "kind": "protocol",
+  "gecko_id": "berachain-bera",
+  "slugs": [
+   "berachain"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "BICO": {
+  "kind": "protocol",
+  "gecko_id": "biconomy",
+  "slugs": [
+   "hyphen"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BIFI": {
+  "kind": "protocol",
+  "gecko_id": "beefy-finance",
+  "slugs": [
+   "beefy"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "BIGTIME": {
+  "kind": "protocol",
+  "gecko_id": "big-time",
+  "slugs": [
+   "big-time"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "BIO": {
+  "kind": "protocol",
+  "gecko_id": "bio-protocol",
+  "slugs": [
+   "bio-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BLUR": {
+  "kind": "protocol",
+  "gecko_id": "blur",
+  "slugs": [
+   "blur-bids"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "BNB": {
+  "kind": "protocol",
+  "gecko_id": "binancecoin",
+  "slugs": [
+   "binance-smart-chain"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "BOND": {
+  "kind": "protocol",
+  "gecko_id": "barnbridge",
+  "slugs": [
+   "barnbridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BTC": {
+  "kind": "protocol",
+  "gecko_id": "bitcoin",
+  "slugs": [
+   "bitcoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "BTCST": {
+  "kind": "protocol",
+  "gecko_id": "btc-standard-hashrate-token",
+  "slugs": [
+   "btcst"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "BURGER": {
+  "kind": "protocol",
+  "gecko_id": "burger-swap",
+  "slugs": [
+   "burgerswap"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "CAKE": {
+  "kind": "protocol",
+  "gecko_id": "cake",
+  "slugs": [
+   "cakedao"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CELO": {
+  "kind": "protocol",
+  "gecko_id": "celo",
+  "slugs": [
+   "celo"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "CELR": {
+  "kind": "protocol",
+  "gecko_id": "celer-network",
+  "slugs": [
+   "cbridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CGPT": {
+  "kind": "protocol",
+  "gecko_id": "chaingpt",
+  "slugs": [
+   "chaingpt"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CHESS": {
+  "kind": "protocol",
+  "gecko_id": "tranchess",
+  "slugs": [
+   "tranchess-yield"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CHIP": {
+  "kind": "protocol",
+  "gecko_id": "chip-2",
+  "slugs": [
+   "usd-ai"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "COMBO": {
+  "kind": "protocol",
+  "gecko_id": "furucombo",
+  "slugs": [
+   "furucombo"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "COOKIE": {
+  "kind": "protocol",
+  "gecko_id": "cookie",
+  "slugs": [
+   "cookie-dao"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "COW": {
+  "kind": "protocol",
+  "gecko_id": "coinwind",
+  "slugs": [
+   "coinwind"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CREAM": {
+  "kind": "protocol",
+  "gecko_id": "cream-eth2",
+  "slugs": [
+   "creth2"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CVP": {
+  "kind": "protocol",
+  "gecko_id": "concentrated-voting-power",
+  "slugs": [
+   "powerpool"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "CVX": {
+  "kind": "protocol",
+  "gecko_id": "convex-finance",
+  "slugs": [
+   "convex-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "CYBER": {
+  "kind": "protocol",
+  "gecko_id": "cyberconnect",
+  "slugs": [
+   "cyberconnect"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "DATA": {
+  "kind": "protocol",
+  "gecko_id": "story-2",
+  "slugs": [
+   "data-network"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "DEGO": {
+  "kind": "protocol",
+  "gecko_id": "dego-finance",
+  "slugs": [
+   "dego-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "DOGE": {
+  "kind": "protocol",
+  "gecko_id": "dogecoin",
+  "slugs": [
+   "dogecoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "DOLO": {
+  "kind": "protocol",
+  "gecko_id": "dolomite",
+  "slugs": [
+   "dolomite"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "DOT": {
+  "kind": "protocol",
+  "gecko_id": "polkadot",
+  "slugs": [
+   "polkadot-treasury"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "DYM": {
+  "kind": "protocol",
+  "gecko_id": "dymension",
+  "slugs": [
+   "dymension"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "EIGEN": {
+  "kind": "protocol",
+  "gecko_id": "eigenlayer",
+  "slugs": [
+   "eigencloud"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ENS": {
+  "kind": "protocol",
+  "gecko_id": "ethereum-name-service",
+  "slugs": [
+   "ens"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ENSO": {
+  "kind": "protocol",
+  "gecko_id": "enso",
+  "slugs": [
+   "enso"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "EPS": {
+  "kind": "protocol",
+  "gecko_id": "ellipsis",
+  "slugs": [
+   "ellipsis-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ERA": {
+  "kind": "protocol",
+  "gecko_id": "caldera",
+  "slugs": [
+   "caldera"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ERN": {
+  "kind": "protocol",
+  "gecko_id": "ethernity-chain",
+  "slugs": [
+   "ethernity-chain"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ETH": {
+  "kind": "protocol",
+  "gecko_id": "ethereum",
+  "slugs": [
+   "ethereum-foundation"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "FARM": {
+  "kind": "protocol",
+  "gecko_id": "harvest-finance",
+  "slugs": [
+   "harvest-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FF": {
+  "kind": "protocol",
+  "gecko_id": "falcon-finance-ff",
+  "slugs": [
+   "falcon-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "FIL": {
+  "kind": "protocol",
+  "gecko_id": "filecoin",
+  "slugs": [
+   "filecoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "FIS": {
+  "kind": "protocol",
+  "gecko_id": "stafi",
+  "slugs": [
+   "stafi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FLOKI": {
+  "kind": "protocol",
+  "gecko_id": "floki",
+  "slugs": [
+   "flokifi-locker"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FLOW": {
+  "kind": "protocol",
+  "gecko_id": "flow",
+  "slugs": [
+   "flow"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "FLUX": {
+  "kind": "protocol",
+  "gecko_id": "flux-protocol",
+  "slugs": [
+   "flux-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FOR": {
+  "kind": "protocol",
+  "gecko_id": "force-protocol",
+  "slugs": [
+   "fortube"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FORM": {
+  "kind": "protocol",
+  "gecko_id": "form",
+  "slugs": [
+   "form-network"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "FORTH": {
+  "kind": "protocol",
+  "gecko_id": "vampleforth-governance-token",
+  "slugs": [
+   "forth-dao"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "FTM": {
+  "kind": "protocol",
+  "gecko_id": "fantom",
+  "slugs": [
+   "fantom"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "FUN": {
+  "kind": "protocol",
+  "gecko_id": "football-fun",
+  "slugs": [
+   "sport.fun"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "G": {
+  "kind": "protocol",
+  "gecko_id": "g-token",
+  "slugs": [
+   "gravity-by-galxe-bridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "GFT": {
+  "kind": "protocol",
+  "gecko_id": "game-fantasy-token",
+  "slugs": [
+   "starcrazy"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "GHST": {
+  "kind": "protocol",
+  "gecko_id": "aavegotchi",
+  "slugs": [
+   "aavegotchi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "GLM": {
+  "kind": "protocol",
+  "gecko_id": "golem",
+  "slugs": [
+   "golem-network"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "GLMR": {
+  "kind": "protocol",
+  "gecko_id": "moonbeam",
+  "slugs": [
+   "moonbeam"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "GMT": {
+  "kind": "protocol",
+  "gecko_id": "stepn",
+  "slugs": [
+   "stepn"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "GNO": {
+  "kind": "protocol",
+  "gecko_id": "gnosis",
+  "slugs": [
+   "gnosis-dao"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "GNS": {
+  "kind": "protocol",
+  "gecko_id": "gains-network",
+  "slugs": [
+   "gains-network"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "GRAM": {
+  "kind": "protocol",
+  "gecko_id": "the-open-network",
+  "slugs": [
+   "ton"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "GRT": {
+  "kind": "protocol",
+  "gecko_id": "the-graph",
+  "slugs": [
+   "the-graph"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "GTC": {
+  "kind": "protocol",
+  "gecko_id": "gitcoin",
+  "slugs": [
+   "gitcoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "GUN": {
+  "kind": "protocol",
+  "gecko_id": "gunz",
+  "slugs": [
+   "gunz"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "HARD": {
+  "kind": "protocol",
+  "gecko_id": "kava-lend",
+  "slugs": [
+   "kava-lend"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "HBAR": {
+  "kind": "protocol",
+  "gecko_id": "hedera-hashgraph",
+  "slugs": [
+   "hedera"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "HEI": {
+  "kind": "protocol",
+  "gecko_id": "sohei",
+  "slugs": [
+   "sohei"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "HFT": {
+  "kind": "protocol",
+  "gecko_id": "hashflow",
+  "slugs": [
+   "hashflow"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "HNT": {
+  "kind": "protocol",
+  "gecko_id": "helium",
+  "slugs": [
+   "helium-network"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "HOME": {
+  "kind": "protocol",
+  "gecko_id": "bacon-protocol-home",
+  "slugs": [
+   "homecoin"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "HUMA": {
+  "kind": "protocol",
+  "gecko_id": "huma-finance",
+  "slugs": [
+   "huma"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "HYPE": {
+  "kind": "protocol",
+  "gecko_id": "hyperblast",
+  "slugs": [
+   "hyperblast"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "HYPER": {
+  "kind": "protocol",
+  "gecko_id": "hyperlane",
+  "slugs": [
+   "hyperlane"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ICP": {
+  "kind": "protocol",
+  "gecko_id": "internet-computer",
+  "slugs": [
+   "internet-computer"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "ILV": {
+  "kind": "protocol",
+  "gecko_id": "illuvium",
+  "slugs": [
+   "illuvium"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "IMX": {
+  "kind": "protocol",
+  "gecko_id": "immutable-x",
+  "slugs": [
+   "immutablex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "INIT": {
+  "kind": "protocol",
+  "gecko_id": "initia",
+  "slugs": [
+   "initia"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "IOTX": {
+  "kind": "protocol",
+  "gecko_id": "iotex",
+  "slugs": [
+   "iotex"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "IQ": {
+  "kind": "protocol",
+  "gecko_id": "everipedia",
+  "slugs": [
+   "iq"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "IRIS": {
+  "kind": "protocol",
+  "gecko_id": "iris-token-2",
+  "slugs": [
+   "hermes-defi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "JUP": {
+  "kind": "protocol",
+  "gecko_id": "jupiter-exchange-solana",
+  "slugs": [
+   "jupiter-aggregator"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "KEEP": {
+  "kind": "protocol",
+  "gecko_id": "keep-network",
+  "slugs": [
+   "keep-network"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "KITE": {
+  "kind": "protocol",
+  "gecko_id": "kite",
+  "slugs": [
+   "lets-get-hai"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "KP3R": {
+  "kind": "protocol",
+  "gecko_id": "keep3rv1",
+  "slugs": [
+   "keep3r-network"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "LDO": {
+  "kind": "protocol",
+  "gecko_id": "lido-dao",
+  "slugs": [
+   "lido"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "LINA": {
+  "kind": "protocol",
+  "gecko_id": "linear",
+  "slugs": [
+   "linear-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "LIT": {
+  "kind": "protocol",
+  "gecko_id": "timeless",
+  "slugs": [
+   "timeless-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "LPT": {
+  "kind": "protocol",
+  "gecko_id": "livepeer",
+  "slugs": [
+   "livepeer"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "LRC": {
+  "kind": "protocol",
+  "gecko_id": "loopring",
+  "slugs": [
+   "loopring"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "LTC": {
+  "kind": "protocol",
+  "gecko_id": "litecoin",
+  "slugs": [
+   "litecoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "MAGIC": {
+  "kind": "protocol",
+  "gecko_id": "magic-token",
+  "slugs": [
+   "magic-land"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MANTA": {
+  "kind": "protocol",
+  "gecko_id": "manta-network",
+  "slugs": [
+   "manta-pacific"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MASK": {
+  "kind": "protocol",
+  "gecko_id": "nullmask",
+  "slugs": [
+   "nullmask"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "MBOX": {
+  "kind": "protocol",
+  "gecko_id": "mobox",
+  "slugs": [
+   "mobox"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MC": {
+  "kind": "protocol",
+  "gecko_id": "merit-circle",
+  "slugs": [
+   "merit-circle"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MDX": {
+  "kind": "protocol",
+  "gecko_id": "mdex",
+  "slugs": [
+   "mdex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ME": {
+  "kind": "protocol",
+  "gecko_id": "magic-eden",
+  "slugs": [
+   "magic-eden"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MEGA": {
+  "kind": "protocol",
+  "gecko_id": "megaton-finance",
+  "slugs": [
+   "megaton-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MEME": {
+  "kind": "protocol",
+  "gecko_id": "memecoin-2",
+  "slugs": [
+   "memecoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "MET": {
+  "kind": "protocol",
+  "gecko_id": "metronome",
+  "slugs": [
+   "metronome-v1"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "METIS": {
+  "kind": "protocol",
+  "gecko_id": "metis-token",
+  "slugs": [
+   "metis"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "MIR": {
+  "kind": "protocol",
+  "gecko_id": "mirror-protocol",
+  "slugs": [
+   "mirror"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MITO": {
+  "kind": "protocol",
+  "gecko_id": "mitosis",
+  "slugs": [
+   "mitosis"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MLN": {
+  "kind": "protocol",
+  "gecko_id": "melon",
+  "slugs": [
+   "enzyme-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "MMT": {
+  "kind": "protocol",
+  "gecko_id": "momentum-3",
+  "slugs": [
+   "momentum"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "MOVE": {
+  "kind": "protocol",
+  "gecko_id": "holyheld-2",
+  "slugs": [
+   "mover"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "MULTI": {
+  "kind": "protocol",
+  "gecko_id": "multichain",
+  "slugs": [
+   "multichain"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "NFP": {
+  "kind": "protocol",
+  "gecko_id": "nfprompt-token",
+  "slugs": [
+   "nfprompt"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "NULS": {
+  "kind": "protocol",
+  "gecko_id": "nuls",
+  "slugs": [
+   "nuls"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "OM": {
+  "kind": "protocol",
+  "gecko_id": "mantra-dao",
+  "slugs": [
+   "mantra-dao"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "OMNI": {
+  "kind": "protocol",
+  "gecko_id": "omni-network",
+  "slugs": [
+   "omni-network"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "ONE": {
+  "kind": "protocol",
+  "gecko_id": "onedex",
+  "slugs": [
+   "one-dex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "OOKI": {
+  "kind": "protocol",
+  "gecko_id": "ooki",
+  "slugs": [
+   "ooki"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "OPEN": {
+  "kind": "protocol",
+  "gecko_id": "openledger-2",
+  "slugs": [
+   "openledger"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "OPN": {
+  "kind": "protocol",
+  "gecko_id": "opinion",
+  "slugs": [
+   "opinion"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "ORCA": {
+  "kind": "protocol",
+  "gecko_id": "orcadao",
+  "slugs": [
+   "orcadao"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "OSMO": {
+  "kind": "protocol",
+  "gecko_id": "osmosis",
+  "slugs": [
+   "osmosis-dex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "PENGU": {
+  "kind": "protocol",
+  "gecko_id": "pudgy-penguins",
+  "slugs": [
+   "pudgy-penguins"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "PERL": {
+  "kind": "protocol",
+  "gecko_id": "perlin",
+  "slugs": [
+   "perlin"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "PERP": {
+  "kind": "protocol",
+  "gecko_id": "perpetual-protocol",
+  "slugs": [
+   "perpetual-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "PLUME": {
+  "kind": "protocol",
+  "gecko_id": "plume",
+  "slugs": [
+   "plume-mainnet"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "PNT": {
+  "kind": "protocol",
+  "gecko_id": "pnetwork",
+  "slugs": [
+   "pnetwork"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "POL": {
+  "kind": "protocol",
+  "gecko_id": "polygon-ecosystem-token",
+  "slugs": [
+   "polygon-bridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "POLS": {
+  "kind": "protocol",
+  "gecko_id": "polkastarter",
+  "slugs": [
+   "polkastarter"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "POND": {
+  "kind": "protocol",
+  "gecko_id": "marlin",
+  "slugs": [
+   "marlin-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "PROS": {
+  "kind": "protocol",
+  "gecko_id": "prosper-2",
+  "slugs": [
+   "prosper"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "PROVE": {
+  "kind": "protocol",
+  "gecko_id": "succinct",
+  "slugs": [
+   "succinct"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "PUMP": {
+  "kind": "protocol",
+  "gecko_id": "pumpbtc",
+  "slugs": [
+   "pumpbtc"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "PYR": {
+  "kind": "protocol",
+  "gecko_id": "vulcan-forged",
+  "slugs": [
+   "vulcandex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "QI": {
+  "kind": "protocol",
+  "gecko_id": "benqi",
+  "slugs": [
+   "benqi-lending"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "QUICK": {
+  "kind": "protocol",
+  "gecko_id": "quickswap",
+  "slugs": [
+   "quickswap-dex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "RAMP": {
+  "kind": "protocol",
+  "gecko_id": "ramp",
+  "slugs": [
+   "ramp"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "RARE": {
+  "kind": "protocol",
+  "gecko_id": "superrare",
+  "slugs": [
+   "superrare"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "RE": {
+  "kind": "protocol",
+  "gecko_id": "re",
+  "slugs": [
+   "re"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "RED": {
+  "kind": "protocol",
+  "gecko_id": "redstone-oracles",
+  "slugs": [
+   "redstone-finance"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "REN": {
+  "kind": "protocol",
+  "gecko_id": "republic-protocol",
+  "slugs": [
+   "renvm"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "RENDER": {
+  "kind": "protocol",
+  "gecko_id": "render-token",
+  "slugs": [
+   "render-network-bme"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "REP": {
+  "kind": "protocol",
+  "gecko_id": "augur",
+  "slugs": [
+   "augur"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "REQ": {
+  "kind": "protocol",
+  "gecko_id": "request-network",
+  "slugs": [
+   "request-network"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "RESOLV": {
+  "kind": "protocol",
+  "gecko_id": "resolv",
+  "slugs": [
+   "resolv-usr"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "REZ": {
+  "kind": "protocol",
+  "gecko_id": "renzo",
+  "slugs": [
+   "renzo"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "RGT": {
+  "kind": "protocol",
+  "gecko_id": "rari-governance-token",
+  "slugs": [
+   "rari-capital"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ROSE": {
+  "kind": "protocol",
+  "gecko_id": "rose",
+  "slugs": [
+   "rose"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "RPL": {
+  "kind": "protocol",
+  "gecko_id": "rocket-pool",
+  "slugs": [
+   "rocket-pool"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "RSR": {
+  "kind": "protocol",
+  "gecko_id": "reserve-rights-token",
+  "slugs": [
+   "reserve-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "RUNE": {
+  "kind": "protocol",
+  "gecko_id": "thorchain",
+  "slugs": [
+   "thorchain-dex"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "S": {
+  "kind": "protocol",
+  "gecko_id": "sonic-3",
+  "slugs": [
+   "sonic"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "SAGA": {
+  "kind": "protocol",
+  "gecko_id": "saga-2",
+  "slugs": [
+   "saga"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "SAND": {
+  "kind": "protocol",
+  "gecko_id": "the-sandbox",
+  "slugs": [
+   "the-sandbox"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SAPIEN": {
+  "kind": "protocol",
+  "gecko_id": "sapien-2",
+  "slugs": [
+   "sapien-vault"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SCR": {
+  "kind": "protocol",
+  "gecko_id": "secure",
+  "slugs": [
+   "securedao"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SEI": {
+  "kind": "protocol",
+  "gecko_id": "sei-network",
+  "slugs": [
+   "sei"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "SHELL": {
+  "kind": "protocol",
+  "gecko_id": "shell-protocol-token",
+  "slugs": [
+   "shell-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SIGN": {
+  "kind": "protocol",
+  "gecko_id": "sign-global",
+  "slugs": [
+   "sign"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "SKY": {
+  "kind": "protocol",
+  "gecko_id": "skydrome",
+  "slugs": [
+   "skydrome"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SLP": {
+  "kind": "protocol",
+  "gecko_id": "slp",
+  "slugs": [
+   "sudo-perps"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "SNT": {
+  "kind": "protocol",
+  "gecko_id": "status",
+  "slugs": [
+   "status"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "SOL": {
+  "kind": "protocol",
+  "gecko_id": "solana",
+  "slugs": [
+   "solana"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "SRM": {
+  "kind": "protocol",
+  "gecko_id": "serum",
+  "slugs": [
+   "serum"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SSV": {
+  "kind": "protocol",
+  "gecko_id": "ssv-network",
+  "slugs": [
+   "ssv-network"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "STORM": {
+  "kind": "protocol",
+  "gecko_id": "storm-trade",
+  "slugs": [
+   "storm-trade"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "STRAT": {
+  "kind": "protocol",
+  "gecko_id": "eth-strategy",
+  "slugs": [
+   "eth-strategy"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "STRK": {
+  "kind": "protocol",
+  "gecko_id": "starknet",
+  "slugs": [
+   "starknet-bridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "STX": {
+  "kind": "protocol",
+  "gecko_id": "blockstack",
+  "slugs": [
+   "stacks-staking"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SUI": {
+  "kind": "protocol",
+  "gecko_id": "sui",
+  "slugs": [
+   "sui-foundation"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "SUN": {
+  "kind": "protocol",
+  "gecko_id": "sun-token",
+  "slugs": [
+   "sun.io"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SUPER": {
+  "kind": "protocol",
+  "gecko_id": "superfarm",
+  "slugs": [
+   "superfarm"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SUSHI": {
+  "kind": "protocol",
+  "gecko_id": "sushi",
+  "slugs": [
+   "sushiswap"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "SXP": {
+  "kind": "protocol",
+  "gecko_id": "swipe",
+  "slugs": [
+   "swipe"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "SXT": {
+  "kind": "protocol",
+  "gecko_id": "space-and-time",
+  "slugs": [
+   "space-and-time"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "SYN": {
+  "kind": "protocol",
+  "gecko_id": "synapse-2",
+  "slugs": [
+   "synapse-cross-chain-bridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "TAO": {
+  "kind": "protocol",
+  "gecko_id": "bittensor",
+  "slugs": [
+   "bittensor"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "THE": {
+  "kind": "protocol",
+  "gecko_id": "thena",
+  "slugs": [
+   "thena-v1"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "TIA": {
+  "kind": "protocol",
+  "gecko_id": "celestia",
+  "slugs": [
+   "celestia"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "TLM": {
+  "kind": "protocol",
+  "gecko_id": "alien-worlds",
+  "slugs": [
+   "alien-worlds"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "TON": {
+  "kind": "protocol",
+  "gecko_id": "tokamak-network",
+  "slugs": [
+   "tokamak-network-staking"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "TORN": {
+  "kind": "protocol",
+  "gecko_id": "tornado-cash",
+  "slugs": [
+   "tornado-cash"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "TREE": {
+  "kind": "protocol",
+  "gecko_id": "treehouse",
+  "slugs": [
+   "treehouse-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "TRIBE": {
+  "kind": "protocol",
+  "gecko_id": "tribe-2",
+  "slugs": [
+   "fei-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "TRU": {
+  "kind": "protocol",
+  "gecko_id": "truefi",
+  "slugs": [
+   "truefi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "TRUMP": {
+  "kind": "protocol",
+  "gecko_id": "official-trump",
+  "slugs": [
+   "official-trump"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "TRX": {
+  "kind": "protocol",
+  "gecko_id": "tron",
+  "slugs": [
+   "tron"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "TST": {
+  "kind": "protocol",
+  "gecko_id": "teleport-system-token",
+  "slugs": [
+   "teleswap"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "TURTLE": {
+  "kind": "protocol",
+  "gecko_id": "turtle-4",
+  "slugs": [
+   "turtle-club"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "TUT": {
+  "kind": "protocol",
+  "gecko_id": "tutellus",
+  "slugs": [
+   "tutellus"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "UNFI": {
+  "kind": "protocol",
+  "gecko_id": "unifi-protocol-dao",
+  "slugs": [
+   "unifi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "USUAL": {
+  "kind": "protocol",
+  "gecko_id": "usual",
+  "slugs": [
+   "usual-usd0"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "VANA": {
+  "kind": "protocol",
+  "gecko_id": "vana",
+  "slugs": [
+   "vana"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "VIRTUAL": {
+  "kind": "protocol",
+  "gecko_id": "virtual-protocol",
+  "slugs": [
+   "virtuals-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "W": {
+  "kind": "protocol",
+  "gecko_id": "wormhole",
+  "slugs": [
+   "portal"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "WAL": {
+  "kind": "protocol",
+  "gecko_id": "walrus-2",
+  "slugs": [
+   "walrus-protocol"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "WIF": {
+  "kind": "protocol",
+  "gecko_id": "world-is-flat",
+  "slugs": [
+   "world-is-flat"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "WING": {
+  "kind": "protocol",
+  "gecko_id": "wing-finance",
+  "slugs": [
+   "wing-finance"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "WLD": {
+  "kind": "protocol",
+  "gecko_id": "worldcoin-wld",
+  "slugs": [
+   "worldcoin"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "WLFI": {
+  "kind": "protocol",
+  "gecko_id": "world-liberty-financial",
+  "slugs": [
+   "world-liberty-financial"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "XAI": {
+  "kind": "protocol",
+  "gecko_id": "xai-blockchain",
+  "slugs": [
+   "xai-bridge"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "XPL": {
+  "kind": "protocol",
+  "gecko_id": "plasma",
+  "slugs": [
+   "plasma"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "XTZ": {
+  "kind": "protocol",
+  "gecko_id": "tezos",
+  "slugs": [
+   "tezos"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "YB": {
+  "kind": "protocol",
+  "gecko_id": "yield-basis",
+  "slugs": [
+   "yield-basis"
+  ],
+  "n_tvl": 1,
+  "n_fees": 1
+ },
+ "YFII": {
+  "kind": "protocol",
+  "gecko_id": "yfii-finance",
+  "slugs": [
+   "yfii"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "YGG": {
+  "kind": "protocol",
+  "gecko_id": "yield-guild-games",
+  "slugs": [
+   "yield-guild-games"
+  ],
+  "n_tvl": 0,
+  "n_fees": 0
+ },
+ "ZAMA": {
+  "kind": "protocol",
+  "gecko_id": "zama",
+  "slugs": [
+   "zama"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ZBT": {
+  "kind": "protocol",
+  "gecko_id": "zerobase",
+  "slugs": [
+   "zerobase-cedefi"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ZK": {
+  "kind": "protocol",
+  "gecko_id": "zksync",
+  "slugs": [
+   "zksync-era"
+  ],
+  "n_tvl": 0,
+  "n_fees": 1
+ },
+ "ZKP": {
+  "kind": "protocol",
+  "gecko_id": "panther",
+  "slugs": [
+   "panther-protocol"
+  ],
+  "n_tvl": 1,
+  "n_fees": 0
+ },
+ "ARB": {
+  "kind": "chain",
+  "name": "Arbitrum",
+  "gecko_id": "arbitrum"
+ },
+ "OP": {
+  "kind": "chain",
+  "name": "Optimism",
+  "gecko_id": "optimism"
+ },
+ "KAVA": {
+  "kind": "chain",
+  "name": "Kava",
+  "gecko_id": "kava"
+ },
+ "MATIC": {
+  "kind": "chain",
+  "name": "Polygon",
+  "gecko_id": "polygon-ecosystem-token"
+ },
+ "MOVR": {
+  "kind": "chain",
+  "name": "Moonriver",
+  "gecko_id": "moonriver"
+ },
+ "KAT": {
+  "kind": "chain",
+  "name": "Katana",
+  "gecko_id": "katana-network-token"
+ },
+ "HEMI": {
+  "kind": "chain",
+  "name": "Hemi",
+  "gecko_id": "hemi"
+ },
+ "BTT": {
+  "kind": "chain",
+  "name": "Bittorrent",
+  "gecko_id": "bittorrent"
+ },
+ "LINEA": {
+  "kind": "chain",
+  "name": "Linea",
+  "gecko_id": "linea"
+ },
+ "RIF": {
+  "kind": "chain",
+  "name": "Rootstock",
+  "gecko_id": "rif-token"
+ },
+ "CFX": {
+  "kind": "chain",
+  "name": "Conflux",
+  "gecko_id": "conflux-token"
+ },
+ "ETC": {
+  "kind": "chain",
+  "name": "EthereumClassic",
+  "gecko_id": "ethereum-classic"
+ },
+ "WAN": {
+  "kind": "chain",
+  "name": "Wanchain",
+  "gecko_id": "wanchain"
+ },
+ "ONT": {
+  "kind": "chain",
+  "name": "OntologyEVM",
+  "gecko_id": "ontology"
+ },
+ "KAIA": {
+  "kind": "chain",
+  "name": "Kaia",
+  "gecko_id": "kaia"
+ },
+ "ZEN": {
+  "kind": "chain",
+  "name": "Horizen EON",
+  "gecko_id": "zencash"
+ },
+ "ZIL": {
+  "kind": "chain",
+  "name": "Zilliqa",
+  "gecko_id": "zilliqa"
+ },
+ "NEO": {
+  "kind": "chain",
+  "name": "NEO",
+  "gecko_id": "neo"
+ },
+ "REI": {
+  "kind": "chain",
+  "name": "REI",
+  "gecko_id": "rei-network"
+ },
+ "BCH": {
+  "kind": "chain",
+  "name": "Bitcoincash",
+  "gecko_id": "bitcoin-cash"
+ },
+ "XRP": {
+  "kind": "chain",
+  "name": "XRPL EVM",
+  "gecko_id": "ripple"
+ },
+ "ATOM": {
+  "kind": "chain",
+  "name": "CosmosHub",
+  "gecko_id": "cosmos"
+ },
+ "INJ": {
+  "kind": "chain",
+  "name": "Injective",
+  "gecko_id": "injective-protocol"
+ },
+ "XLM": {
+  "kind": "chain",
+  "name": "Stellar",
+  "gecko_id": "stellar"
+ },
+ "ICX": {
+  "kind": "chain",
+  "name": "Icon",
+  "gecko_id": "icon"
+ },
+ "LUNC": {
+  "kind": "chain",
+  "name": "Terra Classic",
+  "gecko_id": "terra-luna"
+ },
+ "LUNA": {
+  "kind": "chain",
+  "name": "Terra2",
+  "gecko_id": "terra-luna-2"
+ },
+ "A": {
+  "kind": "chain",
+  "name": "Vaulta",
+  "gecko_id": "vaulta"
+ },
+ "WAXP": {
+  "kind": "chain",
+  "name": "Wax",
+  "gecko_id": "wax"
+ },
+ "NEAR": {
+  "kind": "chain",
+  "name": "Near",
+  "gecko_id": "near"
+ },
+ "WAVES": {
+  "kind": "chain",
+  "name": "Waves",
+  "gecko_id": "waves"
+ },
+ "CLV": {
+  "kind": "chain",
+  "name": "CLV",
+  "gecko_id": "clover-finance"
+ },
+ "ALGO": {
+  "kind": "chain",
+  "name": "Algorand",
+  "gecko_id": "algorand"
+ },
+ "VIC": {
+  "kind": "chain",
+  "name": "Viction",
+  "gecko_id": "tomochain"
+ },
+ "EGLD": {
+  "kind": "chain",
+  "name": "MultiversX",
+  "gecko_id": "elrond-erd-2"
+ },
+ "VET": {
+  "kind": "chain",
+  "name": "VeChain",
+  "gecko_id": "vechain"
+ },
+ "LSK": {
+  "kind": "chain",
+  "name": "Lisk",
+  "gecko_id": "lisk"
+ },
+ "SOMI": {
+  "kind": "chain",
+  "name": "Somnia Tokyo",
+  "gecko_id": "somnia"
+ },
+ "THETA": {
+  "kind": "chain",
+  "name": "Theta",
+  "gecko_id": "theta-token"
+ },
+ "SYS": {
+  "kind": "chain",
+  "name": "Syscoin",
+  "gecko_id": "syscoin"
+ },
+ "NTRN": {
+  "kind": "chain",
+  "name": "Neutron",
+  "gecko_id": "neutron-3"
+ },
+ "KDA": {
+  "kind": "chain",
+  "name": "Kadena",
+  "gecko_id": "kadena"
+ },
+ "CHZ": {
+  "kind": "chain",
+  "name": "Chiliz",
+  "gecko_id": "chiliz"
+ },
+ "0G": {
+  "kind": "chain",
+  "name": "0G",
+  "gecko_id": "zero-gravity"
+ },
+ "EDU": {
+  "kind": "chain",
+  "name": "EDU Chain",
+  "gecko_id": "edu-coin"
+ },
+ "SOPH": {
+  "kind": "chain",
+  "name": "Sophon",
+  "gecko_id": "sophon"
+ },
+ "IOTA": {
+  "kind": "chain",
+  "name": "IOTA",
+  "gecko_id": "iota"
+ },
+ "COTI": {
+  "kind": "chain",
+  "name": "Coti",
+  "gecko_id": "coti"
+ },
+ "DASH": {
+  "kind": "chain",
+  "name": "Dash",
+  "gecko_id": "dash"
+ },
+ "ZEC": {
+  "kind": "chain",
+  "name": "Zcash",
+  "gecko_id": "zcash"
+ },
+ "DYDX": {
+  "kind": "chain",
+  "name": "dYdX",
+  "gecko_id": "dydx-chain"
+ },
+ "PROM": {
+  "kind": "chain",
+  "name": "Prom",
+  "gecko_id": "prometeus"
+ },
+ "ACE": {
+  "kind": "chain",
+  "name": "Endurance",
+  "gecko_id": "endurance"
+ },
+ "ELF": {
+  "kind": "chain",
+  "name": "aelf",
+  "gecko_id": "aelf"
+ },
+ "IDEX": {
+  "kind": "chain",
+  "name": "XCHAIN",
+  "gecko_id": "aurora-dao"
+ },
+ "MANTRA": {
+  "kind": "chain",
+  "name": "MANTRA",
+  "gecko_id": "mantra"
+ },
+ "STRAX": {
+  "kind": "chain",
+  "name": "Stratis",
+  "gecko_id": "stratis"
+ },
+ "GALA": {
+  "kind": "chain",
+  "name": "Gala",
+  "gecko_id": "gala"
+ },
+ "CHR": {
+  "kind": "chain",
+  "name": "Chromia",
+  "gecko_id": "chromaway"
+ },
+ "FOGO": {
+  "kind": "chain",
+  "name": "Fogo",
+  "gecko_id": "fogo"
+ }
+}

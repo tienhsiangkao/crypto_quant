@@ -1910,3 +1910,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H086 — Cheap versus own history:** signal = log(Σ fees over (d−32, d−2] / price_{d}) minus its mean over the previous 365 days
   of the same daily-rolled quantity (≥ 300 days). High = fees high relative to price vs the token's own past ("value"). Predicted
   > 0. Token supply changes bias this measure (dilution makes a token look cheap); noted, not corrected.
+
+## H084–H086 discovery results (2026-12-02; E101; 303 tokens matched: 243 protocols, 60 chains)
+
+* **H084 discovery (20 months 2021–22 with ≥ 15 coins, median 40 coins): REJECTED.** TVL-growth slope +1.45%/mo (NW t 0.34);
+  2021 +10.1%, 2022 −4.3%. Joint with past return, IVOL, age: TVL growth +4.83% (t 1.16), IVOL −12.3% (t −2.22). Tercile book
+  (simple) −0.13%/mo (t −0.06). Rank correlation with past 30-day return 0.31. Validation not run.
+* **H085, H086 discovery: NOT TESTABLE.** DefiLlama fee histories cover too few Binance tokens in 2021–22 (median 10 and 8.5 coins
+  per month; 2 and 0 months reach the registered 15). No statistic was computed. (E101 now reports insufficient coverage, < 6
+  eligible months, instead of failing.)
+
+## H085v, H086v — Fee growth and fees-to-price vs own history, validation-only (registered 2026-12-02, before any validation read)
+
+* Same signals, controls, target, FM design and economics as H085/H086 (E101), on validation 2023–24 only, because the discovery
+  partition lacks fee coverage. Stricter bar in place of the missing discovery stage: **pass = slope > 0 and NW t ≥ 2.0 with ≥ 12
+  months having ≥ 15 coins**; fewer eligible months → inconclusive. A pass earns a single holdout run with t ≥ 1.65.

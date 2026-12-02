@@ -283,3 +283,5 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | HO18 | H079b-S perp short after crashes, holdout (697 trades) | mean > 0 & monthly t ≥ 1.65 | **−11.19%/trade**, monthly t −1.80; worst −674%; funding −1.65%/trade | **FAIL** |
 | D-H082 | Stealth volume (volume > 10×, |r| < 2%) → CAR h+2..h+73, discovery 2018–22 (8,262 events) | mean > 0 & t ≥ 2.0 | −0.94% (t −2.99); simple −0.47% (t −0.59) | REJECTED (wrong sign) |
 | D-H083 | Quiet jumps (r > 15%, volume < 3×) reverse less than pumps, discovery 2018–22 (30 events) | diff > 0 & Welch t ≥ 2.0 | +4.28 pts (t 1.15) | NOT SUPPORTED (underpowered) |
+| D-H084 | DefiLlama TVL growth (30d) → next-month abnormal return, discovery 2021–22 (20 months) | slope > 0 & t ≥ 2.0 | +1.45%/mo (t 0.34) | REJECTED at discovery |
+| D-H085/H086 | Fee growth; fees-to-price vs own history, discovery 2021–22 | slope > 0 & t ≥ 2.0 | coverage 10 / 8.5 coins per month (< 15) | NOT TESTABLE → validation-only H085v/H086v |

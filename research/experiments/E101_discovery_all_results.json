@@ -1,0 +1,52 @@
+{
+ "partition": "discovery",
+ "H084": {
+  "months_ge15": 20,
+  "coins_per_month_median": 40.5,
+  "primary": {
+   "mean_pct": 1.45,
+   "t": 0.34
+  },
+  "by_year_pct": {
+   "2021": 10.1,
+   "2022": -4.32
+  },
+  "joint_mom1_ivol_age": {
+   "tvlg": {
+    "mean_pct": 4.83,
+    "t": 1.16
+   },
+   "mom1": {
+    "mean_pct": 3.04,
+    "t": 1.4
+   },
+   "ivol": {
+    "mean_pct": -12.26,
+    "t": -2.22
+   },
+   "logage": {
+    "mean_pct": 3.9,
+    "t": 1.28
+   }
+  },
+  "book_tercile_simple": {
+   "months": 20,
+   "net_pct": -0.13,
+   "t": -0.06,
+   "sharpe": -0.04,
+   "median_pct": -2.27,
+   "worst_pct": -16.9
+  },
+  "corr_with_mom1": 0.312
+ },
+ "H085": {
+  "months_ge15": 2,
+  "coins_per_month_median": 10.0,
+  "verdict": "insufficient coverage (< 6 months with >= 15 coins)"
+ },
+ "H086": {
+  "months_ge15": 0,
+  "coins_per_month_median": 8.5,
+  "verdict": "insufficient coverage (< 6 months with >= 15 coins)"
+ }
+}
