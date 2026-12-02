@@ -1,0 +1,49 @@
+{
+ "partition": "holdout",
+ "premium_bp_mean": -2.53,
+ "premium_bp_sd": 6.24,
+ "primary": {
+  "n": 662,
+  "slope_bp": 49.74,
+  "t": 1.55
+ },
+ "y1": {
+  "n": 662,
+  "slope_bp": 4.94,
+  "t": 0.62
+ },
+ "raw_m": {
+  "n": 662,
+  "slope_bp": 85908.83,
+  "t": 0.92
+ },
+ "by_year": {
+  "2025": {
+   "n": 365,
+   "slope_bp": 7.56,
+   "t": 0.2
+  },
+  "2026": {
+   "n": 297,
+   "slope_bp": 92.27,
+   "t": 1.95
+  }
+ },
+ "etf_era": {
+  "n": 662,
+  "slope_bp": 49.74,
+  "t": 1.55
+ },
+ "H094b_primary": {
+  "n": 662,
+  "slope_bp": 4.94,
+  "t": 0.62
+ },
+ "H094b_pass": false,
+ "H094b_trade": {
+  "days": 662,
+  "share_in_market": 0.418,
+  "ann_pct": 6.7,
+  "sharpe": 0.22
+ }
+}

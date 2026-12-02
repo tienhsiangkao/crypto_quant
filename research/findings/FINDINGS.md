@@ -656,3 +656,11 @@ tested next on the long tail (H008).
   result for the perp short (H078-S, 2023–24, +2.4%) is not backed by the earlier period: P013 should be expected to struggle.
 * Coins whose volume collapses to under 15% of normal are rare in this universe (31 in five years) and did not underperform
   (+0.4%, t 0.3), nor were they delisted more often than normal-volume coins.
+
+## F051 — The Coinbase premium faded out; weekends do not favour altcoins enough (H094, H094b, H095), 2026-12-03
+* New data: Coinbase BTC-USD daily closes (fetched through the browser; the shell is blocked). The Coinbase-over-Binance premium,
+  a widely watched "US demand" gauge, predicted BTC's next day in 2018–22 (t 2.4) and in 2023–24 (t 2.2, a long/short rule made
+  32% a year), then not in 2025–26 (t 0.6; the rule made 7% a year). The premium itself shrank from a 57 bp standard deviation
+  (2018–22) to 6 bp (2025–26), as cross-venue arbitrage tightened. A classic case of an edge that decays once well known.
+* Altcoins beat BTC by about 0.2% a day more on weekends than on weekdays (2019–22, positive every year, t 1.4), not enough to pass,
+  and a weekend-only long-alts/short-BTC trade lost money in simple returns because alts lag BTC on average.

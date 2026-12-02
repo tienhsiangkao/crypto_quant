@@ -12,10 +12,10 @@ import pandas as pd
 import statsmodels.api as sm
 
 import src  # noqa: F401
-from src.data.store import PROC
+from src.data.store import HOLD, LOG, PROC
 
 ROOT = Path(__file__).resolve().parents[2]
-WIN = {"discovery": ("2018-01-01", "2022-12-24"), "validation": ("2023-01-01", "2024-12-24")}
+WIN = {"discovery": ("2018-01-01", "2022-12-24"), "validation": ("2023-01-01", "2024-12-24"), "holdout": ("2025-01-01", "2026-10-24")}
 
 
 def run(partition="discovery"):
@@ -23,6 +23,15 @@ def run(partition="discovery"):
     v = [float(x) for x in (ROOT / "data/raw/coinbase/BTC-USD_daily_close.txt").read_text(encoding="utf-8").strip().split(",")]
     cb = pd.Series(v, index=pd.date_range("2017-12-02", periods=len(v), freq="1D", tz="UTC"))
     k = pd.read_parquet(PROC / "spot_BTCUSDT_1h.parquet", columns=["close"]).close
+    if partition == "holdout":
+        with LOG.open("a") as fh:
+            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_BTCUSDT_1h + coinbase BTC-USD daily 2025-26\tH094b final holdout test (registry)\n")
+        h = [float(x) for x in (HOLD / "coinbase_BTC-USD_daily_close_2024-11-01.txt").read_text(encoding="utf-8").strip().split(",")]
+        ch = pd.Series(h, index=pd.date_range("2024-11-02", periods=len(h), freq="1D", tz="UTC"))
+        ov = cb.index.intersection(ch.index)
+        assert (cb[ov] - ch[ov]).abs().max() <= 1, "Coinbase overlap mismatch"
+        cb = pd.concat([cb[cb.index < ch.index[0]], ch])
+        k = pd.concat([k, pd.read_parquet(HOLD / "spot_BTCUSDT_1h.parquet", columns=["close"]).close])
     k.index = k.index + pd.Timedelta(hours=1)
     bn = k[k.index.hour == 0]
     bn = bn[~bn.index.duplicated()].asfreq("1D")
@@ -43,7 +52,7 @@ def run(partition="discovery"):
     etf = pd.Timestamp("2024-01-11", tz="UTC")
     if hi > etf:
         res["etf_era"] = ols(D[D.index >= etf], "y7", "z")
-    if partition == "validation":                                   # H094b economics (registered with H094b)
+    if partition in ("validation", "holdout"):                       # H094b economics (registered with H094b)
         pos = np.sign(D.z.where(D.z.abs() > 1, 0.0)).fillna(0.0)
         nxt = np.expm1(D.y1)
         pnl = (pos * nxt - 0.0010 * pos.diff().abs().fillna(pos.abs())).dropna()

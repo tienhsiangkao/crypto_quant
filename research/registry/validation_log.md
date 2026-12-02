@@ -295,3 +295,7 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H092 | Pump-short timing grid (delay 1/6/24 h × hold 24/72 h), discovery 2020–22 (322 trades) | selection: best monthly t with mean > 0 | all cells ≈ 0 or negative; selected delay 24 / hold 24 (+0.02%, t 0.50) | selection made |
 | V50 | H092 selected pump short (delay 24 h, hold 24 h), validation 2023–24 (338 trades) | mean > 0 & monthly t ≥ 2.0 | +0.37%/trade, monthly t 1.24 | **FAIL** |
 | D-H093 | Volume collapse (7-day volume < 15% of 180-day median) → CAR 30 days, discovery 2018–22 (31 events) | mean < 0 & t ≤ −2.0 | +0.36% (t 0.25); delisting within 90 days 3.2% vs placebo 3.4% | REJECTED at discovery |
+| D-H094 | Coinbase premium z → next-7-day BTC, discovery 2018–22 | slope > 0 & t ≥ 2.0 | +63 bp/s.d. (t 1.94); 1-day t 2.43 | REJECTED (narrowly) |
+| D-H095 | Weekend minus weekday alt−BTC spread (top-50), discovery 2019–22 | diff > 0 & t ≥ 2.0 | +22 bp/day (t 1.36); weekend trade −24 bp | REJECTED at discovery |
+| V51 | H094b (post-hoc) Coinbase premium → next-day BTC, validation 2023–24 | slope > 0 & t ≥ 1.65 | +20.0 bp/s.d. (t 2.22); trade +32%/yr, Sharpe 1.02 | **PASS** |
+| HO19 | H094b Coinbase premium → next-day BTC, holdout 2025-01..2026-10 | slope > 0 & t ≥ 1.65 | +4.9 bp/s.d. (t 0.62); trade +6.7%/yr, Sharpe 0.22 | **FAIL → closed** |

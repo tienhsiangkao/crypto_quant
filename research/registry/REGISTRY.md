@@ -2113,3 +2113,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2026-10-31 through the in-app browser (Nov–Dec 2024 only to seed the 30-day z window), same encoding and checksum verification;
   Binance BTCUSDT 1h from `data/holdout` (access logged). Single run of E107 `holdout`: days 2025-01-01..2026-10-24. **Pass = next-day
   slope > 0 and HAC t (2) ≥ 1.65.** Trade economics reported either way. A pass → prospective registration; a fail → closed.
+* **H094b holdout (E107, single run 2026-12-03, access logged; 662 days 2025-01-01..2026-10-24; premium mean −2.5 bp, s.d. 6.2 bp):
+  FAIL → closed.** Next-day slope +4.94 bp per s.d. (HAC t 0.62; gate 1.65). Trade +6.7%/yr, Sharpe 0.22, in market 41.8%.
+  Descriptive: 7-day slope +49.7 bp (t 1.55); by year (7-day) 2025 t 0.20, 2026 t 1.95. Coinbase 2025–26 data: 729 candles fetched
+  for this run only (count and checksums verified). The premium has shrunk (s.d. 57 bp in 2018–22, 8 bp in 2023–24, 6 bp in 2025–26).
