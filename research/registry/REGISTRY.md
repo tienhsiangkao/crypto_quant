@@ -2086,3 +2086,5 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2019–22 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
 * **Secondary:** Monday separately; top-51..200 alts; by year. **Economics:** long alts / short BTC Friday 00:00 → Monday 00:00
   only, 15 bp round trip per weekend.
+* **H095 erratum (2026-12-03, before any computation):** the economics hold Saturday 00:00 → Monday 00:00 UTC (the two weekend
+  days as defined), not "Friday 00:00", which would include Friday.
