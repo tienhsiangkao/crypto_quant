@@ -1,0 +1,50 @@
+{
+ "partition": "discovery",
+ "primary": {
+  "days": 1460,
+  "diff_bp": 22.05,
+  "t": 1.36
+ },
+ "weekend_mean_bp": -7.28,
+ "weekday_mean_bp": -29.33,
+ "monday": {
+  "days": 1460,
+  "diff_bp": -40.84,
+  "t": -1.65
+ },
+ "by_year": {
+  "2019": {
+   "days": 365,
+   "diff_bp": 25.96,
+   "t": 0.91
+  },
+  "2020": {
+   "days": 366,
+   "diff_bp": 41.77,
+   "t": 1.52
+  },
+  "2021": {
+   "days": 365,
+   "diff_bp": 1.94,
+   "t": 0.05
+  },
+  "2022": {
+   "days": 364,
+   "diff_bp": 18.57,
+   "t": 0.57
+  }
+ },
+ "alts_51_200": {
+  "days": 1176,
+  "diff_bp": 17.88,
+  "t": 0.98
+ },
+ "weekend_trade_simple": {
+  "weekends": 208,
+  "mean_bp": -23.9,
+  "t": -1.03,
+  "ann_pct": -12.4,
+  "hit": 0.462,
+  "worst_pct": -16.8
+ }
+}

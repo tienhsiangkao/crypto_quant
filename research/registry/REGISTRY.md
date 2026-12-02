@@ -2088,3 +2088,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
   only, 15 bp round trip per weekend.
 * **H095 erratum (2026-12-03, before any computation):** the economics hold Saturday 00:00 → Monday 00:00 UTC (the two weekend
   days as defined), not "Friday 00:00", which would include Friday.
+
+## H094–H095 discovery results (2026-12-03)
+
+* **Coinbase data (H094):** 2,588 daily BTC-USD closes (2017-12-01..2024-12-31 candles) fetched via the in-app browser, rounded to
+  whole USD (≤ 1.4 bp rounding at 2019 prices vs a premium s.d. of 57.5 bp), transcribed to `data/raw/coinbase/`, count and two
+  checksums verified against the browser copy; the 2025-01-01 candle was dropped unused. Provenance in `other.jsonl`.
+* **H094 discovery (E107, 1,813 days 2018–22; premium mean −5.9 bp, s.d. 57.5 bp): REJECTED (narrowly).** 7-day slope +63.2 bp per
+  s.d. (HAC t 1.94; gate 2.0); 1-day +17.2 bp (t 2.43); raw premium t 1.57; by year t +1.83, +0.52, −0.53, +0.73, +1.23.
+* **H095 discovery (E108, 1,460 days 2019–22): REJECTED.** Weekend minus weekday alt−BTC spread +22.1 bp/day (HAC t 1.36), positive
+  every year (t 0.91, 1.52, 0.05, 0.57); weekend −7.3 vs weekday −29.3 bp/day; Monday −40.8 bp (t −1.65); alts 51–200 +17.9 bp
+  (t 0.98). Weekend trade (simple, 15 bp) −23.9 bp/weekend (t −1.03), hit 46%. Validation not run.
+
+## H094b — Coinbase premium predicts the next day's BTC return (registered 2026-12-03, post-hoc from H094 discovery; validation untouched)
+
+* Same z-scored premium as H094 (E107); target: BTCUSDT log return d → d+1; HAC t (2 lags). Post-hoc (the 1-day secondary was
+  the strongest discovery statistic, t 2.43), so one validation test: **pass = slope > 0 and t ≥ 1.65** on 2023–24. A pass earns a
+  single holdout run only after Coinbase 2025–26 data are fetched for that purpose.
+* Economics (reported either way): long BTC for the next day when z > 1, short when z < −1, flat otherwise; 10 bp per position change.
