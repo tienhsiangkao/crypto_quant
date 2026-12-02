@@ -1931,3 +1931,26 @@ Power note recorded now: 24 validation months give low power; criteria below are
   joint −0.32% (t −0.05). Tercile book +0.07%/mo (t 0.02).
 * Disclosure: the validation run used E101's `all` mode, which also computed H084 on validation although H084 had already been
   rejected at discovery: +0.05%/mo (t 0.03, 24 months). Not a test; recorded so that no computed number is hidden.
+
+## Note (2026-12-03): hack events considered, not registered
+* DefiLlama protocol files list 62 hacks for 44 Binance-matched tokens (28 in 2018–22, 13 in 2023–24): too few for an event study
+  with the lab's gates, so no hypothesis was registered. Only counts and dates were looked at.
+
+## H087 — Retail-dominated coins (small average trade size) underperform (registered 2026-12-03, before computation)
+
+* **Mechanism (Barber, Odean & Zhu 2009; Kumar 2009):** coins traded mainly in small tickets have a retail clientele that bids up
+  attention and lottery-like assets; prices sit above value and drift down. Average trade size = USD volume / number of trades.
+* **Design (E102):** monthly, `xs_panel.build(top_n=200, symbols="all")`, months with ≥ 20 coins. ATS = Σ quote volume / Σ trades
+  over the 30 days before month start d (spot 1h `n_trades`). Target: next-month abnormal log return. Average trade size rises
+  with liquidity, so **the primary is the ATS slope in a joint monthly FM on demeaned ranks of [log ATS, log 30-day volume]**,
+  NW t (3); predicted > 0. **Gates:** discovery 2019-01..2022-12 t ≥ 2.0 → validation 2023–24 t ≥ 1.65 → holdout single run.
+* **Secondary:** ATS alone; joint with volume, IVOL, log age, past 30-day return; by year.
+* **Economics (A2):** each month the residual of rank(log ATS) on rank(log volume); top-minus-bottom quintile, simple returns,
+  15 bp per unit turnover.
+
+## H088 — A surge of retail trading (falling average trade size) precedes underperformance (registered 2026-12-03, before computation)
+
+* **Mechanism:** an inflow of small traders (attention episode) lowers the average ticket; the attention premium then decays.
+* **Design (E102):** ΔATS = log ATS over (d−30, d] − log ATS over (d−120, d−30]. **Primary:** FM slope on the demeaned rank of
+  ΔATS alone, NW t (3); predicted > 0 (falling ticket size → lower returns). Same gates, months and economics (quintiles of ΔATS).
+* **Secondary:** joint with log volume change over the same windows, IVOL, age, past return.
