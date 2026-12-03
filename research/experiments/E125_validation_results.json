@@ -1,0 +1,91 @@
+{
+ "partition": "validation",
+ "events": 34,
+ "skipped_no_usdt_spot": [],
+ "excluded_delisting_in_window": [],
+ "later_delisted_share": 0.853,
+ "primary_car5": {
+  "events": 34,
+  "announcements": 5,
+  "mean_pct": -12.22,
+  "median_pct": -12.08,
+  "share_neg": 0.912,
+  "t": null
+ },
+ "announce_hour": {
+  "events": 34,
+  "announcements": 5,
+  "mean_pct": -7.6,
+  "median_pct": -4.52,
+  "share_neg": 0.941,
+  "t": null
+ },
+ "intraday_T1_to_close": {
+  "events": 34,
+  "announcements": 5,
+  "mean_pct": -5.2,
+  "median_pct": -4.85,
+  "share_neg": 0.824,
+  "t": null
+ },
+ "day0": {
+  "events": 34,
+  "announcements": 5,
+  "mean_pct": -13.14,
+  "median_pct": -12.21,
+  "share_neg": 0.941,
+  "t": null
+ },
+ "day0_close_to_day30": {
+  "events": 34,
+  "announcements": 5,
+  "mean_pct": -14.74,
+  "median_pct": -14.13,
+  "share_neg": 0.765,
+  "t": null
+ },
+ "symbols": [
+  "ANT",
+  "BAL",
+  "BETA",
+  "BLZ",
+  "BOND",
+  "CLV",
+  "CTXC",
+  "CVP",
+  "CVX",
+  "DOCK",
+  "EPX",
+  "FIRO",
+  "FOR",
+  "HARD",
+  "IRIS",
+  "KEY",
+  "KP3R",
+  "MBL",
+  "MDX",
+  "MOB",
+  "POLS",
+  "PROS",
+  "REEF",
+  "SNT",
+  "SUN",
+  "UNFI",
+  "VITE",
+  "WAVES",
+  "WNXM",
+  "WTC",
+  "XEM",
+  "XMR",
+  "ZEC",
+  "ZEN"
+ ],
+ "perp_short_5d": {
+  "n": 13,
+  "mean_pct": 6.88,
+  "median_pct": 4.71,
+  "worst_pct": -7.6,
+  "hit": 0.769
+ },
+ "pass": false
+}

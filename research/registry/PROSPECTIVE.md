@@ -161,3 +161,10 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Rules: E124 unchanged (spot-delisting announcements from Binance's CMS API; coins with a USDT spot series; removal ≥ day 6).
   Announcements from 2026-11-01. Score after ≥ 30 coins: success if mean CAR(+1..+5) < 0 with t ≤ −1.65 (announcement-day means).
   The perp short is reported descriptively (mean, median, worst) — not a success criterion, given the −328% holdout squeeze.
+
+## P020 — Coins keep falling after Binance adds them to the Monitoring Tag (registered 2026-12-03, from H112; validation inconclusive, holdout not read)
+* H112 validation (2023–24): days +1..+5 vs BTC −12.2% over 34 coins, every one of the 5 notices negative; the registered t needed more
+  than 5 notices. The 2025–26 holdout (21 notices) was deliberately not read.
+* Rules: E125 unchanged (inclusion notices from Binance's CMS news catalog; coins with USDT spot ≥ 60 days; coins with a delisting
+  notice in [day 0, day 5] excluded). Notices from 2026-11-01. Score after ≥ 8 notices: success if mean CAR(+1..+5) < 0 and a
+  notice-level t (mean / s.e. across notices) ≤ −1.65; report the BTC-hedged perp short descriptively. No trades are placed.

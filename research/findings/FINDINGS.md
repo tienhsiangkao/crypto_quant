@@ -759,3 +759,10 @@ tested next on the long tail (H008).
 * Holders who wait for a bounce lose much more; the first close after the notice was a far better exit than any later one.
 * Shorting it does not work: a 5-day perp short won 78% of the time (median +14.6%) but one squeeze lost 328%, leaving +1.6% on
   average — delisted coins' shrinking float makes them squeeze-prone. Same lesson as every other short book in this lab.
+
+## F064 — Binance's monitoring tag looks like the delisting effect one step earlier, but is not yet proven (H112), 2026-12-03
+* In 2023–24, the 34 coins Binance added to its "Monitoring Tag" fell 13% against BTC on the notice day and another 12% over the next
+  five days (91% of coins, all five notices); 85% were later delisted. A five-day perp short made +6.9% per trade with a worst trade
+  of −7.6% (13 coins with perps).
+* Five notices are too few for the registered statistic, so this stays unproven; the 2025–26 data was left unread and the effect is
+  forward-tested as P020. Together with H111v: Binance's own risk warnings are under-reacted to.

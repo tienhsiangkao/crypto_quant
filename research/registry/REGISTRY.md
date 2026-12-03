@@ -2593,3 +2593,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (2025-01..2026-09) single run, t ≤ −1.65.
 * **Secondary:** notice hour (close T−1h → close T+1h); day 0; CAR +1..+30; share later delisted (descriptive). **Economics:** 5-day
   BTC-hedged perp short where a perp trades, 30 bp plus funding (mean, median, worst).
+* **H112 data:** 26 inclusion notices 2023-10..2026-11 (`data/raw/binance/binance_monitoring_tag_notices.txt`, hash 3084054292 verified).
+* **H112 validation (E125, 34 coins on 5 notices 2023-10..2024-10): INCONCLUSIVE.** The registered statistic (NW t, 5 lags, over
+  notice-day means) cannot be computed from 5 notices (the code requires > 5), so there is no pass; the statistic is not replaced
+  after the fact. Descriptive: days +1..+5 vs BTC −12.22% (median −12.08%, 91% negative); all five notice means negative (−10.2,
+  −18.2, −6.2, −12.1, −9.2%); notice hour −7.6%; day 0 −13.1%; day-0 close → day 30 −14.7%; 85% of the coins were later delisted.
+  Perp short 5 days (13): +6.88%/trade, median +4.71%, worst −7.6%. **Holdout not read; → prospective P020.**
