@@ -2149,3 +2149,41 @@ Power note recorded now: 24 validation months give low power; criteria below are
   large positive moves. Days +1..+5 −7.63% (t −5.91, secondary); run-up +2.49% (t 0.10: the pre-listing run-up vanished).
   Simple abnormal −4.80% (t −0.25). Perp short (28): +1.03%/trade, median +11.1%, hit 78.6%, worst −189.1%. Same sign in all three
   partitions (−10.6%, −25.3%, −13.9%), so the fade is forward-scored as P015 (statistical), not claimed.
+
+## H097 — Net exchange inflows predict lower BTC returns (registered 2026-12-03, before fetching any flow values)
+
+* **Mechanism:** coins are moved onto exchanges to be sold; a burst of net inflow is supply arriving at the order books before it
+  is executed, so prices should fall over the following days. The claim is common in on-chain commentary; it is tested here as
+  a pre-registered time-series prediction.
+* **Data (new):** Coin Metrics Community API (public, no key), daily `FlowInExUSD`, `FlowOutExUSD`, `CapMrktCurUSD` for `btc`
+  and `eth` (catalog checked: 2011/2015 → 2026-12-01; only these two assets carry flows). Prices: Binance BTCUSDT / ETHUSDT spot.
+  **Caveat:** Coin Metrics' exchange-address labels are the current vintage (revised backwards as addresses are attributed),
+  so the series is not point-in-time; any positive result is an upper bound.
+* **Signal:** NF(day) = (FlowIn − FlowOut) / CapMrkt. At t = 00:00 UTC of day D the signal uses day D−2 (one extra day for
+  publication). z = (NF − trailing 90-day mean) / trailing 90-day s.d. (min 60 obs, past only), clipped ±4.
+* **Primary:** OLS of the BTC 7-day forward log return (t → t+7d) on z, HAC (7 lags): slope < 0 **and** t ≤ −2.0 in discovery
+  (t from 2018-01-01 to 2022-12-24), **and** the ETH slope (same design, ETH flows → ETH return) negative. Validation
+  2023-01-01..2024-12-24: BTC t ≤ −1.65 and ETH slope < 0. Holdout 2025-01-01..2026-10-24: single run, same gate.
+* **Secondary:** 1-day horizon (HAC 2); raw inflow share alone; by year.
+* **Economics (descriptive, simple returns):** each day hold −sign(z) of BTC when |z| > 1, else flat; 10 bp per unit of
+  position change; annualized mean and Sharpe.
+
+## H098 — Capital-gains overhang (on-chain MVRV) predicts the cross-section of coin returns (registered 2026-12-03, before fetching any MVRV values)
+
+* **Mechanism (Grinblatt & Han 2005, disposition effect):** holders sitting on gains sell too early and holders sitting on
+  losses hold too long, so prices of coins with large unrealized gains underreact to good news and keep rising; coins whose
+  holders are under water face supply from break-even sellers. On-chain data measure the aggregate cost basis directly:
+  MVRV = market cap / realized cap (each coin valued at the price it last moved). Prediction: **high log MVRV → higher next-month
+  return.** (On-chain folklore reads high MVRV as overvaluation, i.e. the opposite sign; a significant negative slope is recorded
+  as REJECTED (wrong sign) and could only be pursued as a newly registered validation-only variant at t ≥ 2.0.)
+* **Data (new):** Coin Metrics Community API daily `CapMVRVCur` (and `CapMrktCurUSD`, stored for later use) for every asset
+  the catalog lists with MVRV. **Universe:** native assets only (no `_chain` suffix), excluding stablecoins and wrapped or
+  gold tokens (usdt, usdc, busd, dai, gusd, pax, husd, usdk, sai, paxg, xaut, wbtc, weth, hbtc, renbtc, wnxm); ticker =
+  upper(asset) + USDT, and it must be in the point-in-time top-200 Binance spot universe (`xs_panel.build`) at the month start.
+  Same non-point-in-time caveat as H097 (realized cap is recomputed from chain history, which is fixed, so the bias is smaller).
+* **Design (E111):** month start d; CGO = log MVRV of day d−2. Return = next-month log return minus the universe equal-weight
+  mean (as E101). **Primary:** Fama–MacBeth slope on the demeaned rank of CGO, months with ≥ 15 coins, NW(3) t: slope > 0 and
+  t ≥ 2.0 in discovery (month starts 2019-01..2022-12, at least 6 such months) → validation 2023-01..2024-12 (t ≥ 1.65) → holdout
+  single run.
+* **Secondary:** joint FM with 1-month return, 12-1 month return, idiosyncratic volatility and log age (is it just momentum?);
+  tercile long–short book in simple returns with 15 bp per unit turnover; by year; BTC's own MVRV path (descriptive only).
