@@ -18,7 +18,7 @@ from src.statistics.core import nw_tstat
 
 ROOT = Path(__file__).resolve().parents[2]
 WIN = {"discovery": ("2017-01-01", "2022-11-30"), "validation": ("2023-01-01", "2024-11-30"), "holdout": ("2025-01-01", "2026-09-30")}
-GATE = {"discovery": -2.0, "validation": -1.65, "holdout": -1.65}
+GATE = {"discovery": -2.0, "validation": -2.0, "holdout": -1.65}   # validation -2.0 per H115v (validation-only)
 D1 = pd.Timedelta(days=1)
 
 

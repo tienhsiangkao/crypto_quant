@@ -778,3 +778,10 @@ tested next on the long tail (H008).
 * Binance Launchpool tokens are given to BNB stakers before listing, so many holders are farmers expected to sell. In 2020–22 the 20
   Launchpool listings lost 36% against the market over days 2–62, the other 185 listings 31%: a difference of 6 points, well within
   noise (t −0.6). The new-listing fade (H030) is general; how the tokens were first distributed does not change it measurably.
+
+## F067 — After a DeFi hack the token drops at once; the month after is mixed, except perhaps for large hacks (H115/H115v), 2026-12-03
+* New data: DefiLlama's hacks database (1,388 incidents), 24 hacks ≥ $1M on tokens traded on Binance in 2018–24. The token falls
+  5–7% against BTC on the hack day, but the following month was not reliably negative: −3% (2018–22, 8 events) and −7.5% (2023–24,
+  t −1.7, short of the bar). The perp short won 75% of the time but lost 141% once.
+* Large hacks look different from small ones (2023–24: −22% vs +7% over the month after), a pattern found after looking; it is
+  forward-tested as P021 (hacks ≥ $10M) with the 2025–26 data left unread.

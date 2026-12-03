@@ -2672,3 +2672,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * Identical events, code and **primary window (days +2..+30)** — the short window that looked strong in the 8 discovery events is
   not promoted to primary. **Validation** (2023-01..2024-11): mean < 0 and NW t (5, event-day means) **≤ −2.0**, ≥ 10 events (fewer =
   inconclusive → prospective, holdout not read). **Holdout** (2025-01..2026-09): single run, t ≤ −1.65, ≥ 10 events.
+* **H115v validation (E128, 16 events 2023-01..2024-11): FAIL.** Days +2..+30 vs BTC **−7.53%**, median −16.24%, 62.5% negative, NW t
+  **−1.67** (gate −2.0). Note: the script initially printed "pass" because it still applied H115's −1.65 validation gate; corrected to
+  H115v's registered −2.0 (E128 `GATE`) and re-run: fail. Day 0 −5.4% (t −4.3); days +2..+5 −2.5% (t −2.6). Descriptive, after the
+  test: hacks at or above the median amount −22.21% (8 events, 7 negative, t −10.3), below the median +7.15% (t 1.5). Perp short
+  (12) mean +1.1%, median +14.8%, worst −140.7%. **Holdout not read.** The size split is post-hoc → prospective P021 only.

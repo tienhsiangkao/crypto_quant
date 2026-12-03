@@ -1,0 +1,84 @@
+{
+ "partition": "validation",
+ "events": 16,
+ "skipped": [
+  "EUL",
+  "KERNEL",
+  "PUMP",
+  "TORN"
+ ],
+ "primary_car_2_30": {
+  "events": 16,
+  "days": 16,
+  "mean_pct": -7.53,
+  "median_pct": -16.24,
+  "share_neg": 0.625,
+  "t": -1.67
+ },
+ "day0": {
+  "events": 16,
+  "days": 16,
+  "mean_pct": -5.38,
+  "median_pct": -4.86,
+  "share_neg": 0.812,
+  "t": -4.3
+ },
+ "day1": {
+  "events": 16,
+  "days": 16,
+  "mean_pct": -0.78,
+  "median_pct": -1.68,
+  "share_neg": 0.562,
+  "t": -0.73
+ },
+ "car_2_5": {
+  "events": 16,
+  "days": 16,
+  "mean_pct": -2.5,
+  "median_pct": -2.05,
+  "share_neg": 0.812,
+  "t": -2.61
+ },
+ "large_hacks": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": -22.21,
+  "median_pct": -23.02,
+  "share_neg": 0.875,
+  "t": -10.27
+ },
+ "small_hacks": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": 7.15,
+  "median_pct": 3.87,
+  "share_neg": 0.375,
+  "t": 1.51
+ },
+ "events_list": [
+  "ORN 2023-02-02 $3M +3%",
+  "DF 2023-02-10 $4M +29%",
+  "RPL 2023-03-30 $4M +5%",
+  "YFI 2023-04-13 $12M -18%",
+  "MULTI 2023-07-07 $126M -40%",
+  "CRV 2023-07-30 $62M -11%",
+  "DYDX 2023-11-18 $9M -28%",
+  "KNC 2023-11-22 $48M -18%",
+  "RDNT 2024-01-02 $4M -14%",
+  "SPELL 2024-01-30 $6M +69%",
+  "WOO 2024-03-05 $9M -37%",
+  "NFP 2024-03-15 $3M -51%",
+  "LRC 2024-06-09 $5M -18%",
+  "TAO 2024-07-02 $8M +15%",
+  "BANANA 2024-09-19 $3M +36%",
+  "RDNT 2024-10-16 $50M -41%"
+ ],
+ "perp_short_2_30": {
+  "n": 12,
+  "mean_pct": 1.11,
+  "median_pct": 14.77,
+  "worst_pct": -140.7,
+  "hit": 0.75
+ },
+ "pass": false
+}

@@ -168,3 +168,10 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Rules: E125 unchanged (inclusion notices from Binance's CMS news catalog; coins with USDT spot ≥ 60 days; coins with a delisting
   notice in [day 0, day 5] excluded). Notices from 2026-11-01. Score after ≥ 8 notices: success if mean CAR(+1..+5) < 0 and a
   notice-level t (mean / s.e. across notices) ≤ −1.65; report the BTC-hedged perp short descriptively. No trades are placed.
+
+## P021 — Tokens of protocols hit by a large hack (≥ $10M) keep falling over the next month (registered 2026-12-03, post-hoc from H115/H115v; holdout not read)
+* H115/H115v (days +2..+30 vs BTC): all hacks −3.1% (2018–22, 8 events) and −7.5% (2023–24, t −1.67, failed the −2.0 bar); hacks at
+  or above the median size −7.7% (4 events) and −22.2% (8 events), smaller hacks flat to positive. Found after looking, so prospective only.
+* Rules: E128 unchanged except the event filter amount ≥ $10M (DefiLlama hacks; token on Binance USDT spot ≥ 60 days; same token
+  within 30 days counted once). Hacks from 2026-11-01. Score after ≥ 12 events: success if mean CAR(+2..+30) < 0 with t ≤ −1.65;
+  perp short reported descriptively. No trades are placed.
