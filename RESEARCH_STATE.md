@@ -144,6 +144,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H107 | Upbit giveback starts intraday (design): listing hour +1 → day-0 close | −3.19% (t −3.19), n 36 (disc + val pooled) | — | not read | Pass (design) → P017 |
 | H108 | Upbit warning designation → rebound days +1..+5 | −0.34% (t −1.64), n 15 | — | — | Rejected (no rebound) |
 | H108b | Upbit warning → intraday continuation T+1h → close (post-hoc) | −4.2% (t −6.58) | 3 events: inconclusive | not read | Inconclusive → P018 |
+| H109 | Binance spot premium over multi-venue index → next week | +14.3 bp (t +0.34); next day +58 bp (t +2.5, wrong sign) | — | — | Rejected at discovery |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
 | H103 | Wikipedia attention spikes → next month | not testable: median 4.5 coins/month (current-title pageviews start 2021–24) | — | — | Not testable (coverage) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
@@ -173,6 +174,7 @@ Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback, P017 early ent
 | Upbit KRW first trading day, 203 markets also on Binance | 2017-09..2026-11 | `data/raw/upbit/upbit_krw_first_day.txt` (browser, bisection) |
 | Bithumb KRW first trading day, 293 markets also on Binance | 2018-04..2026-11 | `data/raw/bithumb/bithumb_krw_first_day.txt` (browser, bisection; KST dates) |
 | Upbit announcements (6,072, 2017-10..2026-12): 93 warning designations with tickers | 2019..2026 | `data/raw/upbit/upbit_warning_designations.txt` (browser) |
+| USDⓈ-M perp index prices (indexPriceKlines 1d), 461 perps | 2020-01..2026-10 (split by partition) | `scripts/fetch_index_klines.py` |
 | Wikipedia pageviews, 29 coin articles | 2015-07.. (split by partition) | `scripts/fetch_wiki_pageviews.py`; current title only |
 | Coin Metrics Community: BTC/ETH exchange flows; MVRV + market cap for 73 native assets | 2010..2026-12 (split by partition) | `scripts/fetch_coinmetrics.py`; current vintage; market cap unused so far (fills the CoinGecko gap) |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web

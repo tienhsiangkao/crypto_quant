@@ -1,4 +1,4 @@
-# P009 liquid coin-age book (top-50) — as of 2026-12-01 (UTC)
+# P009 liquid coin-age book (top-50) — as of 2026-12-02 (UTC)
 
 Months scored: **0 / 18**. 
 

@@ -1,0 +1,33 @@
+{
+ "partition": "discovery",
+ "weeks": 128,
+ "coins_per_week_median": 113.0,
+ "bp_abs_median_bp": 2.7,
+ "primary": {
+  "weeks": 128,
+  "mean_bp": 14.3,
+  "t": 0.34
+ },
+ "raw_bp": {
+  "weeks": 128,
+  "mean_bp": 17.3,
+  "t": 0.44
+ },
+ "next_day": {
+  "weeks": 128,
+  "mean_bp": 58.4,
+  "t": 2.5
+ },
+ "by_year_bp": {
+  "2020": 0.9,
+  "2021": -26.3,
+  "2022": 63.4
+ },
+ "book_low_minus_high_quintile_simple": {
+  "weeks": 128,
+  "mean_pct": -0.821,
+  "t": -1.69,
+  "sharpe": -0.92
+ },
+ "pass": false
+}

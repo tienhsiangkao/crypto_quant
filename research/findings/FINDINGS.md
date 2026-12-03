@@ -736,3 +736,9 @@ tested next on the long tail (H008).
   news about the coin, not just a Korean flow shock.
 * The intraday continuation could not be checked in 2023–24 (only 3 warned coins traded on Binance), so it was not taken to the
   holdout; it is forward-tested as P018.
+
+## F061 — Binance leads, it does not overshoot (H109), 2026-12-03
+* Comparing each coin's Binance spot price with its perp index (a multi-exchange composite) at 00:00 UTC: the gap is tiny (median
+  2.7 bp) and an unusually high Binance premium did not predict a weak next week (t +0.3, 2020–22). If anything the coin rose the
+  next day (t +2.5): Binance's order flow is where prices move first, not a local crowd that overpays. Unlike Upbit's won market,
+  Binance is not a segmented venue, so the H099b-style local demand reversal has no counterpart here.

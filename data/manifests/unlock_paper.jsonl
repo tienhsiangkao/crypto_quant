@@ -2,3 +2,4 @@
 {"asof": "2026-11-30", "snapshot": "2026-11-30", "market_universe": 200, "scheduled": 370, "open": 0, "closed": 0, "scored": 0, "skipped": 0, "cancelled": 0, "mean_net": null, "median_net": null, "hit": null, "worst": null, "top5_share": null}
 {"asof": "2026-11-30", "snapshot": "2026-12-01", "market_universe": 200, "scheduled": 345, "open": 0, "closed": 0, "scored": 0, "skipped": 0, "cancelled": 27, "mean_net": null, "median_net": null, "hit": null, "worst": null, "top5_share": null}
 {"asof": "2026-12-01", "snapshot": "2026-12-01", "market_universe": 200, "scheduled": 372, "open": 0, "closed": 0, "scored": 0, "skipped": 0, "cancelled": 27, "mean_net": null, "median_net": null, "hit": null, "worst": null, "top5_share": null}
+{"asof": "2026-12-02", "snapshot": "2026-12-01", "market_universe": 200, "scheduled": 372, "open": 0, "closed": 0, "scored": 0, "skipped": 0, "cancelled": 27, "mean_net": null, "median_net": null, "hit": null, "worst": null, "top5_share": null}

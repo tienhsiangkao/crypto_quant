@@ -1,4 +1,4 @@
-# P006 unlock-window paper test — as of 2026-12-01 (UTC)
+# P006 unlock-window paper test — as of 2026-12-02 (UTC)
 
 Schedule snapshot: DeFiLlama 2026-12-01. Market basket: 200 coins (equal-weight top-200).
 

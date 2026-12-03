@@ -2502,3 +2502,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   Universe: top-200 (`xs_panel`) with a perp index; weeks with ≥ 20 coins. **Primary:** Fama–MacBeth slope on the demeaned ABP rank,
   NW(4) t: slope < 0 and t ≤ −2.0 in discovery (weeks 2020-07..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
 * **Secondary:** raw BP rank; next-day horizon; by year; top-minus-bottom quintile in simple returns with 20 bp per unit turnover.
+* **H109 data:** `indexPriceKlines` 1d for 461 perps (17,901 monthly files, 1,289 months absent from the archive; checksum-verified;
+  `scripts/fetch_index_klines.py` → `um_index_1d.parquet` split by partition).
+* **H109 discovery (E122, 128 weeks 2020-07..2022-12, median 113 coins/week): REJECTED.** FM slope on ABP rank **+14.3 bp/week**
+  (NW t **+0.34**; prediction < 0, gate −2.0). The premium is tiny (median |BP| 2.7 bp) because Binance spot is a large index
+  component. Raw BP +17.3 bp (t 0.44). By year 2020 +0.9, 2021 −26.3, 2022 +63.4 bp. Secondary, opposite to the registered sign:
+  next-day slope **+58.4 bp (t +2.50)** — coins at a Binance premium rise the next day (Binance leads the other venues; no local
+  overreaction). Low-minus-high quintile book −0.82%/week (t −1.69). No validation run; the next-day lead is not pursued
+  (sub-day, a few bp of premium, and the same lead-lag family as H080, which costs exceed).
