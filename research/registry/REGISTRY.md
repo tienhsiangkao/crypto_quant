@@ -2644,3 +2644,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
   −30.81%: difference **−5.68 pts, Welch t −0.56** (gate −2.0); medians −43.8% vs −32.7%. Days 2..32 +6.4 pts (t 0.59); days 32..92
   −9.0 pts (t −0.83). The perp-short comparison is not meaningful (only 2 Launchpool listings had a perp at entry). Every new listing
   fades about a third in two months; free farmed supply does not measurably add to it. No validation run.
+
+## H115 — Tokens of hacked DeFi protocols keep falling after the hack (registered 2026-12-03, after reading the hacks schema only, before mapping events or computing any return)
+
+* **Mechanism:** a protocol exploit is public within hours, but its consequences — lost deposits, TVL withdrawals, governance fights
+  over compensation, possible token dilution to refill reserves — unfold over weeks. If investors under-react (as with Binance's
+  delisting notices, H111v), the token keeps lagging after the first days. **Competing prediction:** panic selling overshoots and the
+  token rebounds (a significant positive CAR = REJECTED, wrong sign).
+* **Data (new):** DefiLlama hacks endpoint (`api.llama.fi/hacks`, public; 1,388 records with date, amount, protocol id), mapped to a
+  token through DefiLlama's protocol list (`api.llama.fi/protocols`: id → symbol, including parent protocols); Binance USDT spot.
+* **Events:** amount ≥ $1M; protocol symbol trades on Binance USDT spot with ≥ 60 days of history before day 0; stablecoins and
+  wrapped assets excluded; same token hacked again within 30 days: first event only. Day 0 = the hack's UTC date.
+* **Primary (E128):** CAR = Σ (coin − BTC) Binance daily log returns from the close of day 1 to the close of day 30 (days +2..+30; day
+  1 left for the news to spread). Mean < 0 and NW t (5 lags, event-day means) ≤ −2.0 in discovery (day 0 ≤ 2022-11-30, ≥ 10 events)
+  → validation 2023-01..2024-11 (t ≤ −1.65, ≥ 10 events) → holdout 2025-01..2026-09 single run. Fewer events = inconclusive →
+  prospective, holdout not read.
+* **Secondary:** day 0 and day 1 moves; days +2..+5; by size (amount above/below the median); perp short +2..+30 (BTC-hedged, funding,
+  30 bp; mean, median, worst).
