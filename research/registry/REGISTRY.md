@@ -2625,3 +2625,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   down; day-0 close → removal +6.9% (t 0.54, 6 notices); +1..+30 +5.5% (t 0.6). A perp delisting reads as a weak-coin signal, not
   a binding short constraint (most of these coins could still be borrowed on margin or shorted elsewhere). No validation run
   (2023–24 has only ~5 USDT-perp notices anyway).
+
+## H114 — Launchpool listings fade more than other new listings (registered 2026-12-03, after reading Launchpool titles only; uses H030's events, holdout spent)
+
+* **Mechanism (supply overhang, H030/H042):** Launchpool tokens are farmed for free by users who lock BNB for a few weeks; most farmers
+  are not holders and sell after the listing, on top of the usual new-listing fade. Prediction: H030's 60-day fade (CAR days 2..62
+  vs the top-200 market) is deeper for Launchpool listings.
+* **Data (new):** Binance CMS "New Cryptocurrency Listing" catalog (2,312 titles, browser): titles "Introducing <name> (<TICKER>) on
+  Binance Launchpool…" (64; titles without a ticker in parentheses, e.g. batched fan tokens, are not events). Events and CARs:
+  H030's E044 event files unchanged.
+* **Statistic:** within a partition, mean CAR(2..62) of Launchpool listings minus mean CAR of the other listings, Welch t.
+  Discovery: listings with day 0 from 2020-09-01 (Launchpool began 2020-09) to the end of the E044 discovery file; validation:
+  E044 validation file. Gates: difference < 0 and t ≤ −2.0 (discovery), t ≤ −1.65 (validation), ≥ 8 Launchpool events each
+  (fewer = inconclusive). **Holdout:** H030's holdout is spent, so a validation pass leads to a prospective registration.
+* **Secondary:** CAR 2..32 and 32..92 split; perp-short net (E044 `short_net`) by group.
