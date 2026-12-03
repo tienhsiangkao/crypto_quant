@@ -147,6 +147,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | **H111/H111v** | **Binance delisting announcement → days +1..+5** | 4 events: inconclusive | −12.4% (t −3.13), validation-only gate | **−24.1% (t −4.26)**; perp short mean +1.6%, worst −328% | **REPLICATED (statistical)** → P019 |
 | H112 | Binance monitoring tag → days +1..+5 (validation-only) | — | −12.2%, 91% negative, 5 notices (t not computable) | not read | Inconclusive → P020 |
 | H113 | USDT-perp delisting (spot kept) → coin rises | −5.5% (t −1.42), 9 notices; notice hour +14% | — | — | Rejected at discovery |
+| H114 | Launchpool listings fade more than other listings (H030 split) | −5.7 pts (t −0.56), 20 vs 185 | — | spent | Rejected at discovery |
 | H110 | Causal EMD trend vs H017 trend (top-50) | −0.43%/mo (t −1.20); EMD Sharpe 0.35 vs 0.77; non-causal EMD Sharpe 1.24 (look-ahead) | — | — | Rejected at discovery |
 | H109 | Binance spot premium over multi-venue index → next week | +14.3 bp (t +0.34); next day +58 bp (t +2.5, wrong sign) | — | — | Rejected at discovery |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |

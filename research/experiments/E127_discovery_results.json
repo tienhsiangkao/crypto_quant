@@ -1,0 +1,60 @@
+{
+ "partition": "discovery",
+ "launchpool": 20,
+ "other": 185,
+ "launchpool_coins": [
+  "ALICE",
+  "ANC",
+  "ATA",
+  "BTCST",
+  "CITY",
+  "CTK",
+  "DAR",
+  "DODO",
+  "GAL",
+  "HARD",
+  "HIGH",
+  "KLAY",
+  "LIT",
+  "MBOX",
+  "MC",
+  "QI",
+  "REEF",
+  "SANTOS",
+  "TLM",
+  "UNFI"
+ ],
+ "car": {
+  "lp_mean_pct": -36.49,
+  "other_mean_pct": -30.81,
+  "diff_pct": -5.68,
+  "welch_t": -0.56,
+  "lp_median_pct": -43.75,
+  "other_median_pct": -32.72
+ },
+ "car_2_32": {
+  "lp_mean_pct": -17.38,
+  "other_mean_pct": -23.75,
+  "diff_pct": 6.37,
+  "welch_t": 0.59,
+  "lp_median_pct": -14.7,
+  "other_median_pct": -23.3
+ },
+ "car_32_92": {
+  "lp_mean_pct": -18.41,
+  "other_mean_pct": -9.39,
+  "diff_pct": -9.02,
+  "welch_t": -0.83,
+  "lp_median_pct": -27.08,
+  "other_median_pct": -12.98
+ },
+ "short_net": {
+  "lp_mean_pct": 84.26,
+  "other_mean_pct": 30.91,
+  "diff_pct": 53.35,
+  "welch_t": 3.32,
+  "lp_median_pct": 84.26,
+  "other_median_pct": 27.18
+ },
+ "pass": false
+}

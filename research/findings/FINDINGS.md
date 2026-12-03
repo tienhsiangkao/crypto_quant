@@ -773,3 +773,8 @@ tested next on the long tail (H008).
   −5.5% drift over five days (85% of coins). A perp delisting is read as a sign the coin is fading; it does not create a binding
   short-sale constraint, since margin borrowing and other venues remain. The short-constraint mechanism (M1') bites at the first
   arrival of shorting, not at its partial removal.
+
+## F066 — Farmed (Launchpool) tokens fade no more than other new listings (H114), 2026-12-03
+* Binance Launchpool tokens are given to BNB stakers before listing, so many holders are farmers expected to sell. In 2020–22 the 20
+  Launchpool listings lost 36% against the market over days 2–62, the other 185 listings 31%: a difference of 6 points, well within
+  noise (t −0.6). The new-listing fade (H030) is general; how the tokens were first distributed does not change it measurably.

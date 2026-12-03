@@ -2639,3 +2639,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   E044 validation file. Gates: difference < 0 and t ≤ −2.0 (discovery), t ≤ −1.65 (validation), ≥ 8 Launchpool events each
   (fewer = inconclusive). **Holdout:** H030's holdout is spent, so a validation pass leads to a prospective registration.
 * **Secondary:** CAR 2..32 and 32..92 split; perp-short net (E044 `short_net`) by group.
+* **H114 data:** 62 Launchpool tickers from 64 titles (`data/raw/binance/binance_launchpool_tickers.txt`, hash 1911619915 verified).
+* **H114 discovery (E127, listings 2020-09..2022-10: 20 Launchpool vs 185 other): REJECTED.** CAR(2..62) Launchpool −36.49% vs other
+  −30.81%: difference **−5.68 pts, Welch t −0.56** (gate −2.0); medians −43.8% vs −32.7%. Days 2..32 +6.4 pts (t 0.59); days 32..92
+  −9.0 pts (t −0.83). The perp-short comparison is not meaningful (only 2 Launchpool listings had a perp at entry). Every new listing
+  fades about a third in two months; free farmed supply does not measurably add to it. No validation run.
