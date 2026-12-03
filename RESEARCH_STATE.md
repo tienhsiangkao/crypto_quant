@@ -136,6 +136,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H098 | On-chain MVRV (capital-gains overhang) cross-section | −0.99%/mo (t −0.79); 0.00 with controls | — | — | Rejected at discovery |
 | H100 | Pairs trading (distance method, top-50) | −1.76%/mo (t −0.68); worst portfolio −217% (MATIC/BNB shorts) | — | — | Rejected at discovery |
 | H101 | Market-wide crash hour → basket rebound 72h | −0.34% (t −0.23), n 96; median +2.0%, LUNA −56% | — | contaminated, not used | Rejected at discovery |
+| H102 | Upbit coin-level relative premium → Binance next week | — | — | — | Withdrawn before data (no browser→disk path for daily prices) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
