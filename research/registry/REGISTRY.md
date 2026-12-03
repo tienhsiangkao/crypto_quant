@@ -2334,3 +2334,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   inconclusive). **Holdout** (2025-01..2026-09) single run, t ≤ −1.65.
 * **Economics (reported, not gated):** short the Binance perp at the close of day 0, cover at the close of day 5, BTC-hedged,
   30 bp round trip plus funding; mean, median, worst, hit.
+* **H099b validation (E112, 18 events on 18 listing days 2023-01..2024-11; 9 skipped): PASS.** Days +1..+5 vs BTC −6.64%, median
+  −7.75%, 77.8% negative, NW t **−3.39** (gate −2.0). Listing day +15.95% (t 4.12); run-up +6.10% (t 1.97). Perp short 5 days (18,
+  BTC-hedged, funding, 30 bp): +4.88%/trade, median +7.31%, hit 77.8%, worst −36.1%, t 1.60. Descriptive only (H099's primary
+  already failed): CAR +1..+30 −12.07% (t −2.42). The holdout (listing days 2025-01-01..2026-09-30) runs once after this commit;
+  pass = mean < 0 and t ≤ −1.65.

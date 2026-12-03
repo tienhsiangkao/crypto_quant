@@ -1,0 +1,81 @@
+{
+ "partition": "validation",
+ "events": 18,
+ "skipped": 9,
+ "primary_car30": {
+  "events": 18,
+  "days": 18,
+  "mean_pct": -12.07,
+  "median_pct": -10.3,
+  "share_neg": 0.778,
+  "t": -2.42
+ },
+ "day0": {
+  "events": 18,
+  "days": 18,
+  "mean_pct": 15.95,
+  "median_pct": 6.6,
+  "share_neg": 0.111,
+  "t": 4.12
+ },
+ "runup_m10_m1": {
+  "events": 18,
+  "days": 18,
+  "mean_pct": 6.1,
+  "median_pct": 3.58,
+  "share_neg": 0.278,
+  "t": 1.97
+ },
+ "car_1_5": {
+  "events": 18,
+  "days": 18,
+  "mean_pct": -6.64,
+  "median_pct": -7.75,
+  "share_neg": 0.778,
+  "t": -3.39
+ },
+ "no_coinbase_within_30d": {
+  "events": 17,
+  "days": 17,
+  "mean_pct": -12.62,
+  "median_pct": -10.33,
+  "share_neg": 0.765,
+  "t": -2.26
+ },
+ "descriptive_simple_ab30": {
+  "events": 18,
+  "days": 18,
+  "mean_pct": -9.87,
+  "median_pct": -10.28,
+  "share_neg": 0.778,
+  "t": -1.76
+ },
+ "pass": true,
+ "H099b_pass": true,
+ "H099b_perp_short_5d": {
+  "n": 18,
+  "mean_pct": 4.88,
+  "median_pct": 7.31,
+  "worst_pct": -36.1,
+  "hit": 0.778,
+  "t": 1.6
+ },
+ "perp_short": {
+  "n": 18,
+  "mean_pct": 9.55,
+  "median_pct": 10.19,
+  "worst_pct": -66.0,
+  "hit": 0.778,
+  "t": 1.5
+ },
+ "by_year": {
+  "2023": {
+   "n": 7,
+   "mean_pct": -1.62
+  },
+  "2024": {
+   "n": 11,
+   "mean_pct": -18.73
+  }
+ }
+}
