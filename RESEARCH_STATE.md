@@ -240,6 +240,8 @@ stablecoin and counterparty risks not modeled.
    from forward scoring (P006–P014) and genuinely new data (other venues, on-chain, order books in the holdout window). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
+0. Not pursued (2026-12-03, timing only, no returns computed): a long from Upbit's listing announcement to the KRW opening.
+   Upbit opens within 0.5 h of the notice in about half of the 2018–24 events; only ~16 of 36 had a gap ≥ 2 h, too few.
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.
 2. Bybit/OKX are unreachable from the shell (connection resets); Bybit's public archive opens in the in-app browser only
    (trade files per day, too heavy to pull that way). ETF-flow tables sit behind a bot check — not used.
