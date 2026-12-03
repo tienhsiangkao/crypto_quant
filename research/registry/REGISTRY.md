@@ -2510,3 +2510,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   next-day slope **+58.4 bp (t +2.50)** — coins at a Binance premium rise the next day (Binance leads the other venues; no local
   overreaction). Low-minus-high quintile book −0.82%/week (t −1.69). No validation run; the next-day lead is not pursued
   (sub-day, a few bp of premium, and the same lead-lag family as H080, which costs exceed).
+
+## H110 — Causal EMD trend (Huang et al. 1998) vs a simple multi-horizon trend (registered 2026-12-03, before any computation; owner asked about EMD)
+
+* **Question:** Empirical Mode Decomposition separates a price series into oscillating modes (IMFs) and a slow residual. Published
+  EMD forecasting results often decompose the full series before splitting train/test, so each "predictor" at time t contains
+  information from after t (the spline envelopes need extrema on both sides). Does a **causal** EMD trend signal — decomposition of
+  trailing data only, read at its last point — beat the simple H017 trend filter? And how much does the non-causal version flatter?
+* **Framework (E123 = E031 / H017):** top-50 universe (BTC excluded by the panel), monthly rebalance on day 1 at 00:00, executed at
+  the next day's price, vol-scaled long/flat w = signal × (0.40/σ)/N, 15 bp per side. Eligible: in the universe with a complete
+  512-day price history (no gaps) at the rebalance date; both strategies use the identical eligible set.
+* **EMD signal (fixed):** PyEMD 1.9.0 `EMD()` with default settings on the trailing 512 daily log closes ending at the rebalance date.
+  Slow component = residue + every IMF whose mean period (2 × 512 / number of zero crossings) is ≥ 120 days. Signal = 1 if the
+  slow component's value at the last point exceeds its value 30 days earlier, else 0. **H017 signal:** max(mean sign of the 30/90/
+  180/365-day log returns, 0).
+* **Primary:** monthly return difference EMD book − H017 book (same coins, same scaling): mean > 0 and HAC(3) t ≥ 2.0 in discovery
+  (2019–22) → validation 2023–24 (t ≥ 1.65) → holdout single run. **Secondary:** each book's Sharpe, max drawdown and α vs
+  always-long; BTC-only versions (EMD vs 200-day MA, descriptive).
+* **Leakage demonstration (descriptive, not a hypothesis):** the same EMD rule applied to a single decomposition of each coin's
+  *whole* log-price series through the end of the partition (non-causal), read at each rebalance date. Reported side by side.
