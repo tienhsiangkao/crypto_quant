@@ -2243,3 +2243,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   converged inside 90 days (mean 34 days open). The portfolio formed 2020-12-01 lost 217% of committed capital: shorts in MATIC
   (×11.9 in 90 days) and BNB (×6.7) after they diverged from their pair. Pairs drawn mostly from the old large caps (BCH, EOS, LTC,
   DASH, ETC). Same short-tail failure as H009-S/H011-S; no validation run.
+
+## H101 — Market-wide liquidation cascades rebound: buy the altcoin basket after a crash hour (registered 2026-12-03, before any computation)
+
+* **Motivation and contamination (disclosed):** H079b's holdout run showed that the 10 Oct 2025 market-wide cascade rebounded
+  (+19% in 72 hours over 290 coins). That observation came from the holdout, so **H101's holdout is contaminated and will not be
+  used**; a pass in discovery and validation leads to a prospective registration, not a holdout run.
+* **Mechanism:** in a market-wide cascade, leveraged longs are liquidated at any price across all coins at once; the selling is
+  forced and uninformed, so the basket overshoots and recovers as liquidity providers return (Brunnermeier–Pedersen liquidity
+  spirals). Unlike coin-specific crashes (H079: continuation), the news content of a market-wide forced sale is small.
+* **Data:** Binance USDT spot 1h closes; universe = daily top-100 by 30-day volume (`xs_panel.build(top_n=100)`, BTC excluded).
+* **Design (E114):** basket hour return M_h = equal-weight mean of hourly log returns of universe coins (universe of the UTC day
+  of h), hours with ≥ 30 coins. **Crash hour:** M_h ≤ −4%. Clustering: the first crash hour opens an event; later crash hours
+  within 72 hours belong to it. **Outcome:** CAR72 = Σ M over hours h+2..h+73 (skip one hour, as H078).
+* **Primary:** mean CAR72 > 0 and t = mean / s.d. × √n ≥ 2.0 over events in discovery (2018-01-01..2022-12-28), at least 8
+  events (fewer = insufficient) → validation 2023-01..2024-12 (t ≥ 1.65, at least 4 events; fewer = inconclusive) → prospective.
+* **Secondary:** CAR72 minus the partition's unconditional mean 72-hour basket return; BTC over the same window; the h+1 hour;
+  CAR24; thresholds −3% and −5% (descriptive).
+* **Economics (simple returns):** buy the equal-weight top-100 spot basket at the close of h+1, sell at h+73, 20 bp round trip;
+  mean, median, worst, hit.
