@@ -146,6 +146,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H108b | Upbit warning → intraday continuation T+1h → close (post-hoc) | −4.2% (t −6.58) | 3 events: inconclusive | not read | Inconclusive → P018 |
 | **H111/H111v** | **Binance delisting announcement → days +1..+5** | 4 events: inconclusive | −12.4% (t −3.13), validation-only gate | **−24.1% (t −4.26)**; perp short mean +1.6%, worst −328% | **REPLICATED (statistical)** → P019 |
 | H112 | Binance monitoring tag → days +1..+5 (validation-only) | — | −12.2%, 91% negative, 5 notices (t not computable) | not read | Inconclusive → P020 |
+| H113 | USDT-perp delisting (spot kept) → coin rises | −5.5% (t −1.42), 9 notices; notice hour +14% | — | — | Rejected at discovery |
 | H110 | Causal EMD trend vs H017 trend (top-50) | −0.43%/mo (t −1.20); EMD Sharpe 0.35 vs 0.77; non-causal EMD Sharpe 1.24 (look-ahead) | — | — | Rejected at discovery |
 | H109 | Binance spot premium over multi-venue index → next week | +14.3 bp (t +0.34); next day +58 bp (t +2.5, wrong sign) | — | — | Rejected at discovery |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
@@ -180,6 +181,7 @@ Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback, P017 early ent
 | USDⓈ-M perp index prices (indexPriceKlines 1d), 461 perps | 2020-01..2026-10 (split by partition) | `scripts/fetch_index_klines.py` |
 | Binance spot-delisting announcements (48, publish time) | 2018-10..2026-10 | `data/raw/binance/binance_spot_delist_announcements.txt` (browser, CMS API) |
 | Binance monitoring-tag inclusion notices (26) | 2023-10..2026-11 | `data/raw/binance/binance_monitoring_tag_notices.txt` (browser) |
+| Binance futures-delisting notices (74) | 2021-02..2026-10 | `data/raw/binance/binance_futures_delist_notices.txt` (browser) |
 | Wikipedia pageviews, 29 coin articles | 2015-07.. (split by partition) | `scripts/fetch_wiki_pageviews.py`; current title only |
 | Coin Metrics Community: BTC/ETH exchange flows; MVRV + market cap for 73 native assets | 2010..2026-12 (split by partition) | `scripts/fetch_coinmetrics.py`; current vintage; market cap unused so far (fills the CoinGecko gap) |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web

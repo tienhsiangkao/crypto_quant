@@ -766,3 +766,10 @@ tested next on the long tail (H008).
   of −7.6% (13 coins with perps).
 * Five notices are too few for the registered statistic, so this stays unproven; the 2025–26 data was left unread and the effect is
   forward-tested as P020. Together with H111v: Binance's own risk warnings are under-reacted to.
+
+## F065 — Losing the perp does not make a coin overpriced (H113), 2026-12-03
+* Mirror test of H010 (coins fall once they become shortable): when Binance removed a coin's USDT perp but kept spot trading (13 coins,
+  9 notices in 2022), the coin did not rise. A brief squeeze in the notice hour (+14% on average, not significant) was followed by a
+  −5.5% drift over five days (85% of coins). A perp delisting is read as a sign the coin is fading; it does not create a binding
+  short-sale constraint, since margin borrowing and other venues remain. The short-constraint mechanism (M1') bites at the first
+  arrival of shorting, not at its partial removal.

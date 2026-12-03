@@ -1,0 +1,68 @@
+{
+ "partition": "discovery",
+ "coins": 13,
+ "notes": {
+  "no_spot": [
+   "DOTECOUSDT",
+   "FTTBUSDUSDT",
+   "LUNAUSDT"
+  ],
+  "spot_delist_pm30": []
+ },
+ "primary_car5": {
+  "coins": 13,
+  "notices": 9,
+  "mean_pct": -5.5,
+  "coin_mean_pct": -7.16,
+  "share_pos": 0.154,
+  "t": -1.42
+ },
+ "notice_hour": {
+  "coins": 13,
+  "notices": 9,
+  "mean_pct": 14.42,
+  "coin_mean_pct": 9.45,
+  "share_pos": 0.538,
+  "t": 1.0
+ },
+ "day0": {
+  "coins": 13,
+  "notices": 9,
+  "mean_pct": 5.39,
+  "coin_mean_pct": 7.19,
+  "share_pos": 0.538,
+  "t": 1.06
+ },
+ "to_removal": {
+  "coins": 8,
+  "notices": 6,
+  "mean_pct": 6.88,
+  "coin_mean_pct": 3.58,
+  "share_pos": 0.231,
+  "t": 0.54
+ },
+ "car30": {
+  "coins": 11,
+  "notices": 8,
+  "mean_pct": 5.54,
+  "coin_mean_pct": 5.59,
+  "share_pos": 0.385,
+  "t": 0.6
+ },
+ "symbols": [
+  "AKRO",
+  "ANC",
+  "BLZ",
+  "BTS",
+  "BTTC",
+  "CVC",
+  "DODO",
+  "ICP",
+  "RAY",
+  "SC",
+  "SRM",
+  "TLM",
+  "YFII"
+ ],
+ "pass": false
+}

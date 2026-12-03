@@ -2617,3 +2617,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   holdout single run.
 * **Secondary:** notice-hour move; CAR from day-0 close to the last spot close before the perp's removal time; CAR +1..+30
   (does any overpricing reverse after removal?).
+* **H113 data:** 74 futures-delisting notices 2021–2026 (`data/raw/binance/binance_futures_delist_notices.txt`, hash 613079788
+  verified); 2023's many notices concern BUSD-quoted perps only (a USDT perp remained) and are not events.
+* **H113 discovery (E126, 13 coins on 9 notices 2022; DOTECO, FTTBUSD and LUNA without a usable spot series): REJECTED.** Days
+  +1..+5 vs BTC, notice-level mean **−5.50%** (coin mean −7.16%, 15% positive), t **−1.42**: no rise (prediction > 0, gate +2.0).
+  Notice hour +14.4% (t 1.0; 54% positive) — some covering squeezes at the notice — and day 0 +5.4% (t 1.1), then the drift turns
+  down; day-0 close → removal +6.9% (t 0.54, 6 notices); +1..+30 +5.5% (t 0.6). A perp delisting reads as a weak-coin signal, not
+  a binding short constraint (most of these coins could still be borrowed on margin or shorted elsewhere). No validation run
+  (2023–24 has only ~5 USDT-perp notices anyway).
