@@ -32,3 +32,4 @@
 2026-12-02T17:31:21.744231+00:00	spot_BTCUSDT_1h + coinbase BTC-USD daily 2025-26	H094b final holdout test (registry)
 2026-12-02T21:38:29.276905+00:00	spot_*_1h + um_*_1h/funding (Coinbase-listed coins)	H096 final holdout test (registry)
 2026-12-03T02:40:45.196329+00:00	spot_*_1h + um_*_1h/funding (Upbit-listed coins)	H099 final holdout test (registry)
+2026-12-03T04:00:05+00:00	um_*_funding (interval metadata)	paper_signals operational use (families already tested)

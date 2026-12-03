@@ -2465,3 +2465,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2023-01..2024-11 (t ≥ 1.65, ≥ 6 events; fewer = inconclusive) → holdout 2025-01..2026-09 single run.
 * **Secondary:** day-0 move; CAR +1..+30; intraday drift from T+1h to the day-0 UTC close (hourly). **Economics:** long the coin
   on Binance spot at the close of day 0, short BTC perp as hedge, exit day 5, 30 bp round trip: mean, median, worst, hit.
+* **H108 data:** 93 initial designation notices 2019-02..2026-11 (title rule; 15 batch notices resolved from bodies;
+  `data/raw/upbit/upbit_warning_designations.txt`, hash 4132221843 verified).
+* **H108 discovery (E121, 15 events on 9 days 2019–22; 110 skipped, mostly coins not on Binance): REJECTED.** Days +1..+5 vs BTC
+  **−0.34%** (median −2.26%, 40% positive, NW t **−1.64**; prediction > 0, gate +2.0): no rebound. Day 0 −5.12% (t −2.47).
+  Intraday from T+1h to the day-0 UTC close **−4.21%** (median −3.91%, 80% negative, t −6.58): the drop keeps going within the day.
+  CAR +1..+30 +5.12% (t 1.42). Hedged 5-day long +1.20% (median −2.54%, worst −15.5%). Coins: ANT BTS CTXC DASH DCR GTO IOTX KAVA KMD
+  LTC MBL NKN VITE XMR ZEC. The Korean-flow reversal of H099b does not hold for negative shocks; the intraday continuation is
+  post-hoc and goes to H108b.
+
+## H108b — Post-hoc: after an Upbit warning designation the coin keeps falling until the UTC close (registered 2026-12-03 after H108 discovery; validation-only at the stricter gate)
+
+* **Origin:** H108 discovery secondary (T+1h → day-0 UTC close −4.21%, t −6.58, n 15 on 9 days).
+* **Design (E121, unchanged events):** intraday drift = (coin − BTC) Binance hourly log change from the close of the hour after the
+  notice (T+1h) to 24:00 UTC of day 0; notices after 21:00 UTC excluded. **Validation** (day 0 2023-01..2024-11): mean < 0 and NW t
+  (5, event-day means) ≤ −2.0, ≥ 6 events (fewer = inconclusive). **Holdout** (2025-01..2026-09): single run, t ≤ −1.65.
+* **Economics (reported):** short at the close of T+1h, cover at 24:00 UTC, BTC-hedged, 30 bp round trip, simple returns on spot
+  prices as a proxy for the perp (funding over < 1 day ignored): mean, median, worst, hit.

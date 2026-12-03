@@ -1,0 +1,62 @@
+{
+ "partition": "discovery",
+ "events": 15,
+ "skipped": 110,
+ "primary_car5": {
+  "events": 15,
+  "days": 9,
+  "mean_pct": -0.34,
+  "median_pct": -2.26,
+  "share_pos": 0.4,
+  "t": -1.64
+ },
+ "day0": {
+  "events": 15,
+  "days": 9,
+  "mean_pct": -5.12,
+  "median_pct": -1.72,
+  "share_pos": 0.333,
+  "t": -2.47
+ },
+ "intraday_T1_to_close": {
+  "events": 15,
+  "days": 9,
+  "mean_pct": -4.21,
+  "median_pct": -3.91,
+  "share_pos": 0.2,
+  "t": -6.58
+ },
+ "car30": {
+  "events": 15,
+  "days": 9,
+  "mean_pct": 5.12,
+  "median_pct": 3.06,
+  "share_pos": 0.6,
+  "t": 1.42
+ },
+ "long_hedged_5d_net": {
+  "n": 15,
+  "mean_pct": 1.2,
+  "median_pct": -2.54,
+  "worst_pct": -15.5,
+  "hit": 0.4
+ },
+ "symbols": [
+  "ANT",
+  "BTS",
+  "CTXC",
+  "DASH",
+  "DCR",
+  "GTO",
+  "IOTX",
+  "KAVA",
+  "KMD",
+  "LTC",
+  "MBL",
+  "NKN",
+  "VITE",
+  "XMR",
+  "ZEC"
+ ],
+ "pass": false
+}
