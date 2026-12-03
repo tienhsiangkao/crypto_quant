@@ -2215,3 +2215,25 @@ Power note recorded now: 24 validation months give low power; criteria below are
   ±30 days (separates from H096); simple abnormal return (A2).
 * **Economics (perp subset):** short the Binance perp at the close of day 0, cover at day 30, BTC-hedged, 30 bp round trip plus
   funding: mean, median, worst, hit.
+
+## H100 — Pairs trading (distance method) among liquid coins (registered 2026-12-03, before any computation)
+
+* **Mechanism (Gatev, Goetzmann & Rouwenhorst 2006):** coins that have moved together (same sector, same investor base) are
+  near-substitutes; a temporary divergence driven by uninformed flow or a liquidity shock reverses, and whoever supplies the
+  liquidity (buys the laggard, shorts the leader) is paid for it. Limits: shorting needs a perp, divergences can be permanent
+  (hacks, unlocks, delistings), and the spread can widen further before converging.
+* **Data:** Binance USDT spot daily closes (`xs_panel.build`, top-50 by 30-day volume, BTC excluded, age ≥ 60 days).
+* **Design (E113):** a new portfolio at each month start d. **Formation** (d − 180 days, d]: coins in the top-50 universe at d
+  with complete returns over the window; normalized price = cumulative simple-return index (1 at the start); distance =
+  Σ (P_i − P_j)²; the **10 pairs** with the smallest distance (a coin may be in several pairs); σ = s.d. of P_i − P_j over the
+  window. **Trading** (d, d + 90 days]: prices renormalized to 1 at d; when the spread exceeds 2σ at a daily close, at the
+  **next** close go long the lower coin and short the higher, $1 each, buy-and-hold; close at the next close after the prices
+  cross (spread changes sign), reopen on a new divergence; all open trades close at the end of the window; a coin that stops
+  trading closes at its last price. **Return on committed capital** = Σ pair daily P&L / 10; each calendar month's return is
+  the mean over the (up to three) active portfolios.
+* **Primary:** mean monthly gross return > 0 and NW(3) t ≥ 2.0 in discovery (portfolios formed 2019-07..2022-09; trading
+  ends ≤ 2022-12-31) → validation (formed 2023-01..2024-09) t ≥ 1.65 → holdout (formed 2025-01..2026-07) single run.
+* **Secondary:** number of trades, share converging before the window ends, mean days open, by year.
+* **Economics (simple returns):** 10 bp per leg per side (40 bp per round-trip pair trade) charged at open and close; perp
+  funding not modeled (both legs pay/receive roughly offsetting funding; reported as a limitation); net monthly mean, Sharpe,
+  worst month.
