@@ -2599,3 +2599,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
   after the fact. Descriptive: days +1..+5 vs BTC −12.22% (median −12.08%, 91% negative); all five notice means negative (−10.2,
   −18.2, −6.2, −12.1, −9.2%); notice hour −7.6%; day 0 −13.1%; day-0 close → day 30 −14.7%; 85% of the coins were later delisted.
   Perp short 5 days (13): +6.88%/trade, median +4.71%, worst −7.6%. **Holdout not read; → prospective P020.**
+
+## H113 — Re-imposed short-sale constraint: when Binance delists a coin's USDT perp but keeps spot trading, the coin rises (registered 2026-12-03, after reading notice titles only, before collecting coins/times or computing any return)
+
+* **Mechanism (Miller 1977; the lab's M1/M1' barrier):** H010/H011 found coins fall once they become shortable. Removing the only
+  liquid way to short a coin should do the reverse: shorts must cover before the contract is removed and pessimists lose their
+  outlet, so the spot price rises relative to BTC. **Competing prediction:** a perp delisting signals a weak coin (low interest,
+  often followed by spot delisting) and the price falls (a significant negative CAR = REJECTED, wrong sign).
+* **Data (new):** Binance CMS announcements (browser): notices titled "Binance Futures Will Delist …" (74 titles 2021–2026).
+  **Events:** coins whose **USDT-margined** perp is delisted (titles/bodies; BUSD-, USDC- and COIN-margined contract delistings are
+  not events, since a USDT perp remains); the coin must keep a Binance USDT spot market through day 5 and have ≥ 60 days of spot
+  history; **excluded** if a Binance spot-delisting notice for the coin (H111 file) falls within ±30 days, or another USDT perp for
+  the same coin keeps trading. T = publish time; day 0 = UTC date of T.
+* **Primary (E126):** CAR = Σ (coin − BTC) Binance spot daily log returns, close of day 0 → close of day 5. Statistic: mean over
+  notices of the notice-mean CAR, **t = mean / (s.d./√n_notices)**; requires **≥ 8 notices** (fewer = inconclusive → prospective,
+  holdout not read). Discovery (T ≤ 2022-12-31): mean > 0 and t ≥ 2.0 → validation 2023-01..2024-11: t ≥ 1.65 (≥ 8 notices) →
+  holdout single run.
+* **Secondary:** notice-hour move; CAR from day-0 close to the last spot close before the perp's removal time; CAR +1..+30
+  (does any overpricing reverse after removal?).
