@@ -688,3 +688,9 @@ tested next on the long tail (H008).
 * It made small gains in calm years (2019, 2020, 2022) and lost heavily in 2021, when coins that had tracked an old large cap
   broke away for good (MATIC ×12 and BNB ×7 in one quarter, while the pairs book was short them). Divergence in crypto is often
   a regime change in one coin, not noise; the same squeeze tail sank H009-S and H011-S.
+
+## F055 — "Buy the liquidation cascade" does not pay on average (H101), 2026-12-03
+* 96 hours in 2018–22 in which the equal-weight top-100 altcoin basket fell 4% or more: over the next three days the basket made
+  −0.3% on average (t −0.2). Most cascades bounced (median +2%, 58% positive), but the cascades that opened a real crash (May 2021,
+  January 2022, LUNA, FTX) fell another 15–56% and cancelled the bounces. The rebound seen on 10 Oct 2025 (H079b) is one draw from
+  this distribution, not a rule. Together with H079 (coin-specific crashes continue), neither crash type reliably reverses.

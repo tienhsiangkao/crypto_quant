@@ -2262,3 +2262,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   CAR24; thresholds −3% and −5% (descriptive).
 * **Economics (simple returns):** buy the equal-weight top-100 spot basket at the close of h+1, sell at h+73, 20 bp round trip;
   mean, median, worst, hit.
+* **H101 discovery (E114, 96 crash-hour events 2018–22, basket ≤ −4% in an hour): REJECTED.** CAR72 (h+2..h+73) −0.34%, median
+  +1.99%, 58% positive, worst −56% (LUNA, May 2022), t **−0.23**; minus the unconditional 72-hour basket return (−0.51%): +0.16%
+  (t 0.11). h+1 +0.07% (t 0.36); BTC −0.06% (t −0.06). Thresholds −3% (157 events) t −0.21, −5% (55) t −0.04. Simple-return basket
+  trade net of 20 bp +1.11% per event (t 0.81, worst −43%). Most cascades bounce a little; the ones that are the start of a crash
+  (May 2021, Jan 2022, LUNA, FTX) keep falling and cancel the rest. No validation run; no prospective registration.
