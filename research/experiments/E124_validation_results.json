@@ -1,0 +1,100 @@
+{
+ "partition": "validation",
+ "events": 36,
+ "skipped_no_usdt_spot": [
+  "ANC",
+  "HNT",
+  "MIR",
+  "QLC",
+  "SNM",
+  "SRM",
+  "TORN",
+  "WABI"
+ ],
+ "primary_car5": {
+  "events": 36,
+  "announcements": 12,
+  "mean_pct": -12.41,
+  "median_pct": -13.6,
+  "share_neg": 0.75,
+  "t": -3.13
+ },
+ "announce_hour": {
+  "events": 36,
+  "announcements": 12,
+  "mean_pct": -38.06,
+  "median_pct": -38.87,
+  "share_neg": 1.0,
+  "t": -11.19
+ },
+ "intraday_T1_to_close": {
+  "events": 36,
+  "announcements": 12,
+  "mean_pct": -3.1,
+  "median_pct": -2.91,
+  "share_neg": 0.583,
+  "t": -0.99
+ },
+ "day0": {
+  "events": 36,
+  "announcements": 12,
+  "mean_pct": -41.18,
+  "median_pct": -40.42,
+  "share_neg": 0.944,
+  "t": -9.34
+ },
+ "day0_close_to_removal": {
+  "events": 36,
+  "announcements": 12,
+  "mean_pct": -59.52,
+  "median_pct": -43.49,
+  "share_neg": 0.917,
+  "t": -6.5
+ },
+ "symbols": [
+  "AION",
+  "ANT",
+  "AUTO",
+  "BEAM",
+  "BOND",
+  "BTS",
+  "CVP",
+  "DOCK",
+  "DREP",
+  "EPX",
+  "FOR",
+  "GFT",
+  "IRIS",
+  "KEY",
+  "KP3R",
+  "LOOM",
+  "MDX",
+  "MOB",
+  "MULTI",
+  "NEBL",
+  "OAX",
+  "OMG",
+  "OOKI",
+  "PERL",
+  "PNT",
+  "POLS",
+  "REEF",
+  "REN",
+  "UNFI",
+  "VGX",
+  "WAVES",
+  "WNXM",
+  "WTC",
+  "XEM",
+  "XMR",
+  "YFII"
+ ],
+ "perp_short_5d": {
+  "n": 12,
+  "mean_pct": 2.92,
+  "median_pct": 6.96,
+  "worst_pct": -45.6,
+  "hit": 0.667
+ },
+ "pass": true
+}

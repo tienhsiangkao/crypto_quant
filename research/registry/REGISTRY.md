@@ -2564,3 +2564,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * Identical events, code and statistic (E124). **Validation** (announcements 2023-01..2024-11): mean CAR(+1..+5) < 0 and NW t (5,
   announcement-day means) **≤ −2.0** (stricter than −1.65), ≥ 10 events (fewer = inconclusive → prospective, holdout not read).
   **Holdout** (2025-01..2026-09): single run, t ≤ −1.65, ≥ 10 events.
+* **H111v validation (E124, 36 coins on 12 announcements 2023-01..2024-11; 8 without USDT spot): PASS.** Days +1..+5 vs BTC **−12.41%**,
+  median −13.60%, 75% negative, NW t **−3.13** (gate −2.0). Announcement hour −38.1% (t −11.2); day 0 −41.2%; T+1h → day-0 close −3.1%
+  (t −0.99); day-0 close → last hour before removal −59.5% (median −43.5%, t −6.5). Perp short 5 days (12 with a perp still trading):
+  +2.92%/trade, median +6.96%, worst −45.6%, hit 66.7%. Holdout (announcements 2025-01..2026-09) runs once after this commit.
