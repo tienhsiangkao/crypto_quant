@@ -2425,3 +2425,16 @@ Power note recorded now: 24 validation months give low power; criteria below are
   t +0.14. By year 2020 −0.79, 2021 −0.50, 2022 +0.11. Alt basket 7-day **+168 bp (t +2.26)**, the wrong sign: weeks after expensive
   BTC leverage were, if anything, better for alts (momentum in leverage-fuelled rallies, consistent with H020's ON regime).
   Descriptive trade +15.7%/yr, Sharpe 0.36. No validation run.
+
+## H107 — Design: does the Upbit giveback start within the listing day? (registered 2026-12-03, before fetching listing hours)
+
+* **Question:** H099b enters at the UTC close of the listing day. If the giveback begins as soon as the Upbit spike is in, an entry
+  one hour after the listing captures more. Design study on E112 discovery + validation events only (holdout spent, not read).
+* **Data (new):** listing hour L = the first 60-minute KRW candle of the market on Upbit (browser; one request per event market).
+  Binance spot hourly closes.
+* **Statistic:** intraday drift D = Σ (coin − BTC) Binance hourly log returns from the close of hour L+1 to 24:00 UTC of day 0
+  (events with L ≤ 21:00 UTC so the window has ≥ 2 hours). **Primary:** pooled over discovery + validation events, mean D < 0 and
+  event-level t ≤ −2.0 (events on the same day averaged first). If it passes, a prospective variant P017 (entry at L+1h) is
+  registered; nothing about P016 changes.
+* **Secondary:** distribution of L (UTC hour); spike size from the close of L−1 to the close of L+1; share of the day-0 move
+  (close of day −1 → close of day 0) that is already reversed by the day-0 close.
