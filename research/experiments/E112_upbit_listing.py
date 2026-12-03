@@ -32,7 +32,7 @@ def run(partition="discovery"):
     ho = partition == "holdout"
     if ho:
         with LOG.open("a") as fh:
-            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_*_1h + um_*_1h/funding (Upbit-listed coins)\tH099 final holdout test (registry)\n")
+            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_*_1h + um_*_1h/funding (Upbit-listed coins)\tH099b final holdout test (registry; the 2026-12-03 run was logged as "H099" before this label fix)\n")
     first = dates("data/raw/upbit/upbit_krw_first_day.txt")
     cb = dates("data/raw/coinbase/coinbase_usd_first_day.txt")
     btc = daily_close("spot_BTCUSDT_1h.parquet", ho)

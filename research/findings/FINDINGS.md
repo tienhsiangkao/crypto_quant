@@ -694,3 +694,14 @@ tested next on the long tail (H008).
   −0.3% on average (t −0.2). Most cascades bounced (median +2%, 58% positive), but the cascades that opened a real crash (May 2021,
   January 2022, LUNA, FTX) fell another 15–56% and cancelled the bounces. The rebound seen on 10 Oct 2025 (H079b) is one draw from
   this distribution, not a rule. Together with H079 (coin-specific crashes continue), neither crash type reliably reverses.
+
+## F056 — The Upbit listing spike gives back within five days, and a short over those five days paid in every period (H099/H099b), 2026-12-03
+* New data: the first KRW trading day of every Upbit market whose coin trades on Binance (203 markets, via the browser). On the
+  listing day the coin jumps 16–23% against BTC on Binance; over the next five days it gives back 7–11%, in 78–83% of listings, in
+  2018–22, 2023–24 and the sealed 2025–26 holdout (t −6.6, −3.4, −7.2).
+* The registered 30-day fade (H099) failed in 2018–22 (+2.4%); the five-day giveback was spotted there and passed a stricter
+  validation and then the holdout. A BTC-hedged perp short held for those five days made +2.9%, +4.9% and +5.6% per trade, with the
+  worst trade −37%, −36%, −20%: the short window avoids the squeezes that ruin 30-day event shorts (worst −136%).
+* Same shape as the Coinbase listings (H096: days +1..+5 −3.5%, −8.4%, −7.6%). Secondary-venue listings to retail look like a
+  short-lived demand spike rather than news. Caveats: only markets still listed today (biases against the fade), relistings
+  included, and entry assumes the listing is known by the UTC close of day 0. Forward test P016.

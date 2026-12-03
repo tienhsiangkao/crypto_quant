@@ -308,3 +308,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H101 | Market-wide crash hour (top-100 basket ≤ −4%/h) → basket CAR h+2..h+73, discovery 2018–22 (96 events) | mean > 0 & t ≥ 2.0 | −0.34% (t −0.23); median +2.0%; worst −56% (LUNA) | REJECTED at discovery |
 | D-H099 | Upbit KRW first trading day → Binance CAR +1..+30 vs BTC, discovery 2018–22 (18 events) | mean < 0 & t ≤ −2.0 | +2.39% (t +1.03); day 0 +17.8%; days +1..+5 −8.6% (t −6.6) | REJECTED at discovery → H099b (post-hoc, +1..+5) |
 | V53 | H099b (post-hoc) Upbit listing days +1..+5 vs BTC, validation 2023-01..2024-11 (18 events) | mean < 0 & t ≤ −2.0 | −6.64% (t −3.39); 5-day perp short +4.9%/trade (t 1.6, worst −36%) | **PASS** |
+| HO21 | H099b Upbit listing days +1..+5 vs BTC, holdout 2025-01..2026-09 (46 events) | mean < 0 & t ≤ −1.65 | −10.87% (t −7.18), 80% negative; 5-day perp short +5.55%/trade (t 3.25, worst −20%) | **PASS → REPLICATED** |

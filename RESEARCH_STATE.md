@@ -132,6 +132,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H094/H094b | Coinbase premium → BTC (7-day; post-hoc next-day) | 7d t 1.94; 1d t 2.43 | 1d +20 bp/s.d. (t 2.22), trade Sharpe 1.02 | **1d t 0.62**, Sharpe 0.22 | Rejected / failed holdout (decayed) |
 | H095 | Weekend alt outperformance vs BTC | +22 bp/day (t 1.36) | — | — | Rejected at discovery |
 | H096 | Coinbase-listing fade (CAR +1..+30 vs BTC) | −10.6% (t −2.56) | −25.3% (t −6.31), n 15 | −13.9% (**t −1.19**), n 28 | Not replicated (same sign) → P015 |
+| H099 | Upbit KRW listing fade, CAR +1..+30 | +2.4% (t +1.03), n 18 | (−12.1%, t −2.42, descriptive) | (−20.5%, t −4.90, descriptive) | Rejected at discovery |
+| **H099b** | **Upbit listing giveback days +1..+5 (post-hoc)** | −8.6% (t −6.56) | −6.6% (t −3.39) | **−10.9% (t −7.18); 5-day perp short +5.6%/trade, worst −20%** | **REPLICATED (holdout)** → P016 |
 | H097 | Net exchange inflow (Coin Metrics) → BTC/ETH 7-day | BTC −28.6 bp/s.d. (t −0.88); ETH t 0.07 | — | — | Rejected at discovery |
 | H098 | On-chain MVRV (capital-gains overhang) cross-section | −0.99%/mo (t −0.79); 0.00 with controls | — | — | Rejected at discovery |
 | H100 | Pairs trading (distance method, top-50) | −1.76%/mo (t −0.68); worst portfolio −217% (MATIC/BNB shorts) | — | — | Rejected at discovery |
@@ -142,7 +144,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
-Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
+Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback added 2026-12-03): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
 
 ## 4. Active experiments
 * None running. Prospective: P001–P003 (from 2026-11 data).
@@ -206,6 +208,9 @@ stablecoin and counterparty risks not modeled.
    events (too rare), alt-season persistence, perp/spot volume ratio.
    Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042).
    Closed 2026-12-03: Coin Metrics on-chain signals — exchange net inflows (H097), MVRV overhang (H098) (F053).; pairs trading (H100, F054); market-wide cascade rebound (H101, F055).
+7a. **Upbit listing giveback (H099b, F056)** is the second replicated event effect and the first event short whose money held up in
+   the holdout with a bounded tail (5-day perp short +5.6%/trade, worst −20%). Forward-scored as P016; capacity and Upbit-announcement
+   timing (intraday entry) are the open design questions (discovery/validation data only).
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
    funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
 8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify

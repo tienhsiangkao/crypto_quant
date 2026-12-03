@@ -2339,3 +2339,12 @@ Power note recorded now: 24 validation months give low power; criteria below are
   BTC-hedged, funding, 30 bp): +4.88%/trade, median +7.31%, hit 77.8%, worst −36.1%, t 1.60. Descriptive only (H099's primary
   already failed): CAR +1..+30 −12.07% (t −2.42). The holdout (listing days 2025-01-01..2026-09-30) runs once after this commit;
   pass = mean < 0 and t ≤ −1.65.
+* **H099b holdout (E112, single run 2026-12-03, access logged — the log line reads "H099 final holdout test" because the label was
+  fixed only afterwards; it is this H099b run; 46 events on 46 listing days 2025-01..2026-09; 48 skipped): PASS → REPLICATED.**
+  Days +1..+5 vs BTC **−10.87%**, median −8.83%, 80.4% negative, NW t **−7.18** (gate −1.65). Listing day +23.14% (t 5.08); run-up
+  +3.17% (t 0.99). **Perp short, 5 days** (44, BTC-hedged, funding, 30 bp): **+5.55%/trade**, median +3.38%, hit 70.5%, worst
+  **−20.3%**, t 3.25. Descriptive: CAR +1..+30 −20.51% (t −4.90); 30-day perp short +7.04%/trade but worst −136%. Across the three
+  periods the 5-day short made +2.87% (n 12), +4.88% (18), +5.55% (44), with worst trades −37%, −36%, −20%: the short window avoids
+  the squeeze tail that sinks the 30-day version. Caveats: survivorship (only markets Upbit lists today, which biases against a
+  fade); relistings included; event-time entry at the UTC close of the listing day assumes the listing is known by then.
+  Forward test P016.

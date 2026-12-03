@@ -130,3 +130,11 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   BTC over days +1..+30). Listing days from 2026-11-01; dates and prices from public data (Coinbase via the browser).
 * Score after ≥ 30 events: success if event-mean CAR < 0 and NW t (5) of event-day means ≤ −1.65; report the perp-short economics
   (BTC-hedged, funding, 30 bp) and the +1..+5 window descriptively. No trades are placed.
+
+## P016 — Five-day giveback after an Upbit KRW listing, and its perp short (registered 2026-12-03, from H099b; holdout spent)
+* H099b replicated: days +1..+5 vs BTC −8.6% (2018–22, post-hoc), −6.6% (2023–24, t −3.4), −10.9% (2025–26, t −7.2); 5-day BTC-hedged
+  perp short +2.9%, +4.9%, +5.6% per trade, worst −37%, −36%, −20%.
+* Rules: E112 unchanged (Upbit KRW first daily candle; base on Binance USDT spot ≥ 60 days; entry at the UTC close of the listing day,
+  exit at the close of day 5). Listing days from 2026-11-01; Upbit dates collected through the browser.
+* Score after ≥ 30 events: statistical success if mean CAR +1..+5 < 0 and NW t (5) ≤ −1.65; **economic** success if the 5-day perp
+  short (BTC-hedged, actual funding, 30 bp) has mean > 0 with t ≥ 1.65 and no single trade below −50%. No trades are placed.
