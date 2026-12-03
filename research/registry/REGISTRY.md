@@ -2568,3 +2568,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   median −13.60%, 75% negative, NW t **−3.13** (gate −2.0). Announcement hour −38.1% (t −11.2); day 0 −41.2%; T+1h → day-0 close −3.1%
   (t −0.99); day-0 close → last hour before removal −59.5% (median −43.5%, t −6.5). Perp short 5 days (12 with a perp still trading):
   +2.92%/trade, median +6.96%, worst −45.6%, hit 66.7%. Holdout (announcements 2025-01..2026-09) runs once after this commit.
+* **H111v holdout (E124, single run 2026-12-03, access logged — the log line reads "H111 final holdout test" because the label was
+  not updated; it is this H111v run; 81 coins on 16 announcements 2025-01..2026-09): PASS → REPLICATED.** Days +1..+5 vs BTC **−24.12%**,
+  median −22.07%, 81.5% negative, NW t **−4.26** (gate −1.65). Announcement hour −24.1% (t −7.0); day 0 −29.3%; T+1h → day-0 close
+  −3.9% (t −1.85); day-0 close → last hour before removal **−72.3%** (median −71.8%, t −8.9). Perp short 5 days (54): mean **+1.63%**,
+  median +14.57%, hit 77.8%, worst **−328.5%** — the squeeze tail (shrinking float) erases the typical win. Reading: a delisting
+  announcement is under-reacted to in every period; the usable result is for holders (exit at once), not a short book.
+  Forward test P019.

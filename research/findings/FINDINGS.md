@@ -751,3 +751,11 @@ tested next on the long tail (H008).
   excellent: Sharpe 1.24 and +21% a year of alpha (t 4.2). The +2.0%/month gap (t 3.8) is pure look-ahead: the spline envelopes at
   each date are shaped by the turning points that came after it. Treat any EMD/HHT trading result that does not decompose
   point-in-time as unproven.
+
+## F063 — A Binance delisting notice is under-reacted to: exit at once (H111/H111v), 2026-12-03
+* New data: Binance's announcement archive (48 spot-delisting notices, 2021–26, publish times to the minute). Coins drop 24–38% in the
+  announcement hour, then keep falling: days +1..+5 vs BTC −12.4% in 2023–24 (36 coins, t −3.1) and −24.1% in the 2025–26 holdout
+  (81 coins, t −4.3); from the day-0 close to removal they lose a further 60–72% (log). 2021–22 had too few USDT-quoted cases to test.
+* Holders who wait for a bounce lose much more; the first close after the notice was a far better exit than any later one.
+* Shorting it does not work: a 5-day perp short won 78% of the time (median +14.6%) but one squeeze lost 328%, leaving +1.6% on
+  average — delisted coins' shrinking float makes them squeeze-prone. Same lesson as every other short book in this lab.

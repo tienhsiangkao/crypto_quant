@@ -155,3 +155,9 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   after 21:00 UTC excluded); notices from 2026-11-01.
 * Score after ≥ 20 events: success if mean intraday drift (T+1h → 24:00 UTC) < 0 with NW t (event-day means) ≤ −1.65; report the
   BTC-hedged intraday short (30 bp) descriptively. No trades are placed.
+
+## P019 — Binance delisting announcements: the coin keeps falling after the announcement day (registered 2026-12-03, from H111v; holdout spent)
+* H111v: days +1..+5 vs BTC −14.3% (2022, 4 coins), −12.4% (2023–24, t −3.1), −24.1% (2025–26, t −4.3); day-0 close → removal −60 to −72%.
+* Rules: E124 unchanged (spot-delisting announcements from Binance's CMS API; coins with a USDT spot series; removal ≥ day 6).
+  Announcements from 2026-11-01. Score after ≥ 30 coins: success if mean CAR(+1..+5) < 0 with t ≤ −1.65 (announcement-day means).
+  The perp short is reported descriptively (mean, median, worst) — not a success criterion, given the −328% holdout squeeze.
