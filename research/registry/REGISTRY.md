@@ -2267,3 +2267,24 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (t 0.11). h+1 +0.07% (t 0.36); BTC −0.06% (t −0.06). Thresholds −3% (157 events) t −0.21, −5% (55) t −0.04. Simple-return basket
   trade net of 20 bp +1.11% per event (t 0.81, worst −43%). Most cascades bounce a little; the ones that are the start of a crash
   (May 2021, Jan 2022, LUNA, FTX) keep falling and cancel the rest. No validation run; no prospective registration.
+
+## H102 — Korean relative premium: coins bid up on Upbit relative to Binance underperform on Binance next week (registered 2026-12-03, before fetching any Upbit prices)
+
+* **Mechanism:** Korean retail trades on Upbit in won; capital controls keep the won side partly segmented, and Upbit often halts
+  deposits of a coin during a frenzy, so a coin-specific Korean demand shock shows up as a premium of that coin's KRW price over its
+  Binance price, beyond the market-wide "kimchi premium". Measuring each coin relative to BTC on both venues removes the FX rate and
+  the aggregate premium. If the shock is attention-driven overreaction that also lifts the global price (the "Upbit pump"), the
+  coin should lag on Binance in the following week. (A positive slope, Binance catching up, would be recorded as REJECTED, wrong
+  sign.)
+* **Data (new):** Upbit KRW daily candles (00:00 UTC days; close = `trade_price`) for KRW markets whose base trades on Binance USDT
+  spot, fetched through the in-app browser; Binance spot daily closes (`xs_panel`). Same survivorship caveat as H099 (only markets
+  listed on 2026-12-03).
+* **Signal:** KP_i(D) = ln(KRW_i / KRW_BTC) − ln(USDT_i / USDT_BTC) at the close of UTC day D (Upbit candle D ↔ Binance close at
+  D+1 00:00). Abnormal premium AKP = KP − its own trailing 30-day median (days D−30..D−1, ≥ 20 obs), so persistent structural gaps
+  (e.g. long withdrawal halts) do not load. Coins with |KP| > 50% that day are dropped (broken markets).
+* **Design (E115):** weekly, at each Monday 00:00 UTC t: AKP of the day ending at t; return = Binance log return over (t, t+7 days]
+  minus the mean of the week's sample. Universe: Binance top-200 (`xs_panel`) at t with an Upbit KRW price; weeks with ≥ 15 coins.
+  **Primary:** Fama–MacBeth weekly slope on the demeaned AKP rank, NW(4) t: slope < 0 and t ≤ −2.0 in discovery (weeks
+  2018-01..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** raw KP rank; next-day return (does Binance catch up within a day?); by year; top-minus-bottom quintile in simple
+  returns, 20 bp per unit turnover (long-only legs reported separately, since shorting needs a perp).
