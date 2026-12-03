@@ -129,8 +129,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <p>When Upbit, Korea's largest exchange, opens a won market for a coin that already trades on Binance, the coin jumps 16–23% against BTC on Binance that day. Over the next five days it gives back 8.6% (2018–22, 18 listings), 6.6% (2023–24, 18) and 10.9% in the 2025–26 holdout (46 listings, t −7.2), with about 80% of listings falling every time.</p>
     <p>Shorting the perp at the close of the listing day for five days, hedged with BTC and paying funding and 0.3% round trip, made +2.9%, +4.9% and +5.6% per trade (t 3.3 in the holdout), and the worst single trade was only −20% to −37%. Holding the same short for 30 days earned more on average but lost up to 136% on one trade: the five-day window catches the giveback and avoids the squeezes.</p>
     <p>Order books in 2023–24 held a median $519k of bids within 1% of the price at entry: a $250k short per listing costs about 0.5% round trip in market impact, so the edge clearly exceeds trading costs at that size. With about 26 listings a year, that is a small book.</p>
+    <p>The giveback starts within hours. Upbit opens trading between 02:00 and 11:00 UTC; most of the day's jump happens before that first hour, and from one hour after the opening the coin already slips 3.2% by the end of the UTC day (89% of 36 listings in 2018–24). Entering then instead of at the daily close would have captured −10.8% through day 5 instead of −7.6%; that variant is a separate forward test (P017).</p>
     <p>The registered 30-day version failed in 2018–22; the five-day effect was spotted there and then passed a stricter 2023–24 test and the sealed holdout. Coinbase listings show the same five-day shape (−3.5%, −8.4%, −7.6%). Caveats: only coins Upbit still lists are visible, which biases against the fade, and the entry assumes the listing is known by the end of its UTC day.</p>
-    <p><span class="chip ok">replicated in holdout</span> <span class="chip ok">short paid in all three periods</span> <span class="chip mid">forward test from 2026-11 (P016)</span></p></div>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip ok">short paid in all three periods</span> <span class="chip mid">forward tests from 2026-11 (P016, P017)</span></p></div>
   <div class="card"><h3>Overpricing where shorting is impossible</h3>
     <p>Recently pumped mid/small coins with no futures contract underperform by about 2% a week; shortable ones do not (−201 vs −12 bp). When a coin first becomes shortable anywhere, it falls; coins already shortable on another venue do not, despite the same pre-listing pump (placebo: +1.9% vs −5.7% over 30 days).</p>
     <p><span class="chip ok">mechanism confirmed</span> <span class="chip no">not harvestable</span></p></div>
@@ -246,6 +247,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">P013</td><td>BTC-hedged perp short one hour after each pump, 72 hours, net of funding and costs</td><td class="num">after 2027-11</td></tr>
 <tr><td class="id">P015</td><td>Coins fade over 30 days after their first Coinbase trading day</td><td>≥ 30 new listings</td></tr>
 <tr><td class="id">P016</td><td>Coins give back the Upbit listing-day spike over the next five days; the 5-day perp short pays with no trade below −50%</td><td>≥ 30 new listings</td></tr>
+<tr><td class="id">P017</td><td>The same short entered one hour after Upbit's KRW market opens beats the daily-close entry</td><td>≥ 30 new listings</td></tr>
 <tr><td class="id">P014</td><td>Coin-specific hourly crashes (excluding market-wide hours) keep falling; hedged perp short net positive</td><td class="num">after 2027-11</td></tr>
 </tbody></table></div>
 
@@ -260,5 +262,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F058). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F059). Historical results only; no live trading was performed.</p>
 </div>

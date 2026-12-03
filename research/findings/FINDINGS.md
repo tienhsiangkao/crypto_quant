@@ -721,3 +721,10 @@ tested next on the long tail (H008).
 * Capacity of the Upbit five-day short (P016), from 2023–24 order books: median $519k of bids within 1% at entry; $250k per event
   costs about 0.5% round trip, leaving roughly +5.8% (log) of the +6.6% edge. At ~26 listings a year that is a small book
   (≈ $0.35M a year before tail risk), but the first in this lab whose edge clearly exceeds its costs at a useful size.
+
+## F059 — The Upbit giveback starts within hours of the listing (H107), 2026-12-03
+* Upbit opens KRW trading between 02:00 and 11:00 UTC. Most of the coin's day-0 jump on Binance (+13% on average) happens before
+  that first trading hour, i.e. between the announcement and the opening; after it, the coin already drifts −3.2% vs BTC by the UTC
+  close (89% of 36 listings in 2018–24, t −3.2), reversing about a third of the day's peak gain.
+* Entering one hour after the opening instead of at the UTC close would have captured −10.8% through day 5 instead of −7.6%. Since
+  the holdout is spent, this is forward-tested as P017 alongside P016.
