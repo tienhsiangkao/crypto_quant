@@ -1,0 +1,86 @@
+{
+ "partition": "discovery",
+ "events": 8,
+ "skipped": [
+  "ALCX",
+  "BANK",
+  "BNT",
+  "BURGER",
+  "COMBO",
+  "CREAM",
+  "DF",
+  "DODO",
+  "FARM",
+  "MAGIC",
+  "MULTI",
+  "OOKI",
+  "RGT",
+  "W"
+ ],
+ "primary_car_2_30": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": -3.06,
+  "median_pct": -4.46,
+  "share_neg": 0.625,
+  "t": -1.06
+ },
+ "day0": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": -6.6,
+  "median_pct": -6.54,
+  "share_neg": 0.625,
+  "t": -6.94
+ },
+ "day1": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": -4.0,
+  "median_pct": -3.66,
+  "share_neg": 0.875,
+  "t": -6.33
+ },
+ "car_2_5": {
+  "events": 8,
+  "days": 8,
+  "mean_pct": -11.68,
+  "median_pct": -13.64,
+  "share_neg": 0.875,
+  "t": -8.5
+ },
+ "large_hacks": {
+  "events": 4,
+  "days": 4,
+  "mean_pct": -7.71,
+  "median_pct": -6.82,
+  "share_neg": 0.75,
+  "t": null
+ },
+ "small_hacks": {
+  "events": 4,
+  "days": 4,
+  "mean_pct": 1.6,
+  "median_pct": 3.37,
+  "share_neg": 0.5,
+  "t": null
+ },
+ "events_list": [
+  "BNB 2019-05-07 $40M +15%",
+  "YFI 2021-02-05 $11M -5%",
+  "RUNE 2021-07-15 $5M +11%",
+  "COMP 2021-09-29 $147M -32%",
+  "MIR 2021-10-08 $90M -9%",
+  "BADGER 2021-12-02 $120M -4%",
+  "MIR 2022-05-30 $2M +22%",
+  "PNT 2022-11-03 $4M -22%"
+ ],
+ "perp_short_2_30": {
+  "n": 3,
+  "mean_pct": 13.06,
+  "median_pct": 15.81,
+  "worst_pct": -17.6,
+  "hit": 0.667
+ },
+ "verdict": "inconclusive (< 10 events): prospective, holdout not read"
+}

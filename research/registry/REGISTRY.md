@@ -2661,3 +2661,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
   prospective, holdout not read.
 * **Secondary:** day 0 and day 1 moves; days +2..+5; by size (amount above/below the median); perp short +2..+30 (BTC-hedged, funding,
   30 bp; mean, median, worst).
+* **H115 data:** 1,388 hacks; 434 map to a DefiLlama protocol symbol; 72 events ≥ $1M on Binance USDT tokens
+  (`data/raw/defillama/hacks/hack_events.csv`; raw JSON checksums in `other.jsonl`).
+* **H115 discovery (E128): INCONCLUSIVE — 8 events** (14 hacked tokens lacked 60 days of Binance USDT history). Descriptive: days
+  +2..+30 −3.06% (t −1.06); day 0 −6.6%, day 1 −4.0%, days +2..+5 −11.68% (7 of 8 negative). Events: BNB 2019 +15%, YFI 2021 −5%, RUNE
+  2021 +11%, COMP 2021 −32%, MIR 2021 −9%, BADGER 2021 −4%, MIR 2022 +22%, PNT 2022 −22% (days +2..+30).
+
+## H115v — Validation-only version of H115 (registered 2026-12-03 after H115's discovery was inconclusive for lack of events; 2023–24 returns not yet computed; precedent H111v)
+
+* Identical events, code and **primary window (days +2..+30)** — the short window that looked strong in the 8 discovery events is
+  not promoted to primary. **Validation** (2023-01..2024-11): mean < 0 and NW t (5, event-day means) **≤ −2.0**, ≥ 10 events (fewer =
+  inconclusive → prospective, holdout not read). **Holdout** (2025-01..2026-09): single run, t ≤ −1.65, ≥ 10 events.

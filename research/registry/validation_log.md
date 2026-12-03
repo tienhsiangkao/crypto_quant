@@ -324,3 +324,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V56 | H112 Binance monitoring tag → days +1..+5 vs BTC, validation 2023-10..2024-10 (34 coins, 5 notices) | mean < 0 & NW t ≤ −2.0 over notice days | −12.2% (91% negative; all 5 notices negative) but t not computable from 5 notices | INCONCLUSIVE → P020; holdout not read |
 | D-H113 | Binance USDT-perp delisting (spot kept) → days +1..+5 vs BTC, discovery 2022 (13 coins, 9 notices) | notice mean > 0 & t ≥ 2.0, ≥ 8 notices | −5.50% (t −1.42), 85% negative; notice hour +14.4% (t 1.0) | REJECTED at discovery |
 | D-H114 | Launchpool vs other new listings, CAR(2..62), discovery 2020-09..2022-10 (20 vs 185) | diff < 0 & Welch t ≤ −2.0 | −5.68 pts (t −0.56) | REJECTED at discovery |
+| D-H115 | Hacked-protocol token → days +2..+30 vs BTC, discovery 2018–22 | mean < 0 & t ≤ −2.0, ≥ 10 events | 8 events: −3.06% (t −1.06); days +2..+5 −11.7% | INCONCLUSIVE (too few) → H115v validation-only |
