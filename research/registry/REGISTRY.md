@@ -2677,3 +2677,19 @@ Power note recorded now: 24 validation months give low power; criteria below are
   H115v's registered −2.0 (E128 `GATE`) and re-run: fail. Day 0 −5.4% (t −4.3); days +2..+5 −2.5% (t −2.6). Descriptive, after the
   test: hacks at or above the median amount −22.21% (8 events, 7 negative, t −10.3), below the median +7.15% (t 1.5). Perp short
   (12) mean +1.1%, median +14.8%, worst −140.7%. **Holdout not read.** The size split is post-hoc → prospective P021 only.
+
+## H116 — The crowded side loses after Binance shortens a perp's funding interval (registered 2026-12-04, before any return is computed; validation-only, no discovery period exists)
+
+* **Mechanism:** Binance switches a perp from 8-hourly to 4- or 1-hourly funding when its funding rate hits the cap, i.e. when one
+  side is so crowded that the capped rate no longer clears the imbalance. The switch marks extreme, one-sided leveraged positioning;
+  if crowded positions are wrong on average (H004/H016 logic), the coin moves against the paying side over the next days.
+  **Competing prediction:** the crowded side is informed or momentum continues (a negative crowd-loss = REJECTED, wrong sign).
+* **Data:** Binance USDⓈ-M funding settlements (`funding_interval_hours`, from settlement spacing in the archive) and USDⓈ-M 1h klines.
+  Switches before 2023 are too rare (4), so 2023–24 is the first test.
+* **Events:** the first settlement of a USDT perp with interval < 8 h after ≥ 30 days at 8 h; one event per perp per 90 days; perp
+  listed ≥ 60 days. Sign s = sign of the summed funding over the 24 h before the switch (+1 longs paying). Time t = that settlement.
+* **Primary (E129):** crowd-loss = −s × [(coin perp − BTCUSDT perp) log return from the close of t+1h to the close of t+73h].
+  **Validation** (events 2023-01..2024-11): mean > 0 and NW t (5 lags, event-day means) **≥ 2.0**, ≥ 20 events (fewer =
+  inconclusive → prospective, holdout not read) → **holdout** (2025-01..2026-09) single run, t ≥ 1.65.
+* **Secondary:** split by s (long-crowded vs short-crowded); 24-h horizon; funding paid/received by the contrarian position over the
+  72 h; contrarian perp trade net of 30 bp and funding (mean, median, worst).
