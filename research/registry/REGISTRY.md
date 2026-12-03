@@ -2311,3 +2311,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   coins on both venues) → validation 2023–24 (t ≤ −1.65) → holdout single run.
 * **Secondary:** joint with 1-month return, abnormal volume (30-day vs prior 180-day quote volume), IVOL and age; next-week
   horizon (weekly FM, NW(4)); tercile book in simple returns, 15 bp per unit turnover.
+* **H103 erratum (2026-12-03, before any pageviews were fetched):** the category test is applied case-insensitively ("cryptocurrenc"
+  or "blockchain" anywhere in a category title); read literally, the registered strings would have missed pages filed only under
+  "Category:Cryptocurrencies". Stablecoins are excluded from the name list (none is a Binance USDT base).
