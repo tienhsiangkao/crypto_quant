@@ -2352,3 +2352,19 @@ Power note recorded now: 24 validation months give low power; criteria below are
   discovery −9.8% / −7.5% (n 9 / 9), validation −7.2% / −6.1% (9 / 9), holdout −18.7% (23, all negative) / −3.1% (23, 61% negative);
   corr(day 0, days +1..+5) −0.52, −0.01, −0.46. The giveback is present in both halves and largest after big spikes; P016 reports this
   split descriptively.
+
+## H104 — Cross-venue replication of H099b: Bithumb KRW listings give back within five days (registered 2026-12-03, before fetching any Bithumb date)
+
+* **Motivation:** H099b (Upbit) replicated in its holdout. Bithumb, Korea's second exchange, is an independent venue with its own
+  listing calendar; if the five-day giveback is a property of Korean retail listings generally, it should appear there too.
+* **Data (new):** Bithumb public API through the in-app browser (unreachable from the shell): KRW market list and, per market whose
+  base trades on Binance USDT spot, its first daily candle (Bithumb days are KST; `to` bisection as for Upbit).
+  Day 0 = the calendar date of the first KST candle; the listing happens before 24:00 UTC of that date, so entry at the Binance UTC
+  close of day 0 is after the event. Same survivorship caveat (markets listed on 2026-12-03 only).
+* **Contamination control:** events within ±10 days of the same coin's Upbit KRW first day (H099 file) are **excluded**, since
+  their returns were already seen through H099/H099b. Bithumb first days before 2018-01-01 are not events.
+* **Design (E117 = E112 logic):** CAR = Σ (coin − BTC) Binance daily log returns, close of day 0 → close of day 5; Binance history
+  ≥ 60 days before day 0. **Primary:** mean < 0 and NW t (5 lags, event-day means) ≤ −2.0 in discovery (day 0 ≤ 2022-11-30, ≥ 10
+  events) → validation 2023-01..2024-11 (t ≤ −1.65, ≥ 8 events) → holdout 2025-01..2026-09 single run.
+* **Secondary:** listing day move; CAR +1..+30; split by listing-day move above/below median. **Economics:** 5-day BTC-hedged
+  perp short, funding, 30 bp round trip: mean, median, worst, hit.
