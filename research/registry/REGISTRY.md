@@ -2288,3 +2288,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   2018-01..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
 * **Secondary:** raw KP rank; next-day return (does Binance catch up within a day?); by year; top-minus-bottom quintile in simple
   returns, 20 bp per unit turnover (long-only legs reported separately, since shorting needs a perp).
+* **H102 withdrawn before any data was fetched (2026-12-03).** Upbit is unreachable from the shell (connection reset for both curl and
+  Python), and results from the in-app browser can only be handed back as text through tool output, which cannot carry daily prices
+  for ~200 coins over eight years. No Upbit price was downloaded or looked at; the hypothesis stays open for a session with a direct
+  data path.
