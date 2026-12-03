@@ -792,3 +792,9 @@ tested next on the long tail (H008).
   winning over the next three days: mostly short-crowded coins that rose another ~13%. A contrarian trade lost 6% on average. Extreme
   funding is not a fade signal on this evidence — consistent with H106 (high funding marks continuing rallies) and with the short
   books' squeeze problem.
+
+## F069 — Korean access is not a lasting mispricing; only the listing spike is (H117), 2026-12-04
+* Coins already trading on Upbit's won market did not underperform the rest of the top 200 in 2019–22; they did slightly better
+  (+1.8% a month, t 1.5), entirely because Upbit lists older and calmer coins, which outperform anyway (with age and volatility
+  controlled: −0.8%, t −0.4). The Korean retail effect is a short event (H099b: the listing spike reverses within five days), not a
+  persistent premium.

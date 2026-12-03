@@ -1,0 +1,41 @@
+{
+ "partition": "discovery",
+ "months": 43,
+ "n_upbit_median": 39.0,
+ "n_other_median": 137.0,
+ "primary_upbit_minus_other": {
+  "mean_pct": 1.76,
+  "t": 1.54
+ },
+ "by_year_pct": {
+  "2019": 0.32,
+  "2020": 2.14,
+  "2021": 2.42,
+  "2022": 1.54
+ },
+ "joint_K_age_ivol_mom1": {
+  "K": {
+   "mean_pct": -0.83,
+   "t": -0.38
+  },
+  "logage": {
+   "mean_pct": 4.04,
+   "t": 2.78
+  },
+  "ivol": {
+   "mean_pct": -6.4,
+   "t": -4.49
+  },
+  "mom1": {
+   "mean_pct": 2.6,
+   "t": 2.03
+  }
+ },
+ "book_other_minus_upbit_simple": {
+  "months": 43,
+  "mean_pct": -0.68,
+  "t": -0.44,
+  "sharpe": -0.21
+ },
+ "pass": false
+}

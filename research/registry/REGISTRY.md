@@ -2713,3 +2713,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
   and t ≤ −2.0 in discovery (2019-01..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
 * **Secondary:** joint FM with log age, IVOL and 1-month return (rank-demeaned); simple-return long-other / short-Upbit book, 15 bp
   per unit turnover; by year.
+* **H117 discovery (E130, 43 months 2019–22 with ≥ 15 coins per group; median 39 Upbit vs 137 other coins): REJECTED.** Upbit minus
+  other **+1.76%/month** (NW t **+1.54**; prediction < 0, gate −2.0), positive every year (2019 +0.3, 2020 +2.1, 2021 +2.4, 2022 +1.5).
+  Joint with log age, IVOL and 1-month return: K **−0.83% (t −0.38)** — Upbit lists older, less volatile coins, which outperform
+  anyway (age t +2.78, IVOL t −4.49), and the survivorship bias stated in advance flatters Upbit coins further. Book long-other /
+  short-Upbit −0.68%/month (t −0.44). No validation run.
