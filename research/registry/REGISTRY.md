@@ -2405,3 +2405,18 @@ Power note recorded now: 24 validation months give low power; criteria below are
   event.** Log edge after 30 bp fees and slippage at $250k: mean +5.84% / median +7.08% (before: +6.64% / +7.75%). At the 2025–26
   listing rate (46 events in 21 months, ~26 a year) and the simple-return holdout mean (+5.6%/trade), $250k per event is roughly
   $0.35M a year before tail risk — a small book. P016 sizing note: $250k per event.
+
+## H106 — Expensive leverage precedes BTC weakness: market-wide funding predicts lower BTC returns (registered 2026-12-03, before any computation)
+
+* **Mechanism:** when perp longs pay high funding, leveraged demand is crowded; the marginal buyer is borrowing, and the position is
+  vulnerable to liquidation cascades, so forward returns are lower (a time-series analogue of H004/H050, which tested funding in the
+  cross-section). Common trader belief, never tested here directly; H020/H021 used high funding only as a regime gate.
+* **Data:** Binance USDⓈ-M funding settlements (2020-01 onward in the archive), BTCUSDT spot closes.
+* **Signals at t = 00:00 UTC each day:** F_btc = sum of BTCUSDT perp funding over (t − 7d, t], annualized (× 365/7); F_mkt = median
+  across perps in the top-50 universe (`xs_panel`, BTC included) of the same 7-day sum. z = (F − trailing 180-day mean) / trailing
+  180-day s.d. (min 120 obs, past only), clipped ±4.
+* **Primary:** HAC(7) OLS of the BTC 7-day forward log return (t → t+7d) on z(F_btc): slope < 0 and t ≤ −2.0 in discovery
+  (t from 2020-07-01, after the 180-day warm-up, to 2022-12-24) → validation 2023-01..2024-12-24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** z(F_mkt); raw annualized F_btc level (no z); 30-day horizon (HAC 30); equal-weight top-50 alt basket as the target;
+  by year.
+* **Economics (descriptive, simple returns):** hold −sign(z) of BTC when |z| > 1, 10 bp per unit change; annualized mean, Sharpe.
