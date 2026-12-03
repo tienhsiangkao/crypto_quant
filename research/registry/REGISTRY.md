@@ -2195,3 +2195,23 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (NW t **−0.79**; prediction > 0, gate 2.0). By year 2019 +5.2, 2020 −3.1, 2021 +1.4, 2022 −2.9. Joint with 1-month and 12-1
   month return, IVOL and age: +0.03% (t 0.01): MVRV carries nothing beyond past returns (rank corr with 12-1 month return +0.39).
   Tercile book +0.10%/month (t 0.04). Neither sign is significant, so no variant is registered.
+
+## H099 — "Upbit effect": coins already on Binance fade after their first Upbit KRW trading day (registered 2026-12-03, before fetching listing dates)
+
+* **Mechanism:** a cross-venue replication of the listing-fade mechanism behind H096 with a different clientele. Korean retail
+  reaches a coin in won only once Upbit opens its KRW market; listings are announced minutes to days ahead and famously spike the
+  coin's price on every venue. If the spike is demand pulled forward (attention, front-running) rather than news about value, the
+  coin should lag BTC afterwards.
+* **Data (new):** Upbit public API through the in-app browser (the shell cannot reach it): current market list and, per KRW
+  market, the date of its first daily candle (00:00 UTC days), found by bisection on the `to` parameter.
+  **Survivorship caveat:** only markets listed on 2026-12-03 are visible; coins Upbit later delisted (typically poor performers)
+  are missing, which biases *against* a fade.
+* **Events:** day 0 = first KRW candle day, day 0 ≥ 2018-01-01 (the October 2017 launch batch is not a listing event); base
+  trades on Binance USDT spot with ≥ 60 days of history before day 0; stablecoins excluded.
+* **Design (E112, same as E109):** CAR = Σ (coin − BTC) Binance daily log returns, days +1..+30. **Primary:** event-mean CAR < 0
+  and NW t (5 lags) of event-day means ≤ −2.0 in discovery (day 0 ≤ 2022-11-30) → validation 2023-01..2024-11 (t ≤ −1.65) →
+  holdout 2025-01..2026-09 single run.
+* **Secondary:** listing-day move (day 0 vs BTC); run-up days −10..−1; days +1..+5; events without a Coinbase first day within
+  ±30 days (separates from H096); simple abnormal return (A2).
+* **Economics (perp subset):** short the Binance perp at the close of day 0, cover at day 30, BTC-hedged, 30 bp round trip plus
+  funding: mean, median, worst, hit.
