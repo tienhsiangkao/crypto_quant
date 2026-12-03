@@ -2187,3 +2187,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   single run.
 * **Secondary:** joint FM with 1-month return, 12-1 month return, idiosyncratic volatility and log age (is it just momentum?);
   tercile long–short book in simple returns with 15 bp per unit turnover; by year; BTC's own MVRV path (descriptive only).
+* **H097 discovery (E110, 2018-01..2022-12, Coin Metrics flows fetched 2026-12-03): REJECTED.** BTC 7-day slope −28.6 bp per s.d.
+  of net inflow (HAC t **−0.88**; gate −2.0); ETH +3.0 bp (t 0.07). 1-day: BTC −10.7 bp (t −1.09), ETH −7.7 bp (t −0.49). Inflow
+  alone BTC t −0.48. By year (BTC) 2018 −0.34, 2019 −0.18, 2020 +1.54, 2021 −2.77, 2022 −1.97: negative only in 2021–22. Descriptive
+  trade: BTC +9%/yr (Sharpe 0.29), ETH −32%/yr (Sharpe −0.66). No validation run.
+* **H098 discovery (E111, 39 months with ≥ 15 coins, median 36 coins, 2019–22): REJECTED.** FM slope on CGO rank −0.99%/month
+  (NW t **−0.79**; prediction > 0, gate 2.0). By year 2019 +5.2, 2020 −3.1, 2021 +1.4, 2022 −2.9. Joint with 1-month and 12-1
+  month return, IVOL and age: +0.03% (t 0.01): MVRV carries nothing beyond past returns (rank corr with 12-1 month return +0.39).
+  Tercile book +0.10%/month (t 0.04). Neither sign is significant, so no variant is registered.

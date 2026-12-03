@@ -132,6 +132,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H094/H094b | Coinbase premium → BTC (7-day; post-hoc next-day) | 7d t 1.94; 1d t 2.43 | 1d +20 bp/s.d. (t 2.22), trade Sharpe 1.02 | **1d t 0.62**, Sharpe 0.22 | Rejected / failed holdout (decayed) |
 | H095 | Weekend alt outperformance vs BTC | +22 bp/day (t 1.36) | — | — | Rejected at discovery |
 | H096 | Coinbase-listing fade (CAR +1..+30 vs BTC) | −10.6% (t −2.56) | −25.3% (t −6.31), n 15 | −13.9% (**t −1.19**), n 28 | Not replicated (same sign) → P015 |
+| H097 | Net exchange inflow (Coin Metrics) → BTC/ETH 7-day | BTC −28.6 bp/s.d. (t −0.88); ETH t 0.07 | — | — | Rejected at discovery |
+| H098 | On-chain MVRV (capital-gains overhang) cross-section | −0.99%/mo (t −0.79); 0.00 with controls | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -156,6 +158,7 @@ Prospective (scored from 2026-11 data): P001 (H003), P002 (H002), P003 (rf-aware
 | Coinbase first trading day, 284 USD products also on Binance | dates 2016..2026 | `data/raw/coinbase/coinbase_usd_first_day.txt` (browser) |
 | Coinbase BTC-USD daily closes (whole USD) | 2017-12..2024-12 (raw); 2024-11..2026-10 (holdout, H094b only) | fetched via in-app browser; checksums in `other.jsonl` |
 | DefiLlama TVL + daily fees, 303 Binance tokens | TVL 2019..; fees thin before 2023 (split by partition) | `scripts/fetch_defillama_fundamentals.py`; current-vintage (revised) histories; ticker-matched |
+| Coin Metrics Community: BTC/ETH exchange flows; MVRV + market cap for 73 native assets | 2010..2026-12 (split by partition) | `scripts/fetch_coinmetrics.py`; current vintage; market cap unused so far (fills the CoinGecko gap) |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
 page via the built-in browser.
 
@@ -199,6 +202,7 @@ stablecoin and counterparty risks not modeled.
 6. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
    events (too rare), alt-season persistence, perp/spot volume ratio.
    Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042).
+   Closed 2026-12-03: Coin Metrics on-chain signals — exchange net inflows (H097), MVRV overhang (H098) (F053).
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
    funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
 8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify

@@ -673,3 +673,11 @@ tested next on the long tail (H008).
   short made −0.8%, +14.7% and +1.0% per trade in the three periods, with single trades losing up to 327%. In 2025–26 the run-up
   before listings disappeared (+2.5%), suggesting the anticipation trade itself has been competed away.
 * Forward-scored as P015 (statistical only).
+
+## F053 — Two standard on-chain signals predict nothing (H097, H098), 2026-12-03
+* New data: Coin Metrics Community API (public). Net exchange inflows of BTC and ETH, the classic "coins moving to exchanges to be
+  sold" signal, did not predict 7-day returns in 2018–22 (BTC t −0.88, ETH t +0.07); the BTC sign was negative only in 2021–22.
+* On-chain MVRV (market cap over holders' aggregate cost basis) did not sort ~36 coins a month in either direction (t −0.79), and
+  once past returns are controlled it is exactly zero: on-chain cost basis is, for prediction, just another way of measuring past
+  price moves.
+* Both use the provider's current vintage (address labels are revised backwards), which would if anything flatter them.
