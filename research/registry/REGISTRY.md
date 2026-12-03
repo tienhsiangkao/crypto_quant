@@ -2699,3 +2699,17 @@ Power note recorded now: 24 validation months give low power; criteria below are
   short-crowded (negative funding): those coins kept rising (−12.76% crowd-loss, 80% of cases); the contrarian perp trade lost
   −6.12% (median −5.16%, worst −33.1%). If anything, capped-funding squeezes continue for a few days rather than reverse. Not
   registered as a prospective (post-hoc reversal of the registered sign, small sample).
+
+## H117 — Coins with Korean retail access (an Upbit KRW market) underperform the rest of the top 200 (registered 2026-12-04, before any computation)
+
+* **Mechanism:** H099b showed Upbit listings inject a Korean retail demand spike that reverses. If Korean retail access keeps coins
+  persistently bid (a segmented, speculative clientele like the lottery effect), Upbit-listed coins should earn lower subsequent
+  returns than comparable coins without that access. **Bias, stated in advance:** the Upbit dates (H099 file) cover only markets
+  listed on 2026-12-03; coins Upbit delisted (typically poor performers) are counted as "no Upbit market", which biases the test
+  *towards* Upbit coins doing better, i.e. against the hypothesis.
+* **Design (E130):** month start d; universe = `xs_panel` top-200 (BTC excluded). K = 1 if the coin's Upbit KRW first day (or
+  "pre2018") is ≤ d − 30 days, else 0. Return = next-month log return minus the universe mean (as E101). **Primary:** monthly
+  cross-sectional slope on demeaned K (= Upbit-minus-other mean return), months with ≥ 15 coins in each group, NW(3) t: slope < 0
+  and t ≤ −2.0 in discovery (2019-01..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** joint FM with log age, IVOL and 1-month return (rank-demeaned); simple-return long-other / short-Upbit book, 15 bp
+  per unit turnover; by year.
