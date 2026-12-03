@@ -175,3 +175,12 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Rules: E128 unchanged except the event filter amount ≥ $10M (DefiLlama hacks; token on Binance USDT spot ≥ 60 days; same token
   within 30 days counted once). Hacks from 2026-11-01. Score after ≥ 12 events: success if mean CAR(+2..+30) < 0 with t ≤ −1.65;
   perp short reported descriptively. No trades are placed.
+
+## P022 — The H017 trend filter as crash insurance (registered 2026-12-04; H017 validation was inconclusive, holdout never read)
+* H017 (top-50, monthly, vol-scaled long/flat on the mean sign of 30/90/180/365-day returns): 2019–22 Sharpe 0.94 vs 0.74 always-long,
+  max drawdown −11% vs −47% (2022: −8% vs −43%); 2023–24 lagged in a bull market (α −5.4%/yr) with a smaller drawdown (−15% vs −22%).
+  H110 (2026-12-03) confirmed the simple filter beat a causal EMD trend on the same coins.
+* Rules: E031 unchanged (`long_flat` vs `benchmark`), monthly from 2026-12-01, 15 bp per side; computed from public Binance data.
+* Score at the first of: (a) 24 months (2028-12-01), or (b) the always-long benchmark's drawdown from its forward-period peak reaching
+  −30%, then scored at the following month end. **Success** if the trend book's maximum drawdown is at most half the benchmark's and
+  its Sharpe is no more than 0.3 below the benchmark's. Reported either way: annual returns of both. No trades are placed.
