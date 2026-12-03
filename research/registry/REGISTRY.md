@@ -2535,3 +2535,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   agreement 66%). **Leakage demonstration:** the non-causal EMD book (one decomposition through 2022-12-31) shows Sharpe **1.24**, max
   DD −12%, α **+21.0%/yr (t 4.17)**; non-causal minus causal **+1.96%/month (t +3.83)** — entirely look-ahead. BTC alone (monthly,
   long/flat, descriptive): causal EMD Sharpe 0.73 (DD −56%), 200-day MA 0.73 (DD −59%), buy-and-hold 0.83 (DD −73%). No validation run.
+
+## H111 — After Binance announces a spot delisting, the coin keeps falling until it is removed (registered 2026-12-03, after reading announcement titles only, before collecting timestamps or computing any return)
+
+* **Mechanism:** a delisting announcement removes the deepest market for the coin a week or two ahead. Holders who must or want to
+  exit (index trackers, funds, retail who cannot move coins elsewhere) sell over the remaining days, and other venues often follow,
+  so the announcement drop under-reacts and the price keeps sliding (H108: Upbit warnings also kept falling). **Competing
+  prediction:** the announcement-hour crash overshoots and partly reverses; a significant positive CAR is recorded as REJECTED
+  (wrong sign).
+* **Data (new):** Binance announcements CMS API (browser): catalog 161 (delistings, 2022-02 onward) and catalog 49 (news, older);
+  titles "Binance Will Delist <coins> on <date>" for spot delistings, excluding futures, margin, P2P, staking, stablecoin-region and
+  single-pair removals. Announcement time T = the article's publish time (detail API). Binance USDT spot hourly closes.
+* **Events:** each listed coin with a Binance USDT spot series covering ≥ 60 days before T and the full outcome window; day 0 = UTC
+  date of T; delisting date ≥ day 0 + 6 (else excluded). One announcement = one event day (coins averaged within it).
+* **Primary (E124):** CAR = Σ (coin − BTC) Binance daily log returns, close of day 0 → close of day 5. Mean < 0 and NW t (5 lags,
+  announcement-day means) ≤ −2.0 in discovery (T ≤ 2022-11-30, ≥ 10 events) → validation 2023-01..2024-11 (t ≤ −1.65, ≥ 10 events)
+  → holdout 2025-01..2026-09 single run. Fewer events = inconclusive → prospective, holdout not read.
+* **Secondary:** announcement move (close of T−1h → close of T+1h); intraday T+1h → day-0 UTC close; days +1..+(last full day
+  before removal). **Economics:** BTC-hedged perp short from the close of day 0 to day 5 where a perp is still trading, 30 bp plus
+  funding (reported with n; many delisted coins have no perp).
