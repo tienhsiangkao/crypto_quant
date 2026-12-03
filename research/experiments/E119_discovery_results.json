@@ -1,0 +1,53 @@
+{
+ "partition": "discovery",
+ "fb_ann_mean_pct": 17.84,
+ "primary": {
+  "n": 907,
+  "slope_bp": 12.76,
+  "t": 0.22
+ },
+ "market_median_z": {
+  "n": 907,
+  "slope_bp": -3.73,
+  "t": -0.06
+ },
+ "raw_level": {
+  "n": 907,
+  "slope_bp": -105.26,
+  "t": -0.33
+ },
+ "y30": {
+  "n": 907,
+  "slope_bp": 29.05,
+  "t": 0.14
+ },
+ "alt_basket_7d": {
+  "n": 907,
+  "slope_bp": 167.91,
+  "t": 2.26
+ },
+ "by_year": {
+  "2020": {
+   "n": 184,
+   "slope_bp": -79.17,
+   "t": -0.79
+  },
+  "2021": {
+   "n": 365,
+   "slope_bp": -46.65,
+   "t": -0.5
+  },
+  "2022": {
+   "n": 358,
+   "slope_bp": 7.39,
+   "t": 0.11
+  }
+ },
+ "trade_descriptive": {
+  "days": 907,
+  "in_market": 0.309,
+  "ann_pct": 15.7,
+  "sharpe": 0.36
+ },
+ "pass": false
+}

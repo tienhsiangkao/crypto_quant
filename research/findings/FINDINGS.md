@@ -713,3 +713,11 @@ tested next on the long tail (H008).
   listing creates, which fits the H099b result that the giveback is largest after the biggest spikes.
 * Other new data this session that led nowhere: Wikipedia attention (H103) could not be tested, because the pageviews API counts only
   an article's current title and most coin articles were renamed in 2021–24.
+
+## F058 — Expensive leverage does not predict BTC weakness (H106); and the Upbit short holds $250k per event (H105), 2026-12-03
+* When BTC perp longs paid more funding than usual (z-scored against the past six months), BTC's next week was no worse in 2020–22
+  (t +0.2; level and market-wide versions also flat). Altcoins did slightly *better* (t +2.3, wrong sign): high funding marks
+  leverage-fuelled rallies that keep going for a while, not tops. Funding is a regime marker (H020), not a timing signal.
+* Capacity of the Upbit five-day short (P016), from 2023–24 order books: median $519k of bids within 1% at entry; $250k per event
+  costs about 0.5% round trip, leaving roughly +5.8% (log) of the +6.6% edge. At ~26 listings a year that is a small book
+  (≈ $0.35M a year before tail risk), but the first in this lab whose edge clearly exceeds its costs at a useful size.

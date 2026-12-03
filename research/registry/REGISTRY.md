@@ -2420,3 +2420,8 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** z(F_mkt); raw annualized F_btc level (no z); 30-day horizon (HAC 30); equal-weight top-50 alt basket as the target;
   by year.
 * **Economics (descriptive, simple returns):** hold −sign(z) of BTC when |z| > 1, 10 bp per unit change; annualized mean, Sharpe.
+* **H106 discovery (E119, 907 days 2020-07..2022-12; BTC 7-day funding averaged 17.8% a year): REJECTED.** BTC 7-day slope **+12.8 bp**
+  per s.d. of z(F_btc) (HAC t **+0.22**; gate −2.0). Market median funding z −3.7 bp (t −0.06); raw level t −0.33; 30-day horizon
+  t +0.14. By year 2020 −0.79, 2021 −0.50, 2022 +0.11. Alt basket 7-day **+168 bp (t +2.26)**, the wrong sign: weeks after expensive
+  BTC leverage were, if anything, better for alts (momentum in leverage-fuelled rallies, consistent with H020's ON regime).
+  Descriptive trade +15.7%/yr, Sharpe 0.36. No validation run.

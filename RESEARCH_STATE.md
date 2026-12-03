@@ -140,6 +140,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H101 | Market-wide crash hour → basket rebound 72h | −0.34% (t −0.23), n 96; median +2.0%, LUNA −56% | — | contaminated, not used | Rejected at discovery |
 | H102 | Upbit coin-level relative premium → Binance next week | — | — | — | Withdrawn before data (no browser→disk path for daily prices) |
 | H104 | Bithumb listing giveback days +1..+5 (Upbit overlap excluded) | −2.2% (t −1.09); listing day only +2.1% | — | — | Rejected at discovery (no spike, no giveback) |
+| H105 | Capacity of the Upbit 5-day short (design) | — | depth 1% $519k; $250k → 51 bp | — | Capacity $250k/event (P016 sizing) |
+| H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
 | H103 | Wikipedia attention spikes → next month | not testable: median 4.5 coins/month (current-title pageviews start 2021–24) | — | — | Not testable (coverage) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
@@ -214,8 +216,8 @@ stablecoin and counterparty risks not modeled.
    Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042).
    Closed 2026-12-03: Coin Metrics on-chain signals — exchange net inflows (H097), MVRV overhang (H098) (F053).; pairs trading (H100, F054); market-wide cascade rebound (H101, F055).
 7a. **Upbit listing giveback (H099b, F056)** is the second replicated event effect and the first event short whose money held up in
-   the holdout with a bounded tail (5-day perp short +5.6%/trade, worst −20%). Forward-scored as P016; capacity and Upbit-announcement
-   timing (intraday entry) are the open design questions (discovery/validation data only).
+   the holdout with a bounded tail (5-day perp short +5.6%/trade, worst −20%). Forward-scored as P016; capacity $250k/event (H105). Open design question: intraday entry at the Upbit announcement
+   (discovery/validation data only).
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
    funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
 8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify
