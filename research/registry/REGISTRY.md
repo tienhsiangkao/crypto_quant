@@ -2693,3 +2693,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   inconclusive → prospective, holdout not read) → **holdout** (2025-01..2026-09) single run, t ≥ 1.65.
 * **Secondary:** split by s (long-crowded vs short-crowded); 24-h horizon; funding paid/received by the contrarian position over the
   72 h; contrarian perp trade net of 30 bp and funding (mean, median, worst).
+* **H116 validation (E129, 2023-01..2024-11): INCONCLUSIVE — 16 events on 9 days** (< 20 registered; most perps that use short
+  intervals were listed with them, so they never "switch" after 30 days at 8 h). Holdout not read. Descriptive, **opposite to the
+  prediction:** crowd-loss 72 h −10.40% (median −6.32%, 31% positive, t −2.28); 24 h −8.42% (t −4.99). 10 of 16 events were
+  short-crowded (negative funding): those coins kept rising (−12.76% crowd-loss, 80% of cases); the contrarian perp trade lost
+  −6.12% (median −5.16%, worst −33.1%). If anything, capped-funding squeezes continue for a few days rather than reverse. Not
+  registered as a prospective (post-hoc reversal of the registered sign, small sample).

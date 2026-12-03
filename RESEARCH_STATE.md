@@ -149,6 +149,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H113 | USDT-perp delisting (spot kept) → coin rises | −5.5% (t −1.42), 9 notices; notice hour +14% | — | — | Rejected at discovery |
 | H114 | Launchpool listings fade more than other listings (H030 split) | −5.7 pts (t −0.56), 20 vs 185 | — | spent | Rejected at discovery |
 | H115/H115v | Hacked-protocol token → days +2..+30 | 8 events: inconclusive (−3.1%) | −7.5% (t −1.67), gate −2.0: fail | not read | Fail → P021 (large hacks, post-hoc) |
+| H116 | Funding-interval switch (capped funding) → crowded side loses | — | 16 events: −10.4% (t −2.28, wrong sign) | not read | Inconclusive (too few) |
 | H110 | Causal EMD trend vs H017 trend (top-50) | −0.43%/mo (t −1.20); EMD Sharpe 0.35 vs 0.77; non-causal EMD Sharpe 1.24 (look-ahead) | — | — | Rejected at discovery |
 | H109 | Binance spot premium over multi-venue index → next week | +14.3 bp (t +0.34); next day +58 bp (t +2.5, wrong sign) | — | — | Rejected at discovery |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
@@ -242,6 +243,7 @@ stablecoin and counterparty risks not modeled.
    from forward scoring (P006–P014) and genuinely new data (other venues, on-chain, order books in the holdout window). P007 sizing: ≤ $100k per event keeps impact ≈ 35 bp round trip (H059).
 
 ## 10. Exact next actions
+0. Not pursued (2026-12-04): Binance leverage-tier notices (batch tables mixing raises and cuts; 2021–22 too few single-coin cuts).
 0. Not pursued (2026-12-03, timing only, no returns computed): a long from Upbit's listing announcement to the KRW opening.
    Upbit opens within 0.5 h of the notice in about half of the 2018–24 events; only ~16 of 36 had a gap ≥ 2 h, too few.
 1. Let the daily job run; check `logs/paper_signals.log` monthly; first P008–P010 month closes 2027-01-01.

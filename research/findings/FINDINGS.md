@@ -785,3 +785,10 @@ tested next on the long tail (H008).
   t −1.7, short of the bar). The perp short won 75% of the time but lost 141% once.
 * Large hacks look different from small ones (2023–24: −22% vs +7% over the month after), a pattern found after looking; it is
   forward-tested as P021 (hacks ≥ $10M) with the 2025–26 data left unread.
+
+## F068 — When funding hits its cap, the squeeze keeps going for a few days (H116, inconclusive), 2026-12-04
+* Binance moves a perp to 4- or 1-hourly funding when the capped rate cannot clear one-sided positioning. In 2023–24 only 16 perps
+  switched after a normal 8-hour history (too few for the registered test). Against the contrarian prediction, the crowded side kept
+  winning over the next three days: mostly short-crowded coins that rose another ~13%. A contrarian trade lost 6% on average. Extreme
+  funding is not a fade signal on this evidence — consistent with H106 (high funding marks continuing rallies) and with the short
+  books' squeeze problem.

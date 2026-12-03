@@ -326,3 +326,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | D-H114 | Launchpool vs other new listings, CAR(2..62), discovery 2020-09..2022-10 (20 vs 185) | diff < 0 & Welch t ≤ −2.0 | −5.68 pts (t −0.56) | REJECTED at discovery |
 | D-H115 | Hacked-protocol token → days +2..+30 vs BTC, discovery 2018–22 | mean < 0 & t ≤ −2.0, ≥ 10 events | 8 events: −3.06% (t −1.06); days +2..+5 −11.7% | INCONCLUSIVE (too few) → H115v validation-only |
 | V57 | H115v hacked-protocol token → days +2..+30 vs BTC, validation 2023-01..2024-11 (16 events) | mean < 0 & t ≤ −2.0 | −7.53% (t −1.67); large hacks −22% (descriptive) | FAIL; holdout not read → P021 (large hacks, prospective) |
+| V58 | H116 funding-interval switch → crowded side loses (72 h), validation-only 2023-01..2024-11 | mean > 0 & t ≥ 2.0, ≥ 20 events | 16 events: −10.4% (t −2.28, wrong sign: squeezes continue) | INCONCLUSIVE (too few); holdout not read |

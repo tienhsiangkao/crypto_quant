@@ -1,0 +1,44 @@
+{
+ "partition": "validation",
+ "events": 16,
+ "primary_crowd_loss_72h": {
+  "events": 16,
+  "days": 9,
+  "mean_pct": -10.4,
+  "median_pct": -6.32,
+  "share_pos": 0.312,
+  "t": -2.28
+ },
+ "h24": {
+  "events": 16,
+  "days": 9,
+  "mean_pct": -8.42,
+  "median_pct": -3.51,
+  "share_pos": 0.125,
+  "t": -4.99
+ },
+ "long_crowded": {
+  "events": 6,
+  "days": 1,
+  "mean_pct": -6.46,
+  "median_pct": -2.2,
+  "share_pos": 0.5,
+  "t": null
+ },
+ "short_crowded": {
+  "events": 10,
+  "days": 9,
+  "mean_pct": -12.76,
+  "median_pct": -11.54,
+  "share_pos": 0.2,
+  "t": -2.12
+ },
+ "share_short_crowded": 0.625,
+ "contrarian_perp_net_72h": {
+  "n": 16,
+  "mean_pct": -6.12,
+  "median_pct": -5.16,
+  "worst_pct": -33.1
+ },
+ "verdict": "inconclusive (< 20 events): prospective, holdout not read"
+}
