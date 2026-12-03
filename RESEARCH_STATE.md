@@ -160,7 +160,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
-Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback, P017 early entry and P018 Upbit-warning intraday and P019 Binance-delisting drift, P020 monitoring tag, P021 large hacks added 2026-12-03): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
+Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback, P017 early entry and P018 Upbit-warning intraday and P019 Binance-delisting drift, P020 monitoring tag, P021 large hacks added 2026-12-03; P022 trend filter 2026-12-04): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
 
 ## 4. Active experiments
 * None running. Prospective: P001–P003 (from 2026-11 data).
