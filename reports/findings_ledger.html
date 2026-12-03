@@ -62,12 +62,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <div class="wrap">
 <header>
   <div class="eyebrow">Crypto Quant Lab · research synthesis · 1 Dec 2026</div>
-  <h1>What 118 tested hypotheses say about crypto market inefficiency</h1>
+  <h1>What 119 tested hypotheses say about crypto market inefficiency</h1>
   <p class="lede prose">Binance spot and perpetual futures, 2017–2026: 1-minute bars, trades, funding, open interest, order-book depth and listings across 588 coins, plus stablecoin supply, DeFi fundamentals, on-chain metrics and other exchanges' listing dates. Every hypothesis was registered before testing, checked on 2023–24 data, and where justified tested once on a sealed 2025–26 holdout.</p>
 </header>
 
 <section class="verdict prose">
-  <p><strong>Bottom line.</strong> Most simple price, funding and trade signals in public Binance data did not survive out of sample through 2025–26. The exceptions sit on the short side of retail speculation: volatile and young coins have lower typical returns in all three periods, and new listings and large unlocks reliably lag the market. None of these has been traded live; all are running as paper tests.</p>
+  <p><strong>Bottom line.</strong> Most simple price, funding and trade signals in public Binance data did not survive out of sample through 2025–26. The exceptions sit on the short side of retail speculation: volatile and young coins have lower typical returns in all three periods, and new listings and large unlocks reliably lag the market. The cleanest event trade found so far: coins give back an Upbit listing spike within five days, and a five-day hedged perp short paid in every period with no catastrophic trade. None of these has been traded live; all are running as paper tests.</p>
   <p><strong>Correction (1 Dec 2026).</strong> An earlier version of this page reported net Sharpe ratios of 1–3 for the volatility and age books. Those were computed from log returns, which penalise volatile coins mechanically. In simple returns, which are what a long-short book earns, the same books made only +1 to +3.5% a month in 2019–24 with Sharpe 0.15–0.9, and none was statistically reliable. The regularities are real; how much money they leave on the table is not yet established.</p>
   <p>Many effects were real for years, then faded around 2022. A large part of that "decay" turns out to be a <strong>regime that switched off</strong>: two strategies work only when retail traders pay heavy funding to stay long, and that regime never occurred in 2025–26.</p>
   <p>What reliably survives sits behind <strong>mechanical barriers to arbitrage</strong>, mainly coins that cannot be shorted, and the same barrier makes it hard to harvest.</p>
@@ -125,6 +125,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     <p>It is not the new-listing fade in disguise: pumps in coins listed more than a year earlier fall just as much (−8.6% and −8.3%, t −3.9 and −9.8). In a 2023–24 monthly book, the pump short was the steadiest of the three event shorts (worst month −8%), while one listing short that rose about fivefold (ORDI) wiped out the combined book. Sizing per name, not per month, is what any combination would need.</p>
     <p>A caution on the short itself: in 2020–22 the same perp short made roughly nothing at any entry delay or holding period, because rare squeezes (one lost 448%) cancel the typical win. Its only positive stretch is 2023–24.</p>
     <p><span class="chip ok">replicated in holdout</span> <span class="chip mid">short barely pays</span> <span class="chip mid">forward test from 2026-11 (P013)</span></p></div>
+  <div class="card wide"><h3>Upbit listings spike, then give it back within five days</h3>
+    <p>When Upbit, Korea's largest exchange, opens a won market for a coin that already trades on Binance, the coin jumps 16–23% against BTC on Binance that day. Over the next five days it gives back 8.6% (2018–22, 18 listings), 6.6% (2023–24, 18) and 10.9% in the 2025–26 holdout (46 listings, t −7.2), with about 80% of listings falling every time.</p>
+    <p>Shorting the perp at the close of the listing day for five days, hedged with BTC and paying funding and 0.3% round trip, made +2.9%, +4.9% and +5.6% per trade (t 3.3 in the holdout), and the worst single trade was only −20% to −37%. Holding the same short for 30 days earned more on average but lost up to 136% on one trade: the five-day window catches the giveback and avoids the squeezes.</p>
+    <p>The registered 30-day version failed in 2018–22; the five-day effect was spotted there and then passed a stricter 2023–24 test and the sealed holdout. Coinbase listings show the same five-day shape (−3.5%, −8.4%, −7.6%). Caveats: only coins Upbit still lists are visible, which biases against the fade, and the entry assumes the listing is known by the end of its UTC day.</p>
+    <p><span class="chip ok">replicated in holdout</span> <span class="chip ok">short paid in all three periods</span> <span class="chip mid">forward test from 2026-11 (P016)</span></p></div>
   <div class="card"><h3>Overpricing where shorting is impossible</h3>
     <p>Recently pumped mid/small coins with no futures contract underperform by about 2% a week; shortable ones do not (−201 vs −12 bp). When a coin first becomes shortable anywhere, it falls; coins already shortable on another venue do not, despite the same pre-listing pump (placebo: +1.9% vs −5.7% over 30 days).</p>
     <p><span class="chip ok">mechanism confirmed</span> <span class="chip no">not harvestable</span></p></div>
@@ -236,6 +241,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 <tr><td class="id">P011–P012</td><td>Monthly short 30-day BTC and ETH variance, net of option costs, stays positive</td><td>after 24 months</td></tr>
 <tr><td class="id">P013</td><td>BTC-hedged perp short one hour after each pump, 72 hours, net of funding and costs</td><td class="num">after 2027-11</td></tr>
 <tr><td class="id">P015</td><td>Coins fade over 30 days after their first Coinbase trading day</td><td>≥ 30 new listings</td></tr>
+<tr><td class="id">P016</td><td>Coins give back the Upbit listing-day spike over the next five days; the 5-day perp short pays with no trade below −50%</td><td>≥ 30 new listings</td></tr>
 <tr><td class="id">P014</td><td>Coin-specific hourly crashes (excluding market-wide hours) keep falling; hedged perp short net positive</td><td class="num">after 2027-11</td></tr>
 </tbody></table></div>
 
@@ -250,5 +256,5 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </ul>
 </div>
 
-<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F055). Historical results only; no live trading was performed.</p>
+<p class="foot">Source: <code>crypto-quant-lab</code> repository — <code>research/registry/</code> (hypotheses, validation log, prospective pre-registrations) and <code>research/findings/FINDINGS.md</code> (F001–F056). Historical results only; no live trading was performed.</p>
 </div>
