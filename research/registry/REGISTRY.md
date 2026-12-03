@@ -2348,3 +2348,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   the squeeze tail that sinks the 30-day version. Caveats: survivorship (only markets Upbit lists today, which biases against a
   fade); relistings included; event-time entry at the UTC close of the listing day assumes the listing is known by then.
   Forward test P016.
+* **H099b descriptive split (after all tests, not a claim):** days +1..+5 by listing-day move above/below the partition median:
+  discovery −9.8% / −7.5% (n 9 / 9), validation −7.2% / −6.1% (9 / 9), holdout −18.7% (23, all negative) / −3.1% (23, 61% negative);
+  corr(day 0, days +1..+5) −0.52, −0.01, −0.46. The giveback is present in both halves and largest after big spikes; P016 reports this
+  split descriptively.
