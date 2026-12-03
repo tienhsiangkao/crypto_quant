@@ -2380,3 +2380,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (first views under the current title: ADA 2021-04, SOL 2021-09, AVAX 2021-12, TRX 2024-03, DOT 2024-09), so earlier attention sits
   under old titles. A redirect-aware version (summing views over every title that now redirects to the article) would need a new
   registration; not pursued this session. No return statistic was computed.
+* **H104 data (2026-12-03):** first KRW daily candle (KST date) for all 293 Bithumb KRW markets whose base trades on Binance USDT
+  spot (browser; `data/raw/bithumb/bithumb_krw_first_day.txt`, hash 3628600083 verified). 7 predate 2018. The data-floor concern of
+  the erratum did not materialize (2018-09-20 occurs twice; real dates start 2018-04-06), so the rule excludes only pre-2018 markets.
+* **H104 discovery (E117, 44 events on 42 days 2018–22; 31 skipped; 4 excluded as within ±10 days of the Upbit listing): REJECTED.**
+  Days +1..+5 vs BTC −2.22% (median −4.52%, 66% negative, NW t **−1.09**; gate −2.0). Listing day **+2.05%** (t 1.40): Bithumb
+  listings barely move the price, unlike Upbit's +16–23%, and without a spike there is little to give back (consistent with the
+  H099b split). Above/below-median day-0 halves −1.04% / −3.40%. 5-day perp short (27) −5.67%/trade, worst −121%. Descriptive,
+  not registered as primary: CAR +1..+30 −15.74% (t −3.30). No validation run.

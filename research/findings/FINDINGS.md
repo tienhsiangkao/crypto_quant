@@ -705,3 +705,11 @@ tested next on the long tail (H008).
 * Same shape as the Coinbase listings (H096: days +1..+5 −3.5%, −8.4%, −7.6%). Secondary-venue listings to retail look like a
   short-lived demand spike rather than news. Caveats: only markets still listed today (biases against the fade), relistings
   included, and entry assumes the listing is known by the UTC close of day 0. Forward test P016.
+
+## F057 — The Korean listing giveback needs a listing spike: Bithumb listings have neither (H104), 2026-12-03
+* Bithumb, Korea's second exchange, opened won markets for 44 Binance coins in 2018–22 (excluding coins Upbit listed within ten
+  days). On the listing day the coin rose only +2% against BTC (Upbit: +16–23%), and the next five days showed no reliable giveback
+  (−2.2%, t −1.1). The H099b effect is not "Korean listings" in general; it is the reversal of the specific demand spike an Upbit
+  listing creates, which fits the H099b result that the giveback is largest after the biggest spikes.
+* Other new data this session that led nowhere: Wikipedia attention (H103) could not be tested, because the pageviews API counts only
+  an article's current title and most coin articles were renamed in 2021–24.

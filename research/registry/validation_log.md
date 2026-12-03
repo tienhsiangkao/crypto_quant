@@ -310,3 +310,4 @@ Holdout status: spent for the BVOL family (H046 never reached it; H054 is the si
 | V53 | H099b (post-hoc) Upbit listing days +1..+5 vs BTC, validation 2023-01..2024-11 (18 events) | mean < 0 & t ≤ −2.0 | −6.64% (t −3.39); 5-day perp short +4.9%/trade (t 1.6, worst −36%) | **PASS** |
 | HO21 | H099b Upbit listing days +1..+5 vs BTC, holdout 2025-01..2026-09 (46 events) | mean < 0 & t ≤ −1.65 | −10.87% (t −7.18), 80% negative; 5-day perp short +5.55%/trade (t 3.25, worst −20%) | **PASS → REPLICATED** |
 | D-H103 | Wikipedia abnormal pageviews → next-month cross-section, discovery 2019–22 | FM slope < 0 & t ≤ −2.0 (≥ 6 months with ≥ 15 coins) | 0 qualifying months (median 4.5 coins): current-title pageviews start 2021–24 for most coins | NOT TESTABLE (coverage) |
+| D-H104 | Bithumb KRW listing (Upbit-overlap excluded) → days +1..+5 vs BTC, discovery 2018–22 (44 events) | mean < 0 & t ≤ −2.0 | −2.22% (t −1.09); listing day only +2.1% | REJECTED at discovery |

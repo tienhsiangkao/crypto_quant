@@ -139,6 +139,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H100 | Pairs trading (distance method, top-50) | −1.76%/mo (t −0.68); worst portfolio −217% (MATIC/BNB shorts) | — | — | Rejected at discovery |
 | H101 | Market-wide crash hour → basket rebound 72h | −0.34% (t −0.23), n 96; median +2.0%, LUNA −56% | — | contaminated, not used | Rejected at discovery |
 | H102 | Upbit coin-level relative premium → Binance next week | — | — | — | Withdrawn before data (no browser→disk path for daily prices) |
+| H104 | Bithumb listing giveback days +1..+5 (Upbit overlap excluded) | −2.2% (t −1.09); listing day only +2.1% | — | — | Rejected at discovery (no spike, no giveback) |
 | H103 | Wikipedia attention spikes → next month | not testable: median 4.5 coins/month (current-title pageviews start 2021–24) | — | — | Not testable (coverage) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
@@ -165,6 +166,7 @@ Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback added 2026-12-0
 | Coinbase BTC-USD daily closes (whole USD) | 2017-12..2024-12 (raw); 2024-11..2026-10 (holdout, H094b only) | fetched via in-app browser; checksums in `other.jsonl` |
 | DefiLlama TVL + daily fees, 303 Binance tokens | TVL 2019..; fees thin before 2023 (split by partition) | `scripts/fetch_defillama_fundamentals.py`; current-vintage (revised) histories; ticker-matched |
 | Upbit KRW first trading day, 203 markets also on Binance | 2017-09..2026-11 | `data/raw/upbit/upbit_krw_first_day.txt` (browser, bisection) |
+| Bithumb KRW first trading day, 293 markets also on Binance | 2018-04..2026-11 | `data/raw/bithumb/bithumb_krw_first_day.txt` (browser, bisection; KST dates) |
 | Wikipedia pageviews, 29 coin articles | 2015-07.. (split by partition) | `scripts/fetch_wiki_pageviews.py`; current title only |
 | Coin Metrics Community: BTC/ETH exchange flows; MVRV + market cap for 73 native assets | 2010..2026-12 (split by partition) | `scripts/fetch_coinmetrics.py`; current vintage; market cap unused so far (fills the CoinGecko gap) |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web
