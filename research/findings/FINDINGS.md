@@ -681,3 +681,10 @@ tested next on the long tail (H008).
   once past returns are controlled it is exactly zero: on-chain cost basis is, for prediction, just another way of measuring past
   price moves.
 * Both use the provider's current vintage (address labels are revised backwards), which would if anything flatter them.
+
+## F054 — Pairs trading fails on the same short-side tail as every other short book (H100), 2026-12-03
+* The textbook distance method (pair coins whose prices tracked each other for six months, bet on reconvergence after a 2σ split)
+  earned −1.8% a month on committed capital in 2019–22 (t −0.7). Half the trades never reconverged within 90 days.
+* It made small gains in calm years (2019, 2020, 2022) and lost heavily in 2021, when coins that had tracked an old large cap
+  broke away for good (MATIC ×12 and BNB ×7 in one quarter, while the pairs book was short them). Divergence in crypto is often
+  a regime change in one coin, not noise; the same squeeze tail sank H009-S and H011-S.

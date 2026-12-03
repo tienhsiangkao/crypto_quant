@@ -1,0 +1,47 @@
+{
+ "partition": "discovery",
+ "portfolios": 39,
+ "candidates_median": 44.0,
+ "primary_gross": {
+  "months": 41,
+  "mean_pct": -1.764,
+  "t": -0.68,
+  "sharpe": -0.41,
+  "worst_pct": -87.09,
+  "share_pos": 0.585
+ },
+ "net_40bp_roundtrip": {
+  "months": 41,
+  "mean_pct": -1.94,
+  "t": -0.75,
+  "sharpe": -0.45,
+  "worst_pct": -87.35,
+  "share_pos": 0.561
+ },
+ "pass": false,
+ "trades": {
+  "n": 546,
+  "per_portfolio": 14.0,
+  "converged": 0.485,
+  "delisted": 2,
+  "mean_days_open": 33.8
+ },
+ "by_year_gross_pct": {
+  "2019": 0.393,
+  "2020": 0.571,
+  "2021": -8.628,
+  "2022": 2.0
+ },
+ "most_common_pairs": {
+  "BCHUSDT-EOSUSDT": 10,
+  "EOSUSDT-LTCUSDT": 8,
+  "ADAUSDT-EOSUSDT": 8,
+  "DASHUSDT-EOSUSDT": 7,
+  "EOSUSDT-ETCUSDT": 7,
+  "BCHUSDT-LTCUSDT": 6,
+  "TRXUSDT-XRPUSDT": 6,
+  "BCHUSDT-DASHUSDT": 5,
+  "ONTUSDT-TRXUSDT": 5,
+  "NEOUSDT-QTUMUSDT": 5
+ }
+}

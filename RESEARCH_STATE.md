@@ -134,6 +134,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H096 | Coinbase-listing fade (CAR +1..+30 vs BTC) | −10.6% (t −2.56) | −25.3% (t −6.31), n 15 | −13.9% (**t −1.19**), n 28 | Not replicated (same sign) → P015 |
 | H097 | Net exchange inflow (Coin Metrics) → BTC/ETH 7-day | BTC −28.6 bp/s.d. (t −0.88); ETH t 0.07 | — | — | Rejected at discovery |
 | H098 | On-chain MVRV (capital-gains overhang) cross-section | −0.99%/mo (t −0.79); 0.00 with controls | — | — | Rejected at discovery |
+| H100 | Pairs trading (distance method, top-50) | −1.76%/mo (t −0.68); worst portfolio −217% (MATIC/BNB shorts) | — | — | Rejected at discovery |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
 | H021 | Regime-gated momentum & tail funding books | SR 1.45 / 1.63 (descr.) | SR 1.56 / 1.23 (descr.) | 0 ON days | Inconclusive → prospective P005 |
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
@@ -202,7 +203,7 @@ stablecoin and counterparty risks not modeled.
 6. Closed 2026-12-01 (session 5): book-depth imbalance, coin-vs-USDT margin funding gap, stablecoin issuance, perp-delisting
    events (too rare), alt-season persistence, perp/spot volume ratio.
    Closed 2026-12-02: CME weekend gap, 52-week high (incl. post-hoc conditional), downside beta (F042).
-   Closed 2026-12-03: Coin Metrics on-chain signals — exchange net inflows (H097), MVRV overhang (H098) (F053).
+   Closed 2026-12-03: Coin Metrics on-chain signals — exchange net inflows (H097), MVRV overhang (H098) (F053).; pairs trading (H100, F054).
 7. **Pump reversal (H078, F043)** is the newest replicated effect (all three partitions). The perp short pays little after
    funding and entry slippage; forward-scored as P013 (12 months from 2026-11, score after 2027-11-04).
 8. Crash continuation (H079b) failed its holdout on one market-wide cascade; event studies on thin coins must pre-specify

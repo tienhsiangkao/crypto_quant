@@ -2237,3 +2237,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Economics (simple returns):** 10 bp per leg per side (40 bp per round-trip pair trade) charged at open and close; perp
   funding not modeled (both legs pay/receive roughly offsetting funding; reported as a limitation); net monthly mean, Sharpe,
   worst month.
+* **H100 discovery (E113, 39 portfolios formed 2019-07..2022-09, ~44 candidate coins each, 546 trades): REJECTED.** Mean monthly
+  gross return on committed capital −1.76% (NW t **−0.68**; gate +2.0), 58.5% of months positive, worst month −87%; net of 40 bp
+  per round trip −1.94% (Sharpe −0.45). By year 2019 +0.39, 2020 +0.57, 2021 −8.63, 2022 +2.00 (%/month). Only 48.5% of trades
+  converged inside 90 days (mean 34 days open). The portfolio formed 2020-12-01 lost 217% of committed capital: shorts in MATIC
+  (×11.9 in 90 days) and BNB (×6.7) after they diverged from their pair. Pairs drawn mostly from the old large caps (BCH, EOS, LTC,
+  DASH, ETC). Same short-tail failure as H009-S/H011-S; no validation run.
