@@ -50,7 +50,8 @@ if __name__ == "__main__":
     for base, title in pairs:
         url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
                f"{quote(title.replace(' ', '_'), safe='')}/daily/2015070100/2026113000")
-        j = get(url, f"{base}")
+        cached = RAW / f"{re.sub(r'[^A-Za-z0-9_.-]', '_', base)}.json"
+        j = json.loads(cached.read_text(encoding="utf-8")) if cached.exists() else get(url, f"{base}")   # resume after interruption
         if not j:
             print("no data", base, title)
             continue
