@@ -2445,3 +2445,23 @@ Power note recorded now: 24 validation months give low power; criteria below are
   L−1) +13.17%; spike L−1 → L+1 +6.87% (median +1.52%): most of the move comes between the announcement and the market opening.
   Median share of the day's peak gain reversed by the UTC close: 35.5%. Entry at L+1 through day 5: −10.81% vs −7.62% for the
   registered daily-close entry (same events). Holdout not read. → prospective variant **P017**.
+
+## H108 — Mirror of H099b: an Upbit "investment warning" designation knocks the coin down on Binance, and the drop reverses within five days (registered 2026-12-03, after reading notice titles only, before extracting events or computing any return)
+
+* **Mechanism:** H099b showed that a positive Korean retail shock (an Upbit listing) spills onto Binance and reverses within five
+  days. If the channel is Korean retail flow rather than news about value, a negative shock should behave the same way: when Upbit
+  designates a coin for "investment warning" (유의 종목 지정; delisting review), Korean holders dump it and the selling spills onto
+  Binance, then reverses. **Competing prediction:** the warning is real news (delisting risk, project trouble) and coin-specific
+  crashes continue (H079); a significant negative CAR is recorded as REJECTED (wrong sign).
+* **Data (new):** Upbit announcements API (`api-manager.upbit.com/api/v1/announcements`, browser; 6,072 notices 2017-10..2026-12,
+  titles seen, no prices looked at) and notice bodies for batch designations.
+* **Events (fixed rule):** notices whose title contains "유의 종목 지정 안내", "유의종목 지정 안내" or starts with "Investment Warning",
+  excluding extensions, releases, "maintained" notices and designations caused by a token swap or migration (e.g. NU→T). Tickers from
+  the title's parentheses, else from the body (uppercase codes in parentheses). T = `first_listed_at`; day 0 = UTC date of T. Base on
+  Binance USDT spot with ≥ 60 days of history before day 0; stablecoins excluded. Same coin within 60 days of an earlier event:
+  first only.
+* **Design (E121, E112 logic):** CAR = Σ (coin − BTC) Binance daily log returns, close of day 0 → close of day 5. **Primary:** mean
+  > 0 and NW t (5 lags, event-day means) ≥ 2.0 in discovery (day 0 2019-01..2022-11, ≥ 8 events; fewer = insufficient) → validation
+  2023-01..2024-11 (t ≥ 1.65, ≥ 6 events; fewer = inconclusive) → holdout 2025-01..2026-09 single run.
+* **Secondary:** day-0 move; CAR +1..+30; intraday drift from T+1h to the day-0 UTC close (hourly). **Economics:** long the coin
+  on Binance spot at the close of day 0, short BTC perp as hedge, exit day 5, 30 bp round trip: mean, median, worst, hit.
