@@ -2368,3 +2368,7 @@ Power note recorded now: 24 validation months give low power; criteria below are
   events) → validation 2023-01..2024-11 (t ≤ −1.65, ≥ 8 events) → holdout 2025-01..2026-09 single run.
 * **Secondary:** listing day move; CAR +1..+30; split by listing-day move above/below median. **Economics:** 5-day BTC-hedged
   perp short, funding, 30 bp round trip: mean, median, worst, hit.
+* **H104 erratum (2026-12-03, while the date search was running, before any event return was computed):** early markets show the same
+  first day (2018-09-20), which looks like the start of Bithumb's API history rather than a listing. Rule: the earliest first-candle
+  date observed across all markets is treated as the data floor, and markets whose first candle falls on that date are not events
+  (like the pre-2018 launch batch).
