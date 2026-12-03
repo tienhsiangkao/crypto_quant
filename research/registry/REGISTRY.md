@@ -2575,3 +2575,21 @@ Power note recorded now: 24 validation months give low power; criteria below are
   median +14.57%, hit 77.8%, worst **−328.5%** — the squeeze tail (shrinking float) erases the typical win. Reading: a delisting
   announcement is under-reacted to in every period; the usable result is for holders (exit at once), not a short book.
   Forward test P019.
+
+## H112 — Binance's "Monitoring Tag" (delisting-risk warning) is under-reacted to: tagged coins keep falling (registered 2026-12-03, after reading titles only; validation-only, no discovery period exists)
+
+* **Mechanism:** H111v showed delisting notices are under-reacted to. The monitoring tag (introduced 2023-08) flags coins at risk of
+  delisting a step earlier; if holders under-react to that warning as well, tagged coins keep lagging after the notice.
+  **Competing prediction:** the tag is weak or already-priced news and the notice-day drop reverses (a positive CAR = REJECTED,
+  wrong sign).
+* **Data (new):** Binance CMS news catalog (browser): notices titled "Binance Will Extend the Monitoring Tag to Include <coins> …"
+  (28 titles 2023-10..2026-11; the 2023-08 introduction article and pure removal notices are not events). Coins parsed from the
+  "Include …" list only (not from "Remove …" clauses). T = publish time.
+* **Events:** coin with Binance USDT spot ≥ 60 days before T; **excluded** if a Binance spot-delisting announcement for the coin
+  (H111 file) falls in [day 0, day 5].
+* **Design (E125 = E124 logic):** CAR = Σ (coin − BTC) daily log returns, close of day 0 → close of day 5. No discovery period (the
+  tag did not exist before 2023), so, as with H085v/H086v/H111v: **validation** (notices 2023-08..2024-11) mean < 0 and NW t (5,
+  notice-day means) **≤ −2.0**, ≥ 10 coins on ≥ 4 notices (fewer = inconclusive → prospective, holdout not read) → **holdout**
+  (2025-01..2026-09) single run, t ≤ −1.65.
+* **Secondary:** notice hour (close T−1h → close T+1h); day 0; CAR +1..+30; share later delisted (descriptive). **Economics:** 5-day
+  BTC-hedged perp short where a perp trades, 30 bp plus funding (mean, median, worst).
