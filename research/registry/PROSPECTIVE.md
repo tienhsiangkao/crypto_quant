@@ -139,3 +139,11 @@ Data source: Binance public archive monthly files, 2026-11 onward.
 * Score after ≥ 30 events: statistical success if mean CAR +1..+5 < 0 and NW t (5) ≤ −1.65; **economic** success if the 5-day perp
   short (BTC-hedged, actual funding, 30 bp) has mean > 0 with t ≥ 1.65 and no single trade below −50%. No trades are placed.
 * P016 sizing (H105, 2026-12-03): $250k per event keeps round-trip impact ≈ 50 bp (validation depth); scoring unchanged.
+
+## P017 — Upbit giveback with entry one hour after the KRW market opens (registered 2026-12-03, from H107; runs alongside P016)
+* H107 (2018–24, 36 events): after the first Upbit KRW trading hour the coin already falls −3.2% vs BTC by the UTC close (t −3.2);
+  entry at L+1h through day 5: −10.8% vs −7.6% for P016's daily-close entry.
+* Rules: L = first 60-minute KRW candle on Upbit; short the Binance perp at the close of hour L+1 (UTC), BTC-hedged, cover at the
+  close of day 5 (24:00 UTC of day 0 + 5 days); 30 bp round trip plus funding; listings from 2026-11-01; ≤ $250k per event (H105).
+* Score after ≥ 30 events: statistical success if mean CAR (L+1 → day 5) < 0 with t ≤ −1.65; economic success if the perp short's
+  mean > 0 with t ≥ 1.65, no trade below −50%, **and** its mean exceeds P016's on the same events. No trades are placed.

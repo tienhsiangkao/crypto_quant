@@ -2438,3 +2438,10 @@ Power note recorded now: 24 validation months give low power; criteria below are
   registered; nothing about P016 changes.
 * **Secondary:** distribution of L (UTC hour); spike size from the close of L−1 to the close of L+1; share of the day-0 move
   (close of day −1 → close of day 0) that is already reversed by the day-0 close.
+* **H107 data:** first 60-minute KRW candle for the 36 discovery + validation event markets (browser, 36 requests;
+  `data/raw/upbit/upbit_listing_hour_disc_val.txt`, hash 1057284725 verified). Listing hours 02–11 UTC (mode 07 UTC = 16:00 KST).
+* **H107 result (E120, 36 events on 33 days, 2018–24): PASS (design).** Drift from the close of L+1 to 24:00 UTC of day 0 vs BTC
+  **−3.19%**, median −3.03%, 88.9% negative, t **−3.19** (day-averaged). Same-day rise before the listing hour (day-0 open → close of
+  L−1) +13.17%; spike L−1 → L+1 +6.87% (median +1.52%): most of the move comes between the announcement and the market opening.
+  Median share of the day's peak gain reversed by the UTC close: 35.5%. Entry at L+1 through day 5: −10.81% vs −7.62% for the
+  registered daily-close entry (same events). Holdout not read. → prospective variant **P017**.
