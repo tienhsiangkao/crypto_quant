@@ -2554,3 +2554,13 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Secondary:** announcement move (close of T−1h → close of T+1h); intraday T+1h → day-0 UTC close; days +1..+(last full day
   before removal). **Economics:** BTC-hedged perp short from the close of day 0 to day 5 where a perp is still trading, 30 bp plus
   funding (reported with n; many delisted coins have no perp).
+* **H111 data:** 48 spot-delisting announcements 2018-10..2026-10 from both catalogs (`data/raw/binance/binance_spot_delist_announcements.txt`,
+  hash 330668516 verified); 3 early titles lack the "on <date>" pattern and are excluded by the rule.
+* **H111 discovery (E124): INCONCLUSIVE — 4 events on 1 announcement** (BTG, DNT, NBS, TCT, 2022-10-13); 35 coins announced in
+  2021–22 had no Binance USDT spot series (BTC-quoted only). Descriptive: announcement hour −19.6%, day 0 −24.9%, days +1..+5 −14.3%.
+
+## H111v — Validation-only version of H111 (registered 2026-12-03 after H111's discovery was inconclusive for lack of events; 2023–24 returns not yet computed; precedent H085v/H086v)
+
+* Identical events, code and statistic (E124). **Validation** (announcements 2023-01..2024-11): mean CAR(+1..+5) < 0 and NW t (5,
+  announcement-day means) **≤ −2.0** (stricter than −1.65), ≥ 10 events (fewer = inconclusive → prospective, holdout not read).
+  **Holdout** (2025-01..2026-09): single run, t ≤ −1.65, ≥ 10 events.

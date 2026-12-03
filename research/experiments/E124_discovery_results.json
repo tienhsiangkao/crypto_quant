@@ -1,0 +1,88 @@
+{
+ "partition": "discovery",
+ "events": 4,
+ "skipped_no_usdt_spot": [
+  "APPC",
+  "BCD",
+  "BCPT",
+  "BRD",
+  "CMT",
+  "CND",
+  "COVER",
+  "DLT",
+  "EVX",
+  "EZ",
+  "GO",
+  "GRS",
+  "GVT",
+  "HEGIC",
+  "MDA",
+  "MTH",
+  "NAS",
+  "NAV",
+  "NCASH",
+  "NXS",
+  "OST",
+  "POA",
+  "PPT",
+  "QSP",
+  "RCN",
+  "RDN",
+  "SKY",
+  "SNGLS",
+  "SPARTA",
+  "SWRV",
+  "TNB",
+  "VIA",
+  "VIBE",
+  "WPR",
+  "YOYO"
+ ],
+ "primary_car5": {
+  "events": 4,
+  "announcements": 1,
+  "mean_pct": -14.34,
+  "median_pct": -12.29,
+  "share_neg": 1.0,
+  "t": null
+ },
+ "announce_hour": {
+  "events": 4,
+  "announcements": 1,
+  "mean_pct": -19.59,
+  "median_pct": -22.56,
+  "share_neg": 0.75,
+  "t": null
+ },
+ "intraday_T1_to_close": {
+  "events": 4,
+  "announcements": 1,
+  "mean_pct": -3.48,
+  "median_pct": -2.74,
+  "share_neg": 0.75,
+  "t": null
+ },
+ "day0": {
+  "events": 4,
+  "announcements": 1,
+  "mean_pct": -24.88,
+  "median_pct": -25.64,
+  "share_neg": 1.0,
+  "t": null
+ },
+ "day0_close_to_removal": {
+  "events": 4,
+  "announcements": 1,
+  "mean_pct": -19.84,
+  "median_pct": -17.86,
+  "share_neg": 0.75,
+  "t": null
+ },
+ "symbols": [
+  "BTG",
+  "DNT",
+  "NBS",
+  "TCT"
+ ],
+ "verdict": "insufficient events (inconclusive -> prospective; holdout not read)"
+}
