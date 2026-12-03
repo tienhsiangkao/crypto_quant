@@ -1,0 +1,58 @@
+{
+ "partition": "validation",
+ "events": 3,
+ "skipped": 10,
+ "primary_car5": {
+  "events": 3,
+  "days": 3,
+  "mean_pct": -6.22,
+  "median_pct": -6.41,
+  "share_pos": 0.0,
+  "t": null
+ },
+ "day0": {
+  "events": 3,
+  "days": 3,
+  "mean_pct": -4.69,
+  "median_pct": -3.56,
+  "share_pos": 0.0,
+  "t": null
+ },
+ "intraday_T1_to_close": {
+  "events": 3,
+  "days": 3,
+  "mean_pct": -1.64,
+  "median_pct": -1.89,
+  "share_pos": 0.333,
+  "t": null
+ },
+ "car30": {
+  "events": 2,
+  "days": 2,
+  "mean_pct": -45.27,
+  "median_pct": -45.27,
+  "share_pos": 0.0,
+  "t": null
+ },
+ "long_hedged_5d_net": {
+  "n": 3,
+  "mean_pct": -6.24,
+  "median_pct": -6.46,
+  "worst_pct": -9.8,
+  "hit": 0.0
+ },
+ "symbols": [
+  "LINA",
+  "OMG",
+  "PLA"
+ ],
+ "H108b_short_intraday_net": {
+  "n": 3,
+  "mean_pct": 1.3,
+  "median_pct": 1.57,
+  "worst_pct": -1.4,
+  "hit": 0.667
+ },
+ "H108b_pass": false,
+ "verdict": "insufficient events"
+}

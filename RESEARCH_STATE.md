@@ -142,6 +142,8 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H104 | Bithumb listing giveback days +1..+5 (Upbit overlap excluded) | −2.2% (t −1.09); listing day only +2.1% | — | — | Rejected at discovery (no spike, no giveback) |
 | H105 | Capacity of the Upbit 5-day short (design) | — | depth 1% $519k; $250k → 51 bp | — | Capacity $250k/event (P016 sizing) |
 | H107 | Upbit giveback starts intraday (design): listing hour +1 → day-0 close | −3.19% (t −3.19), n 36 (disc + val pooled) | — | not read | Pass (design) → P017 |
+| H108 | Upbit warning designation → rebound days +1..+5 | −0.34% (t −1.64), n 15 | — | — | Rejected (no rebound) |
+| H108b | Upbit warning → intraday continuation T+1h → close (post-hoc) | −4.2% (t −6.58) | 3 events: inconclusive | not read | Inconclusive → P018 |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
 | H103 | Wikipedia attention spikes → next month | not testable: median 4.5 coins/month (current-title pageviews start 2021–24) | — | — | Not testable (coverage) |
 | H020 | Dead or dormant (leverage regime) | effects concentrated in ON | H007 & H016 alive in ON; H004, H002 not | — | Inconclusive overall; H007/H016 dormant |
@@ -149,7 +151,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H018 | 3–12m cross-sectional reversal | −5.7% (t −2.4) | −5.5% (t −2.1) | **+0.5% (t 0.15)** | Falsified in holdout |
 | M1 → M1' | Inefficiency survives behind *mechanical* arbitrage barriers (no shorting), not thin capital per se | — | — | — | **Strongly supported**: tail fade only in non-shortable coins (−201 vs −12 bp, E022); corrects at perp listing (E023) |
 
-Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback and P017 early entry added 2026-12-03): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
+Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback, P017 early entry and P018 Upbit-warning intraday added 2026-12-03): P001 (H003), P002 (H002), P003 (rf-aware carry); … P013 (pump short), P014 (idiosyncratic crash continuation), P015 (Coinbase-listing fade), from 2026-11.
 
 ## 4. Active experiments
 * None running. Prospective: P001–P003 (from 2026-11 data).
@@ -170,6 +172,7 @@ Prospective (scored from 2026-11 data; P016 Upbit 5-day giveback and P017 early 
 | DefiLlama TVL + daily fees, 303 Binance tokens | TVL 2019..; fees thin before 2023 (split by partition) | `scripts/fetch_defillama_fundamentals.py`; current-vintage (revised) histories; ticker-matched |
 | Upbit KRW first trading day, 203 markets also on Binance | 2017-09..2026-11 | `data/raw/upbit/upbit_krw_first_day.txt` (browser, bisection) |
 | Bithumb KRW first trading day, 293 markets also on Binance | 2018-04..2026-11 | `data/raw/bithumb/bithumb_krw_first_day.txt` (browser, bisection; KST dates) |
+| Upbit announcements (6,072, 2017-10..2026-12): 93 warning designations with tickers | 2019..2026 | `data/raw/upbit/upbit_warning_designations.txt` (browser) |
 | Wikipedia pageviews, 29 coin articles | 2015-07.. (split by partition) | `scripts/fetch_wiki_pageviews.py`; current title only |
 | Coin Metrics Community: BTC/ETH exchange flows; MVRV + market cap for 73 native assets | 2010..2026-12 (split by partition) | `scripts/fetch_coinmetrics.py`; current vintage; market cap unused so far (fills the CoinGecko gap) |
 Disk ≈ 34 GB free. S3 listing is unreachable from the shell; symbol lists come from the archive web

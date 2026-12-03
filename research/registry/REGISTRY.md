@@ -2482,3 +2482,6 @@ Power note recorded now: 24 validation months give low power; criteria below are
   (5, event-day means) ≤ −2.0, ≥ 6 events (fewer = inconclusive). **Holdout** (2025-01..2026-09): single run, t ≤ −1.65.
 * **Economics (reported):** short at the close of T+1h, cover at 24:00 UTC, BTC-hedged, 30 bp round trip, simple returns on spot
   prices as a proxy for the perp (funding over < 1 day ignored): mean, median, worst, hit.
+* **H108b validation (E121, 2023-01..2024-11): INCONCLUSIVE — 3 events** (LINA, OMG, PLA; 10 skipped, not on Binance), below the
+  registered minimum of 6. Intraday T+1h → close −1.64% (2 of 3 negative); intraday short +1.30%/trade. No t computed. Under the
+  registered rules a holdout run requires a validation pass, so **the holdout is not read**; H108b moves to a prospective test (P018).

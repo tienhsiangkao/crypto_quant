@@ -147,3 +147,11 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   close of day 5 (24:00 UTC of day 0 + 5 days); 30 bp round trip plus funding; listings from 2026-11-01; ≤ $250k per event (H105).
 * Score after ≥ 30 events: statistical success if mean CAR (L+1 → day 5) < 0 with t ≤ −1.65; economic success if the perp short's
   mean > 0 with t ≥ 1.65, no trade below −50%, **and** its mean exceeds P016's on the same events. No trades are placed.
+
+## P018 — After an Upbit investment-warning designation the coin keeps falling until the UTC close (registered 2026-12-03, from H108b; validation inconclusive, holdout not read)
+* H108 discovery (2019–22, 15 events on 9 days): from one hour after the notice to 24:00 UTC the coin fell −4.2% vs BTC (t −6.6, 80%
+  negative); validation 2023–24 had only 3 events. The 2025–26 holdout was deliberately not read.
+* Rules: E121 unchanged (initial designation notices from Upbit's announcements API; coin on Binance USDT spot ≥ 60 days; notices
+  after 21:00 UTC excluded); notices from 2026-11-01.
+* Score after ≥ 20 events: success if mean intraday drift (T+1h → 24:00 UTC) < 0 with NW t (event-day means) ≤ −1.65; report the
+  BTC-hedged intraday short (30 bp) descriptively. No trades are placed.

@@ -44,7 +44,7 @@ def run(partition="discovery"):
     ho = partition == "holdout"
     if ho:
         with LOG.open("a") as fh:
-            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_*_1h (Upbit-warned coins)\tH108 final holdout test (registry)\n")
+            fh.write(f"{pd.Timestamp.utcnow().isoformat()}\tspot_*_1h (Upbit-warned coins)\tH108b final holdout test (registry)\n")
     btc = daily_close("spot_BTCUSDT_1h.parquet", ho)
     btch = np.log(load("spot_BTCUSDT_1h.parquet", ho, ["close"]).close)
     rows, skipped = [], 0

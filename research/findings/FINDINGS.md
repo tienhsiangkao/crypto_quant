@@ -728,3 +728,11 @@ tested next on the long tail (H008).
   close (89% of 36 listings in 2018–24, t −3.2), reversing about a third of the day's peak gain.
 * Entering one hour after the opening instead of at the UTC close would have captured −10.8% through day 5 instead of −7.6%. Since
   the holdout is spent, this is forward-tested as P017 alongside P016.
+
+## F060 — Korean bad news does not reverse like Korean good news (H108), 2026-12-03
+* New data: all 6,072 Upbit announcements (2017–26); 93 "investment warning" designations (delisting reviews). In 2019–22, 15 warned
+  coins also traded on Binance: they fell 5% against BTC on the day, kept falling −4.2% from one hour after the notice to the UTC
+  close (t −6.6), and did not rebound over the next five days (−0.3%). The H099b listing giveback has no mirror image: a warning is
+  news about the coin, not just a Korean flow shock.
+* The intraday continuation could not be checked in 2023–24 (only 3 warned coins traded on Binance), so it was not taken to the
+  holdout; it is forward-tested as P018.
