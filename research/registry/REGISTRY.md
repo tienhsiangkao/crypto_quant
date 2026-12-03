@@ -2388,3 +2388,14 @@ Power note recorded now: 24 validation months give low power; criteria below are
   listings barely move the price, unlike Upbit's +16–23%, and without a spike there is little to give back (consistent with the
   H099b split). Above/below-median day-0 halves −1.04% / −3.40%. 5-day perp short (27) −5.67%/trade, worst −121%. Descriptive,
   not registered as primary: CAR +1..+30 −15.74% (t −3.30). No validation run.
+
+## H105 — Capacity of the Upbit five-day giveback short (P016) from order-book depth (registered 2026-12-03, design study, before downloading depth for these events)
+
+* **Question:** as H059/H070 for P016: how large can each 5-day perp short be before market impact eats its edge? Validation events
+  only (E112 validation, 2023-01..2024-11, all 18 with a perp); the holdout is not read.
+* **Events:** entry = sell the perp at 00:00 UTC of day 0+1 (close of the listing day; bid depth, first-hour median of that day's
+  `bookDepth` curve); exit = buy at 00:00 UTC of day 0+6 (ask depth). Impact model identical to E077/E088 (linear-interpolated
+  cumulative depth, single sweep; size beyond the depth at 5% = infeasible).
+* **Frozen definition:** practical per-event capacity = largest Q in {$10k, 25k, 50k, 100k, 250k, 500k, 1M} with ≥ 90% of events
+  feasible and mean round-trip slippage ≤ 100 bp (about a sixth of the validation mean edge of 6.6%). Edge after costs reported as
+  −CAR(+1..+5) − 30 bp fees − slippage (log, descriptive). Sizing note for P016; scoring unchanged.
