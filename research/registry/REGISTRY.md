@@ -2529,3 +2529,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
   always-long; BTC-only versions (EMD vs 200-day MA, descriptive).
 * **Leakage demonstration (descriptive, not a hypothesis):** the same EMD rule applied to a single decomposition of each coin's
   *whole* log-price series through the end of the partition (non-causal), read at each rebalance date. Reported side by side.
+* **H110 discovery (E123, 48 monthly rebalances 2019–22, median 26.5 eligible coins with 512 days of history): REJECTED.** Causal EMD
+  book: Sharpe 0.35, max DD −31%, α vs always-long −1.0%/yr (t −0.23); H017 book on the same coins: Sharpe 0.77, max DD −12%, α
+  +7.2%/yr (t 1.33). **Primary EMD − H017 −0.43%/month (HAC t −1.20).** EMD is long more often (55% vs 33% of coin-months; sign
+  agreement 66%). **Leakage demonstration:** the non-causal EMD book (one decomposition through 2022-12-31) shows Sharpe **1.24**, max
+  DD −12%, α **+21.0%/yr (t 4.17)**; non-causal minus causal **+1.96%/month (t +3.83)** — entirely look-ahead. BTC alone (monthly,
+  long/flat, descriptive): causal EMD Sharpe 0.73 (DD −56%), 200-day MA 0.73 (DD −59%), buy-and-hold 0.83 (DD −73%). No validation run.

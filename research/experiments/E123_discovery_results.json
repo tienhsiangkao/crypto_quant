@@ -1,0 +1,79 @@
+{
+ "partition": "discovery",
+ "rebalances": 48,
+ "eligible_median": 26.5,
+ "share_long": {
+  "emd": 0.547,
+  "h017": 0.334,
+  "emd_noncausal": 0.48,
+  "bench": 1.0
+ },
+ "agreement_emd_vs_h017_sign": 0.662,
+ "emd": {
+  "ann_ret": 0.0529,
+  "ann_vol": 0.2071,
+  "sharpe": 0.346,
+  "maxdd": -0.313,
+  "n_months": 49,
+  "alpha_ann": -0.0099,
+  "alpha_t": -0.23
+ },
+ "h017": {
+  "ann_ret": 0.118,
+  "ann_vol": 0.1599,
+  "sharpe": 0.774,
+  "maxdd": -0.1206,
+  "n_months": 49,
+  "alpha_ann": 0.072,
+  "alpha_t": 1.33
+ },
+ "emd_noncausal": {
+  "ann_ret": 0.319,
+  "ann_vol": 0.2482,
+  "sharpe": 1.238,
+  "maxdd": -0.1223,
+  "n_months": 49,
+  "alpha_ann": 0.2099,
+  "alpha_t": 4.17
+ },
+ "bench": {
+  "ann_ret": 0.1078,
+  "ann_vol": 0.3578,
+  "sharpe": 0.453,
+  "maxdd": -0.4789,
+  "n_months": 49
+ },
+ "primary_emd_minus_h017": {
+  "months": 49,
+  "mean_pct": -0.434,
+  "t": -1.2
+ },
+ "leakage_noncausal_minus_causal": {
+  "mean_pct": 1.964,
+  "t": 3.83
+ },
+ "pass": false,
+ "btc_buy_hold": {
+  "ann_ret": 0.4428,
+  "ann_vol": 0.8022,
+  "sharpe": 0.828,
+  "maxdd": -0.7342,
+  "n_months": 49
+ },
+ "btc_emd_long_flat": {
+  "ann_ret": 0.3466,
+  "ann_vol": 0.7039,
+  "sharpe": 0.733,
+  "maxdd": -0.5594,
+  "n_months": 49,
+  "share_long": 0.612
+ },
+ "btc_ma200_long_flat": {
+  "ann_ret": 0.3339,
+  "ann_vol": 0.6213,
+  "sharpe": 0.733,
+  "maxdd": -0.5915,
+  "n_months": 49,
+  "share_long": 0.469
+ }
+}

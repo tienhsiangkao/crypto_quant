@@ -144,6 +144,7 @@ option quotes beyond 2023-05..10, cross-exchange prices, on-chain flows.
 | H107 | Upbit giveback starts intraday (design): listing hour +1 → day-0 close | −3.19% (t −3.19), n 36 (disc + val pooled) | — | not read | Pass (design) → P017 |
 | H108 | Upbit warning designation → rebound days +1..+5 | −0.34% (t −1.64), n 15 | — | — | Rejected (no rebound) |
 | H108b | Upbit warning → intraday continuation T+1h → close (post-hoc) | −4.2% (t −6.58) | 3 events: inconclusive | not read | Inconclusive → P018 |
+| H110 | Causal EMD trend vs H017 trend (top-50) | −0.43%/mo (t −1.20); EMD Sharpe 0.35 vs 0.77; non-causal EMD Sharpe 1.24 (look-ahead) | — | — | Rejected at discovery |
 | H109 | Binance spot premium over multi-venue index → next week | +14.3 bp (t +0.34); next day +58 bp (t +2.5, wrong sign) | — | — | Rejected at discovery |
 | H106 | BTC/market funding (z) → BTC 7-day return | +12.8 bp (t +0.22); alts t +2.26 wrong sign | — | — | Rejected at discovery |
 | H103 | Wikipedia attention spikes → next month | not testable: median 4.5 coins/month (current-title pageviews start 2021–24) | — | — | Not testable (coverage) |

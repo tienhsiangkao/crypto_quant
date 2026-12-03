@@ -742,3 +742,12 @@ tested next on the long tail (H008).
   2.7 bp) and an unusually high Binance premium did not predict a weak next week (t +0.3, 2020–22). If anything the coin rose the
   next day (t +2.5): Binance's order flow is where prices move first, not a local crowd that overpays. Unlike Upbit's won market,
   Binance is not a segmented venue, so the H099b-style local demand reversal has no counterpart here.
+
+## F062 — EMD's apparent forecasting power is look-ahead (H110), 2026-12-03
+* Empirical Mode Decomposition (Huang et al. 1998) used as a trend filter on the top-50 coins in 2019–22: computed the way a trader
+  would (trailing 512 days, read at the last point), it did worse than the plain multi-horizon trend filter (Sharpe 0.35 vs 0.77,
+  drawdown −31% vs −12%; difference −0.43%/month, t −1.2). On BTC alone it matched a 200-day moving average exactly (Sharpe 0.73).
+* The same rule applied to a decomposition of the whole series, the usual shortcut in published EMD forecasting studies, looks
+  excellent: Sharpe 1.24 and +21% a year of alpha (t 4.2). The +2.0%/month gap (t 3.8) is pure look-ahead: the spline envelopes at
+  each date are shaped by the turning points that came after it. Treat any EMD/HHT trading result that does not decompose
+  point-in-time as unproven.
