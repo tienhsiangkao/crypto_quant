@@ -63,6 +63,12 @@ def run(partition="discovery"):
             fr = pd.concat(fparts) if fparts else pd.Series(dtype=float)
             fund = float(fr[(fr.index > t[0]) & (fr.index <= t[30])].sum())
             row["short_net"] = -(pk[t[30]] / pk[t[0]] - 1) + (q[30] / q[0] - 1) + fund - 0.003
+        if pk is not None and pk.index[0] < d0 and t[0] in pk.index and t[5] in pk.index:
+            fparts = [pd.read_parquet(r / f"um_{perp}_funding.parquet").funding_rate for r in ((PROC, HOLD) if ho else (PROC,))
+                      if (r / f"um_{perp}_funding.parquet").exists()]
+            fr = pd.concat(fparts) if fparts else pd.Series(dtype=float)
+            f5 = float(fr[(fr.index > t[0]) & (fr.index <= t[5])].sum())
+            row["short5_net"] = -(pk[t[5]] / pk[t[0]] - 1) + (q[5] / q[0] - 1) + f5 - 0.003
         rows.append(row)
     D = pd.DataFrame(rows)
     D.to_csv(ROOT / f"research/experiments/E112_{partition}_events.csv", index=False)
@@ -79,6 +85,14 @@ def run(partition="discovery"):
     gate = -2.0 if partition == "discovery" else -1.65
     pc = res["primary_car30"]
     res["pass"] = bool(pc["mean_pct"] < 0 and pc["t"] is not None and pc["t"] <= gate)
+    p5 = res["car_1_5"]
+    res["H099b_pass"] = bool(p5["mean_pct"] < 0 and p5["t"] is not None and p5["t"] <= (-2.0 if partition == "validation" else -1.65)
+                             and p5["events"] >= 8)
+    if "short5_net" in D:
+        s5 = D.short5_net.dropna()
+        res["H099b_perp_short_5d"] = dict(n=len(s5), mean_pct=round(float(s5.mean() * 100), 2), median_pct=round(float(s5.median() * 100), 2),
+                                          worst_pct=round(float(s5.min() * 100), 1), hit=round(float((s5 > 0).mean()), 3),
+                                          t=round(float(s5.mean() / s5.std(ddof=1) * np.sqrt(len(s5))), 2) if len(s5) > 2 else None)
     if "short_net" in D:
         s = D.short_net.dropna()
         res["perp_short"] = dict(n=len(s), mean_pct=round(float(s.mean() * 100), 2), median_pct=round(float(s.median() * 100), 2),

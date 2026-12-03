@@ -2314,3 +2314,23 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H103 erratum (2026-12-03, before any pageviews were fetched):** the category test is applied case-insensitively ("cryptocurrenc"
   or "blockchain" anywhere in a category title); read literally, the registered strings would have missed pages filed only under
   "Category:Cryptocurrencies". Stablecoins are excluded from the name list (none is a Binance USDT base).
+* **H099 data (2026-12-03):** first KRW daily candle for all 203 Upbit KRW markets whose base trades on Binance USDT spot (in-app
+  browser, sequential bisection on `to`; `data/raw/upbit/upbit_krw_first_day.txt`, string hash 3951641388 verified after transfer).
+  21 markets predate 2018 (launch batch, excluded). Some dates are relistings of the current market (e.g. UNI 2024-10-22, FIL
+  2025-04-04): Upbit's first candle of the market as it exists now; kept as registered.
+* **H099 discovery (E112, 18 events on 15 listing days 2018–22; 34 skipped for < 60 days of Binance history or missing prices):
+  REJECTED.** CAR +1..+30 vs BTC **+2.39%** (median −6.36%, 61% negative, NW t **+1.03**; gate −2.0). Secondary: listing day 0
+  +17.76% (t 2.42); run-up −10..−1 +3.93% (t 1.30); **days +1..+5 −8.60% (t −6.56, 83% negative)**; no Coinbase listing within ±30
+  days in any event. Simple abnormal +8.75% (right tail). Perp short (12): −5.11%/trade, median +8.91%, worst −116.5%. By year 2018
+  −23.5 (1), 2020 +1.7 (6), 2021 +5.7 (9), 2022 +2.4 (2). The 30-day fade is absent; the sharp five-day giveback after the
+  listing-day spike is post-hoc and goes to H099b.
+
+## H099b — Post-hoc: the Upbit listing-day spike gives back over days +1..+5 (registered 2026-12-03 after seeing H099 discovery; validation-only at the stricter gate)
+
+* **Origin:** H099 discovery secondary (−8.60%, t −6.56, n 18) and the same pattern after Coinbase listings (H096 days +1..+5:
+  −3.5%, −8.4%, −7.6%). Because it was found by looking, it gets one validation test at t ≤ −2.0 (not −1.65), then a holdout run.
+* **Design (E112, unchanged events and code):** CAR = Σ (coin − BTC) Binance daily log returns, close of day 0 → close of day 5.
+  **Validation** (day 0 2023-01..2024-11): mean < 0 and NW t (5 lags, event-day means) ≤ −2.0, at least 8 events (fewer =
+  inconclusive). **Holdout** (2025-01..2026-09) single run, t ≤ −1.65.
+* **Economics (reported, not gated):** short the Binance perp at the close of day 0, cover at the close of day 5, BTC-hedged,
+  30 bp round trip plus funding; mean, median, worst, hit.
