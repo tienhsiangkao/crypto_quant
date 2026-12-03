@@ -2292,3 +2292,22 @@ Power note recorded now: 24 validation months give low power; criteria below are
   Python), and results from the in-app browser can only be handed back as text through tool output, which cannot carry daily prices
   for ~200 coins over eight years. No Upbit price was downloaded or looked at; the hypothesis stays open for a session with a direct
   data path.
+
+## H103 — Wikipedia attention spikes precede underperformance (registered 2026-12-03, before resolving any article or fetching pageviews)
+
+* **Mechanism (Barber–Odean attention-driven buying; Da, Engelberg & Gao 2011):** retail investors buy what grabs their attention;
+  the buying lifts prices temporarily and reverses. Wikipedia pageviews measure attention outside the trading venue, unlike the
+  volume-based H043 (rejected), so they separate "people looked" from "people traded".
+* **Data (new):** Wikimedia pageviews REST API (en.wikipedia, all-access, user agent, daily, from 2015-07). **Article matching
+  (fixed rule):** coin names = Upbit's `english_name` for KRW markets whose base trades on Binance USDT spot (same universe as H099).
+  For each name N, the candidates "N (cryptocurrency)", "N (blockchain platform)", "N (blockchain)", "N (blockchain network)", "N"
+  are tried in that order on the Wikipedia API with redirects resolved; the first that exists and carries a category containing
+  "cryptocurrenc", "blockchain" or "Cryptocurrency" is the coin's article. Two coins resolving to the same article are both dropped.
+  Pageviews are summed over the resolved article only.
+* **Signal (E116):** at month start d, ASVI = ln(mean daily views over the 7 days before d) − ln(median of the 26 prior weekly means
+  (weeks ending d−7 back to d−189)); coins need ≥ 20 of those weeks with views > 0 and a 7-day mean ≥ 10 views.
+* **Primary:** Fama–MacBeth slope of the next-month log return minus the universe mean (Binance top-200, `xs_panel`) on the
+  demeaned ASVI rank, NW(3) t, months with ≥ 15 coins: slope < 0 and t ≤ −2.0 in discovery (2019-01..2022-12; 2018 lacks enough
+  coins on both venues) → validation 2023–24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** joint with 1-month return, abnormal volume (30-day vs prior 180-day quote volume), IVOL and age; next-week
+  horizon (weekly FM, NW(4)); tercile book in simple returns, 15 bp per unit turnover.
