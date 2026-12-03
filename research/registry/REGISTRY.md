@@ -2372,3 +2372,11 @@ Power note recorded now: 24 validation months give low power; criteria below are
   first day (2018-09-20), which looks like the start of Bithumb's API history rather than a listing. Rule: the earliest first-candle
   date observed across all markets is treated as the data floor, and markets whose first candle falls on that date are not events
   (like the pre-2018 launch batch).
+* **H103 data (2026-12-03):** the registered rule resolved 31 of 203 Upbit/Binance coins to an article; ETH and OP both resolved to
+  "Ethereum" and were dropped, leaving 29 (`data/raw/wikipedia/coin_articles.txt`, hash 3702336222 verified). Pageviews downloaded
+  for all 29 (`scripts/fetch_wiki_pageviews.py`).
+* **H103 discovery (E116): NOT TESTABLE — insufficient coverage.** 0 months with ≥ 15 coins (median 4.5 coins/month in 2019–22).
+  Cause: the pageviews API counts views of the exact current title only, and most coin articles were created or renamed recently
+  (first views under the current title: ADA 2021-04, SOL 2021-09, AVAX 2021-12, TRX 2024-03, DOT 2024-09), so earlier attention sits
+  under old titles. A redirect-aware version (summing views over every title that now redirects to the article) would need a new
+  registration; not pursued this session. No return statistic was computed.

@@ -1,0 +1,6 @@
+{
+ "partition": "discovery",
+ "months_ge15": 0,
+ "coins_per_month_median": 4.5,
+ "verdict": "insufficient coverage (< 6 months with >= 15 coins)"
+}
