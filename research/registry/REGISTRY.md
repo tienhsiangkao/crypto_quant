@@ -2485,3 +2485,20 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **H108b validation (E121, 2023-01..2024-11): INCONCLUSIVE — 3 events** (LINA, OMG, PLA; 10 skipped, not on Binance), below the
   registered minimum of 6. Intraday T+1h → close −1.64% (2 of 3 negative); intraday short +1.30%/trade. No t computed. Under the
   registered rules a holdout run requires a validation pass, so **the holdout is not read**; H108b moves to a prospective test (P018).
+
+## H109 — Binance-specific demand: coins trading above their multi-venue index on Binance spot underperform next week (registered 2026-12-03, before downloading index prices)
+
+* **Mechanism:** the cross-venue demand-shock idea behind H102 (withdrawn: no Upbit data path), now measurable from Binance's own
+  archive. Each USDⓈ-M perp has an index price: a weighted composite of the coin's spot price on several exchanges. When Binance spot
+  trades above that composite, Binance's own (retail-heavy) order flow is bidding the coin up harder than the rest of the market; if
+  that is temporary local demand (as with the Upbit listing spike, H099b), the coin lags next week. **Competing prediction:** Binance
+  leads price discovery, so a Binance premium is informed and the coin rises (a positive slope is recorded as REJECTED, wrong sign).
+  Caveat: Binance spot is itself a component of the index, which compresses the measured premium.
+* **Data (new):** `indexPriceKlines` 1d for every perp mapped to a top-200 spot coin (data.binance.vision, checksum-verified), 2020-01
+  onward; Binance spot daily closes (`xs_panel`).
+* **Signal:** BP_i(D) = ln(spot close / index close) at 00:00 UTC (both daily closes stamped at the same instant). Abnormal premium
+  ABP = BP − its own median over days D−30..D−1 (≥ 20 obs). |BP| > 10% dropped (broken data).
+* **Design (E122):** weekly at Monday 00:00 UTC t: ABP at t; return = Binance spot log return (t, t+7d] minus the sample mean.
+  Universe: top-200 (`xs_panel`) with a perp index; weeks with ≥ 20 coins. **Primary:** Fama–MacBeth slope on the demeaned ABP rank,
+  NW(4) t: slope < 0 and t ≤ −2.0 in discovery (weeks 2020-07..2022-12) → validation 2023–24 (t ≤ −1.65) → holdout single run.
+* **Secondary:** raw BP rank; next-day horizon; by year; top-minus-bottom quintile in simple returns with 20 bp per unit turnover.
