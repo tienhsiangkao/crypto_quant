@@ -2399,3 +2399,9 @@ Power note recorded now: 24 validation months give low power; criteria below are
 * **Frozen definition:** practical per-event capacity = largest Q in {$10k, 25k, 50k, 100k, 250k, 500k, 1M} with ≥ 90% of events
   feasible and mean round-trip slippage ≤ 100 bp (about a sixth of the validation mean edge of 6.6%). Edge after costs reported as
   −CAR(+1..+5) − 30 bp fees − slippage (log, descriptive). Sizing note for P016; scoring unchanged.
+* **H105 result (E118, 18 of 18 validation events with depth on both days):** median notional within 1% at entry **$519k** on the bid
+  (10th percentile $384k), $471k on the ask at exit. Round-trip slippage mean / median: $50k 10 / 10 bp; $100k 20 / 20 bp; **$250k
+  51 / 50 bp**; $500k 108 / 103 bp (all feasible); $1M 148 / 162 bp (50% feasible). **Practical capacity (frozen rule) = $250k per
+  event.** Log edge after 30 bp fees and slippage at $250k: mean +5.84% / median +7.08% (before: +6.64% / +7.75%). At the 2025–26
+  listing rate (46 events in 21 months, ~26 a year) and the simple-return holdout mean (+5.6%/trade), $250k per event is roughly
+  $0.35M a year before tail risk — a small book. P016 sizing note: $250k per event.

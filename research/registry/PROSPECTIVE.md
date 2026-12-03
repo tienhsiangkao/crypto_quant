@@ -138,3 +138,4 @@ Data source: Binance public archive monthly files, 2026-11 onward.
   exit at the close of day 5). Listing days from 2026-11-01; Upbit dates collected through the browser.
 * Score after ≥ 30 events: statistical success if mean CAR +1..+5 < 0 and NW t (5) ≤ −1.65; **economic** success if the 5-day perp
   short (BTC-hedged, actual funding, 30 bp) has mean > 0 with t ≥ 1.65 and no single trade below −50%. No trades are placed.
+* P016 sizing (H105, 2026-12-03): $250k per event keeps round-trip impact ≈ 50 bp (validation depth); scoring unchanged.

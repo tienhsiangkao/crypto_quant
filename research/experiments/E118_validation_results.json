@@ -1,0 +1,68 @@
+{
+ "events": 18,
+ "with_depth_both_days": 18,
+ "median_bid1pct_entry_usd": 519382.0,
+ "p10_bid1pct_entry_usd": 384349.0,
+ "median_ask1pct_exit_usd": 471024.0,
+ "edge_mean_pct_before_costs": 6.64,
+ "edge_median_pct_before_costs": 7.75,
+ "grid": {
+  "10,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 2.0,
+   "slip_median_bp": 2.0,
+   "net_mean_pct": 6.32,
+   "net_median_pct": 7.44,
+   "usd_pnl_mean_per_event": 632.0
+  },
+  "25,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 5.1,
+   "slip_median_bp": 5.0,
+   "net_mean_pct": 6.29,
+   "net_median_pct": 7.42,
+   "usd_pnl_mean_per_event": 1573.0
+  },
+  "50,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 10.1,
+   "slip_median_bp": 10.1,
+   "net_mean_pct": 6.24,
+   "net_median_pct": 7.38,
+   "usd_pnl_mean_per_event": 3122.0
+  },
+  "100,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 20.3,
+   "slip_median_bp": 20.1,
+   "net_mean_pct": 6.14,
+   "net_median_pct": 7.3,
+   "usd_pnl_mean_per_event": 6142.0
+  },
+  "250,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 50.7,
+   "slip_median_bp": 50.3,
+   "net_mean_pct": 5.84,
+   "net_median_pct": 7.08,
+   "usd_pnl_mean_per_event": 14595.0
+  },
+  "500,000": {
+   "feasible_share": 1.0,
+   "slip_mean_bp": 107.9,
+   "slip_median_bp": 103.3,
+   "net_mean_pct": 5.27,
+   "net_median_pct": 6.69,
+   "usd_pnl_mean_per_event": 26325.0
+  },
+  "1,000,000": {
+   "feasible_share": 0.5,
+   "slip_mean_bp": 148.4,
+   "slip_median_bp": 162.4,
+   "net_mean_pct": 2.94,
+   "net_median_pct": 5.57,
+   "usd_pnl_mean_per_event": 29388.0
+  }
+ },
+ "practical_capacity_usd_per_event": 250000.0
+}
